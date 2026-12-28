@@ -1,0 +1,16 @@
+// Almost Hex: a player also wins when the opponent joins the player's sides.
+(game "Connect with any colour"
+    (players 2)
+    (equipment {
+        (board (hex Diamond 5))
+        (piece "Red" P1)
+        (piece "Blue" P2)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end {
+            (if (is Connected {(sites Side NW) (sites Side SE)}) (result P1 Win))
+            (if (is Connected {(sites Side NE) (sites Side SW)}) (result P2 Win))
+        })
+    )
+)

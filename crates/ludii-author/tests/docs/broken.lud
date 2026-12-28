@@ -1,0 +1,22 @@
+(game "Crossing"
+    (players 2)
+    (equipment {
+        (board (sqare 5))
+        (piece "Runner" Each
+            (or
+                (move Step Forward (to if:(is Empty (to))))
+                (move Step (directions {FR FL}) (to condition:(is Enemy (who at:(to))) (apply (remove (to)))))
+            )
+        )
+        (regions P1 (sites Bottom))
+        (regions P2 (sites Top))
+    })
+    (rules
+        (start {
+            (place "Runner1" (sites Bottom))
+            (place "Runner2" (sites Top))
+        })
+        (play (forEachPiece))
+        (end (if (is In (last To) (sites Mover)) (result Mover Win)))
+    )
+)

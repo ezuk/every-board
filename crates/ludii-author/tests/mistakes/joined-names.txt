@@ -1,0 +1,10 @@
+line 8, column 15: error: '(moveAdd ...)' is not part of the language. Write '(move Add ...)'
+    in: (moveAdd (to (sitesEmpty)))
+
+line 8, column 28: error: '(sitesEmpty ...)' is not part of the language. Write '(sites Empty ...)'
+    in: (sitesEmpty)
+
+line 9, column 18: error: '(isLine ...)' is not part of the language. Write '(is Line ...)'
+    in: (isLine 3)
+
+3 mistakes

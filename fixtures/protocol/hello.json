@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "request": 1,
+  "result": {
+    "engine": "0.1.0",
+    "games": 1,
+    "is": "hello",
+    "origin": "1.3.14"
+  },
+  "v": 1
+}

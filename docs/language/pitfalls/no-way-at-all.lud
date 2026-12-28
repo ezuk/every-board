@@ -1,0 +1,22 @@
+// A way that does not exist is infinitely long
+//
+// Group: Places
+// (count Steps ...) with a (step ...) gives Infinity if there is no way. It is 0 if the piece is
+// already there. A test with -1 or 0 is always passed, and the forbidden wall is allowed.
+
+(game "No Way At All"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Block" P1) (piece "King" P2 (move Step Orthogonal (to if:(is Empty (to))))) })
+    (rules
+        (start { (place "Block1" {"A2" "B2"}) (place "King2" {"B1"}) })
+        (play (if (is Mover P1) (do (move Add (to (sites Empty))) ifAfterwards:<Text:rule>) (forEach Piece)))
+        (end { (if (is In (last To) (sites Top)) (result P2 Win)) (if (no Moves Next) (result Mover Win)) })
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(!= Infinity (count Steps (step Orthogonal (to if:(is Empty (to)))) (where "King" Next) (sites Top)))> "As it should be.")**
+        (item "Wrong" <(> (count Steps (step Orthogonal (to if:(is Empty (to)))) (where "King" Next) (sites Top)) 0)> "As it is often written.")
+    }
+)

@@ -1,0 +1,13 @@
+scenario Wrong: the others play on
+  option Text/Wrong
+  play A1-A2, B1-B2, C1-C2, A2-A3
+  expect going
+  expect turn P2
+
+scenario Right: the game is over
+  option Text/Right
+  play A1-A2, B1-B2, C1-C2
+  expect going
+  play A2-A3
+  expect over
+  expect winner P1

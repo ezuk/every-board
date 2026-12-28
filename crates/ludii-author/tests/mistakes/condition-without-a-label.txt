@@ -1,0 +1,5 @@
+line 5, column 57: error: Expected a number or (rotations ...) or (apply ...) in (to ...), but found (is ...). Write 'if:' in front of it
+    in: (is Empty (to))
+    takes: (to [<one of Cell, Edge, Vertex (type)>] [<a set of sites (region)>] [<a number (loc)>] [level:<a number>] [<(rotations ...) (rotations)>] [if:<a condition>] [<(apply ...) (effect)>])
+
+1 mistake

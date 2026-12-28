@@ -1,0 +1,8 @@
+(game "Turn" (players 2)
+    (equipment { (board (square 3)) (hand Each) (tile "Road" Each { (path from:0 to:2 colour:1) (path from:1 to:3 colour:2) }) })
+    (rules
+        (start { (place "Road1" (handSite P1)) (place "Road2" (handSite P2)) })
+        (play (move (from (handSite Mover)) (to (if (= (count Moves) 0) (sites {4}) (sites Empty)) (rotations Orthogonal)) copy:True (then (if (is SidesMatch) (set Score Mover (+ 10 (pathExtent (mover) (last To)))) (set Score Mover (pathExtent (mover) (last To)))))))
+        (end (if (= (count Moves) 5) (result Mover Draw)))
+    )
+)

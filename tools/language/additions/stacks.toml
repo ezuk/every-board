@@ -1,0 +1,117 @@
+# Stacks and large pieces. Checked with the engine and with docs/java/05, 07 and 09.
+
+["size Stack"]
+text = "How many pieces lie on a place, or on several places together."
+params = { in = "Several places.", at = "One place. [(last To)]" }
+examples = ['(size Stack at:(last To))', '(size Stack in:(sites Occupied by:Mover))']
+[topLevel]
+text = "The level of the top piece of a place. The bottom is 0."
+remarks = ""
+params = { at = "The place." }
+notes = ["It is one less than (size Stack ...). For an empty place it is 0 as well."]
+[level]
+text = "The level that the rules are at, inside (forEach Level ...) and in from: and to: with levels."
+remarks = ""
+["last LevelTo"]
+text = "The level at which the last move ended."
+notes = ["After (move Add ...) it is the level of the new piece. After the move of a piece it is the level written in its (to ... level:...), and without one it is 0, also when the piece has come to lie on others. (topLevel at:(last To)) is the level on top."]
+params = { afterConsequence = "Whether the effects of the move count as well. [False]" }
+["last LevelFrom"]
+text = "The level from which the last move started."
+params = { afterConsequence = "Whether the effects of the move count as well. [False]" }
+["count Stack"]
+text = "How many pieces of the stacks on some places pass a condition."
+params = { stackDirection = "From which end the stack is read. [FromBottom]", at = "One place.", to = "Several places.", if = "The condition, with (to) for the place and (level) for the level. [True]", stop = "Ends the count at the first level where it is true. That level does not count. [False]" }
+examples = ['(count Stack at:(last To) if:(= (who at:(to) level:(level)) (mover)))', '(count Stack FromTop at:(last To) if:(= (who at:(to) level:(level)) (mover)) stop:(!= (who at:(to) level:(level)) (mover)))']
+["forEach Level (effect)"]
+text = "Does something for every level of a stack."
+params = { site = "The place.", stackDirection = "Where it begins. [FromTop]", moves = "What is done, with (level) for the level." }
+notes = ["Read the pieces with level:(level). Without it (what at:...) is the bottom piece and (who at:...) the top one."]
+examples = ['(forEach Level (last To) (if (= (who at:(last To) level:(level)) (mover)) (addScore Mover 1)))']
+["forEach Level (sites)"]
+text = "The levels of a stack that pass a condition, as a set of numbers."
+params = { at = "The place.", stackDirection = "Where it begins. [FromTop]", if = "The condition, with (level) for the level.", startAt = "The level to begin at." }
+examples = ['(forEach Level at:(site))', '(forEach Level at:(last To) if:(= (who at:(last To) level:(level)) (mover)))']
+["where Level"]
+text = "The level of a piece on a place, or -1 if it is not there."
+remarks = ""
+params = { namePiece = "The name of the piece, without the number of the player.", indexPlayer = "The number of its owner.", role = "Its owner.", state = "The state it has to have.", what = "The number of the piece.", at = "The place.", fromTop = "Whether the search begins at the top. [True]" }
+form.1.text = "By name and owner."
+form.2.text = "By number."
+examples = ['(where Level "Pawn" Mover at:(last To))', '(where Level (id "King" Next) at:(last To))']
+["place Stack"]
+text = "Puts a stack on a place at the start."
+remarks = ""
+params = { item = "The name of one piece, for a stack of the same.", items = "The names of the pieces, from the bottom up.", container = "\"Hand\" for the hands.", loc = "The place, by number.", locs = "The places, by number.", region = "The places, as a set.", coord = "The place, by name.", coords = "The places, by name.", count = "How many of the same piece, or of each of the items. [1]", counts = "The heights of the stacks of one piece, one number for each place.", state = "The state of the pieces. [0]", rotation = "The rotation of the pieces. [0]", value = "The value of the pieces. [0]" }
+notes = ["With items: there can be only one place, and counts: does nothing. For more places write (forEach Site (sites {0 1}) (place Stack items:{\"Disc1\" \"Disc2\"} (site))).", "The names have the number of the player at their end, as in (place ...)."]
+examples = ['(place Stack items:{"Counter2" "Counter1"} 0)', '(place Stack "Disc1" coord:"A1" count:5)', '(place Stack "Disc1" (sites Bottom) count:2)']
+["is Flat"]
+text = "Whether a ball at a place would lie on something: on the board, or on four balls."
+remarks = ""
+params = { value = "The place. [(to)]" }
+notes = ["For boards of balls on balls, (square 4 pyramidal:True): (move Add (to (sites Empty) if:(is Flat)))."]
+[noStackOn]
+text = "Forbids every move that puts a ball on places where a ball is not carried."
+remarks = ""
+["sites Support"]
+text = "The places of balls that carry another ball."
+params = { index = "Does nothing here." }
+["is PyramidCorners"]
+text = "Whether four pieces are the corners of a square on a board of balls on balls, seen from a place."
+params = { walk = "The way from one corner to the next.", from = "The place. [(last To)]", what = "The piece, by number. [that on the place]", whats = "The pieces of the corners, by number.", froms = "Several places." }
+[tile]
+text = "A piece that covers several places, or a tile with lines from side to side."
+params = { name = "The name.", role = "The owner.", walk = "The shape, as steps from its first place: F goes on by one place, L and R turn.", walks = "Several walks from the same place, for shapes with branches.", numSides = "The number of sides of a tile. Write 4 on a square board.", slots = "How many lines each side takes.", slotsPerSide = "How many lines every side takes. [1]", paths = "The lines.", flips = "The states that (flip ...) changes into each other.", generator = "What the tile can do, for (forEach Piece).", maxState = "The largest state.", maxCount = "The largest pile.", maxValue = "The largest value." }
+notes = [
+  "{F F R F} covers four places: the first one and one for each F.",
+  "The state of a large piece is the way it is turned. (move Add (to ...)) offers every way that fits; (piece (mover) state:0) allows only the first.",
+  "It is the first place that (what at:...) and (last To) speak of. The others are not empty either; (sites LargePiece at:...) lists all.",
+]
+examples = ['(tile "Vert" P2 {F} numSides:4)', '(tile "Ell" Each {F F R F} numSides:4)', '(tile "TileX" numSides:4 { (path from:0 to:2 colour:1) (path from:1 to:3 colour:2) })']
+[path]
+text = "One line on a tile, from side to side."
+remarks = "Side 0 is the one to the north, and the others follow clockwise."
+params = { from = "The side where it begins.", slotsFrom = "Which of the places on that side. [0]", to = "The side where it ends.", slotsTo = "Which of the places on that side. [0]", colour = "The number of the player whose line it is." }
+[pathExtent]
+text = "How far the longest line of a colour through a place reaches across the board, as a number of rows or columns."
+remarks = ""
+params = { colour = "The number of the player whose line it is. [(mover)]", start = "The place. [(last To)]", regionStart = "Several places." }
+["is SidesMatch"]
+text = "Whether the lines of a tile go on in the tiles next to it, with the same colours."
+remarks = ""
+params = { value = "The place of the tile. [(last To)]" }
+["is Path"]
+text = "Whether the lines of a player make a path or a circle of a length."
+remarks = ""
+params = { type = "What the path is made of. Write Edge.", role = "The player whose lines count.", length = "How many lines it has.", closed = "Whether it has to be a circle. [False]", who = "The player, as (player ...).", from = "Where the path begins. [(last To)]" }
+examples = ['(is Path Edge Mover length:(exact 4))', '(is Path Edge Mover length:(exact 3) closed:True)']
+["sites LargePiece"]
+text = "All places that a large piece covers."
+params = { at = "Its first place." }
+["size LargePiece"]
+text = "How many places large pieces cover."
+params = { in = "The places to look at.", at = "The place." }
+[rotation]
+text = "Which way a piece is turned, as a number of steps clockwise. 0 is the way it stands at the start."
+params = { at = "The place.", level = "The level. [0]" }
+[rotations]
+text = "The turns that lead to some directions, for a tile that can be laid in several ways."
+params = { directionOfRotation = "The directions.", directionsOfRotation = "The directions." }
+examples = ['(rotations Orthogonal)', '(rotations {N E})']
+["set Rotation"]
+text = "Turns a piece. As a move it lets the player choose; in (then ...) all turns it gives are done, so that only the last one counts."
+remarks = ""
+params = { to = "The piece, as (to place). [(to (from)). In (then ...) that is nothing: write (to (last To))]", directions = "The ways it can be turned, as numbers of steps clockwise from the start.", direction = "The way it is turned.", previous = "Whether one step to the left of now is possible too. [True]", next = "Whether one step to the right of now is possible too. [True]" }
+notes = ["Always write previous:False next:False beside a direction. Without them one step to each side is added, so that (then (set Rotation (to (last To)) 3)) ends with a step to the right instead of 3.", "The rotation changes what Forward means for the piece."]
+[dominoes]
+text = "A set of dominoes: every pair of numbers from 0 to 6, once each."
+params = { upTo = "The highest number. [6]" }
+notes = ["Deal them with (deal Dominoes 7) in the start rules, which needs a hand for each player that is large enough. A domino covers eight places of the grid: use (boardless Square)."]
+[domino]
+text = "One domino."
+remarks = ""
+params = { name = "The name.", role = "The owner.", value = "The first number.", value2 = "The second number.", generator = "What it can do." }
+["is PipsMatch"]
+text = "Whether the numbers of a domino are the same as those next to it on its neighbours."
+remarks = ""
+params = { value = "The place. [(last To)]" }

@@ -1,0 +1,1 @@
+Boards, tracks and pieces that Ludii has ready under a name. They stand for the text shown below them, with your arguments in the places of #1, #2 and so on. An argument that is left out vanishes, `~` leaves one out in the middle.

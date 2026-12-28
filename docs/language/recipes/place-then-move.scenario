@@ -1,0 +1,79 @@
+scenario 1 Men come from the hand to any empty point
+  expect Counter1 on hand1:1 x5
+  expect moves 25
+  play hand-A1
+  expect turn P2
+  expect Counter1 on hand1:1 x4
+
+scenario 2 Then they step along the lines
+  clear
+  put Counter1 on A1 C3 E1 A5
+  put Counter2 on B1 C5 E5 E4
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  expect moves from A1: A2
+  expect moves from C3: C2 C4 B3 D3
+
+scenario 3 Four in a row take nothing
+  clear
+  put Counter1 on A1 B1 D1 C2
+  put Counter2 on A5 B5 C5 E4
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  play C2-C1
+  expect turn P2
+
+scenario 3 A row takes one enemy that is not in a row
+  clear
+  put Counter1 on A1 B1 C2 E1
+  put Counter2 on A5 B5 C5 E4
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  play C2-C1
+  expect turn P1
+  expect moves: E4
+  play E4
+  expect turn P2
+  expect Counter2 x3
+
+scenario 3 If all enemies stand in rows, any can be taken
+  clear
+  put Counter1 on A1 B1 C2 E1
+  put Counter2 on A5 B5 C5
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  play C2-C1
+  expect moves: A5 B5 C5
+
+scenario 4 With three men a man may go anywhere
+  clear
+  put Counter1 on A1 B1 C3
+  put Counter2 on A5 B5 E5 E4
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  expect legal C3-E1, C3-D5, A1-C1
+
+scenario 5 Two men left lose
+  clear
+  put Counter1 on A1 B1 C2 E1
+  put Counter2 on A5 B5 E4
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  play C2-C1, E4
+  expect winner P1
+
+scenario 5 Who cannot move loses
+  clear
+  put Counter2 on A1 B1 A2 C2
+  put Counter1 on A3 B2 D2 C3 D1
+  phase P1 Moving
+  phase P2 Moving
+  turn P1
+  play D1-C1
+  expect winner P1

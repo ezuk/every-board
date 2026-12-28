@@ -1,0 +1,11 @@
+(game "Joined names"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Disc" Each)
+    })
+    (rules
+        (play (moveAdd (to (sitesEmpty))))
+        (end (if (isLine 3) (result Mover Win)))
+    )
+)

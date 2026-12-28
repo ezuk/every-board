@@ -1,0 +1,33 @@
+// Lines between points are claimed, closing a box scores and gives another turn
+//
+// Words: draw a line, connect two dots, close a box, fence, score a point, another turn, most boxes
+// Rules:
+// 1. The board has four by four points. In turn a player draws a line between two neighbouring points
+//    that are not joined yet.
+// 2. A player who draws the fourth side of a box owns the box, scores a point and moves again. One line
+//    can close two boxes.
+// 3. When all lines are drawn, the player with more points wins.
+// Note: Lines are Edge, boxes are Cell. Rules about places have to name the kind that is not usual on
+// the board: (sites Empty Edge), (sites Incident Cell of:Edge at:...).
+
+(define "IsClosed" (all Sites (sites Incident Edge of:Cell at:(site)) if:(not (is In (site) (sites Empty Edge)))))
+
+(game "Small Boxes"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Marker" Each)
+    })
+    (rules
+        (play
+            (move Add (piece (id "Marker" Mover)) (to Edge (sites Empty Edge))
+                (then
+                    (forEach Site (sites Incident Cell of:Edge at:(last To))
+                        (if "IsClosed" (add (piece (id "Marker" Mover)) (to Cell (site)) (then (and (addScore Mover 1) (moveAgain)))))
+                    )
+                )
+            )
+        )
+        (end (if (= 0 (count Sites in:(sites Empty Edge))) (byScore)))
+    )
+)

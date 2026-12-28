@@ -1,0 +1,12 @@
+(game "Too few arguments"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "King" Each (move Step (to if:("IsEmptyOrEnemy" (to)) (apply (remove (to))))))
+    })
+    (rules
+        (start { (place "King1" (sites {2})) (place "King2" (sites {22})) })
+        (play (forEach Piece))
+        (end ("Checkmate"))
+    )
+)

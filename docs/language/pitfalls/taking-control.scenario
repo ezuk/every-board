@@ -1,0 +1,9 @@
+scenario Wrong: the neighbours stay with the enemy
+  option Text/Wrong
+  play A1
+  expect Disc2 x2
+
+scenario Right: they change sides
+  option Text/Right
+  play A1
+  expect Disc1 on A1 A2 B1 C3

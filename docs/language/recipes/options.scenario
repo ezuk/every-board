@@ -1,0 +1,30 @@
+scenario 1 and 2 Three in a row win, also diagonally
+  expect moves 9
+  play A1, B1, B2, C1, C3
+  expect winner P1
+
+scenario 3 Diagonal rows do not count
+  option Rows/Orthogonal
+  play A1, B1, B2, C1, C3
+  expect going
+  play A2, C2, A3, B3
+  expect draw
+
+scenario 4 The larger board
+  option Board/4x4
+  expect moves 16
+  play A1, A4, B1, B4, C1
+  expect going
+  play C4, D1
+  expect winner P1
+
+scenario 5 A row loses
+  option End/Misere
+  play A1, B1, A2, C1, A3
+  expect loser P1
+
+scenario 4 and 5 The second ruleset
+  ruleset Ruleset/Large Misere (Suggested)
+  expect moves 16
+  play A1, A4, B1, B4, C1, C4, D1
+  expect winner P2

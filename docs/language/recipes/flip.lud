@@ -1,0 +1,40 @@
+// Turn over what stands between, a move that captures nothing is not allowed, most pieces win
+//
+// Words: outflank, turn over, flip, changes to your colour, must turn over at least one, most pieces wins
+// Rules:
+// 1. Each player starts with two discs in the middle, crosswise.
+// 2. A player puts a disc on an empty square so that at least one row of enemy discs lies between it
+//    and another own disc, in any direction, also diagonally.
+// 3. All enemy discs in such rows are turned over and become the own ones.
+// 4. A player who cannot move must pass.
+// 5. The game ends when neither player can move. The player with more discs wins.
+// Note: (append ...) makes one move out of all rows around a square. Rule 4 needs no text: whoever has
+// no move passes, and (all Passed) is true when nobody could move. (take Control ...) wants one player:
+// Next, not Enemy.
+
+(define "Outflank"
+    (custodial
+        (from (site)) Adjacent
+        (between
+            if:(is Enemy (who at:(between)))
+            (apply (allCombinations
+                (add (piece (id "Disc" Mover)) (to (site)))
+                (take Control of:Next by:Mover at:(between))
+            ))
+        )
+        (to if:(is Friend (who at:(to))))
+    )
+)
+
+(game "Small Reversi"
+    (players 2)
+    (equipment {
+        (board (square 6))
+        (piece "Disc" Each)
+    })
+    (rules
+        (start { (place "Disc1" (sites {"C3" "D4"})) (place "Disc2" (sites {"D3" "C4"})) })
+        (play (forEach Site (sites Empty) (append "Outflank")))
+        (end (if (all Passed) (byScore {(score P1 (count Pieces P1)) (score P2 (count Pieces P2))})))
+    )
+)

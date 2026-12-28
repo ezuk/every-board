@@ -1,0 +1,27 @@
+scenario 1 One stone, then two each
+  play A1
+  expect turn P2
+  play A2
+  expect turn P2
+  play A3
+  expect turn P1
+  play B1
+  expect turn P1
+  play B2
+  expect turn P2
+
+scenario 2 Four in a row win with the first stone too
+  play F6, A1, B1, F5, F4, C1
+  expect turn P2
+  play E6, F1, F2
+  expect going
+  play D1
+  expect winner P2
+
+scenario 3 A full board without a row
+  clear
+  put Disc1 on A1 B1 E1 F1 C2 D2 A3 B3 E3 F3 C4 D4 A5 B5 E5 F5 C6 D6
+  put Disc2 on C1 D1 A2 B2 E2 F2 C3 D3 A4 B4 E4 F4 C5 D5 A6 B6 E6
+  turn P2
+  play F6
+  expect draw

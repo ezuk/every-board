@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "name": "Clobber",
+ "game": {
+  "pack": "board/war/replacement/stalemate/Clobber"
+ },
+ "options": [],
+ "ruleset": null,
+ "seats": [
+  "human",
+  "human"
+ ],
+ "map": "562de29e52a9cbfc6ca90ee4d0d575f424ab7d8a123f86f090bc84aa6c6dea61",
+ "dice": "b5ad198ec1d5a570c5e3392c1db6845dc6bae1fb5cfcb99b733e6bb8186c51e9",
+ "decisions": [
+  {
+   "choices": [
+    2
+   ],
+   "notation": "[Move:mover=1,from=1,to=0,actions=[Remove:type=Cell,to=0],[Move:typeFrom=Cell,from=1,typeTo=Cell,to=0,decision=true]]"
+  }
+ ]
+}

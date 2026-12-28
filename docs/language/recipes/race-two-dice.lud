@@ -1,0 +1,68 @@
+// Two dice, one move for each, doubles, a bar, blocked places, bearing off
+//
+// Words: backgammon, two dice, one checker or two, doubles are played twice, blot, bar, point is blocked, bear off when all are home
+// Rules:
+// 1. The board has two rows of six points. The first player runs from right to left on the upper row and
+//    back from left to right on the lower one, the second player the opposite way. Each has five men: two
+//    on the first point of the way and three on the sixth.
+// 2. A player throws two dice and makes a move for each of them, with one man or two.
+// 3. A man does not end where two or more enemy men are. A single enemy man there goes to the bar.
+// 4. A player with men on the bar brings them in first: a throw of one is the first point of the way.
+// 5. When all men are on the last six points of the way, a man leaves the board with the exact number, or
+//    with a higher one when no man stands further back.
+// 6. With equal dice each die is played twice.
+// 7. A die that cannot be used is lost. Whoever has no men left first wins.
+// Note: (forEach Die ...) tries each die, and (pips) is its number. Dice are thrown in the first move of
+// a turn only. The number of men on a point is the height of a stack.
+
+(define "Dice" (forEach Die replayDouble:True if:("DieNotUsed") #1 (then (if (not (all DiceUsed)) (moveAgain)))))
+(define "CanEnd" (or (is Empty (to)) (or (is Friend (who at:(to))) (= 1 (size Stack at:(to))))))
+(define "Hit" (apply if:(is Enemy (who at:(to))) (fromTo (from (to)) (to (mapEntry "Bar" Next)))))
+(define "Goal" (trackSite Move from:(from) steps:(pips)))
+(define "OnBar" (mapEntry "Bar" Mover))
+(define "NobodyBehind" (= (from) (trackSite FirstSite from:(mapEntry "Home" Mover) if:(is Mover (who at:(to))))))
+
+(game "Short Backgammon"
+    (players 2)
+    (equipment {
+        (board (rectangle 2 6) {
+            (track "Track1" {12 11..6 0..5 End} P1 directed:True)
+            (track "Track2" {13 5..0 6..11 End} P2 directed:True)
+        })
+        (hand Each)
+        (map "Bar" {(pair P1 12) (pair P2 13)})
+        (map "Home" {(pair P1 0) (pair P2 6)})
+        (regions "Home" P1 (sites Bottom))
+        (regions "Home" P2 (sites Top))
+        (piece "Counter" Each)
+        (dice d:6 num:2)
+    })
+    (rules
+        (start {
+            (place Stack "Counter1" 11 count:2) (place Stack "Counter1" 6 count:3)
+            (place Stack "Counter2" 5 count:2) (place Stack "Counter2" 0 count:3)
+        })
+        (play
+            (do (if ("NewTurn") (roll)) next:
+                ("Dice"
+                    (if (is Occupied "OnBar")
+                        (move (from "OnBar") (to (trackSite Move from:"OnBar" steps:(pips)) if:"CanEnd" "Hit"))
+                        (or
+                            (forEach Piece
+                                (if (and (!= "Goal" End) (!= "Goal" Off)) (move (from) (to "Goal" if:"CanEnd" "Hit")))
+                                top:True
+                            )
+                            (if (all Sites (sites Occupied by:Mover) if:(is In (site) (sites Mover "Home")))
+                                (forEach Piece
+                                    (if (or (= "Goal" End) (and (= "Goal" Off) "NobodyBehind")) (move Remove (from) count:1))
+                                    top:True
+                                )
+                            )
+                        )
+                    )
+                )
+            )
+        )
+        (end (if (no Pieces Mover) (result Mover Win)))
+    )
+)

@@ -1,0 +1,28 @@
+scenario 1 and 2 Any stake up to the own coins
+  expect moves 11
+  play "Bet 7"
+  expect moves 11
+  play "Bet 3"
+  expect moves 4
+
+scenario 3 The higher stake wins and is paid, the other keeps the coins
+  play "Bet 7", "Bet 3"
+  expect score P1 1
+  expect score P2 0
+  expect Coin on hand1:1 x3
+  expect Coin on hand2:1 x10
+  play "Bet 2", "Bet 3"
+  expect score P2 1
+  expect Coin on hand2:1 x7
+  expect Coin on hand1:1 x3
+
+scenario 3 Equal stakes
+  play "Bet 4", "Bet 4"
+  expect score P1 0
+  expect Coin on hand1:1 x10
+
+scenario 4 Five rounds
+  play "Bet 2", "Bet 0", "Bet 0", "Bet 2", "Bet 2", "Bet 0", "Bet 0", "Bet 0", "Bet 0"
+  expect going
+  play "Bet 0"
+  expect winner P1

@@ -1,0 +1,65 @@
+scenario 1 The other player sees that there is a piece, but not which
+  expect hidden A1 B1 C1 D1 from P2
+  expect shown A1 B1 C1 D1 to P1
+  expect hidden A4 B4 C4 D4 from P1
+  play C1-C2
+  expect hidden C2 from P2
+
+scenario 4 After a won fight the piece is known
+  play C1-C2, B4-B3, C2-C3, D4-D3
+  expect hidden C3 from P2
+  play C3-C4
+  expect Soldier1 on C4
+  expect shown C4 to P2
+
+scenario 4 A defender who wins is known too
+  play B1-B2, B4-B3, B2-B3
+  expect Soldier2 on B3
+  expect shown B3 to P1
+
+scenario 2 Soldiers step, the flag stays
+  expect moves: A1-A2 B1-B2 C1-C2
+
+scenario 3 The higher rank stays
+  clear
+  put Soldier1 on B2 value 3
+  put Flag1 on D1
+  put Soldier2 on B3 value 2
+  put Flag2 on A4
+  turn P1
+  play B2-B3
+  expect Soldier1 only on B3
+  expect Soldier2 x0
+
+scenario 3 A lower rank is lost when it attacks
+  clear
+  put Soldier1 on B2 value 1
+  put Soldier1 on A1 value 1
+  put Flag1 on D1
+  put Soldier2 on B3 value 2
+  put Flag2 on A4
+  turn P1
+  play B2-B3
+  expect Soldier2 on B3
+  expect Soldier1 only on A1
+
+scenario 3 Equal ranks are both removed
+  clear
+  put Soldier1 on B2 value 2
+  put Soldier1 on A1 value 1
+  put Flag1 on D1
+  put Soldier2 on B3 D4 value 2
+  put Flag2 on A4
+  turn P1
+  play B2-B3
+  expect empty B2 B3
+
+scenario 5 The flag
+  clear
+  put Soldier1 on A3 value 1
+  put Flag1 on D1
+  put Soldier2 on D4 value 2
+  put Flag2 on A4
+  turn P1
+  play A3-A4
+  expect winner P1

@@ -1,0 +1,14 @@
+{
+  "name": "every-board-author",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks a game written in the Ludii language: whether it reads, what it means and how it plays.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "bin": { "every-board-author": "cli.mjs" },
+  "files": ["index.mjs", "index.d.ts", "cli.mjs", "engine", "README.md", "LICENSE.md"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}

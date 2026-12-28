@@ -1,0 +1,53 @@
+// Capture between two pieces, a king that escapes to the edge, unequal sides
+//
+// Words: custodian capture, sandwiched, flanked on two opposite sides, king escapes, attackers and defenders
+// Rules:
+// 1. The defenders have a king in the middle and four guards beside it. The attackers have eight men.
+// 2. The attackers begin. All pieces slide any distance in a row or column, without jumping.
+// 3. A man or guard is captured when the enemy closes it in between two pieces, in a row or column.
+//    The king helps to capture.
+// 4. Moving between two enemies is safe.
+// 5. The king is captured when attackers stand on all four sides of it.
+// 6. The defenders win when the king reaches the edge.
+// 7. The attackers win when they capture the king. A player who cannot move loses.
+// Note: Captures are asked after the move, from (last To), so only the player who moves can capture.
+// Without (max 1) a whole row between two men would be taken.
+
+(define "Capture"
+    (custodial (from (last To)) Orthogonal
+        (between (max 1)
+            if:(and (is Enemy (who at:(between))) (!= (what at:(between)) (id "King" P2)))
+            (apply (remove (between)))
+        )
+        (to if:(is Friend (who at:(to))))
+    )
+)
+(define "CaptureKing"
+    (surround (from (last To)) Orthogonal
+        (between if:(= (what at:(between)) (id "King" P2)) (apply (remove (between))))
+        (to if:(is Friend (who at:(to))))
+    )
+)
+
+(game "Small Siege"
+    (players 2)
+    (equipment {
+        (board (square 7))
+        (piece "Counter" P1 (move Slide Orthogonal (then (and "Capture" "CaptureKing"))))
+        (piece "Guard" P2 (move Slide Orthogonal (then "Capture")))
+        (piece "King" P2 (move Slide Orthogonal (then "Capture")))
+    })
+    (rules
+        (start {
+            (place "King2" (centrePoint))
+            (place "Guard2" (sites Around (centrePoint) Orthogonal))
+            (place "Counter1" (sites {"C1" "E1" "C7" "E7" "A3" "A5" "G3" "G5"}))
+        })
+        (play (forEach Piece))
+        (end {
+            (if (and (is Mover P2) (is In (where "King" P2) (sites Outer))) (result P2 Win))
+            (if (no Pieces P2 "King") (result P1 Win))
+            (if (no Moves Next) (result Mover Win))
+        })
+    )
+)

@@ -1,0 +1,64 @@
+// Draughts: forced capture, several jumps in a turn, promotion
+//
+// Words: jumps over, must capture, compulsory, continue jumping, multiple jump, crowned, promoted
+// Rules:
+// 1. Men stand on the dark squares of the first two rows. They step diagonally ahead to an empty square.
+// 2. A man captures by jumping diagonally ahead over a neighbouring enemy to the empty square behind.
+// 3. Who can capture must capture.
+// 4. A man that has captured goes on with the same man as long as it can capture again.
+// 5. A man that ends its turn on the far row becomes a king. It does not go on jumping as a king.
+// 6. A king steps and jumps in all four diagonal directions.
+// 7. A player who has no men left or cannot move loses.
+// Note: (priority {...}) puts captures before steps. The later jumps of a turn start at (last To).
+// Promotion is asked where the turn ends, not after each jump.
+
+(define "Jump"
+    (move Hop
+        #1
+        #2
+        (between if:(is Enemy (who at:(between))) (apply (remove (between))))
+        (to if:(is Empty (to)))
+        (then (if (can Move (hop (from (last To)) #2 (between if:(is Enemy (who at:(between)))) (to if:(is Empty (to)))))
+            (moveAgain)
+            #3
+        ))
+    )
+)
+(define "Crown" (if (is In (last To) (sites Mover)) (promote (last To) (piece "King") Mover)))
+(define "IsKing" (is In (what at:(last To)) (array {(id "King1") (id "King2")})))
+
+(game "Small Draughts"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 6))
+        (piece "Counter" Each)
+        (piece "King" Each)
+        (regions P1 (sites Top))
+        (regions P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "Counter1" (intersection (sites Phase 0) (expand (sites Bottom))))
+            (place "Counter2" (intersection (sites Phase 0) (expand (sites Top))))
+        })
+        (play
+            (if ("SameTurn")
+                (if "IsKing"
+                    ("Jump" (from (last To)) Diagonal)
+                    ("Jump" (from (last To)) (directions {FR FL}) "Crown")
+                )
+                (priority {
+                    (or
+                        (forEach Piece "Counter" ("Jump" (from) (directions {FR FL}) "Crown"))
+                        (forEach Piece "King" ("Jump" (from) Diagonal))
+                    )
+                    (or
+                        (forEach Piece "Counter" (move Step (directions {FR FL}) (to if:(is Empty (to))) (then "Crown")))
+                        (forEach Piece "King" (move Step Diagonal (to if:(is Empty (to)))))
+                    )
+                })
+            )
+        )
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

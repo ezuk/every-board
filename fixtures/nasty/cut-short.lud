@@ -1,0 +1,4 @@
+(game "Nasty" (players 2)
+    (equipment {(board (square 3)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to "unfinished

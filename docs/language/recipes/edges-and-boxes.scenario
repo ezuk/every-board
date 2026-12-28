@@ -1,0 +1,32 @@
+scenario 1 Any free line
+  expect moves 24
+  play line:A1/B1
+  expect moves 23
+  expect illegal line:A1/B1
+  expect turn P2
+
+scenario 2 The fourth side of a box scores and gives another turn
+  play line:A1/B1, line:A1/A2, line:B1/B2
+  expect score P1 0
+  expect turn P2
+  play line:A2/B2
+  expect score P2 1
+  expect Marker2 on cell:A1
+  expect turn P2
+
+scenario 2 One line closes two boxes
+  clear
+  put Marker1 on line:A1/B1 line:A1/A2 line:A2/B2 line:B1/C1 line:C1/C2 line:B2/C2
+  turn P1
+  play line:B1/B2
+  expect score P1 2
+  expect turn P1
+
+scenario 3 The last line ends the game, and more points win
+  clear
+  put Marker1 on line:0 line:1 line:2 line:3 line:4 line:5 line:6 line:7 line:8 line:9 line:10 line:11 line:12 line:13 line:14 line:15 line:16 line:17 line:18 line:19 line:20 line:21 line:22
+  score P1 4
+  score P2 4
+  turn P2
+  play line:C4/D4
+  expect winner P2

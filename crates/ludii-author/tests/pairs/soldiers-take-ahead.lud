@@ -1,0 +1,26 @@
+// Soldiers that may also take straight ahead, which is not Breakthrough.
+(game "Soldiers who take ahead"
+    (players 2)
+    (equipment {
+        (board (square 8))
+        (piece "Soldier" P1 S (or
+            (move Step S (to if:(not (is Friend (who at:(to)))) (apply (remove (to)))))
+            (move Step (directions {SE SW}) (to if:(not (is Friend (who at:(to)))) (apply (remove (to)))))
+        ))
+        (piece "Soldier" P2 N (or
+            (move Step N (to if:(is Empty (to))))
+            (move Step (directions {NE NW}) (to if:(not (is Friend (who at:(to)))) (apply (remove (to)))))
+        ))
+    })
+    (rules
+        (start {
+            (place "Soldier1" (union (sites Row 7) (sites Row 6)))
+            (place "Soldier2" (union (sites Row 0) (sites Row 1)))
+        })
+        (play (forEach Piece))
+        (end {
+            (if (is In (last To) (sites Row 0)) (result P1 Win))
+            (if (is In (last To) (sites Row 7)) (result P2 Win))
+        })
+    )
+)

@@ -1,0 +1,40 @@
+scenario 1 A step in a row or column
+  expect moves from D1: D2 E1
+  clear
+  put Counter1 on C3 A1 E1
+  put Counter2 on E5 D5 C5
+  turn P1
+  expect moves from C3: C4 D3 C2 B3
+
+scenario 2 A man pushes what stands in a line
+  clear
+  put Counter1 on B2 A1 E1
+  put Counter2 on B3 D5 C5 B4
+  turn P1
+  play B2-B3
+  expect Counter1 on B3
+  expect Counter2 on B4 B5
+
+scenario 3 Over the edge
+  clear
+  put Counter1 on B4 A1 E1
+  put Counter2 on B5 D5 C5 E5
+  turn P1
+  play B4-B5
+  expect Counter1 on B5
+  expect Counter2 x3
+
+scenario 4 Three are too heavy
+  clear
+  put Counter1 on B1 A1 E1
+  put Counter2 on B2 B3 B4 E5
+  turn P1
+  expect moves from B1: C1 A1
+
+scenario 5 Two men lost
+  clear
+  put Counter1 on B4 A1 E1
+  put Counter2 on B5 D5 C5
+  turn P1
+  play B4-B5
+  expect winner P1

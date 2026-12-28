@@ -1,0 +1,13 @@
+game=board/war/replacement/checkmate/chaturanga/Parsi Chess
+choice=default
+rng=18,0,0,0,2,0,0,0
+setup=874a614f1bc9da93
+turn=18 3 755ffcb00d04fd36
+turn=18 1 f94572da2af75f77
+turn=21 19 ff00b28c8e4ca59e
+turn=16 3 537107cb216c57b3
+turn=29 19 6ef38a5b18da6b4d
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=18,0,0,0,2,0,0,0

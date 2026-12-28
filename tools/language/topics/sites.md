@@ -1,0 +1,3 @@
+A set of places. It stands wherever a form asks for "sites". A single place is `(sites {4})`; many forms take a number beside a set, and then `4` is enough. An empty set is no error: a move to it does not exist, and `(place ...)` on it does nothing.
+
+Sets of the board: `(sites Board)`, `(sites Empty)`, `(sites Occupied by:Mover)`, sides, rows, regions by name. Sets from a place: `(sites Around ...)`, `(sites Direction ...)`, `(sites LineOfSight ...)`. They are joined with `(union ...)`, `(intersection ...)` and `(difference ...)`, and sifted with `(forEach <sites> if:<condition>)`, where `(site)` is the place that is asked about.

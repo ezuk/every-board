@@ -1,0 +1,30 @@
+// An original game for tests: values and states of pieces in all kinds of places, on the board and off.
+(define "Some" (value Random (range #1 #2)))
+
+(game "Far Values"
+    (players 2)
+    (equipment {
+        (board (square 3) use:Vertex) (hand Each size:2) (piece "Ball" Each maxState:6)
+    })
+    (rules
+        (start {(place "Ball1" (handSite P1) count:3) (place "Ball2" (handSite P2) count:3)})
+        (play (or
+            (move Add
+                (to (sites Empty))
+                (then (and {
+                    // What follows shows which of these are moves at all.
+                    (set Value at:("Some" -2 8) ("Some" -1 5) (then (addScore Mover 1)))
+                    (set State at:("Some" -2 40) ("Some" -1 5) (then (addScore Next 1)))
+                    (set Value at:("Some" -2 8) level:("Some" -2 1) ("Some" -1 5))
+                    (set State at:("Some" -2 8) level:("Some" -2 1) ("Some" -1 5))
+                    (set Value Edge at:("Some" -1 11) ("Some" 1 5))
+                    (set State Edge at:("Some" -1 30) ("Some" 1 5))
+                    (set Value at:(handSite Mover) ("Some" 0 4))
+                    (set State at:(handSite Mover) ("Some" 0 4))
+                }))
+            )
+            (move (from Cell (handSite Mover)) (to (sites Empty)))
+        ))
+        (end (if (is Full) (byScore)))
+    )
+)

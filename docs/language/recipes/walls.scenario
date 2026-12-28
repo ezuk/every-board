@@ -1,0 +1,33 @@
+scenario 1 The opening
+  expect Rectangle on hand1:1 x3
+  expect Rectangle on hand2:1 x3
+  expect Pawn1 only on C1
+  expect Pawn2 only on C5
+
+scenario 2 A step or a wall
+  expect legal C1-C2, C1-B1, C1-D1, hand-between:C1/C2
+  expect illegal C1-D2
+  play hand-between:C1/C2
+  expect turn P2
+  expect illegal hand-between:C1/C2
+
+scenario 2 Three walls and no more
+  play hand-between:A1/A2, C5-C4, hand-between:B1/B2, C4-C5, hand-between:D1/D2, C5-C4
+  expect moves: C1-C2 C1-B1 C1-D1
+
+scenario 3 No pawn crosses a wall
+  play hand-between:C1/C2, C5-D5
+  expect moves from C1: B1 D1
+
+scenario 4 A wall may not shut a pawn in
+  play hand-between:B1/C1, hand-between:C1/D1
+  expect illegal hand-between:C1/C2
+  expect legal hand-between:C2/C3
+
+scenario 5 The far row
+  clear
+  put Pawn1 on B4
+  put Pawn2 on D3
+  turn P1
+  play B4-B5
+  expect winner P1

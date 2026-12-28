@@ -1,0 +1,17 @@
+game=board/war/replacement/checkmate/chaturanga/Chandaraki
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=deed49b7b58d0d7b
+turn=20 9 cc775a8cee42036a
+turn=20 1 55b7e2944829e7db
+turn=30 25 16e18974cef920b8
+turn=21 18 f4d6bfe257da66ab
+turn=29 28 1dffd09223f3d8a0
+turn=20 10 d4f70467f5aef86f
+turn=42 18 301b7b38fd160aec
+turn=17 11 f84ebf4a214174f3
+turn=47 19 b3f1230351e698cb
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

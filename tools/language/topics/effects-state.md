@@ -1,0 +1,1 @@
+Effects on everything that is not on the board: scores, whose turn it is, numbers that are kept, marks on places. Several effects need `(and {...})`, or `(seq {...})` if a later one has to see what an earlier one did.

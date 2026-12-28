@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-25",
+ "browser": "firefox",
+ "version": "162.0.1",
+ "system": "darwin arm64",
+ "network": "off after the first visit",
+ "played": [
+  {
+   "game": "Four Stones",
+   "trace": 1,
+   "result": "Player 2 wins"
+  },
+  {
+   "game": "Four Stones to Avoid",
+   "trace": 1,
+   "result": "Player 1 wins"
+  },
+  {
+   "game": "Four Stones",
+   "trace": 2,
+   "result": "Draw"
+  },
+  {
+   "game": "Ferry",
+   "trace": 1,
+   "result": "Player 1 wins"
+  },
+  {
+   "game": "Ferry to Avoid",
+   "trace": 1,
+   "result": "Player 2 wins"
+  },
+  {
+   "game": "Ferry",
+   "trace": 2,
+   "result": "Player 1 wins"
+  },
+  {
+   "game": "Ferry",
+   "trace": 20,
+   "result": "Draw"
+  }
+ ],
+ "build": [
+  {
+   "file": "app.webmanifest",
+   "sha256": "0672bd8abf6bad14df8f3386ae41909e76cd30b8f3ff14f1d299869f3947608d"
+  },
+  {
+   "file": "icon.svg",
+   "sha256": "dbf248126335b02d3c382e96c79dfd63f2fae6f5ddcef66f66b3becbaded1c23"
+  },
+  {
+   "file": "index.html",
+   "sha256": "dd668b0ecdb44b8f4dc22a32e3b44055a9aec52372edc7e3870040c13495ac7e"
+  },
+  {
+   "file": "sw.js",
+   "sha256": "6bbc9ad2766f42a044c7b5565c2263aba9eb00eff9fda1fa97723b3c7a08265b"
+  },
+  {
+   "file": "assets/index-BQ8Wrz8n.css",
+   "sha256": "76a39c208d3946b0d28942d4976ae3beaa178e11e5ac97e3128d956ad4e4626b"
+  },
+  {
+   "file": "assets/index-Dclonjet.js",
+   "sha256": "799607ff0599ba5db157df90901899a89fc8cb9daca7055708528c7d47cd453a"
+  },
+  {
+   "file": "assets/ludii_bg-CXb-q1mo.wasm",
+   "sha256": "2beec1bb411588c1f016e23de6121c11fcf11351ae81096db70e242b5bb046d1"
+  },
+  {
+   "file": "assets/worker-B6QXweEa.js",
+   "sha256": "cfe5de08fd523b2e8461c0085a7ee0845c39e24556b2aa23babb6b9eba286899"
+  },
+  {
+   "file": "data-b5134e1f2611/library.json",
+   "sha256": "8ec6e89bd998cdab408a00ee5ce7c082fd44c97613e8eaa172fb18909a6fa169"
+  },
+  {
+   "file": "data-b5134e1f2611/pack.json",
+   "sha256": "6d65daaddfc2d188d60cb01259380c5064953cd426e940f10334fd9918b77aff"
+  }
+ ]
+}

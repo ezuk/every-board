@@ -1,0 +1,21 @@
+// A die on the board
+//
+// Group: Moves
+// (move Add ...) without a piece puts the piece whose number is that of the player. Dice are
+// numbered before the pieces, so in a game with dice this is a die. Name the piece.
+
+(game "Add In A Dice Game"
+    (players 2)
+    (equipment { (board (square 3)) (dice d:6 num:2) (piece "Disc" Each) })
+    (rules
+        (play (do (roll) next:<Text:rule>))
+        (end (if (is Line 3) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Add (piece (id "Disc" Mover)) (to (sites Empty)))> "As it should be.")**
+        (item "Wrong" <(move Add (to (sites Empty)))> "As it is often written.")
+    }
+)

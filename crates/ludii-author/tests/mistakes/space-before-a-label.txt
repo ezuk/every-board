@@ -1,0 +1,9 @@
+line 7, column 74: error: Expected one of Cell, Edge, Vertex for 'type' in (who ...), but found 'at', which is not a word of the language
+    in: at
+    takes: (who [<one of Cell, Edge, Vertex (type)>] at:<a number> [level:<a number>])
+
+line 7, column 77: error: (who ...) expects 'at:' in front of this argument
+    in: (to)
+    takes: (who [<one of Cell, Edge, Vertex (type)>] at:<a number> [level:<a number>])
+
+2 mistakes

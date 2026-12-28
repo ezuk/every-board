@@ -1,0 +1,64 @@
+scenario 1 Any empty point, or a pass
+  expect moves 26
+  play C3
+  expect moves 25
+  expect illegal C3
+
+scenario 2 A group without liberties is taken
+  clear
+  put Marker1 on A2 B2 C1
+  put Marker2 on B1 E5
+  turn P1
+  play A1
+  expect empty B1
+  expect Marker2 only on E5
+
+scenario 2 A diagonal point is not a liberty
+  clear
+  put Marker1 on B2
+  put Marker2 on A1 E5
+  turn P1
+  play B1
+  expect Marker2 on A1
+  play pass, A2
+  expect empty A1
+
+scenario 3 No suicide, except when it takes
+  clear
+  put Marker1 on B1 A2
+  put Marker2 on E5
+  turn P2
+  expect illegal A1
+  clear
+  put Marker1 on B1 A2
+  put Marker2 on C1 B2 A3
+  turn P2
+  expect legal A1
+  play A1
+  expect empty B1 A2
+
+# A set position has no past, so the ko is played out.
+scenario 4 A ko cannot be taken back at once
+  clear
+  put Marker1 on B1 A2 B3 E5
+  put Marker2 on C1 D2 C3 E1
+  turn P2
+  play B2, C2
+  expect empty B2
+  expect illegal B2
+  play E2, D5
+  expect legal B2
+
+scenario 5 Both pass, the larger area wins
+  play C3, pass
+  expect going
+  play pass
+  expect over
+  expect winner P1
+  expect score P1 50
+  expect score P2 1
+
+scenario 5 The second player wins a tie
+  play pass
+  play pass
+  expect winner P2

@@ -1,0 +1,94 @@
+# How pieces look. Read in crates/ludii-app/src/scene/look/piece.rs and scene/piece.
+
+["piece Families"]
+text = "Which set of drawings is used where several exist. The first one that is named counts."
+remarks = ""
+params = { pieceFamilies = "The sets, the usual one first." }
+notes = ["\"Defined\" and \"Themed\" are the usual drawings, \"Abstract\" makes every piece a plain counter. Any other name is added to the name of the piece when its drawing is looked for."]
+examples = ['(piece Families {"Defined" "Microsoft" "Pragmata" "Symbola"})']
+["piece Rename"]
+text = "Draws a piece as if it had another name. This is how a piece gets the drawing of your choice."
+remarks = ""
+params = { piece = "The piece, with or without the number of the player. [all]", name = "The name of a drawing, see pictures.md.", roleType = "The player whose piece it is. [everybody]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value." }
+examples = ['(piece Rename piece:"Disc" "star")', '(piece Rename piece:"Die" "Triangle")']
+["piece ExtendName"]
+text = "Adds letters to the name of a piece when its drawing is looked for."
+remarks = ""
+params = { piece = "The piece. [all]", name = "The letters.", roleType = "The player whose piece it is. [everybody]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value." }
+["piece AddStateToName"]
+text = "Adds the state of a piece to its name when its drawing is looked for, so that every state has its own."
+remarks = ""
+params = { piece = "The piece. [all]", name = "Does nothing here.", roleType = "The player whose piece it is. [everybody]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value." }
+["piece Colour"]
+text = "The colours of a piece."
+params = { roleType = "The player whose piece it is. [everybody]", pieceName = "The piece, with or without the number of the player. [all]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value.", fillColour = "Its colour. [that of the player]", strokeColour = "The colour of its line.", secondaryColour = "The colour of its dots or letters." }
+notes = ["With state: a piece that turns over can show another colour."]
+examples = ['(piece Colour P2 "CounterStar" fillColour:(colour Red))', '(piece Colour "Disc" state:2 fillColour:(colour Black))']
+["piece Scale"]
+text = "The size of a piece compared with its place. 0.9 is usual."
+remarks = ""
+params = { roleType = "The player whose piece it is. [everybody]", pieceName = "The piece. [all]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value.", scale = "Its size.", scaleX = "Its width.", scaleY = "Its height." }
+["piece Rotate"]
+text = "Turns the drawing of a piece."
+remarks = ""
+params = { roleType = "The player whose piece it is. [everybody]", pieceName = "The piece. [all]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value.", degrees = "How far, clockwise." }
+["piece Style"]
+text = "Draws a piece by special rules."
+params = { roleType = "The player whose piece it is. [everybody]", pieceName = "The piece. [all]", componentStyleType = "The style." }
+["piece Background"]
+text = "A picture or letters under a piece."
+params = { roleType = "The player whose piece it is. [everybody]", pieceName = "The piece. [all]", container = "Only on this board or hand, by number.", state = "Only with this state.", value = "Only with this value.", image = "The name of a picture.", text = "Letters.", fillColour = "The colour of the picture. [that of the piece]", edgeColour = "The colour of its line. [that of the piece]", scale = "Its size compared with the piece. [1]", scaleX = "Its width.", scaleY = "Its height.", rotation = "How far it is turned clockwise, in degrees. [0]", offsetX = "How far to the right, as a part of the place. [0]", offsetY = "How far down. [0]" }
+["piece Foreground"]
+text = "A picture or letters over a piece."
+like = "piece Background"
+["piece Hidden"]
+left_out = true
+text = "Refused, here as in Java. For a piece that nobody sees use (piece Rename piece:\"Name\" \"null\")."
+remarks = ""
+examples = []
+wrong = ['(piece Hidden)']
+["show Piece"]
+text = "Writes the state or the value of a piece on it."
+params = { showDataType = "Which number.", roleType = "The player whose piece it is. [everybody]", pieceName = "The piece. [all]", location = "Where it is written. [CornerLeft]", offsetImage = "Whether the drawing makes room for it. [False]", valueOutline = "Does nothing here: the number always has a rim.", scale = "Its size. [1]", offsetX = "How far to the right. [0]", offsetY = "How far down. [0]" }
+[stackType]
+text = "How several pieces on one place are drawn."
+remarks = ""
+params = { roleType = "The player whose board or hand it is.", name = "\"Board\" or \"Hand\".", index = "The board or hand, by number.", graphElementType = "The kind of place.", sites = "Only on these places.", site = "Only on this place.", state = "Only with this state.", value = "Only with this value.", stackType = "The way.", scale = "How far apart the pieces lie. [1]", limit = "For Backgammon: how many lie in one column. [5]" }
+examples = ['(stackType Ground)', '(stackType "Board" Count)', '(stackType Backgammon)']
+[suitRanking]
+idle = true
+text = "The order of the suits of cards."
+remarks = ""
+[hiddenImage]
+text = "The picture for a piece that the player cannot see."
+params = { image = "The name of the picture, or \"null\" for none." }
+
+["metadata.graphics.util.ComponentStyleType"]
+text = "Special ways of drawing pieces."
+["metadata.graphics.util.ComponentStyleType".words]
+Piece = "The usual way."
+Text = "Its name as letters."
+Tile = "A tile that fills its place."
+LargePiece = "The same as Tile."
+Card = "The usual way."
+Die = "A die."
+Domino = "A domino."
+ExtendedShogi = "A wooden piece of shogi with the sign on it, turned to the player."
+ExtendedXiangqi = "A round piece of xiangqi with the sign on it."
+NativeAmericanDice = "The sticks that some American games use as dice."
+["metadata.graphics.util.PieceStackType"]
+text = "The ways to draw several pieces on one place."
+["metadata.graphics.util.PieceStackType".words]
+Default = "One on top of the other, each a little higher."
+Ground = "Side by side: up to four in the corners of the place, more in rows."
+GroundDynamic = "Like Ground, but two pieces lie next to each other."
+Reverse = "The same as Default."
+Fan = "Spread like cards in a hand."
+FanAlternating = "Spread to the left and to the right in turn."
+None = "All in the same spot, so that only the top one is seen."
+Backgammon = "In a column from the edge of the board, five and then on top of them."
+Count = "One piece of each kind, with the number of pieces."
+DefaultAndCount = "Like Default, with the number of pieces."
+CountColoured = "One piece of each kind, with a number for each player."
+Ring = "In a ring around the middle of the place."
+TowardsCenter = "In a row to the middle of the board."

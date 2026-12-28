@@ -1,0 +1,45 @@
+// An original game for tests: rules that Java leaves traces of, for the rules after them.
+// A Lifter looks through the stack of a neighbour and leaves (level) at the bottom of it. A Liner
+// leaves (to) on its own site when it is not part of the line that it asks for. What a piece can do
+// next depends on that, also when somebody only asks which sites the other player threatens.
+(define "Remember"
+    (forEach Site (sites Board)
+        (if (is Threatened (id "Liner" Mover) at:(site) #2) (remember Value #1 (site)))
+    )
+)
+(define "ToEmpty" (move Step #1 (to if:(is Empty (to)))))
+
+(game "Left Behind"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Lifter" Each (or {
+            (move Step Orthogonal (to if:(is Enemy (who at:(to)))
+                (apply (forEach Level (to) (remove (to) level:(level))))
+            ))
+            (move Step Orthogonal (to if:(is Friend (who at:(to)))))
+            (if (= (level) 0) ("ToEmpty" Diagonal))
+        }))
+        (piece "Liner" Each (or
+            (if (is Even (to)) ("ToEmpty" Diagonal))
+            (if (is Line 2 Orthogonal through:(from) what:(id "Lifter" Mover)) ("ToEmpty" Orthogonal))
+        ))
+    })
+    (rules
+        (start {
+            (place Stack items:{"Lifter1" "Lifter1"} coord:"B2")
+            (place Stack items:{"Lifter1" "Lifter1"} coord:"D3")
+            (place Stack items:{"Lifter2" "Lifter2"} coord:"C2")
+            (place Stack items:{"Lifter2" "Lifter2"} coord:"C5")
+            (place "Liner1" (sites {"A1" "B1" "E2"})) (place "Liner2" (sites {"A4" "B5" "E4"}))
+        })
+        (play (or (forEach Piece top:True)
+            (move Step (from (sites Occupied by:Mover)) (to if:(is Empty (to))))
+            (then (and
+                ("Remember" "Lifter" (forEach Piece "Lifter" top:True))
+                ("Remember" "Liner" (forEach Piece "Liner" top:True))
+            ))
+        ))
+        (end (if (>= (count Moves) 20) (result Mover Draw)))
+    )
+)

@@ -1,0 +1,55 @@
+// Pieces on points and pieces in fields: stones that bar the way of a runner
+//
+// Words: posts and fields, corners and spaces, barrier between two posts, border, fence of pieces, dock, home outside the board, gate
+// Rules:
+// 1. The board has 5 x 5 fields and a hut outside the middle of each end. A runner stands in each hut.
+// 2. In a turn a player either puts a stone on a free post, where the corners of the fields meet, or
+//    moves the runner across a side into an empty field.
+// 3. A runner does not cross a side that has stones of the other player on both of its ends.
+// 4. The tip of a hut is no post.
+// 5. Whoever brings the runner into the hut of the other player wins. Whoever cannot move loses.
+// Note: The rules mean fields unless they say Vertex: (to Vertex ...), (sites Empty Vertex),
+// (sites Occupied by:P1 on:Vertex), (who Vertex at:...). A field outside the board is a cell with a
+// corner of its own, which has to be left out where stones are placed. Its corners are listed
+// clockwise, or nothing leads into it. In scenarios a post is point:B2 and a field B2. The command
+// describe lists both.
+
+(define "Posts" (difference (sites Empty Vertex) (sites Vertex "Tips")))
+(define "IsShut"
+    (= 2 (count Sites in:(intersection {
+        (sites Incident Vertex of:Cell at:#1)
+        (sites Incident Vertex of:Cell at:#2)
+        (sites Occupied by:Next on:Vertex)
+    })))
+)
+
+(game "Small Gates"
+    (players 2)
+    (equipment {
+        (board
+            (add (square 5)
+                cells:{ {{2 0} {3 0} {2.5 -1}} {{3 5} {2 5} {2.5 6}} }
+            )
+        )
+        (piece "Marker" Each)
+        (piece "Pawn" Each)
+        (regions "Tips" {36 37})
+        (regions "Hut" P1 {25})
+        (regions "Hut" P2 {26})
+    })
+    (rules
+        (start { (place "Pawn1" (sites P1 "Hut")) (place "Pawn2" (sites P2 "Hut")) })
+        (play
+            (or
+                (move Add (piece (id "Marker" Mover)) (to Vertex "Posts"))
+                (forEach Piece "Pawn"
+                    (move Step Orthogonal (to if:(and (is Empty (to)) (not ("IsShut" (from) (to))))))
+                )
+            )
+        )
+        (end {
+            (if (is In (where "Pawn" Mover) (sites Next "Hut")) (result Mover Win))
+            (if (no Moves Next) (result Next Loss))
+        })
+    )
+)

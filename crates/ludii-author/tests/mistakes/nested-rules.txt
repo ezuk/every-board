@@ -1,0 +1,5 @@
+line 9, column 13: error: (play ...) has too many arguments
+    in: (end (if (is Line 3) (result Mover Win)))
+    takes: (play <a move (moves)>)
+
+1 mistake

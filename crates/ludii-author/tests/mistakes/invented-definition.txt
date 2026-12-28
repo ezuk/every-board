@@ -1,0 +1,4 @@
+line 7, column 29: error: There is no definition called "SlideToCapture". Did you mean "SlideCapture"?
+    in: "SlideToCapture"
+
+1 mistake

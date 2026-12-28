@@ -1,0 +1,20 @@
+{
+"chess":{"id":"board/war/replacement/checkmate/chess/Chess","moves":"E2-E4 E7-E5 G1-F3 B8-C6 F1-C4 G8-F6","pick":"D2"},
+"draughts":{"id":"board/war/leaping/diagonal/English Draughts","random":9},
+"go":{"id":"board/space/territory/Go","moves":"Q16 D4 Q3 D16 O4 C6 F17 C14 R6 J17 C10 O17 Q14 L16"},
+"backgammon":{"id":"board/race/escape/Backgammon","random":8},
+"hex":{"id":"board/space/connection/Hex","random":18,"seed":11},
+"oware":{"id":"board/sow/two_rows/Oware","random":5},
+"morris":{"id":"board/space/line/Nine Men's Morris","random":9},
+"checkers":{"id":"board/race/fill/Chinese Checkers","random":18},
+"ur":{"id":"board/race/escape/Royal Game of Ur","random":10},
+"senet":{"id":"board/race/escape/Senet","random":10},
+"reversi":{"id":"board/space/territory/Reversi","random":18},
+"four":{"id":"board/space/line/Connect Four","random":14},
+"tafl":{"id":"board/war/custodial/Hnefatafl","random":4},
+"surakarta":{"id":"board/war/replacement/eliminate/all/Surakarta","random":4},
+"trax":{"id":"board/space/connection/Trax","random":14},
+"shogi":{"id":"board/war/replacement/checkmate/shogi/Shogi","random":4},
+"mehen":{"id":"board/war/replacement/eliminate/all/Mehen","random":4},
+"pachisi":{"id":"board/race/escape/Pachisi","random":6}
+}

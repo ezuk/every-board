@@ -1,0 +1,6 @@
+(game "Nasty" (players 2)
+    (equipment {(board (square 3)) (piece "Disc" Each)})
+    (rules
+        (play (forEach Value min:0 max:100000 (forEach Value min:0 max:100000
+            (move Add (to (sites Empty) if:False)))))
+        (end (if (is Full) (result Mover Win)))))

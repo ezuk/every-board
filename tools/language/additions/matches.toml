@@ -1,0 +1,42 @@
+# Matches. Checked with the engine and with docs/java/06-game-lifecycle.md, section 16.
+
+[match]
+text = "Several games, one after the other, with a score."
+params = { name = "The name.", players = "The players. [(players 2)]", games = "The games, in order.", end = "The rules that end the match. They are asked after every game." }
+notes = [
+  "A match has no equipment and no rules of its own.",
+  "Its end rules see the finished games: (count Trials) is how many there are, and (matchScore P1) the points of a player.",
+  "(result P1 Loss) does nothing in a match. Say who wins.",
+]
+examples = ['''
+(match "Best of Three"
+    (players 2)
+    (games {
+        (subgame "Tic-Tac-Toe" next:1)
+        (subgame "Tic-Tac-Toe" next:0)
+    })
+    (end {
+        (if (>= (matchScore P1) 2) (result P1 Win))
+        (if (>= (matchScore P2) 2) (result P2 Win))
+        (if (>= (count Trials) 5) (result Mover Draw))
+    })
+)''']
+[games]
+text = "The games of a match."
+params = { game = "One game that is played again and again.", games = "The games, in order." }
+examples = ['(games (subgame "Tic-Tac-Toe"))', '(games { (subgame "Tic-Tac-Toe" next:1) (subgame "Yavalath" next:2) (subgame "Breakthrough" next:0) })']
+[subgame]
+text = "One game of a match."
+params = { name = "The name of a game in the library.", option = "An option for it, as its heading and item: \"Board Size/9x9\".", next = "The number of the game that follows, from 0. [the next in the list, and the first after the last]", result = "How many points the winner gets. [1]" }
+notes = [
+  "The game has to be one that the app knows by its name. A match cannot contain a game that is written in the same file.",
+  "Without result: a draw gives every player a point. With result: only a winner gets points.",
+  "result: and next: are worked out at the end of the game, so that they can depend on the position: result:(score Mover).",
+]
+examples = ['(subgame "Tic-Tac-Toe")', '(subgame "Hex" "Board Size/9x9" next:1)', '(subgame "Tic-Tac-Toe" result:2)']
+[matchScore]
+text = "The points of a player in the match."
+params = { role = "The player." }
+["count Trials"]
+text = "How many games of the match are finished."
+params = { type = "Does nothing here." }

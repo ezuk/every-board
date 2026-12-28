@@ -1,0 +1,4 @@
+ok      Both dice are used, one after the other (3 expectations)
+ok      A single disc goes to the bar (1 expectation)
+
+All 2 scenarios went as expected.

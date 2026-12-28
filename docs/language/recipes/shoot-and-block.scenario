@@ -1,0 +1,35 @@
+scenario 1 and 2 An archer moves like a queen
+  expect turn P1
+  expect moves from B1: B2 B3 B4 C2 D3 E4 C1 A1 A2
+
+scenario 3 Then it shoots from its new square, and the arrow blocks
+  play B1-B3
+  expect turn P1
+  expect illegal D1-D2
+  play E3
+  expect turn P2
+
+scenario 3 The arrow
+  clear
+  put Archer1 on A1
+  put Archer2 on E5
+  turn P1
+  play A1-A3
+  expect legal C3, A1, A5, E3
+  expect illegal E5
+  play C3
+  expect turn P2
+  expect Arrow0 only on C3
+  play E5-E3, E5
+  expect moves from A3: B3 A4 A5 B4 C5 A2 A1 B2 C1
+
+scenario 4 Who cannot move loses
+  clear
+  put Archer1 on D3
+  put Archer2 on A1
+  put Arrow0 on A2 B1
+  turn P1
+  play D3-D2
+  expect going
+  play B2
+  expect winner P1

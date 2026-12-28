@@ -1,0 +1,5 @@
+line 3, column 5: error: Expected (mode ...) or (equipment ...) in (game ...), but found (description ...). It belongs in (info ...)
+    in: (description "A test")
+    takes: (game <text in quotes (name)> <(players ...) (players)> [<(mode ...) (mode)>] <(equipment ...) (equipment)> <(rules ...) (rules)>)
+
+1 mistake

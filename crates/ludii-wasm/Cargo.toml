@@ -1,0 +1,22 @@
+[package]
+name = "ludii-wasm"
+description = "Browser adapter for the shared engine."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# For the all-games test only.
+testing = ["ludii-app/testing"]
+
+[dependencies]
+ludii-app.workspace = true
+wasm-bindgen = "0.2"
+
+[lib]
+crate-type = ["cdylib", "rlib"]

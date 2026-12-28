@@ -1,0 +1,15 @@
+game=board/war/replacement/checkmate/chaturanga/Shatren
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=deed49b7b58d0d7b
+turn=14 12 8048de550bda76ec
+turn=14 9 0ad9adf8eab5197b
+turn=16 2 755ffcb00d04fd36
+turn=19 13 99b4b3d6e448297f
+turn=19 18 1677523a57c01cf4
+turn=16 6 00de34eec9929253
+turn=34 29 04b9f4818f6b6f92
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

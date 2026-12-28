@@ -1,0 +1,17 @@
+game=board/space/line/Marelle Quadruple
+choice=default
+rng=-112,3,0,0,2,0,0,0
+setup=d044c148f620a801
+turn=25 21 5d480bdb7f91eb44
+turn=24 6 c67c909040cd15dd
+turn=23 21 8b662e2a15535a40
+turn=22 9 148773edeb87cc55
+turn=21 18 75241e3aeda5fedc
+turn=20 17 65c5059c0f7dd785
+turn=19 18 77bf8eb577fb1bdc
+turn=18 15 492395d22b58b215
+turn=17 16 545c857274f87928
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=-112,3,0,0,2,0,0,0

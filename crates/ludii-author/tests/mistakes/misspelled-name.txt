@@ -1,0 +1,4 @@
+line 4, column 16: error: '(sqare ...)' is not part of the language. Did you mean '(square ...)'?
+    in: (sqare 5)
+
+1 mistake

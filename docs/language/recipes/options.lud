@@ -1,0 +1,43 @@
+// One file with several board sizes, variants and named rulesets
+//
+// Words: variant, on a larger board, optional rule, tournament rules, beginners play with
+// Rules:
+// 1. Players put a disc on any empty square in turn.
+// 2. Three own discs in a row win.
+// 3. Variant "Orthogonal": diagonal rows do not count.
+// 4. The game can be played on a board of 3 by 3 or of 4 by 4 squares. On the larger one four in a row
+//    are needed. A full board without a row is a draw.
+// 5. Variant "Misere": whoever makes such a row loses.
+// Note: Every (item ...) fills in the same places of the file. One option can fill in several of them,
+// as "Board" does with the size and the length of the row. A star after an item makes
+// it the default choice.
+
+(game "Rows"
+    (players 2)
+    (equipment { (board (square <Board:size>)) (piece "Disc" Each) })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end {
+            (if (is Line <Board:line> <Rows:directions>) (result Mover <End:result>))
+            (if (is Full) (result Mover Draw))
+        })
+    )
+)
+
+(option "Board" <Board> args:{ <size> <line> } {
+    (item "3x3" <3> <3> "Three rows of three squares, three in a row.")*
+    (item "4x4" <4> <4> "Four rows of four squares, four in a row.")
+})
+(option "Rows" <Rows> args:{ <directions> } {
+    (item "All directions" <> "Diagonal rows count.")*
+    (item "Orthogonal" <Orthogonal> "Only rows and columns count.")
+})
+(option "End" <End> args:{ <result> } {
+    (item "Standard" <Win> "Whoever makes a row wins.")*
+    (item "Misere" <Loss> "Whoever makes a row loses.")
+})
+
+(rulesets {
+    (ruleset "Ruleset/Standard (Described)" { "Board/3x3" "Rows/All directions" "End/Standard" })
+    (ruleset "Ruleset/Large Misere (Suggested)" { "Board/4x4" "Rows/All directions" "End/Misere" })
+})

@@ -1,0 +1,28 @@
+// A capture that is forced only for the piece itself
+//
+// Group: Choice
+// (priority {...}) inside a piece compares the moves of that piece alone. Other pieces still make
+// their quiet moves. If any piece that can capture binds the whole side, put (priority {...}) around
+// (forEach Piece ...).
+
+(define "Capture"
+    (move Hop Orthogonal (between if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Empty (to))))
+)
+(define "Step" (move Step Orthogonal (to if:(is Empty (to)))))
+
+(game "Capture Forced For One Piece"
+    (players 2)
+    (equipment { (board (square 4)) (piece "Disc" Each) })
+    (rules
+        (start { (place "Disc1" {"A1" "B1"}) (place "Disc2" {"A2" "D4"}) })
+        (play <Text:rule>)
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(priority { (forEach Piece "Capture") (forEach Piece "Step") })> "As it should be.")**
+        (item "Wrong" <(forEach Piece (priority { "Capture" "Step" }))> "As it is often written.")
+    }
+)

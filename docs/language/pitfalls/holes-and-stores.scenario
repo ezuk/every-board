@@ -1,0 +1,8 @@
+scenario Wrong: a store is filled and a hole is not
+  option Text/Wrong
+  expect Seed on #0 #1 #2 #3 #4 #5 x2
+  expect empty #6
+
+scenario Right: every hole has two seeds, and there is nothing else
+  option Text/Right
+  expect Seed only on #0 #1 #2 #3 #4 #5 x2

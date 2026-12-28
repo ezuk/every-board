@@ -1,0 +1,10 @@
+scenario Wrong: the discs in the hand are never placed
+  option Text/Wrong
+  expect Disc1 on hand1:1 x2
+  expect moves: pass
+
+scenario Right: the hand is emptied first
+  option Text/Right
+  expect moves 9
+  play hand-A1, hand-C3, hand-A2, hand-C2
+  expect moves from A1: B1

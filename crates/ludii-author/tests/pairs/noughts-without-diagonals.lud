@@ -1,0 +1,20 @@
+// Almost Tic-Tac-Toe: with these diagonals, three in a row along them do not count. With other names and
+// another way to say that three in a row win.
+(game "Noughts without Diagonals"
+    (players 2)
+    (equipment {
+        (board (square 3 diagonals:Implied) use:Vertex)
+        (piece "O" P1)
+        (piece "X" P2)
+    })
+    (rules
+        (play (if (is Mover P1)
+            (move Add (piece "O1") (to (sites Empty)))
+            (move Add (piece "X2") (to (sites Empty)))
+        ))
+        (end {
+            (if (is Line 3 what:(id "O1")) (result P1 Win))
+            (if (is Line 3 what:(id "X2")) (result P2 Win))
+        })
+    )
+)

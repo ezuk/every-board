@@ -1,0 +1,25 @@
+# Hidden information. Checked with the engine and with docs/java/05 and 09.
+
+["set Hidden (effect)"]
+text = "Hides places from a player, or shows them again. In (then ...) and other effects."
+params = { dataType = "The one thing that is hidden. [everything]", dataTypes = "Several things that are hidden.", at = "One place.", region = "Several places.", level = "The place in the stack, from the bottom. [0]", value = "False shows it again. [True]", to = "The player who cannot see it, as (player ...) or as a word. All, Enemy and the like stand for several." }
+notes = [
+  "What is hidden goes along when the piece moves: the new place is hidden and the old one is not. A piece that moves onto a hidden place, as in a capture, brings its own secrets and takes away those of the place. In games with stacks it does not go along: hide the new place again in (then ...).",
+  "What hides which piece it is, and leaves its owner to be seen. Without a word the place looks empty to that player.",
+  "The rules see everything. (what at:...) gives the piece also when the player to move cannot see it.",
+]
+examples = ['(set Hidden What at:(last To) to:P2)', '(set Hidden (sites Occupied by:Mover) to:Next)', '(set Hidden at:(last From) False to:Next)', '(set Hidden {What Count} at:(last To) to:All)']
+["set Hidden (start rule)"]
+text = "Hides places from a player from the start."
+params = { dataType = "The one thing that is hidden. [everything]", dataTypes = "Several things that are hidden.", at = "One place.", region = "Several places.", level = "The place in the stack, from the bottom. [0]", value = "False shows it again. [True]", to = "The player who cannot see it." }
+notes = ["Write it after the (place ...) of the pieces."]
+examples = ['(set Hidden What at:5 to:P1)', '(set Hidden What (sites Occupied by:P1) to:P2)', '(set Hidden {What Who} (sites Top) to:P1)']
+["is Hidden"]
+text = "Whether something at a place is hidden from a player."
+params = { dataType = "What is asked about. [everything]", at = "The place.", level = "The place in the stack, from the bottom. [0]", to = "The player, as (player ...) or as a word." }
+notes = ["Without a word it asks whether everything is hidden. A place of which only What is hidden is not.", "With a place and a player that never change, such as at:5 to:P1, it is worked out once before the game and is always false, here as in Java. Use (is In 5 (sites Hidden What to:P1))."]
+examples = ['(is Hidden What at:(to) to:Mover)', '(is Hidden at:(to) to:Next)']
+["sites Hidden"]
+text = "The places where something is hidden from a player."
+params = { dataType = "What is asked about. [everything]", to = "The player, as (player ...) or as a word." }
+examples = ['(sites Hidden to:Mover)', '(sites Hidden What to:(player (next)))']

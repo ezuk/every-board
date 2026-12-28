@@ -1,0 +1,10 @@
+scenario Wrong: a win at home
+  option Text/Wrong
+  play A1-B2
+  expect winner P1
+
+scenario Right: the game goes on with the same player
+  option Text/Right
+  play A1-B2
+  expect going
+  expect turn P1

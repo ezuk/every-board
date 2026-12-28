@@ -1,0 +1,18 @@
+[package]
+name = "ludii-author"
+description = "Checks a game file for its author: whether it reads, what it means and how it plays."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ludii-ai.workspace = true
+ludii-app.workspace = true
+ludii-core = { workspace = true, features = ["watch"] }
+serde.workspace = true
+serde_json.workspace = true

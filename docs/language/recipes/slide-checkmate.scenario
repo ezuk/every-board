@@ -1,0 +1,49 @@
+scenario 1 A rook slides over empty squares and takes at the end
+  clear
+  put King1 on A1
+  put King2 on F6
+  put Rook1 on C3
+  put Rook2 on C5
+  turn P1
+  expect moves from C3: A3 B3 D3 E3 F3 C1 C2 C4 C5
+  play C3-C5
+  expect empty C3
+  expect Rook2 x0
+
+scenario 1 A rook stops before a friend
+  expect moves from A1: B1 A2 A3 A4 A5 A6
+
+scenario 2 A king steps in all directions
+  clear
+  put King1 on C3
+  put King2 on F6
+  turn P1
+  expect moves from C3: B2 C2 D2 B3 D3 B4 C4 D4
+
+scenario 3 No step into an attack, and a pinned piece stays in line
+  clear
+  put King1 on C1
+  put Rook1 on C2
+  put Rook2 on C6 D6
+  put King2 on F6
+  turn P1
+  expect illegal C1-D1, C1-D2, C2-A2
+  expect legal C2-C6
+
+scenario 4 Checkmate wins
+  clear
+  put King1 on A1
+  put King2 on F6
+  put Rook1 on A5 B4
+  turn P1
+  play B4-B6
+  expect winner P1
+
+scenario 5 Stalemate is a draw
+  clear
+  put King1 on A1
+  put King2 on F6
+  put Rook1 on B5 E1
+  turn P1
+  play B5-A5
+  expect draw

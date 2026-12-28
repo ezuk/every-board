@@ -1,0 +1,95 @@
+# Boards, tracks, regions and maps. Checked with the engine and with docs/java/03 and 04.
+
+[board]
+text = "The board: a shape, and which of its places are played on. Pieces stand on cells unless use: says otherwise."
+params = { graphFn = "The shape.", graph = "The shape.", track = "A track.", tracks = "Several tracks.", values = "Puzzles: the values that the places can have.", valuesArray = "Puzzles: the values for several kinds of place.", use = "Which places are played on. [Cell]", largeStack = "Write True if stacks can be higher than 32." }
+notes = [
+  "The size of a square or rectangle is the number of places in a row, whatever use: says: (board (square 9) use:Vertex) has 9 x 9 points and 8 x 8 cells. Boards of hexagons are always measured in cells.",
+  "Places are numbered from 0, from the left to the right and from the bottom up. (coord \"A1\") is the first on a rectangle.",
+]
+examples = ['(board (square 8))', '(board (square 19) use:Vertex)', '(board (hex Diamond 11))', '(board (rectangle 2 6) (track "Track" "0,E,N,W" loop:True))', '(board (graph vertices:{{0 0} {2 0} {1 1} {1 2}} edges:{{0 1} {1 2} {2 0} {2 3}}) use:Vertex)']
+[boardless]
+text = "No board: pieces are laid next to each other on an endless grid."
+params = { tiling = "The grid.", dimension = "How many cells the hidden grid has on a side. [41]", largeStack = "Write True if stacks can be higher than 32." }
+notes = ["Write (move Add (to (sites Playable))): that is only the middle, (centrePoint), at the start and later the places next to a piece. (sites Empty) is every empty place of the hidden grid, also far from the pieces.", "Give a smaller dimension if the game is short: the hidden grid has every cell, 1,261 for 41 with hexagons."]
+[mancalaBoard]
+text = "Rows of holes with a store at each end."
+params = { rows = "The number of rows, 2 to 6.", columns = "The number of holes in a row.", store = "None leaves the stores out. [Outer]", numStores = "Always 2.", largeStack = "Write True if stacks can be higher than 32.", track = "A track.", tracks = "Several tracks." }
+notes = [
+  "With stores the left store is 0, the holes follow row by row from the bottom left, and the right store is the last: in (mancalaBoard 2 6) the holes are 1 to 12 and the stores 0 and 13. (sites Bottom) and (sites Top) are rows of holes, without the stores.",
+  "With store:None the holes begin at 0.",
+  "store:Inner and any other number of stores give a square of points that has nothing to do with a mancala board, here as in Java.",
+]
+examples = ['(mancalaBoard 2 6)', '(mancalaBoard 2 6 store:None (track "Track" "0,E,N,W" loop:True))', '(mancalaBoard 4 8 store:None {(track "Track1" "0,E,N1,W" loop:True P1) (track "Track2" "24,E,S1,W" loop:True P2)})']
+[surakartaBoard]
+text = "A board with loops around its corners along which pieces capture. It is played on the points."
+params = { graphFn = "The shape: square, rectangle or triangle.", graph = "The shape: square, rectangle or triangle.", loops = "The number of loops. [the smaller side less one, divided by 2]", from = "The row at which the loops begin. [1]", largeStack = "Write True if stacks can be higher than 32." }
+["track (track)"]
+text = "A path across the board, for games in which pieces run along a route or seeds are sown."
+params = { name = "The name.", track = "The places, by number, in the order of the route. End stands for the finish.", trackDirection = "The route in words, see the notes.", loop = "Whether the end leads back to the beginning. [False]", owner = "The number of the player whose track it is. [0]", role = "The player whose track it is. [Neutral]", directed = "Whether it can only be followed forwards: no place has one before it. [False]" }
+notes = [
+  "In words: the number of the first place, then steps with commas between. A direction with a number goes that many places, without a number as far as the board goes: \"0,E,N1,W\" goes along the bottom row, one up and back along the second. A number is the place to go on from, End the finish. No spaces.",
+  "The first step has to be a number.",
+  "A route in words works on cells and on points, not on edges.",
+  "Names are free. (forEach Piece ...), (trackSite ...) and (sow ...) take the track by its name, or that of the player by its owner.",
+]
+examples = ['(track "Track" "0,E,N,W" loop:True)', '(track "Track1" {6 12..7 5..0 13..18 20..25 End} P1 directed:True)', '(track "Track1" "20,3,W,N1,E,End" P1 directed:True)']
+[regions]
+text = "Gives places a name, or an owner, or both."
+params = { name = "The name.", role = "Whose places they are.", sites = "The places, by number.", regionFn = "The places, as a set.", regionsFn = "Several sets.", staticRegion = "Puzzles: a group of places that the board has.", staticRegions = "Puzzles: several of them.", hintRegionLabel = "Puzzles: does nothing." }
+notes = [
+  "(sites \"Traps\") reads a region by its name, (sites P1) all regions of a player, (sites P1 \"Home\") one of them.",
+  "Two regions of two players can have the same name: (sites Mover \"Home\") is that of the player to move, (sites \"Home\") both together.",
+  "The places are worked out once, when the game is made. A set that depends on pieces is that of the empty board.",
+  "Several sets in braces are one region for (sites ...), but separate ones for (is Connected ...), which has to touch each of them.",
+]
+examples = ['(regions P1 { (sites Side NE) (sites Side SW) })', '(regions "Home" P1 (sites Bottom))', '(regions "Replay" {14 24 43 53})', '(regions "Traps" (sites {"C3" "C6" "F3" "F6"}))']
+[map]
+text = "A table from numbers to numbers: from a throw to a bonus, from a place to the place where it leads."
+params = { name = "The name. [\"Map\"]", pairs = "The entries.", keys = "The numbers to look up.", values = "What stands for each of them, in the same order." }
+notes = ["(mapEntry \"Entry\" 3) looks a number up. A number that has no entry gives itself. Without a name all maps are searched.", "A player is the number of the player: P1 and 1 are the same entry.", "The parts of a pair can be numbers, players, places by name and landmarks."]
+examples = ['(map "Entry" { (pair P1 "D1") (pair P2 "E8") })', '(map { (pair 5 19) (pair 7 9) (pair 34 48) })', '(map {(pair P1 P3) (pair P2 P4)})', '(map {1..9} {1 2 4 8 16 32 64 128 256})', '(map "Throw" {0..4} {4 1 2 3 0})']
+[pair]
+text = "One entry of a (map ...): what is looked up, and what stands for it."
+params = { key = "What is looked up.", value = "What stands for it.", landmark = "What stands for it, a place that the board has: CentreSite, LeftSite ..." }
+form.1.text = "Numbers."
+form.2.text = "A player and a number."
+form.3.text = "Two players."
+form.4.text = "Two places by name."
+form.5.text = "A number and a place by name."
+form.6.text = "A player and a place by name."
+form.7.text = "A player and a landmark."
+form.8.text = "A place by name and a player."
+[values]
+text = "Puzzles: the values that the places can have."
+params = { type = "The kind of place.", range = "The first and the last value." }
+examples = ["(values Cell (range 1 9))", "(values Edge (range 0 1))"]
+["* (size)"]
+text = "Product. Sizes are whole numbers that are known when the board is made."
+params = { a = "The first number.", b = "The second number.", list = "The numbers." }
+form.1.text = "Of two numbers."
+form.2.text = "Of a list."
+["+ (size)"]
+text = "Sum. Useful with options: (+ <Size:cells> 1)."
+params = { a = "The first number.", b = "The second number.", list = "The numbers." }
+form.1.text = "Of two numbers."
+form.2.text = "Of a list."
+["- (size)"]
+text = "The first number less the second."
+params = { valueA = "The first number.", valueB = "The second number." }
+["/ (size)"]
+text = "The first number divided by the second, without the remainder."
+remarks = ""
+params = { a = "The first number.", b = "The second number." }
+["^ (size)"]
+text = "The first number to the power of the second."
+params = { a = "The first number.", b = "The second number." }
+["min (size)"]
+text = "The smaller of two numbers."
+params = { valueA = "The first number.", valueB = "The second number." }
+["max (size)"]
+text = "The larger of two numbers."
+params = { valueA = "The first number.", valueB = "The second number." }
+["abs (size)"]
+text = "The number without its sign."
+params = { value = "The number." }

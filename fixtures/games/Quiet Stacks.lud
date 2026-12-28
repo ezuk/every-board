@@ -1,0 +1,25 @@
+// An original game for tests: a board for tall stacks in a game that has no other rule about stacks.
+(game "Quiet Stacks"
+    (players 2)
+    (equipment {(board (square 3) largeStack:True) (piece "Ball" Each) (piece "Disc" Each)})
+    (rules
+        (start {
+            (place "Ball1" {0 1}) (place "Disc1" {2}) (place "Ball2" {6 7}) (place "Disc2" {8})
+        })
+        (play (move
+            (from (sites Occupied by:Mover))
+            (to (sites Board))
+            (then (and {
+                (set Value at:(last To) (count Moves))
+                (set Var "a1" (who at:(last To) level:0))
+                (set Var "a2" (who at:(last To)))
+                (set Var "b1" (what at:(last To) level:0))
+                (set Var "b2" (what at:(last To)))
+                (set Var "c1" (value Piece at:(last To) level:0))
+                (set Var "c2" (value Piece at:(last To)))
+                (set Var "d1" (count at:(last To)))
+            }))
+        ))
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)

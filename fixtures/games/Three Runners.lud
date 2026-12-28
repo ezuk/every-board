@@ -1,0 +1,27 @@
+// All three move at once. Every runner that moves may fall, and who has none left is out.
+(define "Run"
+    (move
+        (from (sites Occupied by:#1))
+        (to (sites Around (from)) if:(is Empty (to)))
+        #1
+        (then (if (= 0 (value Random (range 0 3))) (remove (last To))))
+    )
+)
+
+(game "Three Runners"
+    (players 3)
+    (mode Simultaneous)
+    (equipment {
+        (board (square 4))
+        (piece "Pawn" Each)
+    })
+    (rules
+        (start {
+            (place "Pawn1" {0 5})
+            (place "Pawn2" {3 6})
+            (place "Pawn3" {12 15})
+        })
+        (play (or {("Run" P1) ("Run" P2) ("Run" P3)}))
+        (end (forEach Player if:(no Pieces Player) (result Player Loss)))
+    )
+)

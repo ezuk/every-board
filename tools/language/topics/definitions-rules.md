@@ -1,0 +1,1 @@
+Rules that Ludii has ready under a name. `("HopCapture")` stands for the text shown below it, with your arguments in the places of #1, #2 and so on. An argument that is left out vanishes, `~` leaves one out in the middle. Copy the text and change it when a game needs something close to it.

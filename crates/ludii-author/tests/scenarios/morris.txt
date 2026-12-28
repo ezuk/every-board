@@ -1,0 +1,4 @@
+ok      A mill takes a piece of the other player (5 expectations)
+ok      With three pieces a player may fly (1 expectation)
+
+All 2 scenarios went as expected.

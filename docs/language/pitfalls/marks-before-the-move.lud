@@ -1,0 +1,23 @@
+// A mark that is put down before the piece arrives
+//
+// Group: Effects
+// (apply ...) happens before the piece moves, (then ...) of the move after it. What should be true
+// of the piece at its new place, such as its state or that it is no longer secret, belongs into the
+// (then ...) of the move. In (do ... ifAfterwards:) the condition sees what this (then ...) did.
+
+(game "Marks Before The Move"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Pawn" Each (if (= 0 (state at:(from))) <Text:rule>)) })
+    (rules
+        (start { (place "Pawn1" {"A1"}) (place "Pawn2" {"C3"}) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Step (to if:(is Empty (to))) (then (set State at:(last To) 1)))> "As it should be.")**
+        (item "Wrong" <(move Step (to if:(is Empty (to)) (apply (set State at:(to) 1))))> "As it is often written.")
+    }
+)

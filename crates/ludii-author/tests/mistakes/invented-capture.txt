@@ -1,0 +1,4 @@
+line 7, column 90: error: '(capture ...)' is not part of the language. A piece is taken with (remove ...) among the effects of a move: (remove (to))
+    in: (capture (to))
+
+1 mistake

@@ -1,0 +1,7 @@
+scenario Wrong: one step
+  option Text/Wrong
+  expect moves from A1: A2
+
+scenario Right: as far as it is empty
+  option Text/Right
+  expect moves from A1: A2 A3 A4 A5

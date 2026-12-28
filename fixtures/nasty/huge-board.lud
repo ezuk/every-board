@@ -1,0 +1,5 @@
+(game "Nasty" (players 2)
+    (equipment {(board (square 100000)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Win)))))

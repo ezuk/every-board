@@ -1,0 +1,8 @@
+scenario Wrong: the last way may be closed
+  option Text/Wrong
+  expect legal C2
+
+scenario Right: the last way has to stay open
+  option Text/Right
+  expect illegal C2, C1
+  expect legal A3

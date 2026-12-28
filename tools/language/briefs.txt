@@ -1,0 +1,468 @@
+# What the index says about a rule, where the first sentence of its text is too long for it.
+# matches
+count Trials: finished games of the match
+match: several games with one score
+matchScore: points in the match
+# game
+metadata: what the file tells about the game and its looks
+player (player): one player with a direction
+players (players): how many players, and their directions
+rules (rules): setup, play and end
+game: the whole game
+equipment: board, pieces, dice, hands, regions
+mode: turns, simultaneous moves or a simulation
+# puzzles
+all Different (rule of a puzzle): no value twice in a region
+forAll: a rule for every place or every hint
+hint (number): the number of the current hint
+hints: the printed numbers of a puzzle
+is Count: how many places have a value
+is Solved: whether the puzzle is solved
+is Sum: the values add up to a number
+is Unique: no two rows or columns are the same
+set (start rule of a puzzle): the values that are given
+# hidden
+is Hidden: whether a player cannot see something
+set Hidden (effect): hides or shows during the game
+set Hidden (start rule): hides from the start
+sites Hidden: the hidden places
+# stacks
+count SitesPlatformBelow: carrying balls of a player
+count Stack: pieces in stacks that pass a condition
+forEach Level (effect): for each level of a stack
+forEach Level (sites): levels of a stack that pass a condition
+is Flat: whether a ball would lie on something
+is Path: a path or loop on tiles
+is PipsMatch: dominoes fit at the ends
+is PyramidCorners: four pieces on the corners of a square
+is SidesMatch: the lines of tiles go on
+last LevelTo: the level where the last move ended
+level: the current level
+noStackOn: forbids balls on pieces of a player
+path: one line on a tile
+pathExtent: length of the longest line on tiles
+place Stack: a stack at the start
+rotation: turns a piece may take
+rotations: turns that lead to directions
+sites LargePiece: places a large piece covers
+sites Support: balls that carry another
+size Stack: height of a stack
+take Domino: draws a domino
+tile: a piece over several places, or with lines
+topLevel: level of the top piece
+where Level: the level of a piece on a place
+# shapes
+brick: bricks of two squares
+celtic: squares with curved lines around
+graph: any board by points and lines
+quadhex: the hexagon board of chess for three
+regular: a polygon or star
+spiral: a winding route
+wedge: a triangle for Alquerque boards
+add (board shape): adds points, lines and cells
+clip: takes away the points inside an outline
+dual: a point for each cell
+hole: takes away cells inside an outline
+intersect: what all shapes share
+keep: keeps the points inside an outline
+makeFaces: works out the cells again
+remove (board shape): takes away points, lines, cells
+renumber: numbers the places in order
+rotate: turns a shape
+subdivide: cuts cells into triangles
+trim: takes away loose ends
+union (board shape): separate shapes side by side
+/ (size): division
+^ (size): power
+mancalaBoard: rows of holes with stores
+regions: names or owners for places
+surakartaBoard: a board with loops
+track (track): the route of a race game
+# pieces
+all DiceEqual: all dice show the same
+all DiceUsed: every die has been used
+dice: a set of dice
+hand: places beside the board
+is AnyDie: a die shows a number
+no DicePips: dice with numbers
+piece (equipment): a kind of piece, with its moves
+pips: the current die, or what the dice show
+# start
+count (piece to place): a piece with a number, for (place Random ...)
+forEach (start rule): a start rule for a list of players
+forEach Player (start rule): a start rule for each player
+forEach Site (start rule): a start rule for each place
+forEach Team (start rule): a start rule for each team
+forEach Value (start rule): a start rule for each number
+place: puts pieces on places
+place Random: puts pieces on random places
+set (start rule): the first piece of a player on places
+set Amount: money to bet with
+set Cost: the cost of places
+set Count (start rule): seeds in holes
+set Phase: another colour for a cell
+set RememberValue: numbers to remember
+set Score (start rule): a score at the start
+if (directions): some directions or others
+AbsoluteDirection: directions on the board, such as Orthogonal
+CompassDirection: N, E, S, W and those between
+# moves
+move: from any place to any place
+move Add: a new piece on the board
+move Bet: name a number
+move Claim: take a place without a piece, such as an edge
+move Hop: jump over pieces
+move Leap: a knight's kind of move
+move Promote: choose another kind of piece
+move Propose: make a proposal
+move Remove: take a piece off
+move Select: choose places
+move Set: choose who is next, or turn a piece
+move Shoot: a new piece in a line
+move Slide: any distance in a line
+move Step: to a neighbour
+move Swap: swap players or pieces
+move Vote: answer a proposal
+apply: what a move does on the way
+between (between): what is passed or jumped
+from (from): where a move starts
+piece (piece for a move): the piece that is added
+player (player for a move): a player by number
+to (to): where a move ends
+allCombinations: joins each move of two lists
+append: one move out of many
+avoidStoredState: no return to a stored position
+do: something first, or only moves that leave something true
+firstMoveOnTrack: the first place of a track with moves
+forEach Die: the moves for each die
+if (effect): one list of moves or another
+forEach Direction: each direction from a place
+forEach Group: each group of pieces
+forEach Piece: the moves of all pieces of a player
+forEach Player (effect): for each player
+forEach Site (effect): for each place of a set
+forEach Team (effect): for each team
+forEach Value (effect): for each number
+forEach, over players (effect): for a list of players
+max Captures: only the largest captures
+max Distance: only what uses most of the dice
+max Moves: only the longest turns
+or (effect): all moves of several lists
+priority: the first list with a move
+seq: effects one after the other
+while: again and again
+sow: sowing seeds
+# captures
+attract: pulls pieces towards a place
+custodial: captures between two pieces
+directional: every piece in line behind a place
+enclose: captures groups without free places
+intervene: captures the two pieces beside
+promote: replaces a piece
+push: pushes a row of pieces
+remove (effect): takes pieces off the board
+surround: captures what is surrounded
+take Control: changes the owner
+# effects
+add (effect): a new piece
+claim: takes a place
+fromTo: moves a piece
+hop: jumps, mostly for (can Move ...)
+leap: leaps
+select: choices of places
+shoot: shots
+slide: slides
+step: steps
+addScore: adds points
+forget Value: forgets a number
+moveAgain: another move
+remember Value: remembers a number
+set Count (effect): the number of pieces on a place
+set Counter: the counter of the game
+set NextPlayer: who moves next
+set Pending: a mark for the next move
+set Pot: the number in the pot
+set Score (effect): a new score
+set Value: the value of a piece or player
+set Var: a number with a name
+trigger: marks that something happened
+# conditions
+is Active: a player is still in the game
+is Blocked: a player can no longer connect
+is CaterpillarTree: a kind of tree of lines
+is Connected: a group connects regions
+is Cycle: the game goes in a circle
+is Decided: a vote has passed
+is Enemy: belongs to an enemy
+is Freedom: a place has an empty neighbour
+is Friend: belongs to the own side
+is Full: the board is full
+is In: a place is in a set
+is LastTo: the kind of place of the last move
+is Line: a row of pieces
+is Loop: a closed ring of pieces
+is Mover: a player is to move
+is Next: a player is next
+is Pattern: pieces in a shape
+is Pending: the last move left a mark
+is Prev: a player made the last move
+is RegularGraph: every point has the same number of lines
+is Related: places are neighbours
+is SpanningTree: lines join all points without a loop
+is Target: the board has the wanted pieces
+is Threatened: a place is attacked
+is Tree: lines without a loop
+is TreeCentre: the centre of a tree of lines
+is Triggered: something was triggered
+is Visited: visited in this turn
+is Within: a piece is in a set of places
+!=: different numbers or sets
+<: smaller
+<=: smaller or equal
+=: equal numbers or sets
+>: larger
+>=: larger or equal
+all Different (condition): places with different values
+all Groups: every group passes a condition
+all Passed: everybody passed
+all Sites: every place passes a condition
+and (condition): all are true
+can Move: a rule finds a move
+if (condition): one condition or another
+no Moves: a player is stuck
+no Pieces: no pieces left
+or (condition): one is true
+was Pass: the last move was a pass
+# sites
+difference (sites): one set without another
+expand: a set and the places around it
+forEach (sites): places that pass a condition
+if (sites): one set or another
+intersection (sites): places in all sets
+last Between: places the last move passed
+sites: places by number, coordinate or name of a region
+sites Around: the neighbours of places
+sites Between: places between two places
+sites Centre: the middle
+sites Direction: places in a line
+sites Distance: places some steps away
+sites From: where moves start
+sites Group: a connected group
+sites Hand: a hand
+sites Incident: cells, edges or points that touch
+sites Inner: places not at the edge
+sites LastTo: places the last move changed
+sites Layer: one layer of balls
+sites LineOfPlay: where a domino can go
+sites LineOfSight: what is seen from a place
+sites Occupied: places with pieces
+sites Outer: places at the edge
+sites Pattern: places of a found shape
+sites Pending: places left by (set Pending ...)
+sites Perimeter: places along the outline
+sites Phase: cells of one colour
+sites Playable: where a tile can go
+sites Random: places by chance
+sites Side: one side of the board
+sites Start: where a piece began
+sites State: pieces with a state
+sites To: where moves end
+sites ToClear: pieces to be removed after the turn
+sites Top: the last row, on the far side
+sites Bottom: the first row, on the near side
+sites Winning: places that win at once
+# counting
+count (number): pieces on a place or in a hand
+count Active: players still in the game
+count Groups: connected groups
+count Liberties: free places next to a group
+count Moves: moves since the start
+count MovesThisTurn: moves of this turn
+count Orthogonal: orthogonal neighbours
+count Pieces: pieces of a player
+count Sites: places in a set
+count SizeBiggestGroup: the largest group
+count SizeBiggestLine: the longest row
+count Steps: distance between places
+count StepsOnTrack: distance on a track
+count Turns: turns since the start
+count Value: how often a number is in a list
+count Vertices: points of the board
+countSizeBiggestGroup: the largest group, as games write it
+players Ally: the others in a team
+players Enemy: the enemies
+players Friend: the own team
+players NonMover: all but the player to move
+players Team1 to Team16: the players of a team
+size Group: size of a group
+size Territory: empty places closed in
+sizes Group: sizes of all groups
+%: remainder
+- (decimal number): minus
+- (number): minus
+/ (decimal number): division
+/ (number): division without a remainder
+^ (number): power
+difference (list of numbers): a list without other numbers
+if (list of numbers): one list or another
+if (number): one number or another
+intersection (list of numbers): what all lists have
+results: a number for each pair of places
+team: the players of the current team
+union (list of numbers): several lists in one
+values Remembered: the remembered numbers
+# values
+ahead: a place some steps away
+arrayValue: one number of a list
+between (number): the current place between
+centrePoint: the middle place
+column: the column of a place
+coord: a place by its coordinate
+cost: the cost of places
+counter: counts the moves, can be set
+edge: the edge of the current move
+from (number): where the current move starts
+handSite: a place of a hand
+id (number): the number of a piece or player
+last From: where the last move started
+last To: where the last move ended
+layer: the layer of a place
+mapEntry: the partner of a number in a map
+next: the next player
+phase (number): the colour of a cell
+player (number): the current player of a loop
+pot: the number in the pot
+prev: the previous player
+regionSite: one place of a set
+row: the row of a place
+site: the current place of a loop
+state: the state of a piece
+to (number): where the current move ends
+track (number): the current track of a loop
+trackSite FirstSite: first place of a track with a condition
+trackSite Move: some steps further on a track
+value: the current number of a loop, or a piece's value
+value MoveLimit: the limit of moves
+value Pending: the number left by (set Pending ...)
+value Piece: the value of a piece
+value Player: the number of a player
+value Random: a random number
+value TurnLimit: the limit of turns
+what: which piece is on a place
+where: where a piece is
+who: whose piece is on a place
+# turns
+automove: makes forced moves by itself
+gravity: balls roll down
+nextPhase: when to go to another phase
+no Repeat: forbids repeated positions
+passEnd: what happens when all pass
+phase (phase): a part of the game with its own rules
+pin: balls that carry others stay
+end: how the game ends
+forEach (end rule): an end rule for every player
+if (end rule): a result when something is true
+payoff: the payoff of a player
+result: who wins or loses
+score (score): the final score of a player
+# looks
+hiddenImage: the picture of a hidden piece
+piece AddStateToName: a picture for each state
+piece Background: something under a piece
+piece ExtendName: another picture by letters
+piece Families: which set of drawings
+piece Foreground: something over a piece
+piece Rename: the drawing of another piece
+piece Scale: the size of a piece
+show Piece: state or value on a piece
+stackType: how stacks are drawn
+PieceStackType: ways to draw stacks
+board Colour: colours of the board
+board Foreground: a picture on the board
+board Placement: size of the board
+board StyleThickness: thickness of lines
+no Board: no board, only pieces
+player Name: names of the players
+show AsHoles: shapes of holes
+show Check: marks a piece in danger
+show Cost: writes the costs
+show Edges: the looks of the board's lines
+show Line: extra lines
+show LocalStateHoles: rings holes by state
+show PlayerHoles: rings the hole of a player
+show RegionOwner: colours the regions
+show Score: when the score is shown
+show Symbol: pictures or letters on places
+BoardGraphicsType: parts of a board, to colour
+UserColourType: colours by name
+# about
+classification: where the game stands in Ludii's order
+date: when the game was made
+description: what the game is
+id (information): Ludii's number of the game
+info: facts about the game
+origin: where the game comes from
+version: the version of Ludii
+PlayersTeamType: the teams
+RegionTypeStatic: groups of places a board has
+StackDirection: from the top or the bottom
+TilingType: tilings for boards
+# ready-made definitions: one line may be about several
+"IsEnemyAt" "IsFriendAt" "IsPieceAt": whose piece, or which, is on a place
+"IsInCheck": a piece could be taken
+"AllOwnedPiecesIn": all own pieces are in some places
+"DieNotUsed": the current die is still free
+"HandEmpty" "HandOccupied": the hand of a player
+"HasFreedom": the group touches an empty place
+"IsEmptyAndNotVisited": empty and new in this turn
+"IsPhaseOne" "IsPhaseZero": the colour of a cell
+"IsSingleGroup": all pieces of a player are connected
+"NoPieceOnBoard" "NoSites": nothing on the board, nothing in a set
+"IsEmptyOrSingletonStack" "IsSingletonStack" "NoEnemyOrOnlyOne": one piece at most, one exactly, or no two enemies
+"IsTopLevel": the top of a stack
+"IsEndTrack" "IsNotEndTrack" "IsOffBoard" "IsNotOffBoard": reaching or passing the end of a track
+"NewTurn" "SameTurn": the first or a later move of a turn
+"LastDirection" "LastDistance": of the last move
+"NextSiteOnTrack": a place further on the track
+"OccupiedNbors": pieces of a player around a place
+"LastHoleSowed" "OppositePit" "OppositePitTwoRows" "OppositeOuterPit": holes in sowing games
+"CaptureAll" "CaptureAllTeam" "HavingLessPiecesLoss" "ForEachPlayerNoPiecesLoss": losing without pieces, or with few
+"Checkmate": winning by checkmate
+"MancalaByScoreWhen": winning with more seeds
+"NoMoves" "BlockWin" "DrawIfNoMoves" "MisereBlockWin" "ForEachPlayerNoMovesLoss" "ForEachNonMoverNoMovesLoss": what happens without a move
+"NoMovesLossAndLessNumPiecesPlayerLoss" "NoMovesLossAndNoPiecesPlayerLoss" "NoMovesP1NoPiecesP2" "NoMovesP2NoPiecesP1": no moves or no pieces
+"EscapeWin" "EscapeTeamWin": winning when all pieces have left
+"FillWin" "ReachWin" "PieceTypeReachWin": winning on some places
+"Line3Win" "SingleGroupWin": winning with a line of three, or with one group
+"PhaseMovePiece": a phase in which the pieces move
+"CustodialCapture" "CustodialCapturePieceType": capture between two pieces
+"EncloseCapture" "SurroundCapture" "InterveneCapture": capture by surrounding, or on both sides
+"HittingCapture" "HittingStackCapture": sending an enemy to the start
+"ReplayIfCanMove" "ReplayIfLine3" "ReplayInMovingOn" "ReplayNotAllDiceUsed": when to move again
+"RollMove" "RollEachNewTurnMove": rolling before each move, or once in a turn
+"MoveToEmptyOrOccupiedByLargerPiece": onto a larger piece
+"HopAllPiecesToEmpty": a jump over any piece, without capture
+"HopCapture" "HopDiagonalCapture" "HopOrthogonalCapture" "HopRotationalCapture" "HopFriendCapture" "HopOnlyCounters" "HopStackEnemyCaptureTop": one jump with capture
+"HopCaptureDistance" "HopCaptureDistanceNotAlreadyHopped" "HopInternationalDraughtsStyle" "HopStackEnemyCaptureTopDistance": a jump with capture from any distance, or with removal at the end of the turn
+"HopSequenceCapture" "HopDiagonalSequenceCapture" "HopOrthogonalSequenceCapture" "HopRotationalSequenceCapture": the first jump of a chain
+"HopSequenceCaptureAgain" "HopDiagonalSequenceCaptureAgain" "HopOrthogonalSequenceCaptureAgain" "HopRotationalSequenceCaptureAgain": the later jumps of a chain
+"LeapCapture" "LeapToEmpty": leaps, with a walk
+"PromoteIfReach": promotion on the last row
+"RemoveAnyEnemyPiece" "RemoveAnyEnemyPieceNotInLine3": taking any enemy piece
+"SlideCapture": a slide that can take an enemy
+"DoubleStepForwardToEmpty": two places forward
+"StepToEmpty" "StepForwardToEmpty" "StepForwardsToEmpty" "StepBackwardToEmpty" "StepDiagonalToEmpty" "StepOrthogonalToEmpty" "StepRotationalToEmpty" "StepStackToEmpty": a step to an empty place
+"StepToEnemy" "StepToNotFriend": a step that captures, or may capture
+"BlackCellsSetup" "WhiteCellsSetup" "BottomTopSetup" "BeforeAfterCentreSetup": first rows, or all of the board but the middle
+"KnightWalk" "GiraffeWalk" "DominoWalk" "LWalk" "TWalk": paths of leaps and shapes of tiles
+"DraughtsEquipment": board and pieces of draughts
+"AlquerqueBoard" "AlquerqueBoardWithBottomTriangle" "AlquerqueBoardWithBottomAndTopTriangles" "AlquerqueBoardWithFourTriangles" "AlquerqueBoardWithEightTriangles": Alquerque, with triangles for tiger games
+"ThreeMensMorrisBoard" "ThreeMensMorrisBoardWithLeftAndRightTriangles" "NineMensMorrisBoard": Morris
+"CrossBoard" "PachisiBoard" "StarBoard" "LascaBoard" "KintsBoard" "FortyStonesWithFourGapsBoard": other boards
+"BackgammonBoard" "TableBoard": tables, with or without a bar
+"AlquerqueGraph" "AlquerqueGraphWithBottomTriangle" "AlquerqueGraphWithBottomAndTopTriangles" "AlquerqueGraphWithFourTriangles" "ThreeMensMorrisGraphWithLeftAndRightTriangles" "CrossGraph" "LascaGraph": the shapes alone
+"BackgammonTracks" "BackgammonTracksWithBar" "BackgammonTracksWithHands" "BackgammonTracksSameDirectionWithBar" "BackgammonTracksSameDirectionWithHands" "BackgammonTracksSameDirectionOppositeCorners" "BackgammonTracksSameDirectionOppositeCornersWithBars" "BackgammonTracksSameDirectionOppositeCornersWithBars2": routes on "BackgammonBoard"
+"TableTracksOpposite" "TableTracksOpposite2" "TableTracksOppositeWithHands" "TableTracksOppositeWithHands2" "TableTracksSameDirectionOppositeCorners" "TableTracksSameDirectionWithHands": routes on "TableBoard"
+"StickDice": sticks worth 0 or 1
+"ChessKing" "ChessQueen" "ChessRook" "ChessBishop" "ChessKnight" "ChessPawn" "ShogiGold": pieces with their moves
+"TwoPlayersNorthSouth": two players that face each other

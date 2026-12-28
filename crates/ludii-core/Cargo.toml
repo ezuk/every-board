@@ -1,0 +1,18 @@
+[package]
+name = "ludii-core"
+description = "The Ludii game language and rules engine."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# Counts how often each rule comes into effect, for the author's tool. Off in the apps.
+watch = []
+
+[dependencies]
+libm.workspace = true

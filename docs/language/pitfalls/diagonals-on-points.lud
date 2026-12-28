@@ -1,0 +1,22 @@
+// Pieces on points that do not go diagonally
+//
+// Group: Directions
+// Without a direction a move and (is Line ...) take the neighbours that share a line of the board.
+// On the points of a (square ...) these are four, on its cells eight. Slanting lines that are drawn, as
+// with diagonals:Alternating, count too. Say which directions are meant.
+
+(game "Diagonals On Points"
+    (players 2)
+    (equipment { (board (square 4) use:Vertex) (piece "Disc" Each) })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if <Text:rule> (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(is Line 3 All)> "As it should be.")**
+        (item "Wrong" <(is Line 3)> "As it is often written.")
+    }
+)

@@ -1,0 +1,4 @@
+line 8, column 23: error: Unexpected ''Pawn1' (sites Bottom)'. Text has " before and after it, not '
+    in: '
+
+1 mistake

@@ -1,0 +1,15 @@
+(game "Stacks" (players 2)
+    (equipment { (board (rectangle 1 3)) (piece "Ball" Each) (piece "Disc" Each) })
+    (rules
+        (start { (place Stack items:{"Ball1" "Disc2" "Ball1"} 0) (place "Ball2" 2) })
+        (play (or {
+            (move (from (sites Occupied by:All)) (to (sites {0 1 2})))
+            (move (from (sites Occupied by:All)) (to (sites {0 1 2})) stack:True)
+            (move (from (sites Occupied by:All) level:0) (to (sites {0 1 2})))
+            (move (from (sites Occupied by:All)) (to (sites {0 1 2}) level:0))
+            (move (from (sites Occupied by:All)) (to (sites {0 1 2})) count:2)
+            (move (from (sites Occupied by:All)) (to (sites {0 1 2})) copy:True)
+        }))
+        (end (if (= (count Moves) 4) (result Mover Draw)))
+    )
+)

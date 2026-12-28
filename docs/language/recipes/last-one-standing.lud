@@ -1,0 +1,23 @@
+// Three players, who drop out one by one
+//
+// Words: three or more players, eliminated, drops out, last player left wins, play goes on without
+// Rules:
+// 1. Three players have two kings each in different corners of the board. They move in turn.
+// 2. A king steps to a neighbouring square, also diagonally, that has no friend. An enemy there is taken.
+// 3. A player who has lost all kings is out. The others play on.
+// 4. The last player left wins.
+// Note: (result Player Loss) takes a player out of the game, and the turn passes that player over. When
+// only one is left, that player wins without another rule.
+
+(game "Three Courts"
+    (players 3)
+    (equipment {
+        (board (square 5))
+        (piece "King" Each (move Step (to if:(not (is Friend (who at:(to)))) (apply (remove (to))))))
+    })
+    (rules
+        (start { (place "King1" {"A1" "B1"}) (place "King2" {"E1" "E2"}) (place "King3" {"C5" "D5"}) })
+        (play (forEach Piece))
+        (end (forEach Player if:(and (no Pieces Player) (is Active (player))) (result Player Loss)))
+    )
+)

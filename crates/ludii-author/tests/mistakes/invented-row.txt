@@ -1,0 +1,5 @@
+line 11, column 33: error: Expected one of Cell, Edge, Vertex for 'type' in (row ...), but found '1'. Write 'of:' in front of it
+    in: 1
+    takes: (row [<one of Cell, Edge, Vertex (type)>] of:<a number>)
+
+1 mistake

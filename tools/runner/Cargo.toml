@@ -1,0 +1,24 @@
+[package]
+name = "ludii-runner"
+description = "Command-line checks for the engine against the Java reference."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+ludii-ai.workspace = true
+ludii-app = { workspace = true, features = ["testing"] }
+ludii-author.workspace = true
+ludii-core.workspace = true
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "png-format"] }
+
+[[bin]]
+name = "ludii"
+path = "src/main.rs"

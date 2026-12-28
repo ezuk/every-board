@@ -1,0 +1,21 @@
+# Directions. Checked with the engine and with docs/java/09-value-functions.md.
+
+["difference (directions)"]
+text = "Some directions without others."
+params = { directions = "The directions.", directionsToRemove = "The directions to leave out." }
+["union (directions)"]
+text = "Two sets of directions together."
+params = { directions = "The first set.", directionsToRemove = "The second set." }
+["if (directions)"]
+text = "Some directions or others, depending on a condition."
+params = { condition = "The condition.", directionsOk = "The directions if it is true.", directionsNotOk = "The directions if it is not." }
+[directions]
+text = "Directions by name. A single name can be written without it: (move Step Orthogonal ...). It is needed for a list of names such as {FR FL}, for more arguments and for the direction between two places."
+params = { absoluteDirection = "The direction.", absoluteDirections = "Several directions.", relativeDirection = "The direction. [Forward]", relativeDirections = "Several directions.", of = "Which directions count at all. [Adjacent]", bySite = "True to use only the directions that the place has. [False]", from = "The place where the direction starts.", to = "The place that lies in that direction." }
+form.1.text = "Directions of the board, whatever way the piece looks."
+form.2.text = "Directions as the piece sees them, which depend on the way that it or its player faces."
+form.3.text = "The direction from one place to another, if they are in line."
+examples = ["(directions {N S})", "(directions {FR FL})", "(directions Cell from:(last From) to:(last To))"]
+["directions Random"]
+text = "Directions drawn at random from others."
+params = { directions = "The directions to draw from.", num = "How many." }

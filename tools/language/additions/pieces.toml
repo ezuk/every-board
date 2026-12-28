@@ -1,0 +1,85 @@
+# Pieces, hands and dice. Checked with the engine, docs/java/06-game-lifecycle.md and docs/java/08-move-rules.md.
+
+["piece (equipment)"]
+text = "A kind of piece: its name, whose it is, which way it faces and how it moves."
+params = { name = "The name. It also decides the picture: see pictures.md.", role = "Whose it is. Each makes one kind for every player. Shared is used by all, Neutral by nobody. [Each]", dirn = "The direction it faces, for moves such as Forward. [the direction of its player, or N]", flips = "The two values of its state for (flip ...).", generator = "How it moves, with (from) for its place. (forEach Piece) collects these moves.", maxState = "The largest state it can have, if the rules set one that cannot be known before.", maxCount = "The largest pile it can have, if the rules cannot tell before.", maxValue = "The largest value it can have, if the rules cannot tell before." }
+notes = [
+  "In the rules a piece is \"Disc1\" or \"Disc2\" with the number of the player, or \"Disc\" where a player stands next to it, as in (id \"Disc\" Mover). A Neutral piece ends in 0. Shared pieces and the pieces of a game for one player have no number.",
+  "(piece \"Pawn\" P1 N ...) (piece \"Pawn\" P2 S ...) gives the players opposite directions. (players {(player N) (player S)}) does it for all pieces at once.",
+  "A piece without moves is right for games where pieces are only placed.",
+]
+examples = ['(piece "Disc" Each)', '(piece "Dog" P1 (step (to if:(is Empty (to)))))', '(piece "Pawn" P1 N (step Forward (to if:(is Empty (to)))))', '(piece "Disc" Neutral (flips 1 2))']
+[hand]
+text = "Places beside the board where a player keeps pieces."
+params = { role = "Whose hand. Each gives every player one, Shared makes one for all.", size = "How many places it has. Each can hold a pile. [1]" }
+notes = ["One place is enough for any number of pieces of one kind. Several kinds need a place each."]
+examples = ["(hand Each)", "(hand Each size:5)", "(hand Shared)"]
+[dice]
+text = "A set of dice, which are rolled together."
+params = { d = "How many sides each die has. [6]", faces = "The numbers on the sides, for all dice.", facesByDie = "The numbers on the sides, for each die.", from = "The smallest number on the sides, which go up by one. [1]", role = "Whose dice. [Shared]", num = "How many dice.", biased = "The weight of each side." }
+notes = [
+  "Dice are not rolled by themselves: (do (roll) next:...) rolls at the start of a turn. (count Pips) is their sum, (forEach Die ...) goes through them.",
+  "Dice count as pieces and come before all others. Rules that take the first piece of a player, such as (add (to ...)) without a piece, then find a die: name the piece.",
+]
+examples = ["(dice d:6 num:2)", "(dice d:2 from:0 num:4)", "(dice faces:{0 1 5 6} num:2)"]
+[roll]
+text = "Rolls all dice of the game."
+notes = ["It belongs into (do (roll) next:...) at the start of a turn. In a (then ...) it rolls for the next player."]
+["count Pips"]
+text = "The sum of the dice."
+params = { role = "Whose dice. [the shared ones]", of = "Whose dice, as a number.", name = "Changes nothing.", in = "Changes nothing.", if = "Changes nothing." }
+examples = ["(count Pips)"]
+[pips]
+text = "The number of the die that (forEach Die ...) is at."
+[face]
+text = "The number that a die shows."
+params = { locn = "The place of the die." }
+["all DiceEqual"]
+text = "True if all dice show the same side after a roll."
+notes = ["It compares sides, not numbers, which matters with facesByDie:."]
+["all DiceUsed"]
+text = "True if every die has been used by a move of (forEach Die ...) in this turn."
+notes = ["The usual end of a turn with several dice: (then (if (not (all DiceUsed)) (moveAgain))).", "A die that shows 0 counts as used."]
+["is AnyDie"]
+text = "True if one of the dice shows a number."
+params = { value = "The number. It has to be given." }
+examples = ["(is AnyDie 6)"]
+["forEach Die"]
+text = "Gives the moves for each die that is not used yet, with (pips) for its number. A move uses up its die."
+params = { handDiceIndex = "Which set of dice. [0, the first]", combined = "True to allow the sum of two dice, or of two or three out of three, as one move. [False]", replayDouble = "True to play equal dice twice. [False]", if = "Only dice that pass this condition, with (pips) for the number. [True]", moves = "The moves, with (pips) for the number." }
+notes = ["A used die shows 0 and is still tried: if:(!= (pips) 0) keeps moves of no steps away.", "For more moves in the turn: (then (if (not (all DiceUsed)) (moveAgain))) in the moves, and a roll only at the start of the turn, as in the definition \"RollEachNewTurnMove\"."]
+examples = ["(forEach Die if:(!= (pips) 0) (if (= (pips) 6) (forEach Piece)))"]
+["no DicePips"]
+text = "Says that dice show a number instead of dots."
+["deal (start rule)"]
+frame = "start rule with dominoes"
+text = "Deals dominoes to the players. Cards are not in this version."
+params = { type = "Write Dominoes.", count = "How many for each player. [1]" }
+notes = ["It deals twice this number in all, whatever the number of players: with four players each gets half of it, here as in Java."]
+[deck]
+text = "A deck of cards. Files with it open, but the rules for playing cards are not in this version."
+params = { role = "Whose deck. [Shared]", cardsBySuit = "How many cards each suit has. [13]", suits = "How many suits. [4]", cards = "What the cards of each suit are worth." }
+examples = ["(deck)"]
+["card (card)"]
+text = "What a card of a deck is worth."
+params = { type = "Which card.", rank = "Its rank.", value = "Its points.", trumpRank = "Its rank as a trump.", trumpValue = "Its points as a trump.", biased = "Its weight in a draw." }
+["card (equipment)"]
+text = "A single card as a piece."
+["card Rank"]
+text = "The rank of a card."
+["card Suit"]
+text = "The suit of a card."
+["card TrumpRank"]
+text = "The rank of a card as a trump."
+["card TrumpSuit"]
+text = "The suit that is trumps."
+["card TrumpValue"]
+text = "The points of a card as a trump."
+["deal (effect)"]
+text = "Deals cards or dominoes in the middle of a game."
+[die]
+text = "A single die as a piece that is moved and turned."
+[playCard]
+text = "Plays a card from the hand."
+["set TrumpSuit"]
+text = "Makes a suit trumps."

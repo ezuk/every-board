@@ -1,0 +1,31 @@
+A build of the website from a fresh clone, with Apple M5, macOS 27.0. The commands are in docs/demonstrations/web/clean-build.sh.
+commit 14323c2fe9404ea932e10aa21d1826c3e9f9eb2c
+rustc 1.100.1 (20ddd0171 2026-11-25)
+v26.12.1
+11.20.0
+wasm-bindgen 0.2.130
+wasm-opt version 134
+1296 games, 9471840 bytes
+1296 pictures, 9827001 bytes, 0 missing
+-rw-r--r--  1 ezuk  wheel  4334506 Dec 24 19:19 web/engine/ludii_bg.wasm
+added 118 packages in 2s
+> build
+> vite build
+vite v8.4.5 building client environment for production...
+transforming...
+✓ 35 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              1.23 kB │ gzip:     0.55 kB
+dist/sw.js                                   2.51 kB
+dist/assets/worker-B6QXweEa.js               4.26 kB
+dist/assets/ludii_bg-CXb-q1mo.wasm       4,334.50 kB │ gzip: 1,547.53 kB
+dist/assets/index-BQ8Wrz8n.css              11.23 kB │ gzip:     3.40 kB
+dist/assets/index-Dclonjet.js               64.30 kB │ gzip:    23.56 kB
+✓ built in 470ms
+dd668b0ecdb44b8f4dc22a32e3b44055a9aec52372edc7e3870040c13495ac7e  dist/index.html
+6bbc9ad2766f42a044c7b5565c2263aba9eb00eff9fda1fa97723b3c7a08265b  dist/sw.js
+76a39c208d3946b0d28942d4976ae3beaa178e11e5ac97e3128d956ad4e4626b  dist/assets/index-BQ8Wrz8n.css
+799607ff0599ba5db157df90901899a89fc8cb9daca7055708528c7d47cd453a  dist/assets/index-Dclonjet.js
+2beec1bb411588c1f016e23de6121c11fcf11351ae81096db70e242b5bb046d1  dist/assets/ludii_bg-CXb-q1mo.wasm
+cfe5de08fd523b2e8461c0085a7ee0845c39e24556b2aa23babb6b9eba286899  dist/assets/worker-B6QXweEa.js

@@ -1,0 +1,4 @@
+line 1, column 23: error: "Holder" is expanded more than 1000 times, because its own text has that name in it. If a variable, map, region or piece is meant there, give it another name than the definition
+    in: "Holder"
+
+1 mistake

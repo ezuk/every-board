@@ -1,0 +1,9 @@
+scenario Wrong: no disc arrives
+  option Text/Wrong
+  play B2
+  expect Disc1 x0
+
+scenario Right: a disc arrives
+  option Text/Right
+  play B2
+  expect Disc1 on B2

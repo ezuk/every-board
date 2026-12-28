@@ -1,0 +1,46 @@
+# Phases, turns and rules for every move. Checked with the engine and with docs/java/06-game-lifecycle.md.
+
+["phase (phase)"]
+text = "A part of the game with moves of its own, such as placing pieces first and moving them later. Each player is in a phase; all begin in the first one."
+params = { name = "Its name, for (nextPhase ...).", role = "The player whose phase it is at the start. [the first phase in the list is that of everybody]", mode = "How turns go in this phase. Leave it out: the mode of the game counts.", play = "The moves.", end = "End rules that are asked only in this phase, before those of the whole game.", nextPhase = "When to go on to another phase.", nextPhases = "Several of them. The first that is true counts." }
+notes = [
+  "Phases go into the rules like this: (rules (start ...) phases:{(phase ...) (phase ...)} (end ...)). A phase without next phase lasts to the end of the game.",
+  "After each move every player's phase is checked, not only that of the one who moved.",
+]
+examples = ['(phase "Movement" (play (forEach Piece)))', '(phase "Placement" (play (move (from (handSite Mover)) (to (sites Empty)))) (nextPhase Mover (is Empty (handSite Mover)) "Movement"))']
+[nextPhase]
+gives = "next phase"
+frame = "next phase"
+text = "Goes on to another phase when a condition is true after a move."
+params = { role = "Who changes phase: Mover for the player who just moved, P1, P2 or, without it, everybody.", indexPlayer = "Who changes phase, by number.", cond = "When. [after the first move]", phaseName = "The phase to go to. [the next one in the list, and after the last the first]" }
+notes = [
+  "The condition is asked after the move and before the turn passes on, so Mover is still the player who moved and Next the one who moves next.",
+  "Write the name when the rule is for everybody. Without a name and a player, the players can end up in different phases, here as in Java.",
+]
+examples = ['(nextPhase Mover (is Empty (handSite Mover)) "Movement")', '(nextPhase (= (count Moves) 10) "Movement")']
+[meta]
+text = "Rules about all moves of the game: the pie rule, positions that may not come back, what passing does."
+params = { rules = "Several rules.", rule = "One rule." }
+notes = ["It stands first in (rules ...), before (start ...)."]
+examples = ["(meta (swap))", "(meta {(swap) (no Repeat)})"]
+[swap]
+text = "The pie rule: the second player can take over the side of the first player instead of making a first move."
+notes = ["The choice comes once, at the first move of the last player."]
+["no Repeat"]
+text = "Forbids moves that bring back a position."
+params = { repetitionType = "Positional: the same pieces on the same places. Situational: with the same player to move as well. With InTurn: only positions of the same turn count. [Positional]" }
+notes = ["This is the ko rule of Go in its strict form. To end the game instead when a position comes back, use (is Repeat ...) in the end rules."]
+examples = ["(no Repeat)", "(no Repeat Situational)"]
+["no Suicide"]
+text = "Forbids moves that lose the game at once."
+[passEnd]
+text = "Says what happens when all players pass in turn. Without it the game is a draw then."
+params = { type = "NoEnd: the game goes on. Draw: a draw." }
+notes = ["With it, end rules with (all Passed) can decide the game, as at the end of Go. They are asked before the draw, so a rule such as (if (all Passed) (byScore)) also works without it."]
+examples = ["(passEnd NoEnd)"]
+[automove]
+text = "Fills by itself every place that only one move is left for, after each move, as in Trax."
+[gravity]
+text = "Lets balls roll down after each move, on boards of balls on balls, until each lies on other balls or on the ground."
+[pin]
+text = "Forbids to take away or move a ball that carries more than one other, on boards of balls on balls."

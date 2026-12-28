@@ -1,0 +1,8 @@
+scenario Wrong: the friend is gone
+  option Text/Wrong
+  play A1-B1
+  expect Pawn1 x1
+
+scenario Right: not onto a friend
+  option Text/Right
+  expect moves from A1: A2

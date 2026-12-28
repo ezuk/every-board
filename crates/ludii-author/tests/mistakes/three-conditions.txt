@@ -1,0 +1,5 @@
+line 10, column 47: error: (and ...) has too many arguments. A list needs braces around it, even with only one item: { ... }
+    in: (is Line 5)
+    takes: (and <a condition (a)> <a condition (b)>)
+
+1 mistake

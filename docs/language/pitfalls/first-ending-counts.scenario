@@ -1,0 +1,9 @@
+scenario Wrong: a draw
+  option Text/Wrong
+  play A1, C1, B1
+  expect draw
+
+scenario Right: a win
+  option Text/Right
+  play A1, C1, B1
+  expect winner P1

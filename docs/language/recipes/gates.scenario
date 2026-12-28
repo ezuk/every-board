@@ -1,0 +1,67 @@
+scenario 1 The opening
+  expect Pawn1 only on C1
+  expect Pawn2 only on C7
+  expect turn P1
+
+scenario 2 A stone on a post or a step across a side
+  clear
+  put Pawn1 on C3
+  put Pawn2 on C7
+  put Marker1 on point:A2
+  turn P1
+  expect legal point:B2, C3-C4, C3-B3, C3-D3, C3-C2
+  expect illegal point:A2, C3-D4
+  play point:B2
+  expect Marker1 on point:B2
+  expect turn P2
+
+scenario 3 Two stones of the other player shut a side
+  clear
+  put Pawn1 on C3
+  put Pawn2 on C7
+  put Marker2 on point:C4 point:D4
+  turn P1
+  expect moves from C3: B3 D3 C2
+
+scenario 3 One stone, or an own one, does not
+  clear
+  put Pawn1 on C3
+  put Pawn2 on C7
+  put Marker2 on point:C4
+  put Marker1 on point:D4
+  turn P1
+  expect moves from C3: B3 C4 D3 C2
+
+scenario 4 The tips of the huts are no posts
+  expect illegal point:C1, point:C8
+  expect moves 37
+
+scenario 5 The hut of the other player wins
+  clear
+  put Pawn1 on C6
+  put Pawn2 on A2
+  turn P1
+  play C6-C7
+  expect winner P1
+
+scenario 5 The own hut does not
+  clear
+  put Pawn1 on C2
+  put Pawn2 on A2
+  turn P1
+  play C2-C1
+  expect going
+
+scenario 5 Whoever cannot move loses
+  clear
+  put Marker1 on point:A2 point:B2 point:C2 point:D2 point:E2 point:F2
+  put Marker1 on point:A3 point:B3 point:C3 point:D3 point:E3 point:F3
+  put Marker1 on point:A4 point:B4 point:C4 point:D4 point:E4 point:F4
+  put Marker1 on point:A5 point:B5 point:C5 point:D5 point:E5 point:F5
+  put Marker1 on point:A6 point:B6 point:C6 point:D6 point:E6 point:F6
+  put Marker1 on point:A7 point:B7 point:D7 point:E7 point:F7
+  put Pawn1 on C1
+  put Pawn2 on C7
+  turn P1
+  play point:C7
+  expect winner P1

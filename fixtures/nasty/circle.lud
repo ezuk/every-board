@@ -1,0 +1,6 @@
+(define "Round" ("Round"))
+(game "Nasty" (players 2)
+    (equipment {(board (square 3)) (piece "Disc" Each)})
+    (rules
+        (play ("Round"))
+        (end (if (is Full) (result Mover Win)))))

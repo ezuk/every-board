@@ -1,0 +1,7 @@
+scenario Wrong: a step is allowed as well
+  option Text/Wrong
+  expect moves: A1-A3 B1-B2 B1-C1
+
+scenario Right: only the capture
+  option Text/Right
+  expect moves: A1-A3

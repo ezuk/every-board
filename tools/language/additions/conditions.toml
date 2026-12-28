@@ -1,0 +1,90 @@
+# Conditions. Checked with the engine and with docs/java/09-value-functions.md.
+
+["!="]
+text = "Whether two numbers, or two sets of places, are different."
+params = { valueA = "The first number.", valueB = "The second number.", roleB = "A player, for the second number.", regionA = "The first set.", regionB = "The second set." }
+form.1.text = "Two numbers, or a number and a player."
+form.2.text = "Two sets of places."
+examples = ["(!= (mover) (next))", "(!= (who at:(to)) Mover)", "(!= (sites Occupied by:Mover) (sites Mover))"]
+["="]
+text = "Whether two numbers, or two sets of places, are the same."
+params = { valueA = "The first number.", valueB = "The second number.", roleB = "A player, for the second number.", regionA = "The first set.", regionB = "The second set." }
+form.1.text = "Two numbers, or a number and a player."
+form.2.text = "Two sets of places, which have to be exactly the same. To ask whether a set has all of another write (= (intersection A B) B)."
+examples = ["(= (count Pieces Next) 2)", "(= (who at:(to)) P1)", "(= (sites Occupied by:Mover) (sites Next))"]
+["<"]
+text = "Whether the first number is smaller than the second."
+params = { valueA = "The first number.", valueB = "The second number." }
+["<="]
+text = "Whether the first number is smaller than the second or the same."
+params = { valueA = "The first number.", valueB = "The second number." }
+[">"]
+text = "Whether the first number is larger than the second."
+params = { valueA = "The first number.", valueB = "The second number." }
+[">="]
+text = "Whether the first number is larger than the second or the same."
+params = { valueA = "The first number.", valueB = "The second number." }
+["all Different (condition)"]
+text = "Whether the places of a set pass a condition and all have different pieces."
+params = { region = "The places.", if = "The condition for each, with (site) for the place." }
+notes = ["Two empty places count as the same."]
+examples = ["(all Different (sites Around (last To)) if:(is Occupied (site)))"]
+["all Groups"]
+text = "Whether every group of connected pieces passes a condition."
+params = { dirnChoice = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", of = "Which pieces belong to groups, with (to) for the place. [the pieces of the player to move]", if = "The condition for each group, with (sites) for its places." }
+examples = ["(all Groups Orthogonal if:(= 3 (count Sites in:(sites))))"]
+["all Passed"]
+text = "Whether every player passed in the last round, one after the other."
+notes = ["In a game with one player it is true after one pass."]
+examples = ["(all Passed)"]
+["all Sites"]
+text = "Whether every place of a set passes a condition."
+params = { region = "The places.", if = "The condition for each, with (site) for the place." }
+notes = ["It is true for a set without places.", "Inside the condition write (site), not (to)."]
+examples = ["(all Sites (sites Occupied by:Mover) if:(is In (site) (sites Top)))"]
+["and (condition)"]
+text = "Whether all of the conditions are true. They are asked in order, up to the first that is not true, so put the quick ones first."
+params = { a = "The first condition.", b = "The second condition.", list = "The conditions." }
+form.1.text = "Two conditions."
+form.2.text = "Any number of conditions, in braces."
+examples = ["(and (is Mover P1) (is Empty (last From)))", "(and {(is Mover P1) (is Empty (last From)) (not (is Pending))})"]
+["can Move"]
+text = "Whether a rule for moves finds any move now."
+params = { moves = "The moves." }
+notes = ["After a jump: (then (if (can Move (hop (from (last To)) ...)) (moveAgain)))."]
+examples = ["(can Move (forEach Piece))", "(can Move (hop (from (last To)) (between if:(is Enemy (who at:(between)))) (to if:(is Empty (to)))))"]
+["if (condition)"]
+text = "The answer of one condition or of another, depending on a third."
+params = { cond = "What decides.", ok = "The answer if it is true.", notOk = "The answer if it is not. [False]" }
+["no Moves"]
+text = "Whether a player cannot make any move. (end (if (no Moves Next) (result Next Loss))) ends a game when the next player is stuck."
+params = { playerFn = "The player." }
+notes = [
+  "In the end rules, which come after a move, ask for Next: (no Moves Mover) is about the player who has just moved.",
+  "For Next the moves are worked out anew. For any other player it only tells whether that player was stuck when last to move, here as in Java. If nobody can move, ask for (all Passed). In a game for one player ask for Next too.",
+  "The play of the game is worked out for that player, and a (move Pass) written in it is a move. In a game that lets players pass, (no Moves ...) is therefore never true: ask for the other moves instead, as in (not (can Move (forEach Piece Next))). The pass that the game makes for a player who is stuck does not count.",
+]
+examples = ["(no Moves Next)"]
+["no Pieces"]
+text = "Whether there are no pieces left, of a player, of a kind or in a set of places. Pieces in hands count too."
+params = { role = "Whose pieces. [All]", of = "Whose pieces, as a number.", name = "The kind of piece. Every piece counts whose name contains this text.", in = "Only these places count." }
+notes = ["\"King\" also finds \"KingRook1\". Give pieces names that do not contain each other."]
+examples = ["(no Pieces Next)", "(no Pieces Next in:(sites Board))", '(no Pieces Next "King")']
+[not]
+text = "Whether a condition is not true."
+params = { a = "The condition." }
+["or (condition)"]
+text = "Whether one of the conditions is true. They are asked in order, up to the first that is true."
+params = { a = "The first condition.", b = "The second condition.", list = "The conditions." }
+form.1.text = "Two conditions."
+form.2.text = "Any number of conditions, in braces."
+examples = ["(or (is Mover P1) (is Full))", "(or {(is Mover P1) (is Full) (is Pending)})"]
+["was Pass"]
+text = "Whether the last move was a pass."
+["all Values"]
+text = "Whether every number of a list passes a condition."
+[toBool]
+text = "Turns a number into a condition: 0 is false, everything else is true."
+[xor]
+text = "Whether exactly one of two conditions is true."
+notes = ["Write (!= ...) of two numbers or (or (and A (not B)) (and B (not A))) instead."]

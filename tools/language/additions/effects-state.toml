@@ -1,0 +1,98 @@
+# Scores, states, turns and notes. Checked with the engine and with docs/java/08-move-rules.md.
+
+[addScore]
+text = "Adds points to the score of a player. A negative number takes points away."
+params = { player = "The player, by number.", role = "The player.", score = "How many points.", players = "Several players, by number.", roles = "Several players.", scores = "The points for each of them." }
+form.1.text = "One player."
+form.2.text = "Several players, each with points of its own."
+["set Score (effect)"]
+text = "Gives a player a score, instead of the one that was there."
+params = { player = "The player, by number.", role = "The player.", value = "The score." }
+[bet]
+text = "Sets the amount that a player bets. As a choice of the player it is (move Bet ...)."
+params = { who = "The player, by number.", role = "The player.", range = "The amounts. In (then ...) they are all set one after the other, so only the last counts." }
+["set Pot"]
+text = "Sets the number that (pot) gives back, such as the stakes on the table."
+params = { newValue = "The number. [-1]" }
+[moveAgain]
+text = "Gives the player another move before the turn passes on. The next move has (is Mover (prev)) true."
+notes = [
+  "The next move can be any move of the play rules. To allow only some, ask first whether it is a second move: (if (is Mover (prev)) A B).",
+  "A player who has another move and cannot make one passes. To give it only if there is something to do: (if (can Move ...) (moveAgain)).",
+]
+examples = ["(moveAgain)", "(if (is In (last To) (sites Mover)) (moveAgain))"]
+["set NextPlayer"]
+text = "Says who moves next instead of the player whose turn it would be."
+params = { who = "The player, by number.", nextPlayers = "Several players: the last one counts." }
+examples = ["(set NextPlayer (player (prev)))"]
+["swap Players"]
+text = "Lets two players change sides: each goes on with the pieces of the other. The player who swapped moves again."
+params = { player1 = "The first player, by number.", role1 = "The first player.", player2 = "The second player, by number.", role2 = "The second player." }
+notes = ["For the pie rule, where the second player can take over the first move, write (meta (swap)) in the rules instead."]
+["swap Pieces"]
+text = "Lets two pieces change places."
+params = { locA = "The first place. [(last From)]", locB = "The second place. [(last To)]" }
+examples = ["(swap Pieces)", "(swap Pieces 0 1)"]
+["set State"]
+text = "Changes the state of a piece: a small number that the rules can use as they like, such as moved or not moved."
+params = { at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]", value = "The state." }
+notes = [
+  "Every state starts as 0. (state at:...) reads it.",
+  "Large states can be cut off without a message. Safe are those up to the largest state in the start rules, or up to the number of players and one if none is there. Write maxState:20 in the (piece ...) for more.",
+]
+examples = ["(set State at:(last To) 1)"]
+["set Value"]
+text = "Changes the value of a piece, or of a player."
+params = { player = "The player, by number.", role = "The player.", value = "The value.", at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]" }
+form.1.text = "Of a player. (value Player ...) reads it."
+form.2.text = "Of a piece. (value Piece at:...) reads it."
+notes = ["Values above 1024 can be cut off unless the (piece ...) says maxValue:."]
+["set Count (effect)"]
+text = "Changes how many pieces are on a place."
+params = { at = "The place.", level = "Changes nothing here.", value = "The number." }
+notes = ["The place has to have a piece already. It is for piles and hands, not for stacks."]
+examples = ["(set Count at:(last To) 10)"]
+["set Var"]
+text = "Stores a number until it is changed. (var ...) reads it."
+params = { name = "A name. Each name has a number of its own.", newValue = "The number. [-1]" }
+notes = ["Give it a name. Without one, numbers larger than the board has places can be cut off without a message.", "Before it is set, (var ...) is -1. No start rule sets it, so ask for that: (if (= -1 (var \"Holder\")) 1 (var \"Holder\"))."]
+examples = ['(set Var "Captured" (last To))']
+["set Counter"]
+text = "Sets the counter of the game, which goes up by one after every move. (counter) reads it."
+params = { newValue = "The number. [-1]" }
+notes = ["To end a game after a number of moves without a capture, write (set Counter) after every capture and ask for (counter) in the end rules. It is -1 there right after the capture, and one less than the number of moves since then: (= (counter) 49) is true after 50 moves without a capture."]
+examples = ["(set Counter)"]
+["set Pending"]
+text = "Leaves a mark for the next move, or marks places. (is Pending) and (sites Pending) read it in the play for the next move. In the (then ...) of that move it is already gone."
+params = { value = "A number to leave instead of a plain mark.", region = "The places to mark." }
+notes = ["Typical use: a move that has to be followed by a special one says (then (and (set Pending) (moveAgain))), and the play is (if (is Pending) ... ...)."]
+examples = ["(set Pending)", "(set Pending (sites Around (last To)))"]
+["remember State"]
+text = "Stores the position, for (avoidStoredState ...)."
+["remember Value"]
+text = "Adds a number to a list that is kept until it is forgotten. (values Remembered ...) reads it."
+params = { name = "The name of the list. [a list without a name]", value = "The number.", unique = "True to leave out a number that is stored already. [False]" }
+examples = ['(remember Value "Used" (last To))']
+["forget Value"]
+text = "Takes a number out of a list that (remember Value ...) made, or all of them."
+params = { name = "The name of the list. [the list without a name]", value = "The number." }
+form.1.text = "All numbers. Without a name: those of every list."
+form.2.text = "One number."
+examples = ['(forget Value "Used" All)', "(forget Value (count Pips))"]
+[note]
+text = "Shows a message to the players. It changes nothing in the game."
+params = { player = "A player who is named at the start of the message.", message = "The message as text.", to = "Who sees it. [everybody]", messageInt = "A number as the message.", messageIntArray = "A list as the message.", messageFloat = "A decimal number as the message.", messageBoolean = "A condition as the message.", messageRegion = "Places as the message.", messageRange = "A range as the message.", messageDirection = "Directions as the message." }
+[trigger]
+text = "Records that something has happened to a player. (is Triggered ...) reads it, and it stays true for the rest of the game."
+notes = ["The name only helps the reader: (is Triggered \"A\" P1) is true after any trigger for player 1, whatever its name, here as in Java. For several events use (set Var \"A\" 1) with a name for each."]
+params = { event = "A name for what happened.", indexPlayer = "The player, by number.", role = "The player." }
+[propose]
+text = "Makes a proposal. As a choice of the player it is (move Propose ...)."
+params = { proposition = "The proposal.", propositions = "Several proposals." }
+notes = ["The rules have to ask for the text somewhere, as in (is Proposed \"End\"), or the file is refused."]
+[vote]
+text = "Votes for a proposal. As a choice of the player it is (move Vote ...)."
+params = { vote = "What the vote is for.", votes = "Several of them." }
+notes = ["The rules have to ask for the text somewhere, as in (is Decided \"End\"), or the file is refused."]
+["set Team (effect)"]
+text = "Changes the teams during the game."

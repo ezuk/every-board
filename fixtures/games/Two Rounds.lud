@@ -1,0 +1,12 @@
+// Two games of Tic-Tac-Toe. Winning the first one is worth more.
+(match "Two Rounds"
+    (players 2)
+    (games {
+        (subgame "Tic-Tac-Toe" next:1 result:2)
+        (subgame "Tic-Tac-Toe" next:0)
+    })
+    (end {
+        (if (>= (matchScore P1) 3) (result P1 Win))
+        (if (>= (matchScore P2) 3) (result P2 Win))
+    })
+)

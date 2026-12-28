@@ -1,0 +1,19 @@
+(game "Walk"
+    (players 2)
+    (equipment {
+        (board (square 6))
+        (piece "Pawn" P1 N)
+        (piece "Pawn" P2 S)
+        (piece "Rook" Each (move Slide Orthogonal (to if:(is Enemy (who at:(to))) (apply (capture (to))))))
+    })
+    (rules
+        (start {
+            (place "Pawn1" (sites Row 1))
+            (place "Pawn2" (sites Row 4))
+            (place "Rook1" {"A1" "F1"})
+            (place "Rook2" {"A6" "F6"})
+        })
+        (play (forEach Piece))
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)

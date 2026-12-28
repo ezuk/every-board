@@ -1,0 +1,12 @@
+scenario Wrong: the pawn goes from the tip of the triangle to points without a line
+  option Text/Wrong
+  expect moves: C1-A1 C1-E1 C1-C2 C1-B2 C1-D2
+
+scenario Right: it goes along the lines, the slanting ones too
+  option Text/Right
+  expect moves: C1-A1 C1-E1 C1-C2
+  clear
+  put Pawn1 on A1
+  put Pawn2 on C9
+  turn P1
+  expect moves: A1-C1 A1-B2

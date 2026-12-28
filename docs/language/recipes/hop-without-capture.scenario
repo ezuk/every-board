@@ -1,0 +1,40 @@
+scenario 1 Six men in opposite corners
+  expect Counter1 only on A1 B1 C1 A2 B2 A3
+  expect Counter2 only on F6 E6 D6 F5 E5 F4
+
+scenario 2 A step in any direction
+  clear
+  put Counter1 on C3
+  put Counter2 on F6
+  turn P1
+  expect moves from C3: B2 C2 D2 B3 D3 B4 C4 D4
+
+scenario 3 A jump over a friend and over an enemy takes nothing
+  clear
+  put Counter1 on A1 A2
+  put Counter2 on B1
+  turn P1
+  expect legal A1-A3, A1-C1
+  play A1-C1
+  expect Counter2 on B1
+  expect Counter1 on A2
+
+scenario 4 The same man may jump on or stop, and never returns
+  clear
+  put Counter1 on A1 B2 D3
+  put Counter2 on F6
+  turn P1
+  play A1-C3
+  expect turn P1
+  expect moves: C3-E3 pass
+  play pass
+  expect turn P2
+
+scenario 5 All six men in the far corner win
+  clear
+  put Counter1 on E6 D6 E5 F5 F4 D4
+  put Counter2 on A1
+  turn P1
+  expect going
+  play D4-F6
+  expect winner P1

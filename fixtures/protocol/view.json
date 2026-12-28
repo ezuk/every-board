@@ -1,0 +1,222 @@
+{
+  "ok": true,
+  "request": 11,
+  "result": {
+    "is": "view",
+    "name": "Placing",
+    "session": 1,
+    "view": {
+      "canRedo": false,
+      "canUndo": true,
+      "choices": [],
+      "computer": true,
+      "computerRefusal": null,
+      "decisions": 1,
+      "mover": 2,
+      "notes": [],
+      "over": false,
+      "passTo": null,
+      "picked": false,
+      "players": [
+        {
+          "colour": "#faf8fa",
+          "name": "Player 1",
+          "number": 1,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "human"
+        },
+        {
+          "colour": "#3e3160",
+          "name": "Player 2",
+          "number": 2,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "computer"
+        }
+      ],
+      "revision": 1,
+      "scene": {
+        "complete": true,
+        "drawings": [
+          {
+            "body": 0,
+            "name": "1/1/0/0/0/0",
+            "shapes": [
+              {
+                "fill": "#faf8fa",
+                "path": "M0.44 0Q0.44 0.184 0.311 0.311Q0.184 0.44 0 0.44Q-0.184 0.44 -0.311 0.311Q-0.44 0.184 -0.44 0Q-0.44 -0.184 -0.311 -0.311Q-0.184 -0.44 0 -0.44Q0.184 -0.44 0.311 -0.311Q0.44 -0.184 0.44 0Z"
+              },
+              {
+                "fill": "#2f2447",
+                "path": "M0.44 0Q0.44 0.184 0.311 0.311Q0.184 0.44 0 0.44Q-0.184 0.44 -0.311 0.311Q-0.44 0.184 -0.44 0Q-0.44 -0.184 -0.311 -0.311Q-0.184 -0.44 0 -0.44Q0.184 -0.44 0.311 -0.311Q0.44 -0.184 0.44 0ZM0.392 0Q0.392 -0.164 0.277 -0.277Q0.164 -0.392 0 -0.392Q-0.164 -0.392 -0.277 -0.277Q-0.392 -0.164 -0.392 0Q-0.392 0.164 -0.277 0.277Q-0.164 0.392 0 0.392Q0.164 0.392 0.277 0.277Q0.392 0.164 0.392 0"
+              }
+            ]
+          }
+        ],
+        "night": {
+          "#2f2447": "#24121a",
+          "#3e3160": "#34212c",
+          "#474ea5": "#2d2238",
+          "#c9ccf2": "#b6895f",
+          "#faf8fa": "#faf3e6",
+          "#ffffffd7": "#efd7b4d7"
+        },
+        "panels": [
+          {
+            "backdrop": [
+              {
+                "fill": "#c9ccf2",
+                "path": "M2.54 102.54L102.54 102.54L102.54 2.54L2.54 2.54L2.54 102.54"
+              },
+              {
+                "path": "M35.873 102.54L35.873 2.54M69.207 102.54L69.207 2.54M2.54 69.207L102.54 69.207M2.54 35.873L102.54 35.873",
+                "stroke": {
+                  "ink": "#474ea5",
+                  "width": 0.6
+                }
+              },
+              {
+                "path": "M2.54 102.54L102.54 102.54L102.54 2.54L2.54 2.54L2.54 102.54",
+                "stroke": {
+                  "ink": "#474ea5",
+                  "width": 1.08
+                }
+              }
+            ],
+            "grained": [
+              0
+            ],
+            "height": 105.08,
+            "kind": "board",
+            "label": "Board",
+            "over": [],
+            "owner": 0,
+            "pieces": [
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 52.54
+                },
+                "drawing": "1/1/0/0/0/0",
+                "size": 33.333332
+              }
+            ],
+            "spots": [
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 85.87334
+                },
+                "label": "A1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 85.87334
+                },
+                "label": "B1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 85.87334
+                },
+                "label": "C1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 52.54
+                },
+                "label": "A2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 52.54
+                },
+                "label": "Player 1 disc on B2",
+                "occupied": true,
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 52.54
+                },
+                "label": "C2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 19.206665
+                },
+                "label": "A3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 19.206665
+                },
+                "label": "B3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 19.206665
+                },
+                "label": "C3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              }
+            ],
+            "under": [
+              {
+                "fill": "recent",
+                "path": "M35.873 69.207L35.873 35.873L69.207 35.873L69.207 69.207L35.873 69.207Z"
+              },
+              {
+                "path": "M37.373 67.707L37.373 37.373L67.707 37.373L67.707 67.707L37.373 67.707Z",
+                "stroke": {
+                  "ink": "#ffffffd7",
+                  "width": 2.6999998
+                }
+              },
+              {
+                "path": "M37.373 67.707L37.373 37.373L67.707 37.373L67.707 67.707L37.373 67.707Z",
+                "stroke": {
+                  "ink": "selected",
+                  "width": 1.5
+                }
+              }
+            ],
+            "width": 105.08
+          }
+        ],
+        "world": "iris",
+        "zoom": 4.0
+      },
+      "status": "Player 2 to move",
+      "you": 1
+    }
+  },
+  "v": 1
+}

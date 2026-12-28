@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "request": 2,
+  "result": {
+    "first": "space/Placing",
+    "games": [
+      {
+        "id": "space/Placing",
+        "kind": "",
+        "name": "Placing",
+        "players": 2,
+        "summary": "Fill the board.",
+        "world": "iris"
+      }
+    ],
+    "is": "library"
+  },
+  "v": 1
+}

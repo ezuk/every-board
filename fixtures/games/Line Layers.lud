@@ -1,0 +1,40 @@
+// An original game for tests: lines on the layers of a pyramid.
+// Keeps where (to) is after each question, under its name if the answer is yes.
+(define "Note" (if #1 (remember Value #2 (to)) (remember Value "not" (to))))
+
+(define "Checks"
+    (forEach Site (sites {1}) (and {
+        ("Note" (is Line 2 SameLayer) "same")
+        ("Note" (is Line 2) "plain")
+        ("Note" (is Line 3 All) "all")
+        ("Note" (is Line 2 Orthogonal) "orthogonal")
+        ("Note" (is Line 2 SameLayer isVisible:True) "seen")
+        ("Note" (is Line 2 Downward isVisible:True useOpposites:False) "seenDown")
+        ("Note" (is Line 3 SameLayer throughAny:(sites Board) Mover isVisible:True) "seenAny")
+        ("Note" (is Line 2 UNE throughAny:(sites Board) Mover isVisible:True useOpposites:False) "seenUp")
+        ("Note" (is Line 3 UNE throughAny:(sites Board) isVisible:True useOpposites:False) "seenFar")
+        ("Note" (is Line 3 DNE throughAny:(sites Board) isVisible:True) "seenBack")
+        ("Note" (is Line 1 W throughAny:(sites {0 5 6}) what:(id "Ball" Mover) isVisible:True) "seenOne")
+        ("Note" (is Line 2 DSW through:(last To) Mover useOpposites:False) "southWest")
+        ("Note" (is Line 2 DNE through:(last To) Mover useOpposites:False) "northEast")
+        ("Note" (is Line (- (count Rows) (layer of:(last To))) SameLayer whats:{(id "Ball" Mover) (id "Ball" Neutral)} throughHowMuch:2) "mixed")
+        ("Note" (is Line 2 SameLayer what:(who at:(last To)) isVisible:True) "seenWhat")
+    }))
+)
+
+(game "Line Layers"
+    (players 2)
+    (equipment {
+        (board (square 4 pyramidal:True) use:Vertex) (piece "Ball" Each) (piece "Ball" Neutral)
+    })
+    (rules
+        (play (or {
+            (move Add (piece (id "Ball" Mover)) (to (sites Empty) if:(is Flat)) (then ("Checks")))
+            (move Add (piece (id "Ball" Neutral)) (to (sites Empty) if:(is Flat)) (then ("Checks")))
+            (if (> (count Moves) 12)
+                (move Remove (sites Occupied by:Neutral) (then ("Checks")))
+            )
+        }))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)

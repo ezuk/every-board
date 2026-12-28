@@ -1,0 +1,14 @@
+line 7, column 5: error: A comment starts with '//', not with this
+    in: #
+
+line 7, column 7: error: 'the' is not a word of the language. Did you mean 'Tie'?
+    in: the
+
+line 7, column 7: error: (game ...) has too many arguments
+    in: the
+    takes: (game <text in quotes (name)> <(players ...) (players)> [<(mode ...) (mode)>] <(equipment ...) (equipment)> <(rules ...) (rules)>)
+
+line 7, column 11: error: 'rules' needs brackets around it: (rules ...)
+    in: rules
+
+4 mistakes

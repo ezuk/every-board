@@ -1,0 +1,67 @@
+# Puzzles. Checked with the engine and with docs/java/09-value-functions.md, section 1.4.
+
+[satisfy]
+text = "The play of a puzzle: the player gives values to places, and no rule of the puzzle may be broken by the values that are there."
+remarks = ""
+gives = "moves"
+frame = "moves of a puzzle"
+params = { constraint = "One rule.", constraints = "The rules. All have to hold." }
+notes = [
+  "The places and their values are those of (values ...) in the board. A place without a value is empty. A value can be taken back.",
+  "Only places that a rule names can get a value. (all Different ...), (is Sum ...), (is Unique) and (forAll ...) name theirs if they stand by themselves in (satisfy ...). (is Count ...), comparisons, and whatever is inside (and ...), (or ...), (not ...) or (if ...) name none: add (forAll Cell True) to have every place.",
+  "Only choices that break no rule are offered. That does not mean that they lead to the solution.",
+  "The rules can be those of this file and ordinary conditions, with (and ...), (or ...), (not ...), (if ...) and comparisons.",
+]
+examples = ['(satisfy (all Different))', '(satisfy { (all Different) (is Sum 15) })']
+["is Solved"]
+text = "Whether every place that a rule names has a value and all rules of (satisfy ...) hold. For the end rules of a puzzle."
+remarks = ""
+gives = "condition"
+frame = "condition for the end of a puzzle"
+notes = ["(end (if (is Solved) (result P1 Win))) is the usual end. It cannot stand in (satisfy ...)."]
+["all Different (rule of a puzzle)"]
+text = "No value is there twice in a region."
+remarks = ""
+params = { type = "The kind of place. [that of the board]", region = "The places. [each region of the equipment by itself]", except = "A value that can be there more than once.", excepts = "Several such values." }
+notes = ["With (regions {Columns Rows}) and without a region it is about each row and each column.", "0 is not allowed unless it is an exception."]
+examples = ['(all Different)', '(all Different (sites Board))', '(all Different except:0)']
+["is Sum"]
+text = "The values of a region add up to a number."
+remarks = ""
+params = { region = "The places. [each region of the equipment by itself]", nameRegion = "The name of the regions that count. [all]", result = "The sum.", of = "A kind of piece." }
+notes = ["Values that are not there yet are no fault: the sum so far must not be larger."]
+examples = ['(is Sum 5)', '(is Sum (sites Row 0) 5)']
+["is Count"]
+text = "A region has a number of places with a value."
+remarks = ""
+params = { region = "The places. Without them the rule can never hold.", of = "The value that is counted. [1]", result = "How many there have to be.", nameRegion = "The name of a region." }
+notes = ["Places without a value are no fault: there must not be more than the number."]
+["is Unique"]
+text = "No two rows, or no two columns, are the same. For regions that are named by a word, such as (regions {Rows Columns})."
+remarks = ""
+[forAll]
+text = "A rule that has to hold for every place, or for every hint."
+remarks = ""
+params = { type = "What it goes through.", constraint = "The rule. (from) is the place; with Hint it is the first place of the hint, (to) the second, and (hint) its number." }
+[hints]
+text = "The numbers that a puzzle shows, and the places they are about."
+remarks = ""
+params = { label = "A name.", records = "The hints.", type = "The kind of place that shows them. [that of the board]" }
+examples = ['(hints { (hint {0 1 5} 6) (hint {2 3 4} 9) })', '(hints { (hint 0 3) (hint 7 1) } Cell)']
+["hint (hint)"]
+text = "One hint: a number for a place or for a group of places."
+remarks = ""
+params = { region = "The places.", site = "The place.", hint = "The number. [0]" }
+form.1.text = "For a group."
+form.2.text = "For one place."
+["hint (number)"]
+text = "The number of the hint that (forAll Hint ...) is at."
+remarks = ""
+params = { at = "A place whose hint is wanted." }
+["set (start rule of a puzzle)"]
+text = "The values that are there from the start and cannot be changed."
+remarks = ""
+params = { type = "The kind of place. [Cell]", pairs = "The places with their values, each as {place value}." }
+["sites Hint"]
+text = "The places of the hint that (forAll Hint ...) is at."
+remarks = ""

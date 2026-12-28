@@ -1,0 +1,28 @@
+// A player who wins in the turn of another one
+//
+// Group: Endings
+// A turn can also bring the piece of another player to the goal, or give points to one. (result
+// Mover Win) then rewards the one who moved. Ask for each player whether the condition is true.
+
+// A step onto the middle square pushes the piece on C2 to the top row.
+(define "Push" (then (if (is In (last To) (sites {"B2"})) (fromTo (from (coord "C2")) (to (coord "C3"))))))
+
+(game "Pushed Home"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Pawn" Each (move Step Orthogonal (to if:(is Empty (to))) "Push"))
+    })
+    (rules
+        (start { (place "Pawn1" {"A2"}) (place "Pawn2" {"C2"}) })
+        (play (forEach Piece))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(forEach Player if:(is In (where "Pawn" Player) (sites Top)) (result Player Win))> "As it should be.")**
+        (item "Wrong" <(if (> (count Pieces in:(sites Top)) 0) (result Mover Win))> "As it is often written.")
+    }
+)

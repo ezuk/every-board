@@ -1,0 +1,5 @@
+line 13, column 33: error: Expected one of Cell, Edge, Vertex or a number in (place ...), but found "F1". A list needs braces around it, even with only one item: { ... }
+    in: "F1"
+    takes: (place <text in quotes (item)> [<text in quotes (container)>] [<one of Cell, Edge, Vertex (type)>] [<a number (loc)>] [coord:<text in quotes>] [count:<a number>] [state:<a number>] [rotation:<a number>] [value:<a number>])
+
+1 mistake

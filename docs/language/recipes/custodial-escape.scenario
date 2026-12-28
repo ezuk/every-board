@@ -1,0 +1,66 @@
+scenario 1 The opening
+  expect King2 only on D4
+  expect Guard2 only on D3 C4 E4 D5
+  expect Counter1 x8
+
+scenario 2 All pieces slide like rooks
+  expect turn P1
+  expect moves from A3: B3 C3 A1 A2 A4
+
+scenario 3 A guard between two men is taken
+  clear
+  put Counter1 on A3 C1
+  put Guard2 on B3
+  put King2 on F6
+  turn P1
+  play C1-C3
+  expect empty B3
+
+scenario 3 Two guards in a row are safe
+  clear
+  put Counter1 on A3 D1
+  put Guard2 on B3 C3
+  put King2 on F6
+  turn P1
+  play D1-D3
+  expect Guard2 x2
+
+scenario 3 The king helps to capture
+  clear
+  put Counter1 on C3 G7
+  put King2 on D5
+  put Guard2 on B3
+  turn P2
+  play D5-D3
+  expect empty C3
+
+scenario 4 Moving between two enemies is safe
+  clear
+  put Counter1 on A3 C3
+  put Guard2 on B6
+  put King2 on F5
+  turn P2
+  play B6-B3
+  expect Guard2 on B3
+
+scenario 5 and 7 The king is taken by men on four sides only
+  clear
+  put Counter1 on D2 C3 A4
+  put King2 on D3
+  turn P1
+  play A4-D4
+  expect going
+  clear
+  put Counter1 on D2 C3 A4 E3
+  put King2 on D3
+  turn P1
+  play A4-D4
+  expect winner P1
+
+scenario 6 The king on the edge wins
+  clear
+  put Counter1 on A1
+  put King2 on D4
+  turn P2
+  play D4-D7
+  expect winner P2

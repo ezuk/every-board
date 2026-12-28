@@ -1,0 +1,5 @@
+line 9, column 44: error: Expected (then ...) for 'then' in (move ...), but found (moveAgain ...). Write '(then (moveAgain ...))'
+    in: (moveAgain)
+    takes: (move <one of Add, Claim (moveType)> [<(piece ...) (what)>] <(to ...) (to)> [count:<a number>] [stack:<a condition>] [<(then ...) (then)>])
+
+1 mistake

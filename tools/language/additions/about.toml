@@ -1,0 +1,49 @@
+# What a file says about its game. What the app shows was read in crates/ludii-app/src/about.rs.
+
+[info]
+text = "What the file says about its game, in words."
+params = { item = "One entry.", items = "The entries, in any order." }
+notes = ["The app shows the description, rules, aliases, origin, date, author, publisher, credit and source. The first sentence of the description, or else of the rules, is the line under the name in the list of games."]
+[description]
+text = "What the game is and where it comes from, in one or a few sentences."
+params = { description = "The text." }
+["rules (information)"]
+text = "The rules in words, for players. Write them so that the game can be played from them."
+params = { rules = "The text." }
+[source]
+text = "Where the rules were found: a book with its page, or an address."
+params = { source = "The text." }
+[author]
+text = "Who made the game."
+params = { author = "The name." }
+[credit]
+text = "Who wrote the file, and who helped."
+remarks = ""
+params = { credit = "The text." }
+[publisher]
+text = "Who sells the game."
+params = { publisher = "The name." }
+[date]
+text = "When the game was made, as year, month and day."
+params = { date = "Such as \"1953-01-01\"." }
+[origin]
+text = "The country or region that the game comes from."
+params = { origin = "The text." }
+examples = ['(origin "This game was played in Egypt.")']
+[aliases]
+text = "Other names of the game. The search of the app finds them."
+params = { aliases = "The names." }
+[classification]
+text = "Where the game stands in Ludii's order of games, as a path."
+remarks = ""
+params = { classification = "Such as \"board/space/line\", \"board/war/replacement/checkmate\", \"board/hunt\", \"board/race/escape\", \"board/sow/two_rows\", \"card\", \"dominoes\", \"math\" or \"puzzle/deduction\"." }
+examples = ['(classification "board/space/line")']
+[version]
+text = "The version of Ludii that the file was written for."
+remarks = ""
+params = { version = "Write \"1.3.14\"." }
+examples = ['(version "1.3.14")']
+["id (information)"]
+text = "A number in Ludii's own list of games. Leave it out."
+remarks = ""
+params = { id = "The number." }

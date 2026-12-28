@@ -1,0 +1,22 @@
+// An original game for tests: whose hands the sites of a hand are, with teams and players who swap.
+(game "Whose Hands"
+    (players 4)
+    (equipment {
+        (board (square 3)) (piece "Ball" Each) (hand Each) (hand Shared)
+        (regions "Mine" Each (sites Hand Mover)) (regions "Nobody" (sites Hand))
+    })
+    (rules
+        (start {(set Team 1 {P1 P3}) (set Team 2 {P2 P4}) (place "Ball" "Hand" count:3)})
+        (play (or {
+            (move (from (sites Hand TeamMover)) (to (sites Empty)))
+            (move (from (sites Hand Ally)) (to (sites Corners) if:(is Empty (to))))
+            (move (from (sites Hand Enemy)) (to (sites Centre) if:(is Empty (to))))
+            (move (from (sites Hand Next)) (to (sites Side N) if:(is Empty (to))))
+            (move (from (sites "Mine")) (to (sites Empty)))
+            (move (from (sites "Nobody")) (to (sites Empty)))
+            (move (from (sites Hand)) (to (sites Empty)))
+            (move Swap Players P1 P3)
+        }))
+        (end (if (is Full) (result Mover Win)))
+    )
+)

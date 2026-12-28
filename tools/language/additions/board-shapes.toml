@@ -1,0 +1,96 @@
+# Shapes of boards. Checked with the engine and with docs/java/03-graph-building.md.
+
+[square]
+text = "Squares in rows."
+params = { shape = "The outline. Diamond stands on a corner; Limping has one column more than rows. [Square]", dim = "The number of places on a side.", diagonals = "Which diagonal lines are drawn. [Implied]", pyramidal = "Whether balls can lie on balls: every four points that form a square carry one more.", poly = "The outline, as points.", sides = "The outline, as the lengths of its sides. A list that is too short is repeated." }
+form.1.text = "By size."
+form.2.text = "By outline: sides for T31212, T33336, T33434 and T4612, points for T33434 only."
+notes = [
+  "diagonals: only changes boards that are played on points, because it draws lines. Implied draws none. Alternating draws one in every cell, so that lines meet in every second point, as on an Alquerque board. Solid draws both with a new point in the middle of the cell. SolidNoSplit draws both without a point. Radiating draws those from the middle of the board, Concentric those across them.",
+  "A diagonal line makes the two points orthogonal neighbours. Without one they are Diagonal neighbours but not Adjacent.",
+  "(square Diamond 4) has 25 cells, whatever use: says.",
+]
+examples = ['(square 8)', '(square Diamond 4)', '(square 5 diagonals:Alternating)', '(square 4 pyramidal:True)', '(square (poly { {1 2} {1 6} {3 6} {3 4} {4 4} {4 2} }))', '(square { 4 3 -1 2 3 })']
+[rectangle]
+text = "Squares in rows, with two sizes. The number of rows comes first."
+params = { dimA = "The number of rows.", dimB = "The number of columns. [the number of rows]", diagonals = "Which diagonal lines are drawn, see square. [Implied]" }
+[hex]
+text = "Hexagons."
+params = { shape = "The outline. [Hexagon]", dimA = "The number of cells on a side.", dimB = "The second size, for Rectangle, Prism and a hexagon with sides of two lengths.", poly = "The outline, as points.", sides = "The outline, as the lengths of its sides, clockwise." }
+form.1.text = "By size."
+form.2.text = "By outline."
+notes = [
+  "(hex 5) has 5 cells on each side and 61 in all; (hex Diamond 11) is the board of Hex; (hex 3 4) has sides of 3 and 4 cells in turn.",
+  "The size is always in cells, also with use:Vertex, which then plays on the corners of the hexagons. For play on points in a hexagon use (tri Hexagon ...).",
+  "Hexagons stand on a corner: the neighbours of a cell are E, W, NE, NW, SE and SW, and Diagonal directions go to the six cells behind the corners. (rotate 90 (hex 5)) turns it, and N and S are then neighbours.",
+]
+examples = ['(hex 5)', '(hex Diamond 11)', '(hex Rectangle 4 6)', '(hex Triangle 7)', '(hex 3 4)', '(hex (poly { {1 2} {1 6} {3 6} } ))', '(hex { 4 3 -1 2 3 })']
+[tri]
+text = "Triangles."
+params = { shape = "The outline. [Triangle]", dimA = "The number of places on a side.", dimB = "The second size, for Rectangle and Prism.", poly = "The outline, as points.", sides = "The outline, as the lengths of its sides, clockwise." }
+form.1.text = "By size."
+form.2.text = "By outline."
+notes = ["With use:Vertex the points are what hexagons are with (hex ...): every point has six neighbours, and (tri Hexagon 5) has 61 points.", "Of the cells every second one stands on its head: a cell has three neighbours across a line, and twelve that touch it."]
+examples = ['(tri 8)', '(tri Hexagon 3)', '(tri Diamond 4)', '(tri (poly { {1 2} {1 6} {3 6} {3 4} } ))', '(tri { 4 3 -1 2 3 })']
+[tiling]
+text = "Tiles of more than one shape. The digits say which shapes meet in a corner: 488 is one square and two octagons."
+params = { tiling = "The tiling.", dimA = "The size.", dimB = "The second size. T488 and T33344 become longer, T3636 a parallelogram; others do not take one or take no notice. [the first]", poly = "The outline, as points.", sides = "The outline, as the lengths of its sides. A list that is too short is repeated." }
+form.1.text = "By size."
+form.2.text = "By outline: sides for T31212, T33336, T33434 and T4612, points for T33434 only."
+notes = ["The size counts the large tiles on a side. (tiling T488 4) has 25 cells: 16 octagons and 9 squares."]
+examples = ['(tiling T3636 3)', '(tiling T488 6)', '(tiling T3464 2)', '(tiling T33434 {3 3 3})']
+left = ['(tiling T3636 (poly { {1 2} {1 6} {3 6} } ))', '(tiling T3636 { 4 3 -1 2 3 })', '(tiling T3464 2 3)']
+[concentric]
+text = "Rings around a middle: the boards of Merels games and round boards."
+remarks = ""
+params = { shape = "The shape of the rings.", sides = "The number of sides of the rings.", cells = "The number of places in each ring, from the inside.", rings = "The number of rings. [3]", steps = "The number of places in a ring, for Target.", midpoints = "Whether the middles of the sides are points. [True]", joinMidpoints = "Whether the middles are joined to those of the next ring. [True]", stagger = "Whether every second ring is turned by half a place. [False]", joinCorners = "Whether the corners are joined to those of the next ring. [False]" }
+notes = [
+  "The board of Nine Men's Morris is (board (concentric Square rings:3) use:Vertex): 24 points, numbered row by row from the bottom left.",
+  "Shapes with sides have no cells: write use:Vertex.",
+  "In a list the first number is the middle: 1 for a middle that is played on, 0 for one that is not. (concentric {1 8 8}) has 17 places with cells as with use:Vertex, (concentric {0 8}) has 9 cells and 8 points.",
+  "Round boards have the directions In, Out, CW and CCW as well as those of the compass. Sides with corners only have those of the compass.",
+]
+examples = ['(concentric Square rings:3)', '(concentric Triangle rings:3 joinMidpoints:False joinCorners:True)', '(concentric Hexagon rings:3 joinMidpoints:False joinCorners:True)', '(concentric sides:5 rings:3)', '(concentric { 8 })', '(concentric { 0 8 })', '(concentric { 1 4 8 } stagger:True)', '(concentric Target rings:4 steps:16)']
+left = ['(concentric Target rings:4)']
+[wedge]
+text = "A triangle of points for the arms of Alquerque boards: the tip at the top, and below it rows of three points."
+params = { rows = "The number of rows, with the tip.", columns = "The number of points in a row. [3]" }
+notes = ["The tip is place 0. (wedge 3) is 4 wide and 2 high, so that it fits under the middle of a (square 5) played on points. It has no cells: write use:Vertex.", "Turn it with (rotate 180 ...), move it with (shift ...) and join it with (merge ...)."]
+examples = ['(wedge 3)', '(merge (shift 0 2 (square 5 diagonals:Alternating)) (wedge 3))']
+[spiral]
+text = "A route that winds to the middle, as in Mehen."
+params = { turns = "The number of turns.", sites = "The number of points.", clockwise = "Whether it turns clockwise from the middle. [True]" }
+notes = ["Place 0 is the middle. It has no cells: write use:Vertex."]
+[quadhex]
+text = "A hexagon cut into squares, as for chess with three players."
+params = { layers = "Half of the number of cells on a side.", thirds = "Whether it is cut into three parts instead of six. [False]" }
+notes = ["(quadhex 4) has 96 cells."]
+[graph]
+text = "Any board, as a list of points and of the lines between them."
+params = { vertices = "The points, each as {x y} or {x y z}, with x to the right and y up.", edges = "The lines, each as {a b} with the numbers of its ends." }
+notes = ["The points keep the numbers of the list, starting at 0.", "Cells are the areas inside the lines. Lines that cross without a point do not cut each other: see splitCrossings.", "For curved lines see edgesCurved in (add ...)."]
+examples = ['(graph vertices:{{0 0} {2 0} {1 1} {1 2}} edges:{{0 1} {1 2} {2 0} {2 3}})', '(graph vertices:{ {0 0} {1.5 0 0.5} {0.5 1} } edges:{ {0 1} {0 2} {1 2} } )']
+[poly]
+text = "An outline, as a list of points."
+remarks = ""
+params = { pts = "The points, each as {x y}, in order around it.", rotns = "How many turned copies are joined to it." }
+form.1.text = "With decimal numbers."
+form.2.text = "With sizes."
+notes = ["On (square ...) and (rectangle ...) with cells the lines are at whole numbers and the bottom left corner is {0 0}. With use:Vertex the points are at whole numbers from {0 0}.", "It reaches a little further than its points, by about a tenth, so that places on its line are inside."]
+[brick]
+text = "Bricks of two squares, each row moved by half a brick."
+params = { shape = "The outline. [Square]", dimA = "The number of rows, or the size.", dimB = "The number of columns. [the number of rows]", trim = "Whether half bricks fill the edges. [False]" }
+examples = ['(brick 4)', '(brick Diamond 4 trim:True)', '(brick Spiral 3)']
+[celtic]
+text = "Squares on their corners, with curved lines around them as in Celtic knots."
+params = { rows = "The number of rows.", columns = "The number of columns. [the number of rows]", poly = "The outline, as points.", sides = "The outline, as the lengths of its sides. A list that is too short is repeated." }
+form.1.text = "By size."
+form.2.text = "By outline: sides for T31212, T33336, T33434 and T4612, points for T33434 only."
+[repeat]
+text = "Repeats a shape in rows and columns."
+params = { rows = "The number of rows.", columns = "The number of columns.", step = "Two steps {x y}: from a column to the next, and from a row to the next.", poly = "The shape.", polys = "Several shapes." }
+[regular]
+text = "A polygon with equal sides, or a star."
+params = { numSides = "The number of points." }
+notes = ["Star joins each point to the one on the other side instead of the next.", "Write use:Vertex. The cell inside is only there with use:Cell."]
+examples = ['(regular 3)', '(regular Star 5)']

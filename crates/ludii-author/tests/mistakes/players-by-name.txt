@@ -1,0 +1,11 @@
+line 2, column 15: error: Expected (player ...) in (players ...), but found 'White'
+    in: White
+    takes: (players <a list in braces, each item (player ...) (players)>)
+       or: (players <a number (numPlayers)>)
+
+line 2, column 21: error: Expected (player ...) in (players ...), but found 'Black'
+    in: Black
+    takes: (players <a list in braces, each item (player ...) (players)>)
+       or: (players <a number (numPlayers)>)
+
+2 mistakes

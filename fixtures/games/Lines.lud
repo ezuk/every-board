@@ -1,0 +1,51 @@
+// An original game for tests: every way of asking about lines of single pieces.
+// Keeps where (to) is after each question, under its name if the answer is yes.
+// No line goes through a hand, but the question leaves (to) there.
+(define "Note" (if #1 (remember Value #2 (to)) (remember Value "not" (to))))
+
+(define "Checks"
+    (forEach Site (sites {1}) (and {
+        ("Note" (is Line 3) "plain")
+        ("Note" (is Line 3 Orthogonal) "orthogonal")
+        ("Note" (is Line 3 Diagonal) "diagonal")
+        ("Note" (is Line 3 All) "all")
+        ("Note" (is Line 3 N) "north")
+        ("Note" (is Line 2 NE) "northEast")
+        ("Note" (is Line 3 exact:True) "exact")
+        ("Note" (is Line 2 Orthogonal exact:True) "two")
+        ("Note" (is Line 3 Mover) "mover")
+        ("Note" (is Line 3 throughAny:(sites Board) Next) "next")
+        ("Note" (is Line 3 P2) "second")
+        ("Note" (is Line 3 what:(id "Ball" Mover)) "what")
+        ("Note" (is Line 3 whats:{(id "Ball1") (id "Disc2")}) "whats")
+        ("Note" (is Line 3 whats:{(id "Ball" Mover) (id "Disc" Mover)} throughHowMuch:2) "mixed")
+        ("Note" (is Line 3 through:5) "through")
+        ("Note" (is Line 2 if:(is Even (to))) "if")
+        ("Note" (is Line Edge 1 through:17 what:(id "Ball" Mover)) "edge")
+        ("Note" (is Line 3 E contiguous:False) "gaps")
+        ("Note" (is Line 2 W useOpposites:False) "oneWay")
+        ("Note" (is Line 3 throughAny:(sites Row 1)) "any")
+        ("Note" (is Line 3 throughAny:(sites Occupied by:Mover) Mover) "anyMover")
+        ("Note" (is Line 2 throughAny:(sites Row 1) what:(id "Disc1")) "anyWhat")
+        ("Note" (is Line 2 throughAny:(sites Hand Mover) what:(id "Ball" Mover)) "hand")
+    }))
+)
+
+(game "Lines"
+    (players 2)
+    (equipment {
+        (board (square 4) use:Vertex) (hand Each size:2) (piece "Ball" Each) (piece "Disc" Each)
+    })
+    (rules
+        (play (or {
+            (move Add (piece (id "Ball" Mover)) (to (sites Empty)) (then ("Checks")))
+            (move Add (piece (id "Disc" Mover)) (to (sites Empty)) (then ("Checks")))
+            (move
+                (from (sites Occupied by:Mover container:"Board"))
+                (to (sites Hand Mover) if:(is Empty (to)))
+                (then ("Checks"))
+            )
+        }))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)

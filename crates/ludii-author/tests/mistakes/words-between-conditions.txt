@@ -1,0 +1,12 @@
+line 9, column 14: error: (if ...) takes only one of sub, subs
+    in: (if (is Line 3) and (is Mover P1) (result Mover Win))
+    takes: (if <a condition (test)> [<(if ...) (sub)>] [<a list in braces, each item (if ...) (subs)>] [<(result ...) (result)>])
+
+line 9, column 30: error: 'and' needs brackets around it: (and ...)
+    in: and
+
+line 9, column 34: error: Expected a list in braces, each item (if ...) or (result ...) in (if ...), but found (is ...)
+    in: (is Mover P1)
+    takes: (if <a condition (test)> [<(if ...) (sub)>] [<a list in braces, each item (if ...) (subs)>] [<(result ...) (result)>])
+
+3 mistakes

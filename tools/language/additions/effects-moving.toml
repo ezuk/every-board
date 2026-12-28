@@ -1,0 +1,46 @@
+# Moves that follow from another move. The arguments are those of the moves of a player.
+
+["add (effect)"]
+like = "move Add"
+text = "Puts a new piece on the board, as (move Add ...) does, without a choice of the player."
+notes = [
+  "In (then ...) every move that it finds is done: (then (add (to (sites Empty)))) fills the board.",
+  "In (then ...) the piece without a name is that of the player who just moved.",
+]
+[claim]
+like = "move Claim"
+text = "Takes a place for the player, as (move Claim ...) does, without a choice of the player."
+examples = ["(claim (to Cell (last To)) (then (and (addScore Mover 1) (moveAgain))))"]
+[fromTo]
+like = "move"
+text = "Moves a piece from one place to another, wherever both are, without a choice of the player. It sends a captured piece to a hand, for example."
+notes = ["(fromTo (from (to)) (to (handSite Next))) in the apply part of a move takes the piece there prisoner."]
+examples = [
+  "(fromTo (from (last To)) (to (last From)))",
+  "(fromTo (from (last To)) (to (handSite Mover)))",
+  "(fromTo (from (last To)) (to (sites Empty)) copy:True)",
+]
+[hop]
+like = "move Hop"
+text = "The jumps of (move Hop ...) where no player chooses, mostly inside (can Move ...) to see whether a piece can jump on."
+notes = ["Everything said about (move Hop ...) holds."]
+[leap]
+like = "move Leap"
+text = "The leaps of (move Leap ...) where no player chooses, such as inside (can Move ...)."
+notes = ["Everything said about (move Leap ...) holds."]
+[pass]
+text = "Does nothing. It fills a place where an effect is needed."
+[select]
+like = "move Select"
+text = "The choices of (move Select ...) where no player chooses, such as inside (can Move ...)."
+[shoot]
+like = "move Shoot"
+text = "The shots of (move Shoot ...) where no player chooses."
+[slide]
+like = "move Slide"
+text = "The slides of (move Slide ...) where no player chooses, such as inside (can Move ...) or (sites To ...)."
+notes = ["Everything said about (move Slide ...) holds."]
+[step]
+like = "move Step"
+text = "The steps of (move Step ...) where no player chooses, such as inside (can Move ...) or (then ...)."
+notes = ["Everything said about (move Step ...) holds.", "In (then ...) every step that it finds is done, one after the other."]

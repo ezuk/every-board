@@ -1,0 +1,47 @@
+// An original game for tests: which sites the other player's pieces could move to.
+// Two conditions ask about a site that an earlier line of the same move left behind. Guards look
+// ahead, at something that only follows from their move.
+(define "Remember"
+    (forEach Site (sites Board)
+        (if (is Threatened (id "Hopper" Mover) at:(site) #2) (remember Value #1 (site)))
+    )
+)
+(define "Reach" (then (set Var "Reached" (last To))))
+(define "IfEven"
+    (do #1 ifAfterwards:(is Even (+ (var "Reached") (count Pieces in:(sites Around (last To))))))
+)
+
+(game "Threats"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Slider" Each (move Slide Orthogonal
+            (between if:(not (is Friend (who at:(between)))) (apply (remove (between))))
+            (to if:(is Enemy (who at:(between))) (apply (remove (to))))
+        ))
+        (piece "Hopper" Each (move Hop
+            (between if:(and (is Occupied (between)) (not (is Friend (who at:(to))))))
+            (to if:(not (is Friend (who at:(to)))) (apply (if (is Enemy (who at:(to))) (remove (to)))))
+        ))
+        (piece "Guard" Each ("IfEven" (move Step
+            (to if:(not (is Friend (who at:(to)))) (apply (if (is Enemy (who at:(to))) (remove (to)))))
+            "Reach"
+        )))
+    })
+    (rules
+        (start {
+            (place "Hopper1" (sites {"A1" "C1" "D2"})) (place "Slider1" (sites {"B1" "E1"}))
+            (place "Hopper2" (sites {"E5" "C5" "B4"})) (place "Slider2" (sites {"D5" "A5"}))
+            (place "Guard1" coord:"C3") (place "Guard2" coord:"D3")
+        })
+        (play (or (forEach Piece) (move Step (from (sites Occupied by:Mover)) (to if:(is Empty (to))))
+            (then (and {
+                ("Remember" "Slider" (forEach Piece "Slider"))
+                ("Remember" "Hopper" (forEach Piece "Hopper"))
+                ("Remember" "Guard" (forEach Piece "Guard"))
+                ("Remember" "Even" ("IfEven" (forEach Piece "Hopper" "Reach")))
+            }))
+        ))
+        (end (if (>= (count Moves) 20) (result Mover Draw)))
+    )
+)

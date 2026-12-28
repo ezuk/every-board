@@ -1,0 +1,48 @@
+// Both players choose at the same time, then the choices are compared
+//
+// Words: simultaneously, secretly choose, reveal at the same time, both players play a card, trick
+// Rules:
+// 1. Each player has five cards with the numbers 1 to 5.
+// 2. In each round both players choose one of their cards at the same time and put it down.
+// 3. The higher card scores a point. Equal cards score nothing.
+// 4. Played cards are out of the game.
+// 5. After five rounds the player with more points wins.
+// Note: (mode Simultaneous) makes one turn of a move for each player. The moves of P1 and P2 are both
+// listed, each with its player at the end. What compares the cards comes after both moves:
+// applyAfterAllMoves:True. The pieces are called "Disc", because "Card" is drawn as a car.
+
+(define "Play"
+    (move
+        (from (sites Occupied by:#1 container:"Hand"))
+        (to (- #2 1))
+        #1
+        (then
+            (and {
+                (if (> (value Piece at:0) (value Piece at:1)) (addScore P1 1))
+                (if (> (value Piece at:1) (value Piece at:0)) (addScore P2 1))
+                (remove 0) (remove 1)
+            })
+            applyAfterAllMoves:True
+        )
+    )
+)
+
+(game "Five Cards"
+    (players 2)
+    (mode Simultaneous)
+    (equipment {
+        (board (rectangle 1 2))
+        (hand Each size:5)
+        (piece "Disc" Each)
+    })
+    (rules
+        (start {
+            (place "Disc1" (handSite P1 0) value:1) (place "Disc1" (handSite P1 1) value:2) (place "Disc1" (handSite P1 2) value:3)
+            (place "Disc1" (handSite P1 3) value:4) (place "Disc1" (handSite P1 4) value:5)
+            (place "Disc2" (handSite P2 0) value:1) (place "Disc2" (handSite P2 1) value:2) (place "Disc2" (handSite P2 2) value:3)
+            (place "Disc2" (handSite P2 3) value:4) (place "Disc2" (handSite P2 4) value:5)
+        })
+        (play (or ("Play" P1 1) ("Play" P2 2)))
+        (end (if (= 0 (count Pieces)) (byScore)))
+    )
+)

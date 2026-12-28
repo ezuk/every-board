@@ -1,0 +1,13 @@
+game=board/war/replacement/checkmate/chess/Brusky Chess
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=93aa1d969d55ce5c
+turn=61 2 11154d344ca8918e
+turn=57 39 a09416c87c0f2b6e
+turn=82 38 8a477eb342dfa0c6
+turn=61 4 979c943b588d01ba
+turn=75 31 d17bd8d03a829b31
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

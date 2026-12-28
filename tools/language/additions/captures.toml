@@ -1,0 +1,72 @@
+# Captures and changes of pieces. Checked with the engine and with docs/java/08-move-rules.md.
+
+[attract]
+text = "Pulls the pieces on the lines from a place towards it, until no gap is left between them."
+params = { from = "The place that attracts. [(from (last To))]", dirn = "The lines. [Adjacent, which has the diagonals on a square board of cells]" }
+notes = ["Only the pieces move: their state, value and direction are lost."]
+[custodial]
+text = "Captures a row of pieces between the piece that just moved and another piece in line, as in Tafl games and Reversi."
+params = { from = "The first end. [(from (last To))]", dirnChoice = "The lines. [Adjacent, which has the diagonals on a square board of cells]", between = "How many places can be in between, what stands on them, and what happens to each. Give both a condition and an effect.", to = "What has to be at the other end." }
+notes = [
+  "Always write the conditions with who. Without them the engine, like Java, compares the number of the place with the players, which is never what is wanted.",
+  "The number of places in between is a range: (between (max 1) ...) for exactly one piece, as in Tafl. Without a range a whole row is taken.",
+  "To count the edge of the board or a corner as an end, use (to if:(or (is Friend (who at:(to))) (is In (to) (sites Corners)))).",
+  "The definition \"CustodialCapture\" is the usual form.",
+]
+examples = [
+  "(custodial (from (last To)) Orthogonal (between (max 1) if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Friend (who at:(to)))))",
+]
+[directional]
+text = "Does something to every piece in line behind a place, without gaps, as in the approach and withdrawal of Fanorona."
+params = { from = "Where the line starts. Its first place is the one after it. [(from (last To))]", directions = "The directions of the line. [the direction of the last move]", to = "Which pieces belong to the line and what happens to each. Give both a condition and an effect." }
+notes = [
+  "Without an effect nothing is removed: the default of Java names the wrong place.",
+  "A (then ...) inside it is never done, here as in Java. Put what follows next to it: (then (and (directional ...) (moveAgain))).",
+]
+examples = ["(directional (from (last To)) (to if:(is Enemy (who at:(to))) (apply (remove (to)))))"]
+[enclose]
+text = "Captures groups next to a place that have no empty place beside them, as in Go. The edge of the board closes a group in as well."
+params = { from = "The piece that closes them in. [(from (last To))]", directions = "What counts as next to each other. [Adjacent, which has the diagonals on a square board of cells: Go needs Orthogonal]", between = "Which pieces belong to a group, and what happens to each. Give both a condition and an effect.", numException = "How many free places a group may still have. [0]" }
+notes = [
+  "Write (is Enemy (who at:(between))) as the condition. The condition (not (is Friend (who at:(between)))) also takes empty places into the group, which changes the meaning.",
+  "It captures around the place only. That a player may not close in the own group needs a rule of its own: (do <moves> ifAfterwards:(\"HasFreedom\" Orthogonal)), as Go does.",
+]
+examples = ["(enclose (from (last To)) Orthogonal (between if:(is Enemy (who at:(between))) (apply (remove (between)))))"]
+[flip]
+text = "Turns a piece over: its state changes from one of its two sides to the other. The piece needs (flips 0 1) or the like in the equipment. A whole stack is turned upside down."
+params = { loc = "The place of the piece. [(to). In (then ...) that is nothing: write (last To)]" }
+[intervene]
+text = "Captures the pieces on both sides of the piece that just moved in between."
+params = { from = "The place in between. [(from (last To))]", dirnChoice = "The lines. [Adjacent, which has the diagonals on a square board of cells]", between = "Only its range is used: how many pieces can be on each side. [(exact 1)]", to = "What has to be on both sides and what happens to each piece. Give both a condition and an effect." }
+notes = ["Always write the condition with who. Without one the engine, like Java, compares the number of the place with the players."]
+examples = ["(intervene (from (last To)) (to if:(is Enemy (who at:(to))) (apply (remove (to)))))"]
+[promote]
+like = "move Promote"
+text = "Replaces a piece by another, where it stands."
+notes = ["Inside (then ...) all pieces of the list are tried in turn, so the last one stays. Name one piece there, or let the player choose with (move Promote ...)."]
+examples = ['(promote (last To) (piece "Queen") Mover)']
+[push]
+text = "Moves the piece on a place one step on, and with it every piece that stands in the way, up to the first empty place."
+params = { from = "The first piece that is pushed. [(from (last To))]", directions = "The direction. Only the first one counts." }
+notes = ["If the row reaches the edge of the board, its last piece falls off.", "Only the pieces move: their state and value are lost."]
+["remove (effect)"]
+text = "Takes a piece off the board, or the top piece of a stack, or the whole of a pile of equal pieces. Give one place or a set of places, not both. Nothing happens on an empty place."
+params = { locationFunction = "The place of the piece.", regionFunction = "The places. Each loses its piece, its pile or the top of its stack.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]", at = "Whether the piece goes at once or at the end or start of the turn. EndOfTurn is the way of International Draughts, where captured pieces stay until the last jump. [at once]", count = "How many pieces from the top of a stack. On a pile it does nothing: the whole pile goes. [1]" }
+notes = ["In (apply ...) of a to part it is (remove (to)), of a between part (remove (between)), in (then ...) usually (remove (last To)) or a set of places.", "To take some pieces of a pile, move them away with (fromTo ... count:) or give the place a new number, (set Count at:(last To) (- (count at:(last To)) 1))."]
+examples = ["(remove (last To))", "(remove (sites Around (last To)))", "(remove (last To) at:EndOfTurn)"]
+[surround]
+text = "Captures pieces next to a place that are surrounded on all sides."
+params = { from = "One of the surrounding pieces. [(from (from))]", relation = "Which neighbours have to be occupied. [Adjacent, which has the diagonals on a square board of cells]", between = "Which pieces can be captured and what happens to them. Give both a condition and an effect.", to = "What the surrounding pieces have to be. The edge of the board counts as one.", except = "How many sides may be open. [0]", with = "A piece that has to be among the surrounding ones." }
+notes = [
+  "Name the from part: (from (last To)) in a (then ...).",
+  "Always write the conditions with who. Without them the engine, like Java, compares the number of the place with the players.",
+  "A (then ...) inside it is never done, here as in Java.",
+]
+examples = ["(surround (from (last To)) Orthogonal (between if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Friend (who at:(to)))))"]
+["take Control"]
+text = "Gives pieces of one player to another. The other player needs a piece of the same name."
+params = { of = "Whose pieces.", by = "Who gets them.", at = "Only the piece on this place.", to = "Only the pieces on these places." }
+notes = ["Of and by are one player each: Next, P2. With Enemy nothing changes, without a message."]
+examples = ["(take Control of:Next by:Mover at:(last To))"]
+["take Domino"]
+text = "Takes a domino at random from those that are left and puts it in the hand of the player."

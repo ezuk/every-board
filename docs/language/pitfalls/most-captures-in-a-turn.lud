@@ -1,0 +1,33 @@
+// The most captures, counted for one jump only
+//
+// Group: Choice
+// Each jump of a chain is a move of its own. (max Captures ...) compares the next jump alone, and
+// every jump takes one piece. (max Moves ...) looks at the whole chain.
+
+(define "Hop"
+    (move Hop (from #1) Orthogonal
+        (between if:(is Enemy (who at:(between))) (apply (remove (between))))
+        (to if:(is Empty (to)))
+        #2
+    )
+)
+
+(game "Most Captures In A Turn"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Disc" Each ("Hop" (from) (then (if (can Move ("Hop" (last To))) (moveAgain)))))
+    })
+    (rules
+        (start { (place "Disc1" {"A1" "E1"}) (place "Disc2" {"A2" "B3" "E2"}) })
+        (play <Text:rule>)
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(max Moves (forEach Piece))> "As it should be.")**
+        (item "Wrong" <(max Captures (forEach Piece))> "As it is often written.")
+    }
+)

@@ -1,0 +1,26 @@
+// Four in a row wins, three in a row loses
+//
+// Words: in a row, in line, exactly, more than five does not count, loses by making three
+// Rules:
+// 1. Players put a piece of their own on any empty hexagon in turn.
+// 2. Whoever has four or more own pieces in a row wins.
+// 3. Whoever has exactly three in a row, and not four at the same time, loses.
+// 4. If the board is full, nobody wins.
+// Note: The first end rule that is true counts, so the win stands before the loss. A row counts from
+// its length on. For exactly so many, write exact:True.
+
+(game "Four But Not Three"
+    (players 2)
+    (equipment {
+        (board (hex 4))
+        (piece "Marker" Each)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end {
+            (if (is Line 4) (result Mover Win))
+            (if (is Line 3) (result Mover Loss))
+            (if (is Full) (result Mover Draw))
+        })
+    )
+)

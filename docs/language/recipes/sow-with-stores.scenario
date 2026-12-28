@@ -1,0 +1,54 @@
+scenario 1 The opening
+  expect Seed on B1 x3
+  expect Seed x24
+  expect moves: B1 C1 D1 E1
+
+scenario 2 Into the own store, not into the other
+  play E1
+  expect Seed on F1 x1
+  expect Seed on E2 x4
+  expect Seed on D2 x4
+  clear
+  put Seed on E1 x6
+  put Seed on B1
+  put Seed on B2
+  turn P1
+  play E1
+  expect Seed on F1 x1
+  expect empty A1
+  expect Seed on B1 x2
+
+scenario 3 The last seed in the store gives another turn
+  play C1
+  expect Seed on F1 x1
+  expect turn P1
+  expect moves: B1 D1 E1
+
+scenario 4 The last seed in an empty own hole takes the hole opposite
+  clear
+  put Seed on B1
+  put Seed on C2 x5
+  put Seed on E2
+  turn P1
+  play B1
+  expect empty C1 C2
+  expect Seed on F1 x6
+
+scenario 4 Nothing opposite, nothing taken
+  clear
+  put Seed on B1 E1
+  put Seed on E2
+  turn P1
+  play B1
+  expect Seed on C1
+  expect empty F1
+
+scenario 5 The side of the next player is empty
+  clear
+  put Seed on B1 x3
+  put Seed on B2
+  put Seed on A1 x2
+  turn P2
+  play B2
+  expect over
+  expect draw

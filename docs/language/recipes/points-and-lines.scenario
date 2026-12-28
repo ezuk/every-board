@@ -1,0 +1,26 @@
+scenario 1 and 3 Pieces go along the lines
+  clear
+  put Hunter1 on #4 #5
+  put Bear2 on #1
+  turn P2
+  expect moves: #1-#2 #1-#6 #1-#0
+  play #1-#2
+  expect moves from #4: #3
+
+scenario 2 The opening
+  expect Hunter1 only on #3 #4 #5
+  expect Bear2 only on #1
+  expect turn P1
+
+scenario 4 A blocked bear loses
+  clear
+  put Hunter1 on #0 #2 #5
+  put Bear2 on #1
+  turn P1
+  play #5-#6
+  expect winner P1
+
+scenario 4 The den
+  play #3-#2
+  play #1-#0
+  expect winner P2

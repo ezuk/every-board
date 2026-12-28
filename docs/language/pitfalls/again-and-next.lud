@@ -1,0 +1,32 @@
+// Whose turn it is after moving again
+//
+// Group: Turns
+// After (moveAgain) the next player is the one who has just moved, so Next means the mover. A rule
+// about the goal of a side should name a region that belongs to it and not depend on whose turn
+// comes.
+
+(define "Again" (then (if (is In (last To) (sites {"B2"})) (moveAgain))))
+
+(game "Again And Next"
+    (players 2)
+    (equipment {
+        (board (square 4))
+        (piece "Pawn" Each (move Step (to if:(is Empty (to))) "Again"))
+        (regions "Home" P1 (sites {"A1" "B1" "B2"}))
+        (regions "Home" P2 (sites {"C4" "D4"}))
+        (regions "Goal" P1 (sites {"C4" "D4"}))
+        (regions "Goal" P2 (sites {"A1" "B1" "B2"}))
+    })
+    (rules
+        (start { (place "Pawn1" {"A1"}) (place "Pawn2" {"D4"}) })
+        (play (forEach Piece))
+        (end (if <Text:rule> (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(is In (last To) (sites Mover "Goal"))> "As it should be.")**
+        (item "Wrong" <(is In (last To) (sites Next "Home"))> "As it is often written.")
+    }
+)

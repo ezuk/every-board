@@ -1,0 +1,46 @@
+scenario 1 The start
+  expect Disc1 on hand1:3
+  expect Disc3 on hand3:3
+  expect turn P1
+
+scenario 2 Nobody else sees the stick
+  expect moves: hand1:1 hand1:2
+  play hand1:2
+  expect hidden hand1:2 from P2
+  expect hidden hand1:2 from P3
+  expect shown hand1:2 to P1
+
+scenario 3 A right guess
+  play hand1:2
+  expect turn P2
+  expect moves: hand1:1 hand1:2
+  play hand1:2
+  expect Disc2 on B1
+  expect Disc1 on hand1:3
+  expect Stick x0
+  expect turn P2
+  play hand2:1
+  expect turn P3
+  play hand2:1
+  expect turn P3
+  expect Disc3 on C1
+
+scenario 4 Wrong guesses
+  play hand1:1, hand1:2
+  expect Disc1 on A1
+  expect turn P1
+  play hand1:1
+  expect turn P3
+  play hand1:2
+  expect Disc1 on A2
+  play hand1:1
+  expect turn P2
+
+scenario 5 The last row
+  play hand1:1, hand1:2, hand1:1, hand1:2, hand1:1, hand1:2
+  expect Disc1 on A3
+  expect going
+  play hand1:1, hand1:2
+  expect Disc1 on A4
+  expect over
+  expect winner P1

@@ -1,0 +1,5 @@
+line 9, column 47: error: Expected (then ...) for 'then' in (or ...), but found (move ...). A list needs braces around it, even with only one item: { ... }
+    in: (move Add (to (sites Empty)))
+    takes: (or <a move (movesA)> <a move (movesB)> [<(then ...) (then)>])
+
+1 mistake

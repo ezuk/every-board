@@ -1,0 +1,133 @@
+# Numbers that count and measure. Checked with the engine and with docs/java/09-value-functions.md.
+
+["game.functions.ints.count.Count"]
+title = "count (number)"
+text = "How many pieces are on a place, or on several together: the size of a pile, of the hand of a player, of a hole in Mancala."
+params = { in = "The places.", at = "The place. [(last To)]", name = "Changes nothing here.", who = "Changes nothing here.", what = "Changes nothing here.", whats = "Changes nothing here." }
+notes = ["It counts pieces. (count Sites in:...) counts places, and (count Pieces ...) the pieces of a player.", "For a hand beside a board that is played on points or lines, and beside every mancala board, write (count Cell at:(handSite Mover)). Without Cell it is 0."]
+examples = ["(count at:(to))", "(count in:(sites Top))", "(count Cell at:(handSite Mover))"]
+["count Sites"]
+text = "How many places are in a set."
+params = { in = "The places.", at = "Not a place: the number of a board or hand, whose places are counted.", name = "A board or hand by name, whose places are counted.", who = "Changes nothing here.", what = "Changes nothing here.", whats = "Changes nothing here." }
+notes = ["Always write in: with it. (count Sites at:(to)) does not count what is on a place: that is (count at:(to))."]
+examples = ["(count Sites in:(sites Empty))", "(count Sites in:(sites Around (last To) if:(is Enemy (who at:(to)))))"]
+["count Orthogonal"]
+text = "How many orthogonal neighbours a place has."
+params = { in = "Places, of which the first counts.", at = "The place. [(last To)]", name = "Changes nothing here.", who = "Changes nothing here.", what = "Changes nothing here.", whats = "Changes nothing here." }
+examples = ["(count Orthogonal at:(to))"]
+["count SitesPlatformBelow"]
+text = "How many of the balls that carry a ball are of a player or kind, on boards of balls on balls."
+params = { in = "Places, of which the first counts.", at = "The place of the carried ball. [(to)]", name = "Changes nothing here.", who = "Whose balls count.", what = "The kind that counts, as a number.", whats = "The kinds that count, as numbers." }
+["count Adjacent"]
+text = "How many neighbours a place has."
+notes = ["(count Sites in:(sites Around (to))) is the same number."]
+["count Diagonal"]
+text = "How many diagonal neighbours a place has."
+notes = ["(count Sites in:(sites Around (to) Diagonal)) is the same number."]
+["count Neighbours"]
+text = "How many neighbours of any kind a place has."
+["count Active"]
+text = "How many players are still in the game."
+params = { type = "Changes nothing." }
+["count Cells"]
+text = "How many cells the board has."
+params = { type = "Changes nothing." }
+["count Columns"]
+text = "How many columns the board has."
+["count Edges"]
+text = "How many edges the board has."
+["count Vertices"]
+text = "How many points the board has, which are the corners of its cells."
+params = { type = "Changes nothing." }
+["count Rows"]
+text = "How many rows the board has."
+["count LegalMoves"]
+text = "How many moves the player to move has."
+["count Moves"]
+text = "How many moves have been made since the start of the game."
+params = { type = "Changes nothing." }
+["count MovesThisTurn"]
+text = "How many moves in a row the player to move has made, for turns of several moves."
+params = { type = "Changes nothing." }
+notes = ["In the first move of a turn it is 0. In its (then ...) it is still 0."]
+["count Phases"]
+text = "How many phases the game has."
+["count Players"]
+text = "How many players the game has."
+params = { type = "Changes nothing." }
+["count Turns"]
+text = "How many turns have been played, where all moves of a player in a row are one turn."
+params = { type = "Changes nothing." }
+["count Groups"]
+text = "How many groups of connected pieces there are."
+params = { directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", throughAny = "Changes nothing.", if = "Which places belong to groups, with (to) for the place. [occupied ones]", min = "Smaller groups do not count. [0]", isVisible = "Changes nothing." }
+notes = ["Without a condition pieces of both players are in one group. For one player: if:(is Mover (who at:(to)))."]
+examples = ["(count Groups Orthogonal if:(is Mover (who at:(to))))"]
+["count SizeBiggestGroup"]
+text = "How many places the largest group of connected pieces has."
+params = { directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", throughAny = "Only groups with one of these places count.", if = "Which places belong to groups, with (to) for the place. [occupied ones]", min = "Changes nothing.", isVisible = "In games of balls on balls: only count balls that are seen from above. [False]" }
+examples = ["(count SizeBiggestGroup Orthogonal if:(is Mover (who at:(to))))"]
+["count SizeBiggestLine"]
+text = "How many places the longest row of pieces has."
+params = { dirn = "The kind of line. [Adjacent, which has the diagonals on a square board of cells]", if = "Which places belong to a row, with (to) for the place. [occupied ones]" }
+["count Liberties"]
+text = "How many empty places are next to the group of a place, as in Go."
+params = { at = "A place of the group. [(last To)]", directions = "What counts as next to each other. [Adjacent, which has the diagonals on a square board of cells: Go needs Orthogonal]", if = "One more condition for the places of the group, with (to) for the place. They always have the same piece as the first one." }
+["count Pieces"]
+text = "How many pieces a player has, on the board and in hands together."
+params = { role = "Whose pieces. [All]", of = "Whose pieces, as a number.", name = "Only pieces whose name contains this text. \"Bag\": the dominoes that are left.", in = "Only pieces on these places count.", if = "Only pieces on places that pass this condition count, with (site) for the place." }
+notes = ["The condition uses (site). With (to) the count is wrong without a message.", "To count on the board only, write in:(sites Board).", "A pile of pieces in a hand counts with all its pieces."]
+examples = ["(count Pieces Mover)", "(count Pieces Next in:(sites Board))", '(count Pieces Mover "King")']
+["count Steps"]
+text = "How many steps lie between two places, or between a place and the nearest place of a set, whatever stands on the way."
+params = { relation = "What counts as a step. [Adjacent, which has the diagonals on a square board of cells]", stepMove = "Steps as a piece would make them, such as (step Orthogonal (to if:(is Empty (to)))). Then places in the way do matter.", newRotation = "How the piece turns with each step.", site1 = "The first place.", site2 = "The second place.", region2 = "The set of places." }
+notes = ["The distances are worked out once for the whole game, with one meaning of a step. If a file writes Adjacent in one place and Orthogonal in another, all of them mean Adjacent, here as in Java.", "It is 0 if there is no way at all, and Infinity with a step move that cannot get there."]
+examples = ["(count Steps (last From) (last To))", "(count Steps Orthogonal (last To) (sites Top))"]
+["count StepsOnTrack"]
+text = "How many steps lie between two places on a track."
+params = { role = "Whose track. [Mover]", player = "Whose track, as a number.", name = "The track, by name. It has to belong to the player.", site1 = "The first place. It has to be given.", site2 = "The second place. It has to be given." }
+["count Value"]
+text = "How often a number is in a list."
+params = { of = "The number.", in = "The list." }
+[countSizeBiggestGroup]
+text = "The same as (count SizeBiggestGroup ...), which games use."
+params = { if = "Which pieces belong to groups, with (to) for the place.", isVisible = "In games of balls on balls: only count balls that are seen from above. [False]", throughAny = "Only groups with one of these places count." }
+
+["players (list of numbers)"]
+title = "players Team1 to Team16"
+text = "The numbers of the players in a team."
+params = { playerType = "Team1 to Team16.", if = "Only players who pass this condition, with (player) for the number. [True]" }
+["players All"]
+text = "The numbers of all players, and two more: 0 for nobody and one behind the last player, here as in Java."
+notes = ["For the players alone write (players All if:(and (> (player) 0) (<= (player) (count Players)))), or use (forEach Player ...)."]
+params = { of = "Changes nothing.", if = "Only players who pass this condition, with (player) for the number. [True]" }
+examples = ["(players All if:(is Active (player)))"]
+["players Ally"]
+text = "The numbers of the other players in the team of a player."
+params = { of = "The player. [the player to move]", if = "Only players who pass this condition, with (player) for the number. [True]" }
+["players Enemy"]
+text = "The numbers of the enemies of a player."
+params = { of = "The player. [the player to move]", if = "Only players who pass this condition, with (player) for the number. [True]" }
+["players Friend"]
+text = "The numbers of the players in the team of a player, with the player."
+params = { of = "The player. [the player to move]", if = "Only players who pass this condition, with (player) for the number. [True]" }
+["players NonMover"]
+text = "The numbers of all players but the one to move, and 0 for nobody, here as in Java."
+notes = ["For the players alone write (players NonMover if:(> (player) 0)) or (players Enemy)."]
+params = { of = "Changes nothing.", if = "Only players who pass this condition, with (player) for the number. [True]" }
+["size Array"]
+text = "How many numbers a list has."
+params = { array = "The list." }
+["size Group"]
+text = "How many places the group of connected pieces around a place has."
+params = { at = "A place of the group.", directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", if = "Which places belong to the group, with (to) for the place. [those with the same piece as the place]" }
+["size Territory"]
+text = "How many empty places are closed in by the pieces of a player, as at the end of Go."
+params = { role = "The player.", player = "The player, as a number.", direction = "What counts as next to each other. [Adjacent, which has the diagonals on a square board of cells: Go needs Orthogonal]" }
+["sizes Group"]
+text = "The sizes of the groups of connected pieces, as a list."
+params = { directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", role = "Whose groups. [All]", of = "Whose groups, as a number.", if = "Which places belong to groups, with (to) for the place.", min = "Smaller groups are left out. [0]", isVisible = "In games of balls on balls: only count balls that are seen from above. [False]" }
+notes = ["(max (sizes Group Orthogonal Mover)) is the size of the largest group.", "With if: the list is empty in games with ordinary pieces, here as in Java. Write a role instead."]
+examples = ["(sizes Group Orthogonal P1)"]
+["players Team1 to Team16"]
+text = "The players of a team, as a list."

@@ -1,0 +1,11 @@
+scenario Wrong: the reward for the last disc is missing
+  option Text/Wrong
+  play A1
+  expect Disc2 x0
+  expect score P1 0
+
+scenario Right: the reward comes
+  option Text/Right
+  play A1
+  expect Disc2 x0
+  expect score P1 5

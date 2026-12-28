@@ -1,0 +1,22 @@
+// One piece should go, and the pile is gone
+//
+// Group: Captures
+// (remove ...) empties the place, also with count:1. To take a part of a pile, move it with (fromTo
+// ... count:1), for example to a hand.
+
+(game "Taking A Whole Pile"
+    (players 2)
+    (equipment { (board (square 3)) (hand Each) (piece "Stone" Shared) })
+    (rules
+        (start { (place "Stone" 0 count:5) (place "Stone" 1 count:4) })
+        (play (move Select (from (sites Occupied by:Shared container:"Board")) (then <Text:rule>)))
+        (end (if (no Pieces in:(sites Board)) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(fromTo (from (last To)) (to (handSite Mover)) count:1)> "As it should be.")**
+        (item "Wrong" <(remove (last To) count:1)> "As it is often written.")
+    }
+)

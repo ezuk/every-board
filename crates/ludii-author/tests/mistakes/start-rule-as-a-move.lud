@@ -1,0 +1,11 @@
+(game "Test"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Marker" Each)
+    })
+    (rules
+        (play (place "Marker" (sites Empty)))
+        (end (if (line 3) (result Mover Win)))
+    )
+)

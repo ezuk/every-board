@@ -1,0 +1,50 @@
+scenario 1 A soldier goes straight ahead, a king anywhere
+  expect moves: B2-B3 D2-D3 C1-C2 C1-B1 C1-D1
+
+scenario 2 A captured soldier comes to the own hand
+  play B2-B3, D4-D3, B3-B4
+  expect Soldier1 on hand1:1
+  expect Soldier2 x1
+  expect turn P2
+
+scenario 3 It can be dropped on empty squares, but not on the far row
+  clear
+  put King1 on A1
+  put King2 on E5
+  put Soldier1 on hand1:1
+  turn P1
+  expect legal hand-C3, hand-E4, hand-B1
+  expect illegal hand-C5, hand-A1
+  play hand-C3
+  expect Soldier1 only on C3
+  expect turn P2
+
+scenario 4 On the far row a soldier may be promoted
+  clear
+  put King1 on A1
+  put King2 on E5
+  put Soldier1 on B4
+  turn P1
+  play B4-B5
+  expect turn P1
+  expect moves: B5 pass
+  play B5
+  expect Captain1 on B5
+  expect turn P2
+
+scenario 2 and 4 A captured captain is a soldier again
+  clear
+  put King1 on A4
+  put Captain2 on B5
+  put King2 on E5
+  turn P1
+  play A4-B5
+  expect Soldier1 on hand1:1
+
+scenario 5 Taking the king
+  clear
+  put King1 on D4
+  put King2 on E5
+  turn P1
+  play D4-E5
+  expect winner P1

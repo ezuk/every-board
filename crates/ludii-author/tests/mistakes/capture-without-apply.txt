@@ -1,0 +1,5 @@
+line 5, column 71: error: Expected (apply ...) for 'effect' in (between ...), but found (remove ...). Write '(apply (remove ...))'
+    in: (remove (between))
+    takes: (between [before:<a number>] [<a range (range)>] [after:<a number>] [if:<a condition>] [trail:<a number>] [<(apply ...) (effect)>])
+
+1 mistake

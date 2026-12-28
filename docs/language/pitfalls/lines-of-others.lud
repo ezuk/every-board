@@ -1,0 +1,23 @@
+// A line that the move has made elsewhere
+//
+// Group: Endings
+// (is Line ...) looks for a row through the place where the last move ended, and of the piece that
+// arrived there. A move that pushes, turns or drops other pieces can make a row elsewhere, also for
+// the other player. Then ask for each player, at all pieces.
+
+(game "Lines Of Others"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Disc" Each) })
+    (rules
+        (start (place "Disc2" {"B2" "C1" "C3"}))
+        (play (move Add (to (sites Empty)) (then (push (from (ahead (last To) E)) E))))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(forEach Player if:(is Line 3 throughAny:(sites Occupied by:Player) Player) (result Player Win))> "As it should be.")**
+        (item "Wrong" <(if (is Line 3) (result Mover Win))> "As it is often written.")
+    }
+)

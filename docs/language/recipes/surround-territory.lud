@@ -1,0 +1,41 @@
+// Surrounded groups are taken, no suicide, no repetition, passing, territory
+//
+// Words: liberties, surrounded, suicide, ko, repeat a position, pass, territory, handicap for the second player
+// Rules:
+// 1. Players put a stone on any empty point in turn, or pass.
+// 2. A group without an empty point next to it along the lines is taken.
+// 3. A player may not put a stone so that the own group has no empty point, unless it takes something.
+// 4. No move may bring back an earlier position.
+// 5. The game ends when both players pass in a row. A player gets a point for each own stone on the
+//    board and for each empty point that only own stones enclose. The second player gets half a point more.
+// Note: Points of the board are Vertex, and (sites Empty) follows from that. Scores are whole
+// numbers here, so everything counts double and the half point is 1.
+
+(define "Points" (+ (* 2 (+ (count Sites in:(sites Occupied by:#1)) (size Territory #1 Orthogonal))) #2))
+
+(game "Small Go"
+    (players 2)
+    (equipment {
+        (board (square 5) use:Vertex)
+        (piece "Marker" Each)
+    })
+    (rules
+        (meta (no Repeat))
+        (play
+            (or
+                (do
+                    (move Add (to (sites Empty))
+                        (then (enclose (from (last To)) Orthogonal
+                            (between if:(is Enemy (who at:(between))) (apply (remove (between))))
+                        ))
+                    )
+                    ifAfterwards:(> (count Liberties at:(last To) Orthogonal) 0)
+                )
+                (move Pass)
+            )
+        )
+        (end (if (all Passed) (byScore {(score P1 ("Points" P1 0)) (score P2 ("Points" P2 1))})))
+    )
+)
+
+(metadata (graphics { (show Edges Diagonal Hidden) }))

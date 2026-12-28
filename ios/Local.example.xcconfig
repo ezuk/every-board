@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig, which is left out of git, and fill in the team to install the
+// app on a phone. The simulator works without it. An APP_IDENTIFIER here replaces that of
+// Config.xcconfig.
+
+// Your team, as ten letters and digits. Xcode shows it under Signing & Capabilities.
+DEVELOPMENT_TEAM =

@@ -1,0 +1,30 @@
+# From the rules: "A runner steps straight ahead onto an empty square. It takes a runner of the
+# other player by stepping diagonally ahead. Whoever reaches the far row wins, and so does a player
+# who leaves the other one without a move."
+scenario Runners step straight ahead
+  expect moves: A1-A2 B1-B2 C1-C2 D1-D2 E1-E2
+
+scenario A runner takes diagonally, and never straight ahead
+  clear
+  put Runner1 on C3
+  put Runner2 on B4 C4 E5
+  turn P1
+  expect moves from C3: B4
+  play C3-B4
+  expect Runner2 only on C4 E5
+
+scenario The far row wins
+  clear
+  put Runner1 on A4
+  put Runner2 on E5
+  turn P1
+  play A4-A5
+  expect winner P1
+
+scenario A player without a move loses
+  clear
+  put Runner1 on C2
+  put Runner2 on C4
+  turn P1
+  play C2-C3
+  expect winner P1

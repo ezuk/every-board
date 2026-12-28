@@ -1,0 +1,214 @@
+# Sets of places. Checked with the engine and with docs/java/09-value-functions.md.
+
+["difference (sites)"]
+text = "The places of one set that are not in another."
+params = { source = "The first set.", subtraction = "The places to leave out.", siteToRemove = "The one place to leave out." }
+examples = ["(difference (sites Board) (sites Corners))", "(difference (sites Occupied by:Mover) (last To))"]
+[expand]
+text = "The places of a set and all places around it up to some steps away."
+params = { containerIdFn = "Another board, as a number. [0]", containerName = "Another board, by name.", region = "The set.", origin = "One place instead of a set.", steps = "How many steps. [1]", dirn = "The directions of the steps. [Adjacent, which has the diagonals on a square board of cells]" }
+notes = ["The usual setting up of chess pieces and draughts uses it: (expand (sites Bottom) steps:2) is the first three rows."]
+examples = ["(expand (sites Bottom) steps:2)", "(expand origin:(centrePoint) steps:1 Orthogonal)"]
+["forEach (sites)"]
+text = "The places of a set that pass a condition, or the places of several sets together, one for each place or player."
+params = { region = "The set. In the second and third form it is worked out for each place or player.", if = "The condition, with (site) for the place.", of = "The places to go through, with (site) for each.", players = "The players to go through, with Player or (player) for each." }
+form.1.text = "The places that pass a condition."
+form.2.text = "All sets together, one for each place of another set."
+form.3.text = "All sets together, one for each player of a list."
+notes = ["In the condition write (site), not (to)."]
+examples = ['(forEach (sites Occupied by:P1) if:(= (what at:(site)) (id "Pawn1")))', "(forEach of:(sites Occupied by:Mover) (sites Around (site)))", "(forEach (players NonMover) (sites Occupied by:Player))"]
+["forEach Team (sites)"]
+text = "All sets together, one for each team."
+["if (sites)"]
+text = "One set of places or another, depending on a condition."
+params = { cond = "The condition.", ok = "The set if it is true.", notOk = "The set if it is not. [no places]" }
+["intersection (sites)"]
+text = "The places that are in all of the sets."
+form.1.text = "Two sets."
+form.2.text = "Any number of sets, in braces."
+examples = ["(intersection (sites Around (last To)) (sites Occupied by:Next))", "(intersection {(sites Top) (sites Empty) (sites Right)})"]
+["union (sites)"]
+text = "The places of several sets together."
+form.1.text = "Two sets."
+form.2.text = "Any number of sets, in braces."
+examples = ["(union (sites Top) (sites Bottom))", "(union {(sites Top) (sites Bottom) (sites Left)})"]
+["last Between"]
+text = "The places that the last move passed, jumped over or captured in between."
+[sites]
+text = "Places by number or name, or a region of the equipment, or the places that a walk leads to."
+params = { coords = "The names of the places.", sites = "The numbers of the places.", array = "The numbers of the places, as a list.", index = "Where the walk starts. [(from)]", possibleSteps = "The walks. F is a step ahead, L and R are turns.", rotations = "True to walk from every orthogonal direction. [True]", player = "The player whose region it is, as a number.", role = "The player whose region it is.", name = "The name of the region, or of one place." }
+form.1.text = "The places of the group that (forEach Group ...) or (all Groups ...) is at."
+form.2.text = "Places by name."
+form.3.text = "Places by number."
+form.4.text = "The places where walks end, as for (move Leap ...)."
+form.5.text = "A region of the equipment, or one place by name."
+notes = [
+  "A region of the equipment is worked out once, when the game is made: (regions \"Mine\" (sites Occupied by:P1)) stays empty for ever. For places that change write the set itself in the rules, or a definition.",
+  "With a player the name only has to be part of the name of the region. Without a player it has to be the whole name.",
+  "Names such as \"A1\" have the letter for the column and the number for the row, counted from 1 at the bottom.",
+]
+examples = ["(sites)", '(sites {"A1" "B1" "A2"})', "(sites {1 5 10})", "(sites {1..10})", "(sites {{F F R F} {F F L F}})", "(sites P1)", '(sites "Lost")', '(sites Mover "Home")', '(sites "E5")']
+["sites Around"]
+text = "The neighbours of a place, or of all places of a set."
+params = { typeLoc = "The kind of place that the given number is.", where = "The place.", regionWhere = "The set of places.", type = "Only neighbours with this on them.", distance = "Only places exactly so many steps away in a straight line. [1]", directions = "The directions. [Adjacent, which has the diagonals on a square board of cells]", if = "Only places that pass this condition, with (to) for the place.", includeSelf = "True to have the place itself in the set as well. [False]" }
+notes = ["The condition uses (to), not (site).", "NotEnemy picks the enemies in games with teams, here as in Java. Write if:(not (is Enemy (who at:(to)))) instead.", "With a place that never changes, as in (count Sites in:(sites Around 0 Enemy)), words such as Enemy or Empty are worked out once, for the empty board, here as in Java. Write a condition there: (sites Around 0 if:(is Enemy (who at:(to))))."]
+examples = ["(sites Around (last To))", "(sites Around (last To) Orthogonal if:(is Empty (to)))", "(sites Around (sites Occupied by:Mover) Empty)"]
+["sites Between"]
+text = "The places in a straight line between two places, or the places that moves pass or jump over."
+params = { directions = "The lines to look along. [Adjacent, which has the diagonals on a square board of cells]", from = "One end.", to = "The other end.", fromIncluded = "True to have the first end in the set. [False]", toIncluded = "True to have the other end in the set. [False]", cond = "Only places that pass this condition, with (between) for the place. [True]", moves = "The moves." }
+form.1.text = "Between two places. If they are not in line the set is empty."
+form.2.text = "Of a list of moves."
+examples = ["(sites Between from:(last From) to:(last To))"]
+["sites Board"]
+text = "All places of the board."
+["sites Bottom"]
+text = "The lowest places of the board: the first row of a square board, which is the side of player 1."
+["sites Top"]
+text = "The highest places of the board, the last row of a square board."
+["sites Left"]
+text = "The places furthest to the left."
+["sites Right"]
+text = "The places furthest to the right."
+["sites Cell"]
+text = "The corners of a cell."
+params = { index = "The number of the cell." }
+examples = ["(sites Cell 1)"]
+["sites Edge"]
+text = "The ends of an edge."
+params = { index = "The number of the edge." }
+examples = ["(sites Edge 1)"]
+["sites Centre"]
+text = "The places in the centre of the board: one, or several if no place is exactly there."
+["sites Column"]
+text = "The places of a column."
+params = { index = "The column, counted from 0. It has to be given." }
+examples = ["(sites Column 1)"]
+["sites Row"]
+text = "The places of a row."
+params = { index = "The row, counted from 0 at the bottom. It has to be given." }
+notes = ["The number has to be one that the board has: a column, phase or layer that is not there stops the game with an error."]
+["sites Phase"]
+text = "The places of one colour of the board, such as the dark squares of a chess board."
+params = { index = "The colour as (phase of:...) gives it, counted from 0. It has to be given." }
+examples = ["(sites Phase 1)"]
+["sites Layer"]
+text = "The places of a layer, on boards of several layers."
+params = { index = "The layer, counted from 0 at the bottom. It has to be given." }
+examples = ["(sites Layer 0)"]
+["sites State"]
+text = "The places whose piece has a state."
+params = { index = "The state. It has to be given." }
+examples = ["(sites State 1)"]
+["sites Empty"]
+text = "The places without a piece."
+params = { index = "Another board or hand, as a number. [0, the board]" }
+examples = ["(sites Empty)", "(sites Empty Vertex)"]
+["sites ConcaveCorners"]
+text = "The corners of the board that point inwards."
+["sites ConvexCorners"]
+text = "The corners of the board that point outwards."
+["sites Corners"]
+text = "The corners of the board."
+["sites Crossing"]
+text = "The edges that cross an edge."
+params = { at = "The edge.", who = "Only edges of this player.", role = "Only edges of this player." }
+["sites Direction"]
+text = "All places in a straight line from a place, up to the edge of the board or a place where it stops."
+params = { from = "Where the lines start: a place or a set.", directions = "The directions. [Adjacent, which has the diagonals on a square board of cells]", included = "True to have the start in the set. [False]", stop = "The line stops at the first place that passes this condition, with (to) for the place. [False]", stopIncluded = "True to have the place where it stops in the set. [False]", distance = "How many steps at most. [no limit]" }
+examples = ["(sites Direction from:(last To) Diagonal)", "(sites Direction from:(last To) Orthogonal stop:(is Occupied (to)) stopIncluded:True)"]
+["sites Distance"]
+text = "The places that are some steps away from a place."
+params = { relation = "What counts as a step. [Adjacent, which has the diagonals on a square board of cells]", stepMove = "Steps as a piece would make them, such as (step Orthogonal (to if:(is Empty (to)))). Then places in the way matter.", newRotation = "How the piece turns with each step.", from = "The place.", distance = "How many steps, as a range." }
+notes = ["Without a step move the distances are worked out once for the whole game with one meaning of a step, as for (count Steps ...).", "(max 3) finds nothing, because that range begins at -1. Write (range 1 3), or (range 0 3) to have the place itself as well."]
+examples = ["(sites Distance from:(last To) (exact 2))", "(sites Distance (step Orthogonal (to if:(is Empty (to)))) from:(from) (range 1 3))"]
+["sites From"]
+text = "The places where a list of moves would start."
+params = { moves = "The moves." }
+examples = ["(sites From (forEach Piece))"]
+["sites To"]
+text = "The places where a list of moves would end, such as everything a piece can reach."
+params = { moves = "The moves." }
+examples = ["(sites To (forEach Piece))"]
+["sites Group"]
+text = "The places of the group of connected pieces around a place."
+params = { at = "A place of the group.", from = "Places of several groups.", directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", if = "Which places belong to the group, with (to) for the place. [those with the same piece as the place]", isVisible = "In games of balls on balls: only count balls that are seen from above. [False]" }
+examples = ["(sites Group at:(last To) Orthogonal)", "(sites Group at:(last To) if:(is Friend (who at:(to))))"]
+["sites Hand"]
+text = "The places of the hand of a player."
+params = { pid = "The player, as a number.", role = "The player.", moves = "Changes nothing.", name = "Changes nothing." }
+notes = ["For a hand with one place (handSite Mover) is the same as a number."]
+examples = ["(sites Hand Mover)"]
+["sites Incident"]
+text = "The cells, edges or points that touch a cell, edge or point, such as the edges around a cell."
+params = { resultType = "What is wanted.", of = "What the given number is.", at = "The number of the cell, edge or point.", owner = "Only those of this player.", roleOwner = "Only those of this player." }
+notes = ["With Vertex of:Vertex the answer has the numbers of cells, here as in Java. Use (sites Around Vertex ...) for neighbouring points."]
+examples = ["(sites Incident Edge of:Vertex at:(last To))", "(sites Incident Cell of:Edge at:(last To))"]
+["sites Inner"]
+text = "The places that are not at the edge of the board."
+["sites Outer"]
+text = "The places at the edge of the board."
+["sites Perimeter"]
+text = "The places along the outline of the board."
+["sites LastFrom"]
+text = "The place where the last move started, as a set."
+["sites LastTo"]
+text = "The places where the last move put or changed something, with what followed from it."
+["sites LineOfPlay"]
+text = "The places where a domino can go, in games of dominoes without a board."
+["sites Playable"]
+text = "The places where a tile can go in games without a board: those next to the tiles that lie there. On a board they are the empty places next to a piece, or the centre at the start."
+["sites LineOfSight"]
+text = "What is seen from a place along the lines, up to the first piece."
+params = { typeLoS = "Piece: the first pieces. Empty: the empty places before them. Farthest: the last empty place on each line. [Piece]", typeLoc = "Changes nothing here.", at = "The place. [(last To)]", directions = "The lines. [Adjacent, which has the diagonals on a square board of cells]" }
+examples = ["(sites LineOfSight Empty at:(last To) Orthogonal)", "(sites LineOfSight at:(last To))"]
+["sites Major"]
+text = "The larger cells of a board with cells of two sizes."
+["sites Minor"]
+text = "The smaller cells of a board with cells of two sizes."
+["sites Occupied"]
+text = "The places with a piece of a player."
+params = { by = "The player.", container = "Another board or hand, as a number or name.", component = "Only this piece, as a number or name.", components = "Only pieces with these names.", top = "In games of stacks: True for stacks with a piece of the player on top, False for any piece in the stack. [True]" }
+notes = ["On a board of cells the places in the hands of the player are in the set too. For the board alone write container:0, or join it with (sites Board) in an (intersection ...).", "Names are written without the number of the player and have to be the whole name."]
+examples = ["(sites Occupied by:Mover)", '(sites Occupied by:Next component:"King")', '(sites Occupied by:Mover container:0)']
+["sites Pattern"]
+text = "The places of the shape that (is Pattern ...) finds."
+params = { walk = "The walk: F is a step ahead, L and R are turns.", from = "Where the walk starts. [(last To)]", what = "The piece that has to be on every place, as a number. [the piece at the start]", whats = "The pieces on the places in turn, as numbers." }
+["sites Pending"]
+text = "The places that the move before left with (set Pending (sites ...))."
+["sites Random"]
+text = "Places drawn at random from a set."
+params = { region = "The set. [the empty cells]", num = "How many. [1]" }
+examples = ["(sites Random (sites Empty) num:2)"]
+["sites Side"]
+text = "The places of one side of the board, by its direction, or the side that belongs to a player."
+params = { player = "The player whose side it is, as a number.", role = "The player whose side it is.", direction = "The direction of the side." }
+notes = ["The side of a player is the one in the direction that is written with the player: (players {(player N) (player S)})."]
+["sites Start"]
+text = "The places where a piece was at the start of the game."
+params = { pid = "The piece." }
+notes = ["The number of the piece has to depend on the game, as in (piece (what at:(from))) or (piece (mover))."]
+["sites ToClear"]
+text = "The places with pieces that were captured with at:EndOfTurn in this turn and are still there."
+notes = ["In a row of jumps where a piece may be jumped only once, the between part asks (not (is In (between) (sites ToClear)))."]
+["sites Track"]
+text = "The places of a track."
+params = { pid = "Whose track, as a number.", role = "Whose track.", name = "The name of the track. With a player a part of the name is enough.", from = "The first place, together with to:. Without to: the whole track comes.", to = "The last place: only the places up to this one. If it lies before from: the track goes on from its end to its start." }
+examples = ["(sites Track)", '(sites Track Mover "Track")']
+["sites Winning"]
+text = "The places where a player would win at once with one of some moves."
+params = { pid = "The player, as a number.", role = "The player.", moves = "The moves. They have to be given.", name = "Changes nothing." }
+examples = ["(sites Winning Next (add (to (sites Empty))))"]
+["sites Loop"]
+text = "The places of a ring of pieces, or inside it."
+["sites Angled"]
+text = "The slanted edges of the board."
+["sites Axial"]
+text = "The edges of the board that are level or upright."
+["sites Horizontal"]
+text = "The level edges of the board."
+["sites Vertical"]
+text = "The upright edges of the board."
+["sites Slash"]
+text = "The edges of the board that rise to the right."
+["sites Slosh"]
+text = "The edges of the board that rise to the left."

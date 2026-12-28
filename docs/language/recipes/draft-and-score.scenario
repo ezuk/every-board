@@ -1,0 +1,20 @@
+scenario 1 and 2 Any token, and its worth as points
+  expect moves 6
+  play E1-hand1:1
+  expect score P1 5
+  expect empty E1
+  expect turn P2
+
+scenario 3 Two neighbours in worth, one after the other
+  play A1-hand, F1-hand, B1-hand
+  expect score P1 6
+  play E1-hand
+  expect score P2 14
+  play D1-hand
+  expect score P1 10
+
+scenario 4 The most points win
+  play A1-hand, F1-hand, B1-hand, E1-hand, D1-hand
+  expect going
+  play C1-hand
+  expect winner P2

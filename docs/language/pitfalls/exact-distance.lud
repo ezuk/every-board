@@ -1,0 +1,22 @@
+// All places up to a distance
+//
+// Group: Directions
+// distance:2 in (sites Direction ...) means at most two. If it has to be exactly two, take away the
+// nearer ones or count the steps.
+
+(game "Exact Distance"
+    (players 2)
+    (equipment { (board (square 4)) (piece "Frog" Each (move (from) (to <Text:rule> if:(is Empty (to))))) })
+    (rules
+        (start { (place "Frog1" {"A1"}) (place "Frog2" {"D4"}) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(forEach (sites Direction from:(from) Orthogonal distance:2) if:(= 2 (count Steps Orthogonal (from) (site))))> "As it should be.")**
+        (item "Wrong" <(sites Direction from:(from) Orthogonal distance:2)> "As it is often written.")
+    }
+)

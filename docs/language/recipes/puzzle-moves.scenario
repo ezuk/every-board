@@ -1,0 +1,22 @@
+scenario 1 All full but the middle
+  expect empty C3
+  expect Peg x20
+
+scenario 2 Only jumps, and the jumped peg goes
+  expect moves: C1-C3 A3-C3 E3-C3 C5-C3
+  play C1-C3
+  expect empty C1 C2
+  expect Peg on C3
+  expect Peg x19
+
+scenario 3 One peg left
+  clear
+  put Peg on C2 C3
+  play C2-C4
+  expect winner P1
+
+scenario 4 No jump left
+  clear
+  put Peg on C2 C3 E4
+  play C2-C4
+  expect loser P1

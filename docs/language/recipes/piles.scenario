@@ -1,0 +1,15 @@
+scenario 1 and 2 Choose a pile, then a number
+  expect Stone on C1 x5
+  expect moves: A1 B1 C1
+  play C1
+  expect turn P1
+  expect moves 5
+  play "Bet 4"
+  expect Stone on C1 x1
+  expect turn P2
+
+scenario 3 The last stone wins
+  play A1, "Bet 1", C1, "Bet 5", B1
+  expect going
+  play "Bet 3"
+  expect winner P1

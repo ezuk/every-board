@@ -1,0 +1,65 @@
+// One player hides something in a hand, another one guesses where
+//
+// Words: hides a stick in a fist, guess which hand, bluff, the holder, takes over, three or more players
+// Rules:
+// 1. Three players each have a disc outside a board of four rows. Player 1 has a stick at first.
+// 2. The holder of the stick hides it in the left or right hand. Nobody else sees where.
+// 3. The next player guesses the hand. If it is right, the disc of the guesser goes one row up, or
+//    enters the first row, and the guesser takes over the stick.
+// 4. If it is wrong, the disc of the holder goes up or enters. The holder hides the stick again, and the
+//    player after the guesser guesses, past the holder.
+// 5. Whoever reaches the last row first wins, and the game is over.
+// Note: Who holds the stick and who guesses are variables, and (set NextPlayer ...) goes from one to the
+// other. A variable is -1 until it is set, so the definitions give the first values. The third place of a
+// hand keeps the disc until it enters. A win takes only the winner out of a game of three, so the ending
+// lets all others lose.
+
+(define "Holder" (if (= -1 (var "Stick")) 1 (var "Stick")))
+(define "Guesser" (if (= -1 (var "Next")) 2 (var "Next")))
+
+// The player after #1, without the holder.
+(define "After" (if (= "Holder" (+ 1 (% #1 3))) (+ 1 (% (+ #1 1) 3)) (+ 1 (% #1 3))))
+
+(define "Hands" (sites {(handSite "Holder" 0) (handSite "Holder" 1)}))
+
+// The disc of player #1 goes up. Column and player have the same number.
+(define "Up"
+    (if (is Occupied (handSite #1 2))
+        (fromTo (from (handSite #1 2)) (to (- #1 1)))
+        (fromTo (from (where "Disc" #1)) (to (+ 3 (where "Disc" #1))))
+    )
+)
+
+(game "Which Hand"
+    (players 3)
+    (equipment {
+        (board (rectangle 4 3))
+        (hand Each size:3)
+        (piece "Disc" Each)
+        (piece "Stick" Shared)
+    })
+    (rules
+        (start { (place "Disc1" (handSite P1 2)) (place "Disc2" (handSite P2 2)) (place "Disc3" (handSite P3 2)) })
+        (play
+            (if (= (mover) "Holder")
+                (move Add (piece "Stick") (to "Hands")
+                    (then (and (set Hidden "Hands" to:NonMover) (set NextPlayer (player "Guesser"))))
+                )
+                (move Select (from "Hands")
+                    (then (seq {
+                        (if (is Occupied (last To))
+                            (seq { (remove "Hands") ("Up" (mover)) (set Var "Stick" (mover)) })
+                            (seq { (remove "Hands") ("Up" "Holder") })
+                        )
+                        (set Var "Next" ("After" (mover)))
+                        (set NextPlayer (player "Holder"))
+                    }))
+                )
+            )
+        )
+        (end (forEach Player
+            if:(and (< 0 (count Pieces in:(sites Top))) (= 0 (count Pieces Player in:(sites Top))))
+            (result Player Loss)
+        ))
+    )
+)

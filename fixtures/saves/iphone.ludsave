@@ -1,0 +1,37 @@
+{
+  "decisions" : [
+    {
+      "choices" : [
+        1
+      ],
+      "notation" : "[Move:mover=1,from=3,to=0,actions=[Move:typeFrom=Cell,from=3,typeTo=Cell,to=0,decision=true]]"
+    },
+    {
+      "choices" : [
+        0
+      ],
+      "notation" : "[Move:mover=2,from=1,to=4,actions=[Move:typeFrom=Cell,from=1,typeTo=Cell,to=4,decision=true]]"
+    },
+    {
+      "choices" : [
+        2
+      ],
+      "notation" : "[Move:mover=1,from=0,to=1,actions=[Move:typeFrom=Cell,from=0,typeTo=Cell,to=1,decision=true]]"
+    }
+  ],
+  "dice" : "06b2ccf001ed143d899acdbabeea68aaa6defdc39dbb06c37bb4ab005dba668c",
+  "game" : {
+    "pack" : "board\/race\/escape\/Dodgem"
+  },
+  "map" : "10e9242f3d8f2502e19809425d95f0656aa06daa8e2ae8b101bcbff50d343c9d",
+  "name" : "Dodgem",
+  "options" : [
+
+  ],
+  "ruleset" : null,
+  "seats" : [
+    "human",
+    "human"
+  ],
+  "version" : 1
+}

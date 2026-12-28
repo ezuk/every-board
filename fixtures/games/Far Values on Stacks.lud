@@ -1,0 +1,34 @@
+// An original game for tests: values and states of pieces in stacks, on the board and in hands.
+(define "Some" (value Random (range #1 #2)))
+
+(game "Far Values on Stacks"
+    (players 2)
+    (equipment {
+        (board (square 3) use:Vertex) (hand Each size:2) (piece "Ball" Each maxState:6)
+    })
+    (rules
+        (start {
+            (place Stack "Ball1" (handSite P1) count:3)
+            (place Stack "Ball2" (handSite P2) count:3)
+            (place Stack "Ball1" 3 count:5)
+        })
+        (play (or
+            (move Add
+                (to (sites Board))
+                stack:True
+                (then (and {
+                    (set Value at:("Some" -2 8) ("Some" -1 5))
+                    (set State at:("Some" -2 40) ("Some" -1 5))
+                    (set Value at:("Some" -2 3) level:("Some" -2 6) ("Some" -1 5))
+                    (set State at:("Some" -2 3) level:("Some" -2 6) ("Some" -1 5))
+                    (set Value at:(handSite Mover) ("Some" 0 4))
+                    (set State at:(handSite Mover) ("Some" 0 4))
+                    (set Value at:(handSite Mover) level:("Some" -1 4) ("Some" 0 4))
+                    (set State at:(handSite Mover) level:("Some" -1 4) ("Some" 0 4))
+                }))
+            )
+            (move (from Cell (handSite Mover)) (to (sites Board)))
+        ))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)

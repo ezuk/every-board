@@ -1,0 +1,1069 @@
+# One board for each distinct shape, with Java's digest. Written by: ludii check boards accept
+board/hunt/Adugo	default	e1d0f3b1251eeb5e
+board/hunt/Asalto	default	344f7c64a42ace30
+board/hunt/Bagh Bandi	default	b6975217dd78bed3
+board/hunt/Bagh Batti	default	5114f727c8bc796a
+board/hunt/Bagh Guti	default	25daa0ad4b8e4d06
+board/hunt/Bagh Guti	option Board/No diagonal	69511fd064e0d834
+board/hunt/Bam Blang Beh Khla	default	b832f1c72747f0b4
+board/hunt/Bouge Shodra	default	3495fa37502a3e81
+board/hunt/Cercar La Liebre	option Board/Less Diagonal	5d24c8cff14e9620
+board/hunt/Coyote	default	22abc7e243f4043a
+board/hunt/Demala Diviyan Keliya	default	5195f813c75159fe
+board/hunt/Demala Diviyan Keliya	option Board/Large	32cf9cde1aaeefde
+board/hunt/Diviyan Keliya	default	bd6f79ae1b6d3b54
+board/hunt/Gala	default	c5e3ad140890f1cb
+board/hunt/Gala (Buginese)	default	a16187c9e4c8cf43
+board/hunt/Gasetavl	default	0ac4d467bc43663d
+board/hunt/Gasetavl (Gedved)	default	15daacc56536d807
+board/hunt/Gioco dell'Orso	default	0e65ad138cad3533
+board/hunt/Go with the Floe	default	a44455dd153594ea
+board/hunt/Haretavl	default	cbec046f44a954c3
+board/hunt/Hat Diviyan Keliya	default	f315d5e02b397cc7
+board/hunt/Hat Diviyan Keliya	option Board Size/Large	b5eabeae4078346c
+board/hunt/Hund efter Hare (Thy)	default	28cec509d6dac2ee
+board/hunt/Hund efter Hare (Vendsyssel)	default	fc74a8366cc80ac4
+board/hunt/Hyvn aetter Hare	default	0ce8f79af66db54c
+board/hunt/Janes Soppi	default	63a86b593c26a026
+board/hunt/Jeu Militaire	default	68e1481435f8fd51
+board/hunt/Jeu de Renard	default	24144f836e82ef4f
+board/hunt/Juroku Musashi	default	e5ca1d573b51394a
+board/hunt/Juroku Musashi	option Variant/Tsuboi	714c8b9c39e53718
+board/hunt/Kaooa	default	2fe6ddbe4357e3b6
+board/hunt/Komikan	default	007705f6555ff75a
+board/hunt/Koti Keliya	default	f4a214b511845e08
+board/hunt/La Yagua	default	76b0d3ce1ddf9600
+board/hunt/Len Cua Kin Ngoa	default	558437b9cdff3f07
+board/hunt/Ludus Coriovalli	default	396513941cfd0897
+board/hunt/Ludus Coriovalli	option Variant/Haretavl - Top Extension Joined Diagonal	52d4b8d73ea66190
+board/hunt/Ludus Coriovalli	option Variant/Haretavl - Both Extension Joined Diagonal	e0acaaa22b994874
+board/hunt/Ludus Coriovalli	option Variant/Haretavl - No Extension No Joined Diagonal	dbaf8b341fec551f
+board/hunt/Ludus Coriovalli	option Variant/Haretavl - Top Extension No Joined Diagonal	4d7931b31f640f21
+board/hunt/Ludus Coriovalli	option Variant/Haretavl - Both Extension No Joined Diagonal	413a7594963560e3
+board/hunt/Merimueng-rimueng-do	default	bde6f032f4a38dcb
+board/hunt/Mysore Tiger Game	default	7254c693508f19f1
+board/hunt/Neg Tugal Tuux	default	e4cd392cae0f3a1c
+board/hunt/Nuktagaq	default	751d0ec6ca10d0e3
+board/hunt/Orissa Tiger Game (One Tiger)	default	ffec79e9d27f6375
+board/hunt/Pulijudamu	default	0eb92cc28740f7f8
+board/hunt/Sher Bakr	default	52bb7d41ab47df6b
+board/hunt/Shi Liu Kan Tsiang Kun	default	05aa3a57c39d0932
+board/hunt/Shui Yen Ho-Shang	default	f967d194d017cede
+board/hunt/To Kinegi tou Lagou	default	8a32ff0fe3fbaaf3
+board/hunt/Uxrijn Ever	default	ee84cd146e7429c9
+board/hunt/Yeung Luk Sz' Kon Tseung Kwan	default	56f43d8ebecfdbbd
+board/race/escape/20 Squares	default	0e7aa2bbdfa1e296
+board/race/escape/58 Holes	default	46130fa9073af0e9
+board/race/escape/58 Holes	option Board/Holes Race tracks	771661a2e4b2b162
+board/race/escape/58 Holes	option Board/Crossover Two Race Track	a1e130f5c5923351
+board/race/escape/58 Holes	option Board/Crossover Three Race Track	fd6f250dce2cfe8b
+board/race/escape/Asi Keliya	default	1dd166f9aa822a16
+board/race/escape/Atom	default	c3cd41a0a3f94e7c
+board/race/escape/Backgammon	default	1b852d149928280b
+board/race/escape/Bargese	default	3438e8a0de0c976c
+board/race/escape/Buffa de Baldrac	default	cca6a5cdd37885c8
+board/race/escape/Dodgem	default	c5f3a985e0d2ea84
+board/race/escape/El Mundo	default	4d6c19dcd33a41b4
+board/race/escape/Ghingskoot	default	03a90fe62dfd7c00
+board/race/escape/Had	default	b49d2a4dba11ba52
+board/race/escape/Kawade Kelia	default	388132154e380370
+board/race/escape/Knossos Game	default	b98bdabde7f6e9fa
+board/race/escape/Kolica Atarakua	default	c141e03ab8ccd08a
+board/race/escape/Len Doat	default	3858d2da14e4a84f
+board/race/escape/Nama	default	a934d0cdb1a25846
+board/race/escape/Nama	option Board Size/20	6c3ef5f8b48ccdc3
+board/race/escape/Nama	option Board Size/25	0d867cff9fc5cc8f
+board/race/escape/Nama	option Board Size/30	bc18627f0a108684
+board/race/escape/Nama	option Board Size/35	919271d046732c73
+board/race/escape/Nama	option Board Size/40	e15d4c04e71cdf68
+board/race/escape/Nama	option Board Size/45	da89ab19d5623209
+board/race/escape/Nama	option Board Size/50	d6c71b81654cff7f
+board/race/escape/Nama	option Board Size/55	56708d59dfd872bb
+board/race/escape/Nama	option Board Size/60	8210178d669ca54a
+board/race/escape/Nama	option Board Size/65	e3116404bb2cab41
+board/race/escape/Nama	option Board Size/70	d3d4d6ae3551d542
+board/race/escape/Nama	option Board Size/75	423257e252220f1f
+board/race/escape/Nama	option Board Size/80	80cffe8198cbca40
+board/race/escape/Nama	option Board Size/85	37f922d5ca4f8871
+board/race/escape/Nama	option Board Size/90	e75426422d11b973
+board/race/escape/Nama	option Board Size/95	8a4b8e49d5e4f12d
+board/race/escape/Nyout	default	a94fc7aa058a553c
+board/race/escape/Pagade Kayi Ata (Sixteen-handed)	default	c0e30a39d09e59c7
+board/race/escape/Pancha Keliya	default	dd937f7ec94e00f9
+board/race/escape/Panchi	default	74e41924076ff0f1
+board/race/escape/Petol	default	53fbddf8e56741f3
+board/race/escape/Royal Game of Ur	default	877739d308a997c9
+board/race/escape/Senet	default	0c9fe24c97d23c14
+board/race/escape/Ssang-Ryouk	default	f061802a0154dc3a
+board/race/escape/Tsun K'i	default	509c59317c42c157
+board/race/escape/Tugi-Epfe	default	0a22b5b237a1461b
+board/race/escape/Uturu Uturu Kaida	default	a89a9c4b6ef711aa
+board/race/escape/Uturu Uturu Kaida	option Board Size/20	bd481a7c1cfb4499
+board/race/escape/Uturu Uturu Kaida	option Board Size/25	6c28e0edcf68ed0e
+board/race/escape/Uturu Uturu Kaida	option Board Size/30	b3303434b3cec421
+board/race/escape/Uturu Uturu Kaida	option Board Size/35	e45b4ca2b972ec18
+board/race/escape/Uturu Uturu Kaida	option Board Size/40	1d98a2d829c8df5c
+board/race/escape/Uturu Uturu Kaida	option Board Size/45	33768d2c38031e00
+board/race/escape/Uturu Uturu Kaida	option Board Size/55	84c46aa7b8cdec8b
+board/race/escape/Uturu Uturu Kaida	option Board Size/60	95b65fe680bddfcb
+board/race/escape/Uturu Uturu Kaida	option Board Size/65	f680c086623d9c95
+board/race/escape/Uturu Uturu Kaida	option Board Size/70	f1f7770dba175a5a
+board/race/escape/Uturu Uturu Kaida	option Board Size/75	3fb6608a47ea5b01
+board/race/escape/Uturu Uturu Kaida	option Board Size/80	18e8049506cdb881
+board/race/escape/Uturu Uturu Kaida	option Board Size/85	cfbcf0e2cd399f8e
+board/race/escape/Uturu Uturu Kaida	option Board Size/90	d5ef0840408b5dde
+board/race/escape/Uturu Uturu Kaida	option Board Size/95	fe1e90b0cbb6c72a
+board/race/escape/Uturu Uturu Kaida	option Board Size/100	bb8e7a756ee1789d
+board/race/escape/XII Scripta	default	4f346f8c624bc405
+board/race/fill/Agon	default	b4f36e34847a6c1d
+board/race/fill/Bajr	default	3fdf8db18f3e3f3c
+board/race/fill/Bajr	option Board/10x10	ae93a880864301b0
+board/race/fill/Camelot	default	a2b66bc86838049b
+board/race/fill/Cascades	default	b9b9e2c76463a292
+board/race/fill/Chinese Checkers	default	a35325b32818c7c9
+board/race/fill/Chinese Checkers	option Board Size/1	42621ccad4ce144a
+board/race/fill/Chinese Checkers	option Board Size/2	726a620a99ff7905
+board/race/fill/Chinese Checkers	option Board Size/3	d21d45e69f35605a
+board/race/fill/Chinese Checkers	option Board Size/5	efe70ec1db21fbb4
+board/race/fill/Chinese Checkers	option Board Size/6	2741f1303299ec22
+board/race/fill/Chinese Checkers	option Board Size/7	e11a31171b2770ac
+board/race/fill/Chinese Checkers	option Board Size/8	1b7ec9bc146d6bfc
+board/race/fill/Conspirateurs	default	e4701ed00fb78d02
+board/race/fill/Gadis	default	4859c0ed615218d9
+board/race/fill/Halma	default	6f5bfb941ec84758
+board/race/fill/Halma	option Board Size/9x9	6931317c03f27a03
+board/race/fill/Halma	option Board Size/11x11	cf4a516d55748f0c
+board/race/fill/Halma	option Board Size/13x13	3c578e0774f5708b
+board/race/fill/Halma	option Board Size/14x14	3004b51684b67de0
+board/race/fill/Halma	option Board Size/15x15	db9e2a537973f42e
+board/race/fill/Halma	option Board Size/18x18	25844bb372d86125
+board/race/fill/Halma	option Board Size/19x19	2b295965e3921a64
+board/race/fill/Halma	option Board Size/20x20	082a9245f646fd1a
+board/race/fill/Lelac	default	c922c0cb963cab85
+board/race/fill/Shanzak Kammar	default	9a76d26521d14031
+board/race/fill/Tablan	default	3272bc852e1e0016
+board/race/reach/Aboyne	default	0a5ddae0698dcd6e
+board/race/reach/Aime	default	f62aba311f53f56c
+board/race/reach/Ashere	default	aca65b3e459595c9
+board/race/reach/Bison	default	e484499c9180203c
+board/race/reach/BreakBeer	option Board/Hexagon	4418b10a04bc0451
+board/race/reach/Celticator	default	f5be2328cf555f44
+board/race/reach/Center	default	cb2fc8eca39ecbb8
+board/race/reach/Center	option Board/Square 7x7	b50d34f2512a4f3e
+board/race/reach/Center	option Board/Hex 4	15b022d1a4aa7f9c
+board/race/reach/Chong (Sakhalin)	default	62ed3f6d7f0b199e
+board/race/reach/Chong (Sakhalin)	option Board Size/3x13	cb7d6b1a9617c9d5
+board/race/reach/Chong (Sakhalin)	option Board Size/3x15	41bea35ee47eb1d9
+board/race/reach/Chong (Sakhalin)	option Board Size/3x16	818a92877788c979
+board/race/reach/Chong (Sakhalin)	option Board Size/3x17	c02ff6b58b0ef2c1
+board/race/reach/Chong (Sakhalin)	option Board Size/3x18	a743dbb85ceead5c
+board/race/reach/Chong (Sakhalin)	option Board Size/3x19	ca7950c90e1f5628
+board/race/reach/Chong (Sakhalin)	option Board Size/3x20	05d3494c42ead1da
+board/race/reach/Chong (Sakhalin)	option Board Size/3x21	d2efc5aa8842f0e7
+board/race/reach/Chong (Sakhalin)	option Board Size/3x22	f34b3daacb6202ac
+board/race/reach/Chong (Sakhalin)	option Board Size/3x23	168b5c2494232413
+board/race/reach/Chong (Sakhalin)	option Board Size/3x24	a811433fc33452d4
+board/race/reach/Chong (Sakhalin)	option Board Size/3x25	6fd56e9df6944e89
+board/race/reach/Chong (Sakhalin)	option Board Size/3x26	d63f83e422b285a1
+board/race/reach/Chong (Sakhalin)	option Board Size/3x27	abc4edc106bb6be6
+board/race/reach/Chong (Sakhalin)	option Board Size/3x28	32d972fdba09c444
+board/race/reach/Es-Sig	default	39ce29d07f3e4c6b
+board/race/reach/Ishighan	default	f926813e98e8f85f
+board/race/reach/Jungle	default	43b40450abb56436
+board/race/reach/Kawasukuts	default	1f72e9f6d9af44ce
+board/race/reach/Li'b el-Merafib	default	f92f31ef2c98315d
+board/race/reach/Murus Gallicus	default	1e0df568dc8ca315
+board/race/reach/Nebakuthana	default	e6280d0e3e8f91a4
+board/race/reach/Paradis	default	e06c63ad8d5ed0a9
+board/race/reach/Paradis	option Players/2	c78e399ea5135c1f
+board/race/reach/Paradis	option Players/4	ad7a48a4bdd26d9d
+board/race/reach/Paradis	option Players/6	145179de0ff94a54
+board/race/reach/Paradis	option Players/10	8d0840456766f987
+board/race/reach/Pente Grammai	default	f23a11ffe5c97b97
+board/race/reach/Pylos	default	a44f8a96bc3cdc21
+board/race/reach/Shing Quon Tu	default	eb5666b0db4aedee
+board/race/reach/Sig (El Oued)	default	7a6bc4542a4a3649
+board/race/reach/Sig wa Duqqan (Houmt al-Arbah)	default	6cdc6bcd771170db
+board/race/reach/Siryu (Race)	default	0dda1886442e72b8
+board/race/reach/Spinimax	default	3326c86f48b63bff
+board/race/reach/Squadro	default	5effc026ea480131
+board/race/reach/Tamman	default	7cf682dc34e84625
+board/race/reach/Thales	default	3a43014525daf6eb
+board/race/reach/There and Back	default	e72f01fd5e04d138
+board/race/reach/There and Back	option Board/SquareNut 9 (64 cells)	30354e5768401b9a
+board/race/reach/There and Back	option Board/SquareNut 16 (100 cells)	1b77c6f73db80602
+board/race/reach/There and Back	option Board/SquareNut 25 (144 cells)	d6438bdc15a17b73
+board/race/reach/There and Back	option Board/2-Player (72) hex cells	24019c6257ba78f3
+board/race/reach/Tri EinStein Wurfelt Nicht	default	db60718a28c73563
+board/race/reach/Zohn Ahl	default	cc1d216a1df2ca1b
+board/race/score/Diagonals	default	a99c5089c9fe2a68
+board/race/score/Los Escaques	default	f55e036a5141da6b
+board/race/score/Momentum	option Board Setup/7x9 2p	757f8e5f56c0a9a3
+board/race/score/Momentum	option Board Setup/9x9 2p	89cc7cf0ba7ca77d
+board/race/score/Pasa	default	66e835a8f86d394b
+board/sow/four_rows/Bao	default	0e324b86457e288b
+board/sow/four_rows/Chiana wa Bwalo	default	e7db8267440265da
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/6	ec78f62133f0f182
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/10	ac5dff13d2777b99
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/12	968547e98a6e9b91
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/14	1d38aafc9f773d0c
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/18	3d8eacc43ce795f0
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/20	076596a7b1e876d5
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/22	6387c76c4c6273b1
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/24	9b77cd716ff095e3
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/26	77a66dead638811c
+board/sow/four_rows/Chiana wa Bwalo	option Board Size/28	eab4ca53704a57e3
+board/sow/four_rows/Chisolo	default	e83abe94e1aa8859
+board/sow/four_rows/Chisolo	option Board Size/9	7c2d4afec16ad560
+board/sow/four_rows/Dongjintian (Four Players)	default	1277de60bc14aa99
+board/sow/four_rows/Katro Bevohoka	option Board Size/2	091ff7d05a040c87
+board/sow/four_rows/Katro Bevohoka	option Board Size/3	70bc72f855593efb
+board/sow/four_rows/Katro Bevohoka	option Board Size/4	f614992a6ef8f2b1
+board/sow/four_rows/Misoro Tsoro	option Board Size/11	18017052f7780a53
+board/sow/four_rows/Misoro Tsoro	option Board Size/13	295f86a9f8b129ca
+board/sow/four_rows/Misoro Tsoro	option Board Size/15	b06aff1e2b8bf9e0
+board/sow/four_rows/Misoro Tsoro	option Board Size/17	48b8e113ff4c5055
+board/sow/four_rows/Misoro Tsoro	option Board Size/19	c01300cf4b1839fd
+board/sow/four_rows/Misoro Tsoro	option Board Size/21	b3a1c2cc771a7020
+board/sow/four_rows/Quendo	option Board/Circular	5ded2ad1c90040ef
+board/sow/four_rows/Tchela	default	641b905b42b9922c
+board/sow/four_rows/Tchela	option Board Size/4x6	c379aa504a8c2bb9
+board/sow/other/Cirgol	default	8140978d990420ed
+board/sow/other/Katro	default	568789b502a43c1f
+board/sow/other/Katro	option Board Size/3	a2a0d819f3042444
+board/sow/other/Mbelele	default	59b9af3afbe8ac37
+board/sow/other/Okwe (Achalla)	default	215a89a274da7a9c
+board/sow/other/Pic	default	29f287723d8a9531
+board/sow/other/Pic	option Players/2	a2fa0ccc77602002
+board/sow/other/Pic	option Players/3	61ec11099ec22b8f
+board/sow/other/Pic	option Players/4	75a09b3780e83730
+board/sow/other/Sat Gol	default	f1f3d8e7017d75b1
+board/sow/other/Sowing	default	f2f9524571cdbfd6
+board/sow/three_rows/Abalala'e	default	d7f72dcdd1dd2ae6
+board/sow/three_rows/The Concentration Game	default	7698612a4094a385
+board/sow/two_rows/Adi	default	22fe0ee5b6e2e2a0
+board/sow/two_rows/Adjiboto	default	493450b2e83add91
+board/sow/two_rows/Ako Okwe	default	d3b1bead04b95441
+board/sow/two_rows/Altiev	default	08e9ba2bf3c7bde5
+board/sow/two_rows/Andada	default	3f043b0682faaa88
+board/sow/two_rows/Andada	option Board Size/15 CCW	a4c1e7f19c73a471
+board/sow/two_rows/Andada	option Board Size/18 CCW	3a64066c07dfd139
+board/sow/two_rows/Andada	option Board Size/21 CCW	1592c96a69ef1cac
+board/sow/two_rows/Andada	option Board Size/24 CCW	ae63f99a7c3452cf
+board/sow/two_rows/Aw-li On-nam Ot-tjin	default	55f8aeef8034ee1d
+board/sow/two_rows/Azigo	default	de366f9e7595cba3
+board/sow/two_rows/Bay Khom	default	f5340c3e17dd316f
+board/sow/two_rows/Bechi	default	bac87cd626ffb3c2
+board/sow/two_rows/Bechi	option Variant/Three Holes	7ca60d339790778c
+board/sow/two_rows/Ceelkoqyuqkoqiji	option Board Size/7	734aeb60ee7b2692
+board/sow/two_rows/Dabuda	default	b05ae0e24e833964
+board/sow/two_rows/Deka	default	9d52736db9b952e0
+board/sow/two_rows/En Gehe	default	cea461f7c769e5fa
+board/sow/two_rows/En Gehe	option Board Size/41	c9ce5227217e322a
+board/sow/two_rows/En Gehe	option Board Size/42	8131e0952e14df90
+board/sow/two_rows/En Gehe	option Board Size/43	c52ce55b1a0d77a6
+board/sow/two_rows/En Gehe	option Board Size/44	5b91ce3a2457e6b2
+board/sow/two_rows/En Gehe	option Board Size/45	d35328dfe6b7140b
+board/sow/two_rows/En Gehe	option Board Size/46	ce566182ba1c6bf9
+board/sow/two_rows/En Gehe	option Board Size/47	1fcf8566fd70b3c8
+board/sow/two_rows/En Gehe	option Board Size/48	591336841b0561cc
+board/sow/two_rows/En Gehe	option Board Size/49	5f02e2fbf6a5b815
+board/sow/two_rows/En Gehe	option Board Size/50	c57ee9624d25b67d
+board/sow/two_rows/Fergen Gobale	default	1f2c9b382600ee15
+board/sow/two_rows/Gabata (Shoa I)	option Board Size/7	7b79cdf920e22c85
+board/sow/two_rows/Hoyito	option Board Size/8	dfac35ba9c2d79cd
+board/sow/two_rows/Hoyito	option Board Size/9	36897774188458c7
+board/sow/two_rows/Hoyito	option Board Size/11	40aacb7015fa0614
+board/sow/two_rows/Kara	default	1be26cdd60685c69
+board/sow/two_rows/Khrour	default	c6dbb3eae4d4a3dc
+board/sow/two_rows/Kiuthi	option Board Size/8	35b28754c9fa00bf
+board/sow/two_rows/Kiuthi	option Board Size/10	574f9e3fe5c368a0
+board/sow/two_rows/Okwe (Nigeria)	option Board Size/14	8d14f528a91e17c0
+board/sow/two_rows/Okwe (Nigeria)	option Board Size/16	1a19710ae14dbabb
+board/sow/two_rows/Raja Pasu Mandiri	default	d87eff170e9d1088
+board/sow/two_rows/Toguz Kumalak	default	47698469529ddbe7
+board/space/blocking/4 Squared	default	e69d85bb784c4fc2
+board/space/blocking/Banqi	default	99e50aa8ef2d8310
+board/space/blocking/Claustro	default	7f3006a4dd9d5970
+board/space/blocking/Claustro	option Board Grid/TriSquare Grid	41fd48fceb90fb40
+board/space/blocking/Claustro	option Board Grid/Hex Limping Omni influence	99655edb89b16062
+board/space/blocking/Claustro	option Board Grid/Hex Grid	50f02b95a19e5897
+board/space/blocking/Claustro	option Board Grid/Square Omni	6e011441acd36190
+board/space/blocking/Claustro	option Board Size/Order 3	fb4a00e2b4dbf227
+board/space/blocking/Claustro	option Board Size/Order 5	ae9737390bbc23f4
+board/space/blocking/Claustro	option Board Size/Order 6	5b3a0d11b423c204
+board/space/blocking/Claustro	option Board Size/Order 9	4a624e4b436f9173
+board/space/blocking/Claustro	option Board Size/Order 11	6202d59181689bd2
+board/space/blocking/Co Chan Cho	default	ec7a214edf303fd5
+board/space/blocking/Col	option Board Size/2	6d47a9fa65491d5b
+board/space/blocking/Col	option Board Size/3	b00df876f65f9fd3
+board/space/blocking/Col	option Board Size/7	4c54d6ccd20798ce
+board/space/blocking/Col	option Board Size/9	2cb37ba48c25d2fa
+board/space/blocking/Col	option Board Size/10	4582c70e7b0c3e7d
+board/space/blocking/Cram	option Rows/1	e4c8c2a00a9681e0
+board/space/blocking/Cram	option Rows/2	8e6a6bfb1a12ec73
+board/space/blocking/Cram	option Rows/3	c6d326c270cbab7c
+board/space/blocking/Cram	option Rows/4	2d2c9d4d54b616b6
+board/space/blocking/Cram	option Rows/5	76652ea169795b72
+board/space/blocking/Cram	option Rows/7	d2b875769e98b44d
+board/space/blocking/Cram	option Rows/8	706d51128f06d910
+board/space/blocking/Cram	option Rows/9	13311c3bad714e7a
+board/space/blocking/Cram	option Rows/10	2f58cadaad074ef4
+board/space/blocking/Cram	option Rows/11	590ed7f251f92c61
+board/space/blocking/Cram	option Rows/12	721ceb2e14156e20
+board/space/blocking/Cram	option Rows/13	0defcf68e0aa626e
+board/space/blocking/Cram	option Rows/14	23fc8c175fd23742
+board/space/blocking/Cram	option Rows/15	fc0859f714989531
+board/space/blocking/Cram	option Rows/16	ddfa7204845521b0
+board/space/blocking/Cram	option Rows/17	9b00f668f60029ec
+board/space/blocking/Cram	option Rows/18	5abaf2bbd9e2d5ac
+board/space/blocking/Cram	option Rows/19	93bb7118f8b4b76d
+board/space/blocking/Cram	option Columns/2	c4404661bcd96b35
+board/space/blocking/Cram	option Columns/3	4d3a572eede4121c
+board/space/blocking/Cram	option Columns/4	52eacc894d78e5fd
+board/space/blocking/Cram	option Columns/5	34e30ae911740264
+board/space/blocking/Cram	option Columns/7	49a287c4855e4299
+board/space/blocking/Cram	option Columns/8	09c902684f246acd
+board/space/blocking/Cram	option Columns/9	71859cc3c0508378
+board/space/blocking/Cram	option Columns/10	20baecdb8d6ac403
+board/space/blocking/Cram	option Columns/11	80814a16a5c21f71
+board/space/blocking/Cram	option Columns/14	935a7920eeadfd57
+board/space/blocking/Cram	option Columns/19	54287788e48e66f1
+board/space/blocking/Do Guti	default	abf0569c6c5d9838
+board/space/blocking/Dodo	default	52fead6ce40948d0
+board/space/blocking/Dorvon Cag	default	bb5d346115ce9200
+board/space/blocking/Epoxy	default	6b112505ba76e460
+board/space/blocking/Epoxy	option Size/S (48)	762bdd37b8f36628
+board/space/blocking/Epoxy	option Size/M (72)	0acf02014e44981a
+board/space/blocking/Epoxy	option Size/L (96)	65bd9424b902612c
+board/space/blocking/Epoxy	option Size/XL (126)	23763bb01b792fff
+board/space/blocking/Epoxy	option Size/XXL (156)	b5805136c50073ba
+board/space/blocking/Forge	default	5339439aee0eb565
+board/space/blocking/Game of Dwarfs	default	811a756ec94da8c9
+board/space/blocking/Garrisons	default	fb15f2ef68c0215d
+board/space/blocking/Garrisons	option Board Size/H 3 (19)	904cc80e179ae8ab
+board/space/blocking/Garrisons	option Board Size/H1 3-4 (27)	064a613e7c193e04
+board/space/blocking/Garrisons	option Board Size/H 5 (61)	999891f9bd479328
+board/space/blocking/Garrisons	option Board Size/H1 5-6 (75)	72f972a78bac435b
+board/space/blocking/Garrisons	option Board Size/H 6 (91)	eea31ad63c48606f
+board/space/blocking/Garrisons	option Board Size/H 7 (127)	fec13696ae4f392d
+board/space/blocking/Garrisons	option Board Size/H1 7-8 (147)	be56e8ef7fe4e4c9
+board/space/blocking/Garrisons	option Board Size/H1 9-10 (243)	f6cc8605ce483720
+board/space/blocking/Garrisons	option Board Size/H1 2-3 (12)	dd0ad5ba103e0706
+board/space/blocking/Garrisons	option Board Size/H2 2-4 (18)	af00a8b48073afc2
+board/space/blocking/Garrisons	option Board Size/H1 4-5 (48)	d65a8adfc7806e38
+board/space/blocking/Garrisons	option Board Size/H2 4-6 (60)	860e3bd41e7182bf
+board/space/blocking/Garrisons	option Board Size/Special (78)	658127449355b30b
+board/space/blocking/Garrisons	option Board Size/H2 5-7 (90)	2d7944143d495325
+board/space/blocking/Garrisons	option Board Size/H2 5-7 truncated (84)	8307fefc15ed7ac2
+board/space/blocking/Garrisons	option Board Size/H1 6-7 (108)	207c48ee06844f82
+board/space/blocking/Garrisons	option Board Size/H2 6-8 (126)	1052056463492f98
+board/space/blocking/Gurvan Xudag	default	8e529fc730919dbc
+board/space/blocking/Ho-Bag Gonu	default	7dc2a70a4fbc1412
+board/space/blocking/Janes Soppi (Symmetrical)	default	291470c2681a99ee
+board/space/blocking/Madelinette	default	9fa499a8ee672ca0
+board/space/blocking/Mu Torere	default	8756acf022fe61ef
+board/space/blocking/Mu Torere	option Board/Square Shape	3992e3e9070831d5
+board/space/blocking/NoGo	option Board Size/6x7	e7bc7f76b9da09f0
+board/space/blocking/Pentomino	option Rows/1	6c9c87bb2fbf525a
+board/space/blocking/Pentomino	option Rows/2	bfd5b375aebd43b9
+board/space/blocking/Pentomino	option Rows/4	5031e3152330e8ca
+board/space/blocking/Pentomino	option Rows/5	5331863f2298e1b9
+board/space/blocking/Pentomino	option Rows/7	755c71f3960194f4
+board/space/blocking/Pentomino	option Rows/8	e8ee4265947d2a0e
+board/space/blocking/Pentomino	option Rows/9	c8c3ec842123e68b
+board/space/blocking/Pentomino	option Rows/11	d1fc97a8bd20200a
+board/space/blocking/Pentomino	option Rows/12	959d7563b8b6c8d0
+board/space/blocking/Pentomino	option Rows/13	6bed064aed13314c
+board/space/blocking/Pentomino	option Rows/14	ac5361e8c1d7c886
+board/space/blocking/Pentomino	option Rows/15	4a46b87ebc073606
+board/space/blocking/Pentomino	option Rows/16	d4f8d9ad65c5ebd2
+board/space/blocking/Pentomino	option Rows/17	f3ad9eb4c7266096
+board/space/blocking/Pentomino	option Rows/18	9418a86e0ba29422
+board/space/blocking/Pentomino	option Rows/19	09a99eeb096625ec
+board/space/blocking/Ratio	default	76e08b0ba10c317e
+board/space/blocking/Ratio	option Game/Game II	28f607413219d776
+board/space/blocking/Ratio	option Game/Game III	d06cc9968db805c0
+board/space/blocking/Ratio	option Game/Game IV	8a8282b41bffa403
+board/space/blocking/Ratio	option Game/Game V	7bf5fdcd52a23e9c
+board/space/blocking/Ratio	option Game/Game VII	570a10a52facfc62
+board/space/blocking/Ratio	option Game/Game VIII	3997f44e6ca1919c
+board/space/blocking/Ratio	option Game/Game IX	a7895cd45442d11c
+board/space/blocking/Ratio	option Game/Game XII	367b33b8f1734df3
+board/space/blocking/Shred	default	fa247dc8a4654161
+board/space/blocking/Slimetrail	default	260c63d93a522b54
+board/space/blocking/Temeen Tavag	default	7dfd94989ce35d65
+board/space/blocking/Temeen Tavag	option Board/Square	fc08da0cb2d38282
+board/space/blocking/Toads and Frogs	default	efcd40a8872db546
+board/space/blocking/Toads and Frogs	option Board Size/1x8	ca764e6ae89beaf1
+board/space/connection/00'Y'	option Board/Triangle 5	6140d95154f3921d
+board/space/connection/00'Y'	option Board/Triangle 6	4824d98bb0abf4b2
+board/space/connection/00'Y'	option Board/Triangle 8*	b03c98dd910ff879
+board/space/connection/00'Y'	option Board/Triangle 9	938d7facbe721a27
+board/space/connection/00'Y'	option Board/Triangle 11	a3a6edca843e74a0
+board/space/connection/00'Y'	option Board/Triangle 12	9de841d51be09e7d
+board/space/connection/00'Y'	option Board/Triangle 14	af474b22adb24227
+board/space/connection/00'Y'	option Board/Triangle 15*	5704d5087db8ab43
+board/space/connection/00'Y'	option Board/Triangle 17	2c98676a753642cb
+board/space/connection/00'Y'	option Board/Hex 6-7*	0a95023dc87dc9ba
+board/space/connection/00'Y'	option Board/Hex 7-8	89c77f2a2dd5d1fd
+board/space/connection/00'Y'	option Board/Tiangle 7-7	90e0876415a71d48
+board/space/connection/Atoll	default	36f9e1cfd9779caa
+board/space/connection/Bipod	default	05e4e512d715c47d
+board/space/connection/Chameleon	default	37fa60483355b983
+board/space/connection/Chameleon	option Board Size/3x3	4dfb53714a9c0b53
+board/space/connection/Chameleon	option Board Size/4x4	6d602fe42cde3612
+board/space/connection/Chameleon	option Board Size/5x5	dc8d58458ed7ee2f
+board/space/connection/Chameleon	option Board Size/6x6	131d6c1abf13f188
+board/space/connection/Chameleon	option Board Size/7x7	4e4c4cbfda9d8903
+board/space/connection/Chameleon	option Board Size/9x9	615be511136445a0
+board/space/connection/Chameleon	option Board Size/10x10	b2ea3bf05c6a59ff
+board/space/connection/Chameleon	option Board Size/12x12	18fbf6b84b8e9697
+board/space/connection/Chameleon	option Board Size/13x13	844b43a413851ceb
+board/space/connection/Chameleon	option Board Size/14x14	a72b8bc85764be82
+board/space/connection/Chameleon	option Board Size/15x15	a3520b09c0145584
+board/space/connection/Chameleon	option Board Size/16x16	81508a1dd635ab13
+board/space/connection/Chameleon	option Board Size/17x17	18b0b29bebbcc03d
+board/space/connection/Chameleon	option Board Size/18x18	93aa9bc2f98bf40f
+board/space/connection/Chameleon	option Board Size/19x19	6eada60f6d2464c8
+board/space/connection/Coil	option Board Shape/Limping-corners	6f57b8210274897a
+board/space/connection/Coil	option Board Size/12	1fc4be051916c0dc
+board/space/connection/ConHex	default	c3c7e4edb54fe0d6
+board/space/connection/Crossway	default	ad3758d3ce7e3e55
+board/space/connection/Crossway	option Board Size/13x13	3a5b323a73c83c70
+board/space/connection/Crossway	option Board Size/15x15	86989a24ee743877
+board/space/connection/Diagonal Hex	option Board/Square Diamond	3bb1c1f51d4f7d6a
+board/space/connection/Diagonal Hex	option Board/Triangle Diamond	941c073a27cc841f
+board/space/connection/Diagonal Hex	option Board/Brick Diamond	fa9e5154a3fba7d0
+board/space/connection/Fractal	default	a3d5e0bee16efefc
+board/space/connection/Master Y	default	e1d40fb877769f33
+board/space/connection/Master Y	option Board Size/3	744e01fc64c5913a
+board/space/connection/Master Y	option Board Size/4	294ab6e79135800a
+board/space/connection/Master Y	option Board Size/5	6af0609987891c9a
+board/space/connection/Master Y	option Board Size/6	13f9111c067a74a2
+board/space/connection/Master Y	option Board Size/7	5585945ef699a29e
+board/space/connection/Master Y	option Board Size/8	22a17570be43e73a
+board/space/connection/Master Y	option Board Size/9	1fc343dc105662f1
+board/space/connection/Master Y	option Board Size/10	7aaf789076da3271
+board/space/connection/Master Y	option Board Size/11	414dbdbcc33018aa
+board/space/connection/Master Y	option Board Size/12	6ae46c3fdaa4bcec
+board/space/connection/Master Y	option Board Size/14	d96d4b62f9a68e2e
+board/space/connection/Master Y	option Board Size/15	cda777ad747b7d1a
+board/space/connection/Master Y	option Board Size/16	0130c96be6ef9461
+board/space/connection/Master Y	option Board Size/17	2fc44246ca446db8
+board/space/connection/Master Y	option Board Size/18	fc15c53b5907041e
+board/space/connection/Master Y	option Board Size/19	9df6c83a6c614a89
+board/space/connection/Master Y	option Board Size/20	a96ff97726046ffa
+board/space/connection/Master Y	option Board Size/21	37778b655075dc28
+board/space/connection/Onyx	default	f189e736f2b785e8
+board/space/connection/Pippinzip	option Board Size/6	e35b1dc62c2237a4
+board/space/connection/Pippinzip	option Board Size/10	04803a11ea32f94c
+board/space/connection/Pippinzip	option Board Size/11	ce978e594b6205e7
+board/space/connection/Pippinzip	option Board Size/12	68465849e5c2a794
+board/space/connection/Pippinzip	option Board Size/14	1ab4fb5bce6b0a32
+board/space/connection/Pippinzip	option Board Size/16	3c2b64d396f9c707
+board/space/connection/Pippinzip	option Board Size/17	862aeb5e31e8d7ba
+board/space/connection/Pippinzip	option Board Size/18	309a6d479caebf50
+board/space/connection/Trax	default	f62d16e723036ef8
+board/space/group/Abrobad	default	678cf49f18527a4a
+board/space/group/Abrobad	option Board Size/Limping Hex 4-5	c127ec30bfc3f36b
+board/space/group/Abrobad	option Board Size/Limping Hex 5-6	eb3f0afc4e072156
+board/space/group/Abrobad	option Board Size/Limping Hex 6-7	5c5e25f60b2a23f6
+board/space/group/Abrobad	option Board Size/Limping Hex 8-9	10933508fb10113b
+board/space/group/Abrobad	option Board Size/Limping Hex 9-10	a1df8342fa196ad8
+board/space/group/Brain Coral	option Size/11 (120 moves each)	874242ddbb6dd8f4
+board/space/group/Brain Coral	option Board Grid/TriSquare connections to edge All directions - Orthogonal only form groups	84798f97c8bad2c8
+board/space/group/Brain Coral	option Board Grid/Hex Double Limping	d36ba4c77c740b53
+board/space/group/Gygoreg	default	84490cde1a79e4ae
+board/space/group/Gygoreg	option Board Size/4	49866662e657ecbc
+board/space/group/Gygoreg	option Board Size/6	24c68b5fed83c1b8
+board/space/group/Gygoreg	option Board Size/8	2d1c0b7288e3b091
+board/space/group/Hermit	option Board Type/Hex 2	b02a316ea54de6fd
+board/space/group/Hermit	option Board Type/Hex 3	f6b53be386f607e8
+board/space/group/Hermit	option Board Type/Kensington 1	95cb4b266552a0f0
+board/space/group/Hermit	option Board Type/Kensington 2	823f98f9fee09eda
+board/space/group/Make Muster	default	5cfa897c64b27460
+board/space/group/Make Muster	option Board Size/Muster 2	b109fe361eb1b63a
+board/space/group/Make Muster	option Board Size/Muster 2+	5efb8f1b9748d4e2
+board/space/group/Make Muster	option Board Size/Muster 3+	12bd3ba465a26a31
+board/space/group/Make Muster	option Board Size/Muster 4	b7ae8e09b2b539f3
+board/space/group/Make Muster	option Board Size/Muster 4+	bae4583b14f51a3f
+board/space/group/Make Muster	option Board Size/Muster 5	4cf74379251d0581
+board/space/group/Make Muster	option Board Size/Muster 5+	59fb7ef2e9fae108
+board/space/group/Make Muster	option Board Size/Muster 6	ee3663dd23adb725
+board/space/group/Make Muster	option Board Size/Muster 6+	de54fca9d74c4c06
+board/space/group/Make Muster	option Board Size/Diagonal 3+	be56c3a569c88008
+board/space/group/Make Muster	option Board Size/Diagonal 4+	ab9c7684044d7c7b
+board/space/group/Make Muster	option Board Size/Diagonal 5+	19bd64a8e5642942
+board/space/group/Make Muster	option Board Size/Diagonal 6+	6316db7337c98ab2
+board/space/group/Make Muster	option Board Size/Diagonal 7+	d3c061ccd1cab020
+board/space/group/Make Muster	option Orientation/Orthogonal	d9b5a1e9f628415e
+board/space/group/Make Muster	option Orientation/Diagonal	839a70b8911adf19
+board/space/group/Manalath	default	191981cec8c54079
+board/space/group/Meridians	default	ea4ace221fb252d2
+board/space/group/Meridians	option Board Size/5 6	fbe4c0652a872c1f
+board/space/group/Meridians	option Board Size/7 8	84b0fcd378f8fc70
+board/space/group/Odd	option Board Size/3	9bb656e0c92466b7
+board/space/group/Odd	option Board Size/4	790da8d187812329
+board/space/group/Odd	option Board Size/6	03652d74b023edb1
+board/space/group/Odd	option Board Size/7	9f94e7bad775f29f
+board/space/group/Odd	option Board Size/8	c04bfd74005eb996
+board/space/group/Odd	option Board Size/9	efd1f67df2b5ae09
+board/space/group/Odd	option Board Size/10	de4be497972bd4f3
+board/space/group/Odd	option Board Size/11	c3d04d72a119a6b0
+board/space/group/Odd	option Board Size/12	e5c1443a0430167c
+board/space/group/RootZone	option Board Size/Hex 8-10	3ba9ea11598fcf0d
+board/space/group/RootZone	option Board Size/Hex 10-12	e53e7546bcc0affc
+board/space/group/Vigilance	default	987dd3b8cd999c29
+board/space/group/Vigilance	option Size/SQ-3 (36) Adjacent	4e0a0d4b1274abaf
+board/space/group/Vigilance	option Size/SQ-5 (100) Adjacent	b50e3c093b3b3ec3
+board/space/group/Vigilance	option Size/SQ-6 (144) Adjacent	4276b2e883b75c46
+board/space/group/Vigilance	option Size/Hex XS (39)	f443750387d8564a
+board/space/group/Vigilance	option Size/Hex S  (48)	0ab2824a34f1bd9a
+board/space/group/Vigilance	option Size/Hex L  (96)	04c3f1f2613f2121
+board/space/group/Vigilance	option Size/Hex XL (126)	41cf5e71584e6d9e
+board/space/group/Vigilance	option Size/Hex XXL (156)	b5c37b2660e80eab
+board/space/line/3D Tic-Tac-Toe	default	ed9eab970a85d867
+board/space/line/3D Tic-Tac-Toe	option Board Size/4x4x4x4	820b811c8f59ede1
+board/space/line/Achi	default	6bc565bccd944b63
+board/space/line/Agilidade	default	ac93a44ebda9bdec
+board/space/line/Akidada	default	9db7c04c1e6eb171
+board/space/line/Andantino	default	00b3991305d0bee3
+board/space/line/Andantino	option Tiling/Triangle	468bf24f3991f7ae
+board/space/line/Broken Line	option Board/tri	f96698eaa5300349
+board/space/line/Callanish	option Board Size/Missing Corners	e8e52c1c9a619ac0
+board/space/line/Complica	default	1a80851018cfc6ec
+board/space/line/Connect Four	default	9ee2fce656c7d722
+board/space/line/Dig Dig	default	7a30303ec44bfcb2
+board/space/line/Fettas	default	d4226f9f3840894b
+board/space/line/Gurgaldaj	default	6c81ca4b0fe50482
+board/space/line/Jeson Zam	default	caa1af41e127a9ad
+board/space/line/Millieu	default	19543e522365fdd6
+board/space/line/Morabaraba	default	2610320e901093cc
+board/space/line/Notakto	default	7393683cdfb699b9
+board/space/line/Nzengue (Small)	default	113d9c8539272ae9
+board/space/line/Pentalath	default	5a919cf0ea9b1c23
+board/space/line/Picaria	option Board/13 Sites	b2fae856f734aaa7
+board/space/line/Queen's Four	default	f66c3de127b72ce6
+board/space/line/Roll-Ing to Four	default	cce058d537785d86
+board/space/line/Score Four	default	2694ff5e4765b2c5
+board/space/line/Six-Penny Madell	default	41235517e0583621
+board/space/line/Spline	option Board Size/2x2	46cf786e9923a656
+board/space/line/Spline	option Board Size/3x3	dd0a68011e3484d5
+board/space/line/Spline	option Board Size/5x5	2d1983e27b79ff40
+board/space/line/Spline	option Board Size/6x6	4f1fab863be514e4
+board/space/line/Spline	option Board Size/7x7	be8558dfa6dcaf17
+board/space/line/Spline	option Board Size/8x8	5bf86a12ecfa155c
+board/space/line/Spline	option Board Size/9x9	44af0018fb2db2bb
+board/space/line/Symbol S.2	default	34b6ca133377d0ef
+board/space/line/Taktik	default	e98f382df69f4399
+board/space/line/Taktik	option Board Size/5x10	490c622bb53f5019
+board/space/line/Tavan Tal	default	5d76803230f00b40
+board/space/line/Tic Tactics	default	54e22d30523388bc
+board/space/line/Tic-Tac-Mo	default	5722787aa38d42ad
+board/space/line/Traffic Lights	default	a2c976dc67ab4ef1
+board/space/line/Tsoro Yemutatu (Triangle)	default	461785282b8946f7
+board/space/line/Twelve Men's Morris	option Board/Without Diagonal	2364e69bd10c8fdc
+board/space/line/Ultimate Tic-Tac-Toe	default	c6fffd85d274869a
+board/space/line/Vertiges	default	00f46af749014e1c
+board/space/line/Xonin Shatar (Complex)	default	6abf7ec16cb42269
+board/space/line/Zurgaan Tal	default	814fdbe1c713bae0
+board/space/pattern/Archworm	default	64364af8117555bd
+board/space/pattern/Archworm	option Board/Canoe 2003	6a7bd71e859a89ad
+board/space/pattern/Archworm	option Board/Archworm 2018-04-20 (129) - original	b7ac61c50ed7c6a9
+board/space/pattern/Archworm	option Board/Archworm Cairo (46)	dbed11230752cc12
+board/space/pattern/Archworm	option Board/Hex 6-hole (63)	c947689d9841d1df
+board/space/pattern/Azteka	default	def80b60ae43b701
+board/space/pattern/Diamond	default	6d558e055a5eb37d
+board/space/pattern/Upper Hand	default	8edad37810e6dbc7
+board/space/territory/Goats Wintering	default	98b8e8bdcd58619a
+board/space/territory/Goats Wintering	option Board Size/4x4	e2d2a81b9206e9ca
+board/space/territory/Goats Wintering	option Board Size/5x5	d101ce293b3e60af
+board/space/territory/Goats Wintering	option Board Size/6x6	6eb6682eb31de7ad
+board/space/territory/Goats Wintering	option Board Size/7x7	7fbaaef445749051
+board/space/territory/Goats Wintering	option Board Size/8x8	457436a52fb3d770
+board/space/territory/Goats Wintering	option Board Size/9x9	df71128ed72f1ad4
+board/space/territory/HexGo	option Board Size/Order 8	1d1703d9ea3c4455
+board/space/territory/HexGo	option Board Size/Order 9	b564cf478b3661a3
+board/space/territory/HexGo	option Board Size/Order 10	1a4adcb589219631
+board/space/territory/HexGo	option Board Size/Order 11	2b0d4adf8897f508
+board/space/territory/HexGo	option Board Size/Order 12	35c2528e55d9d9b7
+board/space/territory/HexTrike	option Board Size/13	89f82d837b3b08fc
+board/space/territory/HexTrike	option Board Size/14	15a5010eda560234
+board/space/territory/HexTrike	option Board Size/15	b204eb4cac6d8785
+board/space/territory/HexTrike	option Board Size/16	be66c1d595e68c4d
+board/space/territory/HexTrike	option Board Size/17	afa9f33b544a8b09
+board/space/territory/HexTrike	option Board Size/18	3fbe180c72491444
+board/space/territory/HexTrike	option Board Size/19	b6cb5d4600140d62
+board/space/territory/Inkblots	default	d9d7997c58e80402
+board/space/territory/Inkblots	option Board Size/3	53f0658f4ed28ce8
+board/space/territory/Inkblots	option Board Size/5	165ebe65dfab535d
+board/space/territory/Inkblots	option Board Size/6	240f180e3e44b475
+board/space/territory/Inkblots	option Board Size/8	ad4da60a9121d7d6
+board/space/territory/Inkblots	option Board Size/9	fd2576a6bc6a3f09
+board/space/territory/Inkblots	option Board Size/10	1d2dfb53a84bbee3
+board/space/territory/Inkblots	option Board Size/11	e2bc51d7942f7a18
+board/space/territory/Inkblots	option Board Size/12	4c8d96fd810a4289
+board/space/territory/Inkblots	option Board Size/13	a9693d4b2cf3a29b
+board/space/territory/Inkblots	option Board Size/14	77d9eb39516b9904
+board/space/territory/Inkblots	option Board Size/15	9710f5e5bfee9771
+board/space/territory/Inkblots	option Board Size/16	160aa7fb562c74bf
+board/space/territory/Inkblots	option Board Size/17	05e2113a679620a7
+board/space/territory/Inkblots	option Board Size/18	f75ac42ca25e23c4
+board/space/territory/Inkblots	option Board Size/19	44d213be27f3ae89
+board/space/territory/Lava	option Board Size/5	f05575467846c465
+board/space/territory/Lifeline	default	c39f6b5749c86935
+board/space/territory/Lifeline	option Board Size/3	151179661f1ba0d1
+board/space/territory/Lifeline	option Board Size/4	109e7e1f51c1dd2b
+board/space/territory/Lifeline	option Board Size/5	d5c426141003f5c7
+board/space/territory/Lifeline	option Board Size/6	1bec04e32e727853
+board/space/territory/Lifeline	option Board Size/8	d5d7c0553a191901
+board/space/territory/Lifeline	option Board Size/9	86710b7d4c2322a3
+board/space/territory/Lifeline	option Board Size/10	45bfc846cc503cf4
+board/space/territory/Lifeline	option Board Size/11	17620d7f9b316ca2
+board/space/territory/Lifeline	option Board Size/12	1172bcdd8310d5b4
+board/space/territory/MacBeth	default	7bc7870bb2e13211
+board/space/territory/Quathaxx	default	ef275e082584d70e
+board/space/territory/Refugia	default	d344cbee53c44432
+board/space/territory/Refugia	option Board Size/Hex 2-3	049f31977e665d10
+board/space/territory/Refugia	option Board Size/Hex 3-5	6455c6c394a26f50
+board/space/territory/Refugia	option Board Size/Hex 4-5	83274c6f57390298
+board/space/territory/Refugia	option Board Size/Hex 5-6	3c04e0d72f76f91e
+board/space/territory/Refugia	option Board Size/Hex 5-7	43e10b416864c41a
+board/space/territory/Refugia	option Board Size/Hex 6-7	1bf28c30ca64cc5a
+board/space/territory/Refugia	option Board Size/Hex 6-8	3e415404b186ae1b
+board/space/territory/Residuel	default	3ea8039610b4d8d0
+board/space/territory/Reversi	option Board Size/22x22	ead41fc9ae0162b3
+board/space/territory/Reversi	option Board Size/24x24	1887892cbadb2129
+board/space/territory/Stargazers	default	e31426ff108d25ec
+board/space/territory/Stargazers	option Size/18-Star (63 cells)	7eae55101b22b4ec
+board/space/territory/Stargazers	option Size/27-Star (111 cells)	cbe3a939f4c601a5
+board/war/custodial/AlmaTafl	default	87a73c251e7e15e8
+board/war/custodial/Awithlaknakwe	default	622afedc83f2524f
+board/war/custodial/Bizingo	default	009b520839795910
+board/war/custodial/Boseog Gonu	default	c977d76a254a00f2
+board/war/custodial/Castello	default	af24078e6220c9d9
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/Kowalski 10x11	531c1d3e93658c4e
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/Kowalski 8x12	73a77b1c0fc48ed3
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/Bell 8x7	dc86fdc72bafb56e
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/8x9 (Kharebga Rules)	5ff3a1812727c1cd
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/11x16 (Kharebga Rules)	db47e02d59db12b3
+board/war/custodial/Ludus Latrunculorum	option Suggested Variants/11x12 (Kharebga Rules)	a1f6c2a079df17ea
+board/war/custodial/Poprad Game	option Suggested Variants/17x18 (Kharebga Rules)	00efb97f694935c7
+board/war/direction/linear/Fanorona	default	e8e7d985694c049c
+board/war/direction/push/Shobu	default	1dd7d33aceec903d
+board/war/leaping/diagonal/Alquerkonane	option Rows/2	3649505e03a89e6f
+board/war/leaping/diagonal/Alquerkonane	option Rows/5	e920fce27b19ee88
+board/war/leaping/diagonal/Alquerkonane	option Rows/7	941cdc5bae31a94f
+board/war/leaping/diagonal/Alquerkonane	option Rows/8	f4dcd03b14e27371
+board/war/leaping/diagonal/Alquerkonane	option Rows/9	767f724fe370928d
+board/war/leaping/diagonal/Alquerkonane	option Rows/10	7e11cf5d3118827a
+board/war/leaping/diagonal/Dama (Philippines)	default	8f75c2085e47d988
+board/war/leaping/diagonal/Lasca	option Board/Lasca	58b07b16e1fa2179
+board/war/leaping/lines/Awithlaknan Mosona	default	21edea8dc2274da8
+board/war/leaping/lines/Bara Guti (Bihar)	default	62e79b2aa428b9cd
+board/war/leaping/lines/Bis Gutiya	default	5c0d7f6bdbf32555
+board/war/leaping/lines/Challis Ghutia (Titagarh)	default	69e4407988151e63
+board/war/leaping/lines/Claim Jumpers	option Board Size/Square 3 omni (13)	669815e57296b71d
+board/war/leaping/lines/Claim Jumpers	option Board Size/Square 4 omni (25)	3da906ba189790e6
+board/war/leaping/lines/Claim Jumpers	option Board Size/Hex 6-7 (108)	092c036095c28cb7
+board/war/leaping/lines/Claim Jumpers	option Board Size/Equiversi 6-8 (126)	e189fa2f2a83576c
+board/war/leaping/lines/Claim Jumpers	option Board Size/Square 5 omni (41)	c803c9745af3c339
+board/war/leaping/lines/Claim Jumpers	option Board Size/Square 6 omni (61)	5abfa52db8d7b108
+board/war/leaping/lines/Claim Jumpers	option Board Size/Square 7 omni (85)	bc9083f5baab89cb
+board/war/leaping/lines/Crand	default	dde107d730f8c907
+board/war/leaping/lines/Dablot Prejjesne	default	83dda0fea8f5ad73
+board/war/leaping/lines/Dash Guti	default	c52a186b0121a8bb
+board/war/leaping/lines/Egara Guti	default	8ca9eb6a6f31eb4b
+board/war/leaping/lines/Felli	default	4ea3aee7cd7d0a37
+board/war/leaping/lines/Game of Solomon	default	a96b9db61e7973a5
+board/war/leaping/lines/Gol Ekuish	default	1fc9c44672717122
+board/war/leaping/lines/Kaua Dorki	default	378b09dcaa60de6b
+board/war/leaping/lines/Kolowis Awithlaknannai	default	79e830ffb647a4d2
+board/war/leaping/lines/Lau Kata Kati	default	d59c6081ce05aaee
+board/war/leaping/lines/Mogul Putt'han	option Start/Nineteen Pieces	487e351455cac9d8
+board/war/leaping/lines/Mughal Pathan	default	d9777ac486ca6e1d
+board/war/leaping/lines/Padaivettu	default	8a23c31979b36b1d
+board/war/leaping/lines/Pam Pait	default	97d67c7b4c30992d
+board/war/leaping/lines/Pasang	default	fb619e2dd51d173d
+board/war/leaping/lines/Pretwa	default	b2c2430a0bdd79db
+board/war/leaping/lines/Ram Tir	default	6ebab699bed4403c
+board/war/leaping/lines/Satoel	default	9919a853145e9010
+board/war/leaping/lines/Terhuchu	default	80691ce07b37468b
+board/war/leaping/lines/Throngs	default	5733710c603296f4
+board/war/leaping/lines/Throngs	option Boards/Throngs 93-Node	235968a33ae7a7da
+board/war/leaping/lines/Throngs	option Boards/Ragged Hex 87-Node	3429cf4a802bb4bb
+board/war/leaping/lines/Throngs	option Boards/Ragged Hex 153-Node	f90ba0bb4b32a07d
+board/war/leaping/orthogonal/Caturvimsatikosthakatmiki Krida	default	b92794980cacd397
+board/war/leaping/orthogonal/Laram Wali	default	6dba3f2802278fdb
+board/war/leaping/orthogonal/Laram Wali	option Board Size/1	505e286eb4f3fe1e
+board/war/leaping/orthogonal/Laram Wali	option Board Size/2	35fc31bb140438a3
+board/war/leaping/orthogonal/Laram Wali	option Board Size/4	bb6277e2530d7fbf
+board/war/leaping/orthogonal/Laram Wali	option Board Size/5	0691722976b4362c
+board/war/leaping/orthogonal/Laram Wali	option Board Size/6	15b96e6217336eec
+board/war/leaping/orthogonal/Laram Wali	option Board Size/7	3176fb2154538918
+board/war/leaping/orthogonal/Laram Wali	option Board Size/8	199cef25c5d603fd
+board/war/leaping/orthogonal/Laram Wali	option Board Size/9	6bdf089c9f9a9c49
+board/war/leaping/orthogonal/Laram Wali	option Board Size/10	f10bc05e6d3ddd3c
+board/war/leaping/orthogonal/Louis XVI	default	12de48a29345c420
+board/war/leaping/orthogonal/Queah Game	default	0c645196c796e28a
+board/war/leaping/orthogonal/Xarajlt	default	c7327f12928e079d
+board/war/replacement/checkmate/chaturanga/Shatranj al-Husun	default	3ed5ee84a00d8c8f
+board/war/replacement/checkmate/chaturanga/Shatranj al-Kabir	default	e5bb02da6edf4df3
+board/war/replacement/checkmate/chaturanga/Shatranj al-Mustatila	default	5286590ab2a0ed7c
+board/war/replacement/checkmate/chaturanga/Shatranj ar-Rumiya	default	767147207904273d
+board/war/replacement/checkmate/chaturanga/Shatranj ar-Rumiya	option Variant/Al-Amuli	3a88538e9e33f751
+board/war/replacement/checkmate/chess/1D Chess	option BoardSize/9	541e16de0fb328f9
+board/war/replacement/checkmate/chess/Brusky Chess	default	29dd4fa11ae353a4
+board/war/replacement/checkmate/chess/De Vasa Chess	option Board Rows/8	21186ded05b9fc3b
+board/war/replacement/checkmate/chess/Double Chess	default	38838ffef23c32e1
+board/war/replacement/checkmate/chess/Dragonchess	default	e1ee629566aaba70
+board/war/replacement/checkmate/chess/Four-Player Chess	default	4cd6a0c1e848cb73
+board/war/replacement/checkmate/chess/Four-Player Chess	option Players/8	68f71058a4596d4d
+board/war/replacement/checkmate/chess/Nodal Chess	default	bbcf7dbed59f4981
+board/war/replacement/checkmate/chess/Omega Chess	default	beaad12889a069cd
+board/war/replacement/checkmate/chess/Russian Fortress Chess	default	7ccb017f88eda3ae
+board/war/replacement/checkmate/chess/Shafran Chess	default	4e2abaf9c30b5a24
+board/war/replacement/checkmate/chess/Social Distance Chess	default	ad3b756b91ea9e6c
+board/war/replacement/checkmate/chess/Starchess	default	23626aaacc956a3b
+board/war/replacement/checkmate/chess/Viking Chess	default	b73cde959c16b3fd
+board/war/replacement/checkmate/shogi/Hexshogi	default	817ca29522f21d2b
+board/war/replacement/checkmate/shogi/Tai Shogi	default	1b4a9dfd14c2b3fb
+board/war/replacement/checkmate/shogi/Taikyoku Shogi	default	4853bcc21ef2f790
+board/war/replacement/checkmate/xiangqi/Janggi	default	3bdbd20b477f1e10
+board/war/replacement/checkmate/xiangqi/Xiang Hex	default	2bf075e65bc96fac
+board/war/replacement/eliminate/all/A K'aak'il	default	fc21c140a37f9e4f
+board/war/replacement/eliminate/all/A K'aak'il	option Players/10	4a56c15c5f27ff3c
+board/war/replacement/eliminate/all/A K'aak'il	option Players/16	d8d9cbeb7a9be86d
+board/war/replacement/eliminate/all/At-Tab wa-d-Dukk	default	70c089c2a8de82e0
+board/war/replacement/eliminate/all/At-Tab wa-d-Dukk	option Board Size/19	f4db27b54fc5d586
+board/war/replacement/eliminate/all/At-Tab wa-d-Dukk	option Board Size/21	5d09e928105f8563
+board/war/replacement/eliminate/all/At-Tab wa-d-Dukk	option Board Size/29	a202ebbc379e14c0
+board/war/replacement/eliminate/all/Awangdu	default	e17941f6c76414f1
+board/war/replacement/eliminate/all/Battleships	default	4f12f4f1bb939c27
+board/war/replacement/eliminate/all/Boolik	default	92ede4d2fac0f4d6
+board/war/replacement/eliminate/all/Boxijn Barildaan	default	ae03bcc3082a4910
+board/war/replacement/eliminate/all/Daldos	default	e4c6e2c5b1270cd5
+board/war/replacement/eliminate/all/Daldosa	default	8f6b78fe8d9f1b1f
+board/war/replacement/eliminate/all/Deleb	default	dcf56532459892fd
+board/war/replacement/eliminate/all/Deleb	option Board Size/10	beffad4894c8c324
+board/war/replacement/eliminate/all/Deleb	option Board Size/30	3368caf1d5401bb0
+board/war/replacement/eliminate/all/Deleb	option Board Size/40	2749afb7a71648a9
+board/war/replacement/eliminate/all/Deleb	option Board Size/50	cd8816e046b59440
+board/war/replacement/eliminate/all/Deleb	option Board Size/60	306f3f47ff5043d7
+board/war/replacement/eliminate/all/Deleb	option Board Size/70	ad083c4cfb418ca2
+board/war/replacement/eliminate/all/Deleb	option Board Size/80	a63c9217b56280c6
+board/war/replacement/eliminate/all/Deleb	option Board Size/90	fdfdb996d4692b39
+board/war/replacement/eliminate/all/Deleb	option Board Size/100	03972997bff07ff6
+board/war/replacement/eliminate/all/Diagonals (2002)	default	8b884b42e6d5b471
+board/war/replacement/eliminate/all/Fang	default	245ccc784e6297fe
+board/war/replacement/eliminate/all/Issiren	default	6ba41d808727c987
+board/war/replacement/eliminate/all/Kioz	default	55e302434c664e13
+board/war/replacement/eliminate/all/Kiust Oyun	default	4d00a9cf83075f35
+board/war/replacement/eliminate/all/Los Palos	default	228c23c213b0c298
+board/war/replacement/eliminate/all/Mapuche Game	default	28fc51a0c00a2427
+board/war/replacement/eliminate/all/Mehen	default	1cd6308894dd6b5f
+board/war/replacement/eliminate/all/MensaSpiel	default	b63bf1fe94286993
+board/war/replacement/eliminate/all/Puluc	default	40e44cec1b2c6079
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/11	68181afe0de49dd7
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/13	73b58ff89f43db1f
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/14	93cf00a8915cec55
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/15	afbebe089922f5a4
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/16	945eb7b7809e0b74
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/17	2304e63bef91e1bd
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/18	d319e9fbdbb1820a
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/19	d33fef443478d21c
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/21	a72b03abd2d1c47b
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/22	3b32bfad4c30d03d
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/23	c16bf42ce0d2b6be
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/24	682d65183f4c14d4
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/25	b1b21cd69b6c54df
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/26	f2a71c9796914472
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/27	aa9656391447e20e
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/28	0e1110a8d717c3b5
+board/war/replacement/eliminate/all/Sig (Mauritania)	option Board Size/29	736999ab50a7662a
+board/war/replacement/eliminate/all/Sig (Mzab)	option Board Size/5	f95634eeed999357
+board/war/replacement/eliminate/all/Sig (Mzab)	option Board Size/6	9eed9363f2b6f78c
+board/war/replacement/eliminate/all/Sig (Mzab)	option Board Size/7	b6db955257553191
+board/war/replacement/eliminate/all/Sig (Mzab)	option Board Size/8	34893ff3f28ac27d
+board/war/replacement/eliminate/all/Sig (Mzab)	option Board Size/9	a52cd8a2643983f9
+board/war/replacement/eliminate/all/Sig (Tidikelt)	default	0fb40f11b88edbd0
+board/war/replacement/eliminate/all/Surakarta	option Version/Experimental 6x9	7508ba2c739a152f
+board/war/replacement/eliminate/all/Surakarta	option Version/Experimental 9x6 (A)	fe90ab1dd6007ae6
+board/war/replacement/eliminate/all/Surakarta	option Version/Experimental 12x8	ab371afc14a2c98e
+board/war/replacement/eliminate/all/Surakarta	option Version/Triangular 4	acca34a86b598420
+board/war/replacement/eliminate/all/Surakarta	option Version/Triangular 7	17ff6f4cbfb7aa18
+board/war/replacement/eliminate/all/Tablas Astronomias	default	4aec8d1463822081
+board/war/replacement/eliminate/all/Tibetan Jiuqi	default	4294b033c25d9bca
+board/war/replacement/eliminate/all/Toono	default	79e10747b02be64b
+board/war/replacement/eliminate/all/Triple Tangle	default	02578db26dab5143
+board/war/replacement/eliminate/all/Udat Pagada	default	2da67c0120583bb6
+board/war/replacement/eliminate/target/Kriegsspiel	default	9c14f36d0ee371d4
+board/war/replacement/eliminate/target/L'attaque	default	8569d9070566989d
+board/war/replacement/eliminate/target/Let's Catch the Lion	default	5890c5035acc2ca3
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/Close Quarters (2-player, hexagon)	5ba5a43c4beec650
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/River Crossing (2-player, hexagon)	4625f2e02a80d5a9
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/Canyon Pass (2-player, square)	9b55e074bec25c67
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/Gridlock (2-player, square)	19ec8e2706628e17
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/Tiny Island (2-player, square)	16ca59268acd61fe
+board/war/replacement/eliminate/target/Mini Wars	option Scenario/Random Large Map (2-player, square)	954e4902308262e4
+board/war/replacement/eliminate/target/Rithmomachia	default	1d852fced7f9bdc8
+board/war/replacement/eliminate/target/Vanguard	default	3b6a57874b826263
+board/war/replacement/stalemate/Clobber	option Columns/3	bba584a76d3e644c
+board/war/replacement/stalemate/Clobber	option Columns/5	60961bbaf1fa881e
+board/war/replacement/stalemate/Clobber	option Columns/7	2613dad1a3c1c0b5
+board/war/replacement/stalemate/Clobber	option Columns/8	a7aa44b1c91cd4c8
+board/war/replacement/stalemate/Clobber	option Columns/9	65255cefcbab513f
+board/war/replacement/stalemate/Clobber	option Columns/19	79cffcfa2dcbb71a
+experimental/Allemande	default	7e3abf33cb2eb71b
+experimental/Allemande	option Boards/Order 5	d81d08369e01912b
+experimental/Allemande	option Boards/Order 9	2cb2498c769ddbd9
+experimental/Allemande	option Boards/Order 13	e4bb775bf01d0cfb
+experimental/Allemande	option Boards/Order 19	a05f437c43bdd6ae
+experimental/Chains of Thought	option Board/TriSquare 4	4507c1f13092340e
+experimental/Chains of Thought	option Board/TriSquare 6*	4e3acb8f1a1fb430
+experimental/Chains of Thought	option Board/TriSquare 8	955fd16b3129f6bf
+experimental/Dogtown Clans	default	1571112e20c85b1d
+experimental/Dogtown Clans	option Board Size/XSmall	478c6b28d121f541
+experimental/Dogtown Clans	option Board Size/M	cafa32b840f1dedb
+experimental/Dogtown Clans	option Board Size/L	484ef33d1c86c54a
+experimental/Dogtown Clans	option Board Size/XL	8bbaf8190a7c1c4a
+experimental/Dogtown Clans	option Board Size/XXL	41b1dbab782efc0d
+experimental/Double-Run Stone	option Board Grid/TriSquare Omni	14c9176df1527949
+experimental/Double-Run Stone	option Board Grid/Icosahedron	54b4de7bcf1b59e1
+experimental/Faraday	option Board Grid/TriSquare Omni	36e78d35cd8590d5
+experimental/Flowers	default	6be1737fcd53b7a4
+experimental/Goldilocks Stones	option Board Size/Order 9	82607b73ccfe90b9
+experimental/Goldilocks Stones	option Board Size/Order 11	e605d0edec3e9697
+experimental/Hordes Realm	default	dae25759aba39aae
+experimental/Hordes Realm	option Board Size/Order 8 hexagon	3d12dad74a50c2e2
+experimental/Hordes Realm	option Board Size/Order 7 hexagon	f7df5d5e60346055
+experimental/Hordes Realm	option Board Size/Order 6 hexagon	2a1ca48d1a3007c8
+experimental/Hordes Realm	option Board Size/Order 5 hexagon	f4f5071f236a815e
+experimental/Hordes Realm	option Board Size/Order 9 square	34ed7f2e29ccca5f
+experimental/Hordes Realm	option Board Size/Order 7 square	912337090779843f
+experimental/Morpharaoh	default	0a7c0debc22919ac
+experimental/Morpharaoh	option Board Size/Order 2	cd30dd709325250d
+experimental/Mutant Y^3	default	d0dd6d17d4e3764d
+experimental/Mutant Y^3	option Board/Y^3 permuted Order 3	c43aa1d29661caf4
+experimental/Netted	option Board Size/Order 2	b6849038ad2ecc4e
+experimental/Parry	option Board Size/Cairo 1 (dual 48)	77472ce963431076
+experimental/Polypods	option Board/Square 5-6	479836ba4a0aa440
+experimental/Polypods	option Board/Square 5-7	ad25ed3bf9961ec0
+experimental/Polypods	option Board/Hex 3	80221975b4e93866
+experimental/Polypods	option Board/Hex 3,4*	d5c239309e4a732f
+experimental/Polypods	option Board/Hex 4	def958c5825bd772
+experimental/Polypods	option Board/Hex 4,5**	2495855ac777a792
+experimental/Polypods	option Board/Hex 5	390256a26f8d2f71
+experimental/Polypods	option Board/Hex 5,6	9def305b31d2f123
+experimental/Rascals	option Board/4 Diamond	89c646b9ab6e49af
+experimental/Rascals	option Board/6 Diamond	4c21b6a9d1d81f5a
+experimental/Rascals	option Board/8 Diamond	e9ef82bf79d51c59
+experimental/Rascals	option Board/10 Diamond	760d9e3a4b82521c
+experimental/Sprout-R-Out	option Board Size/Hex 6 (91)	127de1432039a028
+experimental/Sprout-R-Out	option Board Size/Triangle 9 (45)	18b0b77399e4eb43
+experimental/Sprout-R-Out	option Board Size/Epoxy (39)	c3f3e944703462df
+experimental/Sprout-R-Out	option Board Size/Epoxy (72)	989fac8682aef07f
+experimental/Sprout-R-Out	option Board Size/Square (diagonal-groups) 9 (81)	f83812f1ac1b344f
+experimental/Veloop (Hex)	default	ab0e18c30968e669
+experimental/Veloop (Hex)	option Board/Hex3	0bf1bcf0304598f6
+experimental/Veloop (Hex)	option Board/Hex4	0d1ffef857196991
+experimental/Veloop (Hex)	option Board/Hex 454545	f3eee4a891f50cc6
+experimental/Veloop (Square)	default	6ebc20c6b9510789
+experimental/Veloop (Square)	option Board/5X5 Checkers	acb4c7720baf260d
+experimental/Veloop (Square)	option Board/6X6 Checkers	fd095fcbe83098bd
+experimental/Veloop (Square)	option Board/12x12	4f6eaf9066614b49
+experimental/graph_theory/Ciri Amber	default	c97e79034fc3a997
+experimental/graph_theory/Ciri Amber	option Board/Graph2	b77ef9c1ddcfc81e
+experimental/graph_theory/Ciri Amber	option Board/Graph3	22170f13eb094e6e
+experimental/graph_theory/CrossGeo	default	b47459235d508177
+experimental/graph_theory/CrossGeo	option Board/Graph2	6d6731dca6428b00
+experimental/graph_theory/CrossGeo	option Board/Graph3	f6c78f19f48849b5
+experimental/graph_theory/Ilpion	default	a2934489cd3b1c58
+experimental/graph_theory/Ilpion	option Board/Graph2	0b95baf1a75c7bec
+experimental/graph_theory/LastEdge	default	3f10635b48ab15e2
+experimental/graph_theory/LastEdge	option Board/Graph2	3f334039a3d975e2
+experimental/graph_theory/Line and Cross	default	020f197a9fbf51eb
+experimental/graph_theory/Line and Cross	option Board/Graph2	07a0e62cbe17e2b0
+experimental/graph_theory/Line and Cross	option Board/Graph3	4c557d713489dc88
+experimental/graph_theory/Nedilmarth	default	408786e8f1a1b40e
+experimental/graph_theory/Nedilmarth	option Board/Graph2	5c507791602193dd
+experimental/graph_theory/Nedilmarth	option Board/Graph3	a676c6f78d589c7e
+experimental/graph_theory/Nein Ari	default	287f1d204d8a0114
+experimental/graph_theory/Nein Ari	option Board/Graph2	0944aa0ef97c6387
+experimental/graph_theory/Nein Ari	option Board/Graph3	a75454e648890f92
+experimental/graph_theory/OddEvenTree	default	6e632b05658bc374
+experimental/graph_theory/OddEvenTree	option Board/Graph2	8b62dd972021e736
+experimental/graph_theory/Onek Rong	default	a3471c182a680a52
+experimental/graph_theory/Onek Rong	option Board/Graph2	c0ca660ccb2162a4
+experimental/graph_theory/Onek Rong	option Board/Graph3	108d2c34752a0e15
+experimental/graph_theory/Oriath	option Board/Graph2	f2282d85745094f3
+experimental/graph_theory/Oriath	option Board/Graph3	766da093d333a35a
+experimental/graph_theory/Radran	option Board/Graph2	e3a0e09ecb506d09
+experimental/graph_theory/Radran	option Board/Graph3	bc69620316836fa8
+experimental/graph_theory/SpanRups	default	38f446223e498a22
+experimental/graph_theory/SpanRups	option Version/SpanningTree2	ee912e1c2cec8040
+experimental/graph_theory/SpanRups	option Version/CaterpillarTree1	5ec0368593f2a616
+experimental/graph_theory/SpanRups	option Version/CaterpillarTree2	43dcef6107adcea9
+experimental/graph_theory/Windir	default	6c3f86cf202724f7
+experimental/graph_theory/Windir	option Board/Graph1	934afdf9453f891a
+experimental/graph_theory/Windir	option Board/Graph3	76536ffce244e720
+math/Aksadyuta	default	e20d8dfedbb56f73
+math/Iterated Prisoners Dilemma	default	e7e4b0d95a3cd2a5
+math/Mastermind	default	0cd5d7325c4a1f7f
+math/Mastermind	option Board Size/4 Tries	d5985e746730960e
+math/Mastermind	option Board Size/6 Tries	0435827bf200f36f
+math/Mastermind	option Board Size/8 Tries	4ad332f146b46b7b
+math/Mastermind	option Board Size/10 Tries	a0eac7fb05b29e1f
+math/Mastermind	option Board Size/14 Tries	508babd5bb35b198
+math/Mastermind	option Board Size/16 Tries	fd5e09eb34e0c669
+math/Mastermind	option Board Size/18 Tries	6602566c1e8c4aa8
+math/So Long Sucker	default	10a88c69977ec4f9
+math/graph/CoDi	default	04ee66942a37eef8
+math/graph/DisPath	option Board/Graph2	5e8dc92d2682b962
+math/graph/DisPath	option Board/Graph3	1e942df96c694906
+math/graph/Dots and Boxes	option Board/Square Hexagon	0494105a7097cd3e
+math/graph/Dots and Boxes	option Board/Triangle	b57357e17a29c6a3
+math/graph/Dots and Boxes	option Board/Diamond Triangle	4da55e04121bb7d6
+math/graph/Dots and Boxes	option Board/Square Triangle	326d704b42d7c51d
+math/graph/Dots and Boxes	option Board/Star Triangle	caa46e2da9c1b7c4
+math/graph/Dots and Boxes	option Board/Limping Triangle	96d0cdf1c2be21c7
+math/graph/Dots and Boxes	option Board/Celtic	362c6fe32192f658
+math/graph/Dots and Boxes	option Board/Brick	c6af6d5311f85e56
+math/graph/Dots and Boxes	option Board/Diamond Brick	ba668065caa59e97
+math/graph/Dots and Boxes	option Board/Spiral Brick	1303120e61bf6917
+math/graph/Dots and Boxes	option Board/Limping Brick	2dfd1b9dd26c073f
+math/graph/Dots and Boxes	option Board/Quadhex	2a005913c7d0e8d9
+math/graph/Dots and Boxes	option Board/Tiling 31212	fbc885cc712e70ba
+math/graph/Dots and Boxes	option Board/Tiling 333333_33434	7390044c566d4d95
+math/graph/Dots and Boxes	option Board/Tiling 33336	94fa6d447f4784db
+math/graph/Dots and Boxes	option Board/Tiling 33344	b110c62abddd6a92
+math/graph/Dots and Boxes	option Board/Tiling 3464	5b62d67ab4dc5385
+math/graph/Dots and Boxes	option Board/Tiling 3636	505c4502995ad911
+math/graph/Dots and Boxes	option Board/Tiling 4612	414b876b7bc60d63
+math/graph/Dots and Boxes	option Board/Tiling 488	2ce6149f981b8181
+math/graph/Dots and Boxes	option Dual/Yes	062771081f4ed1da
+math/graph/Hackenbush	default	3c92128e11ff52d7
+math/graph/Hackenbush	option Board/Graph2	bdf1d68adc64d15d
+math/graph/Hackenbush	option Board/Graph3	2594f8b2e04d68f8
+math/graph/Hamiltonian Maze	default	ff4dd83d3dc1e2fe
+math/graph/Hamiltonian Maze	option Board/Graph2	78dc14dc43142e12
+math/graph/Hamiltonian Maze	option Board/Graph3	627a628b86fbe27d
+math/graph/Hamiltonian Maze	option Board/Graph4	d3a579a48b81b68e
+math/graph/Hamiltonian Maze	option Board/Graph5	d9d0a879445ec01e
+math/graph/Hamiltonian Maze	option Board/Graph6	3f5ade36d8963e4a
+math/graph/Hamiltonian Maze	option Board/Graph7	f4bb9a0558ccf072
+math/graph/Hamiltonian Maze	option Board/Graph8	d5ac4f036efe3ac5
+math/graph/Hamiltonian Maze	option Board/Graph9	40a8c84555d22832
+math/graph/Hamiltonian Maze	option Board/Graph10	42663b5ce3fe6c7c
+math/graph/MaxMatch	default	2e50d37c1a6d18d6
+math/graph/Sim	default	f550ddf7d576fb7c
+math/graph/Two-Colour	option Board/Graph1	46f2970be799cb2e
+math/graph/Wagner	default	731256c1f7ed6df5
+math/hand/Morra	default	5ccb4b794c4b046c
+math/hand/Morra	option Players/3	80a8fdf9f3a1179e
+math/nim/Chomp	default	bc51dacd58a398b8
+math/nim/Chomp	option Rows/2	a41585d77040c563
+math/nim/Chomp	option Rows/7	03cffcb6953b2f1d
+math/nim/Chomp	option Rows/8	950c1104244c88b5
+math/nim/Chomp	option Rows/9	5e4b03ce6ef1f87d
+math/nim/Chomp	option Rows/11	1a8ae8e059b877f5
+math/nim/Chomp	option Rows/12	e0f63e1e742ef4db
+math/nim/Chomp	option Rows/13	02054bfb0dd59cf8
+math/nim/Chomp	option Rows/14	66517c6724811a3f
+math/nim/Chomp	option Rows/15	a70256d85b9b1b94
+math/nim/Chomp	option Rows/16	34fd62dc0d0912a2
+math/nim/Chomp	option Rows/17	0c63bd5544e471db
+math/nim/Chomp	option Rows/18	f8dc636ab176b3d2
+math/nim/Chomp	option Rows/19	abb089745a8808f3
+math/nim/Chomp	option Columns/2	168ca0f4a76fa2ad
+math/nim/Chomp	option Columns/9	cb482c892ebd4117
+math/nim/Chomp	option Columns/11	e91ac5535a2bf079
+math/nim/Chomp	option Columns/14	eb722a845417759d
+math/nim/Nim	option Number Piles/3	d397ca6305e46d29
+math/nim/Nim	option Number Piles/11	ac9af28dfd7253e5
+math/nim/Nim	option Number Piles/13	d5ac2a7d6bb3e7cb
+math/nim/Nim	option Number Piles/15	99ea0b01c2c9c9e3
+math/nim/Nim	option Number Piles/17	b298100dd44078e0
+math/nim/Nim	option Number Piles/19	8c4485cba4e33789
+puzzle/deduction/Hoshi	default	8822a60652e1296d
+puzzle/deduction/Kakuro	default	ba9e7bac042cf71f
+puzzle/deduction/Latin Square	option Board Size/21x21	c80f77eb0efe4d54
+puzzle/deduction/Latin Square	option Board Size/23x23	fd4d95d411bd7abd
+puzzle/deduction/Latin Square	option Board Size/26x26	b7ef06384a67bc1a
+puzzle/deduction/Latin Square	option Board Size/27x27	f4cea0feb9bded45
+puzzle/deduction/Latin Square	option Board Size/28x28	880703b2a89b336a
+puzzle/deduction/Latin Square	option Board Size/29x29	53988885641b0772
+puzzle/deduction/Latin Square	option Board Size/30x30	36a34ff1a161895f
+puzzle/deduction/Latin Square	option Board Size/31x31	28c3780aee7e0f22
+puzzle/deduction/Latin Square	option Board Size/32x32	005af508d95fdbbb
+puzzle/deduction/Latin Square	option Board Size/33x33	841e8d0c55596946
+puzzle/deduction/Latin Square	option Board Size/34x34	95587302c0dd6ef9
+puzzle/deduction/Latin Square	option Board Size/35x35	1b5dd917a243f0b5
+puzzle/deduction/Samurai Sudoku	default	821211275311ad2a
+puzzle/deduction/Slitherlink	default	8b584800db9fdb02
+puzzle/deduction/Slitherlink	option Challenge/test	e2a7a5e4d602822b
+puzzle/deduction/Slitherlink	option Challenge/Janko.at	7dff2753213f8685
+puzzle/deduction/Slitherlink	option Challenge/Janko.at Extreme	66acda24366f91e1
+puzzle/deduction/Sujiken	default	af45b94b4247c3b3
+puzzle/deduction/Tridoku	default	6eaf1b6bd6e3aa72
+puzzle/planning/Buttons And Lights	default	2f2eed286e847259
+puzzle/planning/Chase	option Rows/1	4e31385f3014fcb7
+puzzle/planning/Chase	option Rows/2	6638781513304612
+puzzle/planning/Chase	option Rows/4	d745c9ec981b97b8
+puzzle/planning/Chase	option Rows/5	5850990a081b2cd8
+puzzle/planning/Chase	option Rows/6	272ba82f49fe8b03
+puzzle/planning/Chase	option Rows/7	5d165db4a6c11c5c
+puzzle/planning/Chase	option Rows/8	98ee9e2513066d7b
+puzzle/planning/Chase	option Rows/9	4bf3e57101961c74
+puzzle/planning/Chase	option Rows/11	95ca14dd7d096123
+puzzle/planning/Chase	option Rows/12	4131b4cee72e94fd
+puzzle/planning/Chase	option Rows/13	f5ed203c2a9d86b3
+puzzle/planning/Chase	option Rows/14	30c1ac8fbd149afc
+puzzle/planning/Chase	option Rows/15	76061f1737a397e8
+puzzle/planning/Chase	option Rows/16	f15cdb7375572b04
+puzzle/planning/Chase	option Rows/17	04e900c26a3e47c5
+puzzle/planning/Chase	option Rows/18	e472985d04f5243c
+puzzle/planning/Chase	option Rows/19	dcc86b55f6f9083a
+puzzle/planning/Chase	option Rows/21	177d52f9d3ac7276
+puzzle/planning/Chase	option Rows/22	3cadc2745b3b924f
+puzzle/planning/Chase	option Rows/23	554566a6d515b8f6
+puzzle/planning/Chase	option Rows/24	4b5a5493c0b052b5
+puzzle/planning/Chase	option Rows/25	b9fa7720c03e6e21
+puzzle/planning/Chase	option Rows/26	8adba83b8f4b4ae6
+puzzle/planning/Chase	option Rows/27	c53771c9a6a5a614
+puzzle/planning/Chase	option Rows/28	94c92c2dd7ff5a13
+puzzle/planning/Chase	option Rows/29	26df7256267c2078
+puzzle/planning/Chase	option Rows/30	eb82c3c12928d0a2
+puzzle/planning/Chase	option Columns/12	a38d3a41e3ab62db
+puzzle/planning/Chase	option Columns/13	ae2a0f4d1ceaf0e1
+puzzle/planning/Chase	option Columns/15	d70210e13133e25f
+puzzle/planning/Chase	option Columns/16	78b8ef7ec54112c5
+puzzle/planning/Chase	option Columns/17	7428aa5455297087
+puzzle/planning/Chase	option Columns/18	1b131ca327fd4a82
+puzzle/planning/Chase	option Columns/21	bc92adbc583decad
+puzzle/planning/Chase	option Columns/22	fc619d4d30acde86
+puzzle/planning/Chase	option Columns/23	5f15b16ab35d2946
+puzzle/planning/Chase	option Columns/24	db2d258de9f2e088
+puzzle/planning/Chase	option Columns/25	7467d62fc7e0a4d6
+puzzle/planning/Chase	option Columns/26	df94fb1824275b50
+puzzle/planning/Chase	option Columns/27	4bf3e8255ffa597d
+puzzle/planning/Chase	option Columns/28	28c5a182c335f90c
+puzzle/planning/Chase	option Columns/29	4f47108749f32d2d
+puzzle/planning/Chase	option Columns/30	c37210f7bf74a4e2
+puzzle/planning/Chuka	default	dd176c959ab5412f
+puzzle/planning/Mawryngkneng Solitaire Game	default	6cd1fa8c743eb9fe
+puzzle/planning/Maze	default	387014411eeb67a0
+puzzle/planning/Morpion Solitaire	default	26cc6d0f2930b32f
+puzzle/planning/Peg Solitaire	default	e175e164c16eadc8
+puzzle/planning/Peg Solitaire	option Known Variants/European	0739ac526e5cee11
+puzzle/planning/Shisen-Sho	default	525ac66b6262134f
+puzzle/planning/Shisen-Sho	option Size/Medium	ae1c4b693e1e542f
+puzzle/planning/Shisen-Sho	option Size/Large	9677fd6ff2853b0b
+puzzle/planning/Shisen-Sho	option Outer Ring/Yes	f5aab3aa39dabe85
+puzzle/planning/Tchoukaillon	default	211b478659fd99c1
+puzzle/planning/Tchoukaillon	option Start/2	87acb3f72ad82463
+puzzle/planning/Tchoukaillon	option Start/3	ac2557eb7b1c93e9
+puzzle/planning/Tchoukaillon	option Start/5	e4a81f920931e354
+puzzle/planning/Tchoukaillon	option Start/6	93ffa9fa36b540d5
+puzzle/planning/Tchoukaillon	option Start/8	4a0ad698017dac4e

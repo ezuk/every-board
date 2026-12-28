@@ -1,0 +1,29 @@
+// The game of crossing.lud by another hand: on points instead of squares, seen from the other side,
+// and with an ending more that is never needed.
+(game "Soldiers of Five"
+    (players 2)
+    (equipment {
+        (board (square 5) use:Vertex)
+        (piece "Soldier" P1 (or
+            (move Step S (to if:(is Empty (to))))
+            (move Step (directions {SE SW}) (to if:(is Enemy (who at:(to))) (apply (remove (to)))))
+        ))
+        (piece "Soldier" P2 (or
+            (move Step N (to if:(is Empty (to))))
+            (move Step (directions {NE NW}) (to if:(is Enemy (who at:(to))) (apply (remove (to)))))
+        ))
+    })
+    (rules
+        (start {
+            (place "Soldier1" (sites Top))
+            (place "Soldier2" (sites Bottom))
+        })
+        (play (forEach Piece))
+        (end {
+            (if (is In (last To) (sites Bottom)) (result P1 Win))
+            (if (is In (last To) (sites Top)) (result P2 Win))
+            (if (no Pieces Next) (result Mover Win))
+            (if (no Moves Next) (result Mover Win))
+        })
+    )
+)

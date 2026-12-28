@@ -1,0 +1,8 @@
+scenario The second player may take over the side of the first one
+  option Board Size/5x5
+  play C3
+  expect turn P2
+  expect legal swap, A1
+  play swap
+  expect Marker1 on C3
+  expect illegal swap

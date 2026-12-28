@@ -1,0 +1,21 @@
+// Clobber, on a board that stands on its side, won by the last to move.
+(game "Shove"
+    (players 2)
+    (equipment {
+        (board (rectangle 6 5))
+        (piece "White" P1)
+        (piece "Black" P2)
+    })
+    (rules
+        (start {
+            (place "White1" (difference (sites Board) (sites Phase 0)))
+            (place "Black2" (sites Phase 0))
+        })
+        (play (forEach Site (sites Occupied by:Mover)
+            (move Step (from (site)) Orthogonal
+                (to if:(is Enemy (who at:(to))) (apply (remove (to))))
+            )
+        ))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

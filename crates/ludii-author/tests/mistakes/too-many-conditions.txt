@@ -1,0 +1,9 @@
+line 9, column 46: error: (or ...) has too many arguments. A list needs braces around it, even with only one item: { ... }
+    in: (is Line 5)
+    takes: (or <a condition (a)> <a condition (b)>)
+
+line 9, column 73: error: Expected one of Abandon, Crash, Draw, Loss, Tie, Win for 'result' in (result ...), but found 'Winner', which is not a word of the language. Did you mean 'Win'?
+    in: Winner
+    takes: (result <a player, such as P1, Mover or Next (who)> <one of Abandon, Crash, Draw, Loss, Tie, Win (result)>)
+
+2 mistakes

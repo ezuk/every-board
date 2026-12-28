@@ -1,0 +1,47 @@
+// Sowing into the own store, another turn, taking the opposite hole
+//
+// Words: kalah, store, sow into your own store, last seed in the store gives another turn, opposite pit
+// Rules:
+// 1. The board has two rows of four holes with three seeds each. The store on the right belongs to the
+//    first player, the one on the left to the second.
+// 2. A player takes all seeds from an own hole and drops them one by one, counter-clockwise, also into
+//    the own store, but not into the other store.
+// 3. If the last seed falls into the own store, the player moves again.
+// 4. If the last seed falls into an empty hole on the own side and there are seeds in the hole opposite,
+//    the player puts both into the own store.
+// 5. When the player to move has no seed left on the own side, the game ends. Each player also gets the
+//    seeds on the own side. More seeds win.
+// Note: This track goes through the stores. (skipIf ...) leaves out the one of the other player. The
+// hole opposite is as many places on as the board has columns.
+
+(define "Total" (+ (count at:(mapEntry #1)) (count in:(sites #1))))
+(define "Opposite" (if (is Mover P1) (+ (to) 4) (- (to) 4)))
+(define "ToStore" (fromTo (from #1) (to (mapEntry (mover))) count:(count at:#1)))
+
+(game "Small Kalah"
+    (players 2)
+    (equipment {
+        (mancalaBoard 2 4 (track "Track" {0..4 9 8..5} loop:True))
+        (regions P1 (sites Bottom))
+        (regions P2 (sites Top))
+        (map {(pair P1 LastSite) (pair P2 FirstSite)})
+        (piece "Seed" Shared)
+    })
+    (rules
+        (start (set Count 3 to:(union (sites P1) (sites P2))))
+        (play
+            (move Select (from (sites Mover) if:(> (count at:(from)) 0))
+                (then (sow
+                    apply:(if (= (to) (mapEntry (mover)))
+                        (moveAgain)
+                        (if (and {(is In (to) (sites Mover)) (= (count at:(to)) 1) (> (count at:"Opposite") 0)})
+                            (and ("ToStore" (to)) ("ToStore" "Opposite"))
+                        )
+                    )
+                    skipIf:(= (to) (mapEntry (next)))
+                ))
+            )
+        )
+        (end (if (no Moves Next) (byScore {(score P1 ("Total" P1)) (score P2 ("Total" P2))})))
+    )
+)

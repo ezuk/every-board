@@ -1,0 +1,96 @@
+# Texts for tools/language/probe.py, where a call made up from the types of the arguments says
+# nothing. By rule, then by argument, with the number of the form in front if there are several.
+# `left_out` lists parts that this version turns down with a message of another kind.
+
+left_out = ["game.rules.play.moves.nonDecision.effect.take.Take Control#1#2"]
+
+[mancalaBoard]
+numStores = "(mancalaBoard 2 6 numStores:2)"
+"store=Inner" = "(mancalaBoard 2 6 store:Inner)"
+"store=Outer" = "(mancalaBoard 2 6 store:Outer)"
+
+["is Within"]
+type = "(is Within 0 Cell in:(sites Bottom))"
+specificMoves = "(is Within 0 in:(sites Bottom) (move Pass))"
+
+[celtic]
+2 = "(celtic (poly {{0 0} {0 3} {3 3} {3 0}}))"
+
+[square]
+"2.diagonals" = "(square (poly {{0 0} {0 3} {3 3} {3 0}}) diagonals:Alternating)"
+
+[tiling]
+2 = "(tiling T31212 {3 3 3})"
+
+[concentric]
+shape = "(concentric Hexagon rings:3)"
+sides = "(concentric sides:5 rings:3)"
+rings = "(concentric Square rings:3)"
+steps = "(concentric Target rings:3 steps:8)"
+midpoints = "(concentric Square rings:3 midpoints:False)"
+joinMidpoints = "(concentric Square rings:3 joinMidpoints:False)"
+joinCorners = "(concentric Square rings:3 joinCorners:True)"
+stagger = "(concentric Target rings:3 steps:8 stagger:True)"
+
+["game.functions.intArray.math.Intersection"]
+"0" = "(intersection (array {1 2}) (array {2 3}))"
+2 = "(intersection {(array {1 2}) (array {2 3})})"
+
+["count Steps"]
+newRotation = "(count Steps newRotation:1 1 2)"
+
+["count StepsOnTrack"]
+"role" = "(count StepsOnTrack Mover 1 5)"
+"player" = "(count StepsOnTrack (player 1) 1 5)"
+"name" = '(count StepsOnTrack "Track1" 1 5)'
+
+[expand]
+containerIdFn = "(expand 0 (sites Bottom))"
+containerName = '(expand "Board" (sites Bottom))'
+
+["sites Winning"]
+elementType = "(sites Winning Cell (add (to (sites Empty))))"
+pid = "(sites Winning (player 1) (add (to (sites Empty))))"
+name = '(sites Winning (add (to (sites Empty))) "Disc")'
+
+["move Remove"]
+type = "(move Remove Cell (sites Occupied by:Next))"
+at = "(move Remove (sites Occupied by:Next) at:EndOfTurn)"
+
+["move Set"]
+"2.nextPlayers" = "(move Set NextPlayer (players NonMover))"
+
+["set NextPlayer"]
+nextPlayers = "(set NextPlayer (players NonMover))"
+then = "(set NextPlayer (player 1) (then (moveAgain)))"
+
+[note]
+messageIntArray = "(note (array {1 2}))"
+
+[propose]
+then = '(propose "Disc" (then (moveAgain)))'
+
+[vote]
+then = '(vote "Yes" (then (moveAgain)))'
+
+["take Control"]
+"of#2" = "(take Control of:(next) by:Mover)"
+
+["game.rules.play.moves.nonDecision.operators.foreach.ForEach"]
+1 = "(forEach (array {1 2}) (move Pass))"
+then = "(forEach (array {1 2}) (move Pass) (then (moveAgain)))"
+
+["place Stack"]
+container = '(place Stack "Disc1" "Hand1" 0)'
+locs = '(place Stack "Disc1" {1 2})'
+coords = '(place Stack "Disc1" {"A1" "B1"})'
+rotation = '(place Stack "Disc1" 1 rotation:1)'
+
+["place Random"]
+"1.type" = '(place Random {"Disc1" "Disc2"} Cell)'
+
+["is Count"]
+nameRegion = '(is Count "Corner" 1)'
+
+[layers]
+all = "(layers 3 (square 3))"

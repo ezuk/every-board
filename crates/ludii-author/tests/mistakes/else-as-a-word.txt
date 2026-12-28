@@ -1,0 +1,9 @@
+line 9, column 65: error: Expected a move or (then ...) in (if ...), but found 'else', which is not a word of the language. What happens otherwise is the third part of (if ...): (if (is Even (count Moves)) (move Add (to (sites Empty))) (move Pass))
+    in: else
+    takes: (if <a condition (cond)> <a move (list)> [<a move (elseList)>] [<(then ...) (then)>])
+
+line 9, column 70: error: Expected (then ...) for 'then' in (if ...), but found (move ...)
+    in: (move Pass)
+    takes: (if <a condition (cond)> <a move (list)> [<a move (elseList)>] [<(then ...) (then)>])
+
+2 mistakes

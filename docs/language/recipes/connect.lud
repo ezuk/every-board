@@ -1,0 +1,24 @@
+// Connect two sides, with the swap rule
+//
+// Words: connects the two sides of their colour, chain, pie rule, may take over the first stone
+// Rules:
+// 1. Players put a stone of their colour on any empty hexagon in turn. Stones never move.
+// 2. The first player who connects the two sides of the own colour with a chain wins.
+// 3. After the first stone the second player may change sides instead of putting a stone.
+// Note: (hex Diamond 5) has the sides NE, SW, NW and SE. Give each player two regions, and
+// (is Connected Mover) asks for a chain between them.
+
+(game "Small Hex"
+    (players 2)
+    (equipment {
+        (board (hex Diamond 5))
+        (piece "Marker" Each)
+        (regions P1 {(sites Side NE) (sites Side SW)})
+        (regions P2 {(sites Side NW) (sites Side SE)})
+    })
+    (rules
+        (meta (swap))
+        (play (move Add (to (sites Empty))))
+        (end (if (is Connected Mover) (result Mover Win)))
+    )
+)

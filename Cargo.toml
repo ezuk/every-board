@@ -1,0 +1,46 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "tools/runner"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "CC-BY-NC-ND-4.0"
+publish = false
+
+[workspace.dependencies]
+ludii-core = { path = "crates/ludii-core" }
+ludii-ai = { path = "crates/ludii-ai" }
+ludii-app = { path = "crates/ludii-app" }
+ludii-author = { path = "crates/ludii-author" }
+libm = "0.2"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"
+disallowed_methods = "warn"
+
+[profile.release]
+codegen-units = 16
+incremental = true
+panic = "unwind"
+
+# For the apps: smaller and a little faster, but slow to build.
+[profile.ship]
+inherits = "release"
+lto = "thin"
+codegen-units = 4
+incremental = false
+
+[profile.test]
+opt-level = 1

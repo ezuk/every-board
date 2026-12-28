@@ -1,0 +1,30 @@
+board/race/escape/58 Holes
+board/race/escape/Knossos Game
+board/race/escape/Kotra
+board/race/escape/Laquet
+board/race/escape/Myles
+board/race/escape/Petol
+board/race/reach/Gyan Chaupar
+board/race/reach/Sik
+board/sow/four_rows/Quela
+board/space/connection/Nex
+board/space/line/Connect Four
+board/space/line/Sparro
+board/space/line/Ultimate Tic-Tac-Toe
+board/war/custodial/Brandub
+board/war/leaping/orthogonal/Chameleons
+board/war/replacement/checkmate/chess/Maharajah Chess
+board/war/replacement/checkmate/shogi/Seireigi
+board/war/replacement/checkmate/xiangqi/Janggi
+board/war/replacement/checkmate/xiangqi/Qi Guo Xiangxi
+board/war/replacement/checkmate/xiangqi/Xiangqi
+board/war/replacement/eliminate/all/Surakarta
+experimental/Affinage
+experimental/Ecosys
+experimental/Polypods
+experimental/graph_theory/Radran
+puzzle/deduction/Futoshiki
+puzzle/deduction/Kakuro
+puzzle/deduction/Killer Sudoku
+puzzle/deduction/N Queens
+puzzle/planning/N Puzzles

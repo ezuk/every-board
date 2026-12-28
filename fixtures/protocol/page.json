@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "request": 3,
+  "result": {
+    "about": {
+      "aliases": [],
+      "author": "",
+      "credit": "Nobody",
+      "date": "",
+      "description": "Fill the board.",
+      "origin": "",
+      "publisher": "",
+      "rules": "",
+      "sources": []
+    },
+    "is": "page",
+    "name": "Placing",
+    "options": [],
+    "players": 2,
+    "ruleset": null,
+    "rulesets": [],
+    "text": "(game \"Placing\" (players 2)\n    (equipment {(board (square 3)) (piece \"Disc\" P1) (piece \"Cross\" P2)})\n    (rules (play (move Add (to (sites Empty)))) (end (\"Filled\" (result Mover Win)))))\n    (metadata (info {(description \"Fill the board.\") (credit \"Nobody\")}))"
+  },
+  "v": 1
+}

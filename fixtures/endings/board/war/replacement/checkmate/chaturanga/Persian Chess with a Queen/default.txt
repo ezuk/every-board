@@ -1,0 +1,15 @@
+game=board/war/replacement/checkmate/chaturanga/Persian Chess with a Queen
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=2deb2af7855eab3e
+turn=12 8 27500506080998ca
+turn=12 9 3052ba7df5367e43
+turn=23 19 f98d49195267211a
+turn=12 1 9daf9738795dc3d7
+turn=23 13 00d4bcafc92f30f6
+turn=13 10 9b2d85357ef2de73
+turn=38 13 4aff87335abcb3aa
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

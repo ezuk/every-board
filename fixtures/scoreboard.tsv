@@ -1,0 +1,1297 @@
+# Steps each game passes. Written by: ludii score accept
+board/hunt/Adugo	compile,start,match,display,touch
+board/hunt/Asalto	compile,start,match,display,touch
+board/hunt/Bagh Bandi	compile,start,match,display,touch
+board/hunt/Bagh Batti	compile,start,match,display,touch
+board/hunt/Bagh Guti	compile,start,match,display,touch
+board/hunt/Bagha Guti	compile,start,match,display,touch
+board/hunt/Baghchal	compile,start,match,display,touch
+board/hunt/Bam Blang Beh Khla	compile,start,match,display,touch
+board/hunt/Bouge Shodra	compile,start,match,display,touch
+board/hunt/Cercar La Liebre	compile,start,match,display,touch
+board/hunt/Coyote	compile,start,match,display,touch
+board/hunt/Demala Diviyan Keliya	compile,start,match,display,touch
+board/hunt/Diviyan Keliya	compile,start,match,display,touch
+board/hunt/El Cazador	compile,start,match,display,touch
+board/hunt/El Perro	compile,start,match,display,touch
+board/hunt/El Zorro	compile,start,match,display,touch
+board/hunt/Fox and Geese	compile,start,match,display,touch
+board/hunt/Gala	compile,start,match,display,touch
+board/hunt/Gala (Buginese)	compile,start,match,display,touch
+board/hunt/Gasetavl	compile,start,match,display,touch
+board/hunt/Gasetavl (Gedved)	compile,start,match,display,touch
+board/hunt/Gioco dell'Orso	compile,start,match,display,touch
+board/hunt/Go with the Floe	compile,start,match,display,touch
+board/hunt/Haretavl	compile,start,match,display,touch
+board/hunt/Hat Diviyan Keliya	compile,start,match,display,touch
+board/hunt/Huli-Mane Ata	compile,start,match,display,touch
+board/hunt/Hund efter Hare (Thy)	compile,start,match,display,touch
+board/hunt/Hund efter Hare (Vendsyssel)	compile,start,match,display,touch
+board/hunt/Hyvn aetter Hare	compile,start,match,display,touch
+board/hunt/Janes Soppi	compile,start,match,display,touch
+board/hunt/Jeu Militaire	compile,start,match,display,touch
+board/hunt/Jeu de Renard	compile,start,match,display,touch
+board/hunt/Jeu de Renard (Two Foxes)	compile,start,match,display,touch
+board/hunt/Jeu du Renard et de la Poule	compile,start,match,display,touch
+board/hunt/Juroku Musashi	compile,start,match,display,touch
+board/hunt/Kaooa	compile,start,match,display,touch
+board/hunt/Ko-app-paw-na	compile,start,match,display,touch
+board/hunt/Komikan	compile,start,match,display,touch
+board/hunt/Koti Keliya	compile,start,match,display,touch
+board/hunt/Kulaochal	compile,start,match,display,touch
+board/hunt/La Liebre Perseguida	compile,start,match,display,touch
+board/hunt/La Yagua	compile,start,match,display,touch
+board/hunt/Len Cua Kin Ngoa	compile,start,match,display,touch
+board/hunt/Ludus Coriovalli	compile,start,match,display,touch
+board/hunt/Main Tapak Empat	compile,start,match,display,touch
+board/hunt/Manu	compile,start,match,display,touch
+board/hunt/Mao Naga Tiger Game	compile,start,match,display,touch
+board/hunt/Merimueng-rimueng	compile,start,match,display,touch
+board/hunt/Merimueng-rimueng-do	compile,start,match,display,touch
+board/hunt/Musinaykahwhanmetowaywin	compile,start,match,display,touch
+board/hunt/Mysore Tiger Game	compile,start,match,display,touch
+board/hunt/Mysore Tiger Game (Three Tigers)	compile,start,match,display,touch
+board/hunt/Mysore Tiger Game (Two Tigers)	compile,start,match,display,touch
+board/hunt/Neg Tugal Tuux	compile,start,match,display,touch
+board/hunt/Nuktagaq	compile,start,match,display,touch
+board/hunt/Orissa Tiger Game (Four Tigers)	compile,start,match,display,touch
+board/hunt/Orissa Tiger Game (One Tiger)	compile,start,match,display,touch
+board/hunt/Pon Chochotl	compile,start,match,display,touch
+board/hunt/Pulijudamu	compile,start,match,display,touch
+board/hunt/Refskak	compile,start,match,display,touch
+board/hunt/Renard et les Poules	compile,start,match,display,touch
+board/hunt/Rimau-Rimau (One Tiger)	compile,start,match,display,touch
+board/hunt/Rimau-Rimau (Two Tigers)	compile,start,match,display,touch
+board/hunt/Rimoe	compile,start,match,display,touch
+board/hunt/Sher Bakar	compile,start,match,display,touch
+board/hunt/Sher Bakr	compile,start,match,display,touch
+board/hunt/Shi Liu Kan Tsiang Kun	compile,start,match,display,touch
+board/hunt/Shui Yen Ho-Shang	compile,start,match,display,touch
+board/hunt/Sumi Naga Game (Hunt)	compile,start,match,display,touch
+board/hunt/Three Musketeers	compile,start,match,display,touch
+board/hunt/To Kinegi tou Lagou	compile,start,match,display,touch
+board/hunt/Uxrijn Ever	compile,start,match,display,touch
+board/hunt/Wolf and Sheep	compile,start,match,display,touch
+board/hunt/Wolf und Schaaf	compile,start,match,display,touch
+board/hunt/Yaguarete Kora	compile,start,match,display,touch
+board/hunt/Yeung Luk Sz' Kon Tseung Kwan	compile,start,match,display,touch
+board/race/escape/20 Squares	compile,start,match,display,touch
+board/race/escape/58 Holes	compile,start,match,display,touch
+board/race/escape/Ashta-kashte	compile,start,match,display,touch
+board/race/escape/Ashtapada	compile,start,match,display,touch
+board/race/escape/Asi Keliya	compile,start,match,display,touch
+board/race/escape/Atom	compile,start,match,display,touch
+board/race/escape/Backgammon	compile,start,match,display,touch
+board/race/escape/Baralie	compile,start,match,display,touch
+board/race/escape/Bargese	compile,start,match,display,touch
+board/race/escape/Barjis	compile,start,match,display,touch
+board/race/escape/Buffa de Baldrac	compile,start,match,display,touch
+board/race/escape/Cab e Quinal	compile,start,match,display,touch
+board/race/escape/Chaupar	compile,start,match,display,touch
+board/race/escape/Contrare Puff	compile,start,match,display,touch
+board/race/escape/Doblet	compile,start,match,display,touch
+board/race/escape/Dodgem	compile,start,match,display,touch
+board/race/escape/Dubblets	compile,start,match,display,touch
+board/race/escape/El Mundo	compile,start,match,display,touch
+board/race/escape/Emperador	compile,start,match,display,touch
+board/race/escape/Fallas	compile,start,match,display,touch
+board/race/escape/Fevga	compile,start,match,display,touch
+board/race/escape/Frangieh	compile,start,match,display,touch
+board/race/escape/Garanguet	compile,start,match,display,touch
+board/race/escape/Ghingskoot	compile,start,match,display,touch
+board/race/escape/Grand Trictrac	compile,start,match,display,touch
+board/race/escape/Had	compile,start,match,display,touch
+board/race/escape/Imperial	compile,start,match,display,touch
+board/race/escape/Jacquet	compile,start,match,display,touch
+board/race/escape/Jacquet de Versailles	compile,start,match,display,touch
+board/race/escape/Julbahar	compile,start,match,display,touch
+board/race/escape/Kawade Kelia	compile,start,match,display,touch
+board/race/escape/Ketch-Dolt	compile,start,match,display,touch
+board/race/escape/Kints	compile,start,match,display,touch
+board/race/escape/Kiz Tavlasi	compile,start,match,display,touch
+board/race/escape/Knossos Game	compile,start,match,display,touch
+board/race/escape/Kolica Atarakua	compile,start,match,display,touch
+board/race/escape/Kotra	compile,start,match,display,touch
+board/race/escape/Lange Puff	compile,start,match,display,touch
+board/race/escape/Laquet	compile,start,match,display,touch
+board/race/escape/Len Doat	compile,start,match,display,touch
+board/race/escape/Los Doze Canes	compile,start,match,display,touch
+board/race/escape/Ludus Anglicorum	compile,start,match,display,touch
+board/race/escape/Ludus Lombardorum	compile,start,match,display,touch
+board/race/escape/Mahbouseh	compile,start,match,display,touch
+board/race/escape/Medio Emperador	compile,start,match,display,touch
+board/race/escape/Mughrabieh	compile,start,match,display,touch
+board/race/escape/Myles	compile,start,match,display,touch
+board/race/escape/Nama	compile,start,match,display,touch
+board/race/escape/Nard	compile,start,match,display,touch
+board/race/escape/Nyout	compile,start,match,display,touch
+board/race/escape/Ofanfelling	compile,start,match,display,touch
+board/race/escape/Pachesi	compile,start,match,display,touch
+board/race/escape/Pachih	compile,start,match,display,touch
+board/race/escape/Pachisi	compile,start,match,display,touch
+board/race/escape/Pagade Kayi Ata (Sixteen-handed)	compile,start,match,display,touch
+board/race/escape/Pahada Keliya	compile,start,match,display,touch
+board/race/escape/Pancha Keliya	compile,start,match,display,touch
+board/race/escape/Panchi	compile,start,match,display,touch
+board/race/escape/Pareia de Entrada	compile,start,match,display,touch
+board/race/escape/Paumecary	compile,start,match,display,touch
+board/race/escape/Petol	compile,start,match,display,touch
+board/race/escape/Piprjall	compile,start,match,display,touch
+board/race/escape/Plakoto	compile,start,match,display,touch
+board/race/escape/Portes	compile,start,match,display,touch
+board/race/escape/Provincial	compile,start,match,display,touch
+board/race/escape/Quinze Tablas	compile,start,match,display,touch
+board/race/escape/Romavoa	compile,start,match,display,touch
+board/race/escape/Royal Game of Ur	compile,start,match,display,touch
+board/race/escape/Schuster	compile,start,match,display,touch
+board/race/escape/Senet	compile,start,match,display,touch
+board/race/escape/Seys Dos y As	compile,start,match,display,touch
+board/race/escape/Sokkattan	compile,start,match,display,touch
+board/race/escape/Ssang-Ryouk	compile,start,match,display,touch
+board/race/escape/Svensk Bradspel	compile,start,match,display,touch
+board/race/escape/Tables Rabbatuees	compile,start,match,display,touch
+board/race/escape/Tavli	compile,start,match,display,touch
+board/race/escape/Tawula	compile,start,match,display,touch
+board/race/escape/Tayam Sonalu	compile,start,match,display,touch
+board/race/escape/Thaayam	compile,start,match,display,touch
+board/race/escape/Todas Tablas	compile,start,match,display,touch
+board/race/escape/Tokkadille	compile,start,match,display,touch
+board/race/escape/Tsun K'i	compile,start,match,display,touch
+board/race/escape/Tugi-Epfe	compile,start,match,display,touch
+board/race/escape/Uturu Uturu Kaida	compile,start,match,display,touch
+board/race/escape/Verquere	compile,start,match,display,touch
+board/race/escape/XII Scripta	compile,start,match,display,touch
+board/race/escape/Yahoudieh	compile,start,match,display,touch
+board/race/fill/Agon	compile,start,match,display,touch
+board/race/fill/Aralzaa	compile,start,match,display,touch
+board/race/fill/Bajr	compile,start,match,display,touch
+board/race/fill/Barca	compile,start,match,display,touch
+board/race/fill/Camelot	compile,start,match,display,touch
+board/race/fill/Cascades	compile,start,match,display,touch
+board/race/fill/Chinese Checkers	compile,start,match,display,touch
+board/race/fill/Conspirateurs	compile,start,match,display,touch
+board/race/fill/Gadis	compile,start,match,display,touch
+board/race/fill/Grasshopper	compile,start,match,display,touch
+board/race/fill/Halma	compile,start,match,display,touch
+board/race/fill/Lelac	compile,start,match,display,touch
+board/race/fill/O-Pat-Kono	compile,start,match,display,touch
+board/race/fill/Salta	compile,start,match,display,touch
+board/race/fill/Shanzak Kammar	compile,start,match,display,touch
+board/race/fill/Suffragetto	compile,start,match,display,touch
+board/race/fill/Tablan	compile,start,match,display,touch
+board/race/fill/Tandems	compile,start,match,display,touch
+board/race/reach/Aboyne	compile,start,match,display,touch
+board/race/reach/Aime	compile,start,match,display,touch
+board/race/reach/Archimedes	compile,start,match,display,touch
+board/race/reach/Arimaa	compile,start,match,display,touch
+board/race/reach/Ashere	compile,start,match,display,touch
+board/race/reach/Bison	compile,start,match,display,touch
+board/race/reach/Bombardment	compile,start,match,display,touch
+board/race/reach/BreakBeer	compile,start,match,display,touch
+board/race/reach/Breakthrough	compile,start,match,display,touch
+board/race/reach/Celticator	compile,start,match,display,touch
+board/race/reach/Center	compile,start,match,display,touch
+board/race/reach/Chong (Sakhalin)	compile,start,match,display,touch
+board/race/reach/Chonpa	compile,start,match,display,touch
+board/race/reach/Diaballik	compile,start,match,display,touch
+board/race/reach/EinStein Wurfelt Nicht	compile,start,match,display,touch
+board/race/reach/Es-Sig	compile,start,match,display,touch
+board/race/reach/Fianco	compile,start,match,display,touch
+board/race/reach/Football Chess	compile,start,match,display,touch
+board/race/reach/Gauntlet	compile,start,match,display,touch
+board/race/reach/Gavalata	compile,start,match,display,touch
+board/race/reach/Geister	compile,start,match,display,touch
+board/race/reach/Gyan Chaupar	compile,start,match,display,touch
+board/race/reach/India	compile,start,match,display,touch
+board/race/reach/Ishighan	compile,start,match,display,touch
+board/race/reach/Jeson Mor	compile,start,match,display,touch
+board/race/reach/Jungle	compile,start,match,display,touch
+board/race/reach/Kawasukuts	compile,start,match,display,touch
+board/race/reach/King's Valley	compile,start,match,display,touch
+board/race/reach/Knightthrough	compile,start,match,display,touch
+board/race/reach/Kos	compile,start,match,display,touch
+board/race/reach/Li'b el-Merafib	compile,start,match,display,touch
+board/race/reach/Main Pacheh	compile,start,match,display,touch
+board/race/reach/Murus Gallicus	compile,start,match,display,touch
+board/race/reach/Nebakuthana	compile,start,match,display,touch
+board/race/reach/Neutron	compile,start,match,display,touch
+board/race/reach/Owasokotz	compile,start,match,touch
+board/race/reach/Paradis	compile,start,match,display,touch
+board/race/reach/Pasit	compile,start,match,display,touch
+board/race/reach/Patol	compile,start,match,display,touch
+board/race/reach/Pente Grammai	compile,start,match,display,touch
+board/race/reach/Pylos	compile,start,match,display,touch
+board/race/reach/Quoridor	compile,start,match,display,touch
+board/race/reach/Reach Chess	compile,start,match,display,touch
+board/race/reach/Santorini	compile,start,match,display,touch
+board/race/reach/Saturankam	compile,start,match,display,touch
+board/race/reach/Set Dilth'	compile,start,match,display,touch
+board/race/reach/Setichch	compile,start,match,display,touch
+board/race/reach/Shing Quon Tu	compile,start,match,display,touch
+board/race/reach/Sig (El Oued)	compile,start,match,display,touch
+board/race/reach/Sig wa Duqqan (Houmt Taourit)	compile,start,match,display,touch
+board/race/reach/Sig wa Duqqan (Houmt al-Arbah)	compile,start,match,display,touch
+board/race/reach/Siga (Sri Lanka)	compile,start,match,display,touch
+board/race/reach/Sik	compile,start,match,display,touch
+board/race/reach/Siryu (Race)	compile,start,match,display,touch
+board/race/reach/Sneakthrough	compile,start,match,display,touch
+board/race/reach/Spinimax	compile,start,match,display,touch
+board/race/reach/Squadro	compile,start,match,display,touch
+board/race/reach/Stairs	compile,start,match,display,touch
+board/race/reach/Tamman	compile,start,match,display,touch
+board/race/reach/Tasholiwe	compile,start,match,display,touch
+board/race/reach/Thales	compile,start,match,display,touch
+board/race/reach/The Pawn Game	compile,start,match,display,touch
+board/race/reach/There and Back	compile,start,match,display,touch
+board/race/reach/Tourne-Case	compile,start,match,display,touch
+board/race/reach/Tri EinStein Wurfelt Nicht	compile,start,match,display,touch
+board/race/reach/Tsaydithl	compile,start,match,display,touch
+board/race/reach/Zohn Ahl	compile,start,match,display,touch
+board/race/reach/Zonesh	compile,start,match,display,touch
+board/race/score/Competitive 2048	compile,start,match,display,touch
+board/race/score/Diagonals	compile,start,match,display,touch
+board/race/score/Los Escaques	compile,start,match,display,touch
+board/race/score/Momentum	compile,start,match,display,touch
+board/race/score/Pasa	compile,start,match,display,touch
+board/race/score/Splastwo	compile,start,match,display,touch
+board/sow/four_rows/Bao	compile,start,match,display,touch
+board/sow/four_rows/Bao Ki Arabu (Zanzibar 1)	compile,start,match,display,touch
+board/sow/four_rows/Bao Ki Arabu (Zanzibar 2)	compile,start,match,display,touch
+board/sow/four_rows/Bao Kiswahili (DR Congo)	compile,start,match,display,touch
+board/sow/four_rows/Bao Kiswahili (East Africa)	compile,start,match,display,touch
+board/sow/four_rows/Chiana wa Bwalo	compile,start,match,display,touch
+board/sow/four_rows/Chiana wa Kunja	compile,start,match,display,touch
+board/sow/four_rows/Chisolo	compile,start,match,display,touch
+board/sow/four_rows/Choro (Acholi)	compile,start,match,display,touch
+board/sow/four_rows/Choro (Lango)	compile,start,match,display,touch
+board/sow/four_rows/Dongjintian (Four Players)	compile,start,match,display,touch
+board/sow/four_rows/Hawalis	compile,start,match,display,touch
+board/sow/four_rows/Hus (Damara)	compile,start,match,display,touch
+board/sow/four_rows/Hus (Nama)	compile,start,match,display,touch
+board/sow/four_rows/Ikibuguzo (Opening 1)	compile,start,match,display,touch
+board/sow/four_rows/Ikibuguzo (Opening 2)	compile,start,match,display,touch
+board/sow/four_rows/Isolo	compile,start,match,display,touch
+board/sow/four_rows/Katra	compile,start,match,display,touch
+board/sow/four_rows/Katra Boaoaka	compile,start,match,display,touch
+board/sow/four_rows/Katro Bevohoka	compile,start,match,display,touch
+board/sow/four_rows/Kisolo	compile,start,match,display,touch
+board/sow/four_rows/Kisolo (Lali)	compile,start,match,display,touch
+board/sow/four_rows/Kubuguza	compile,start,match,display,touch
+board/sow/four_rows/Lisolo	compile,start,match,display,touch
+board/sow/four_rows/Lobudok	compile,start,match,display,touch
+board/sow/four_rows/Makonn	compile,start,match,display,touch
+board/sow/four_rows/Mangola	compile,start,match,display,touch
+board/sow/four_rows/Mefuvha	compile,start,match,display,touch
+board/sow/four_rows/Misoro Tsoro	compile,start,match,display,touch
+board/sow/four_rows/Misoro Tsoro (Additional Capture)	compile,start,match,display,touch
+board/sow/four_rows/Moruba	compile,start,match,display,touch
+board/sow/four_rows/Msuwa	compile,start,match,display,touch
+board/sow/four_rows/Msuwa wa Kunja	compile,start,match,display,touch
+board/sow/four_rows/Musoro Tsoro	compile,start,match,display,touch
+board/sow/four_rows/Muvalavala (Luena)	compile,start,match,display,touch
+board/sow/four_rows/Muvalavala (Quioco)	compile,start,match,display,touch
+board/sow/four_rows/Mwambulula	compile,start,match,display,touch
+board/sow/four_rows/Mweiso	compile,start,match,display,touch
+board/sow/four_rows/Mwendo	compile,start,match,display,touch
+board/sow/four_rows/Mweso	compile,start,match,display,touch
+board/sow/four_rows/Namudilakunze	compile,start,match,display,touch
+board/sow/four_rows/Nchayo	compile,start,match,display,touch
+board/sow/four_rows/Nchuwa	compile,start,match,display,touch
+board/sow/four_rows/Ngolo	compile,start,match,display,touch
+board/sow/four_rows/Ngulungu	compile,start,match,display,touch
+board/sow/four_rows/Njombwa	compile,start,match,display,touch
+board/sow/four_rows/Njombwa (One Counter)	compile,start,match,display,touch
+board/sow/four_rows/Njombwa (Two Counters)	compile,start,match,display,touch
+board/sow/four_rows/Nsolo	compile,start,match,display,touch
+board/sow/four_rows/Nsumbi	compile,start,match,display,touch
+board/sow/four_rows/Otep	compile,start,match,display,touch
+board/sow/four_rows/Owela (Benguela)	compile,start,match,display,touch
+board/sow/four_rows/Pereauni	compile,start,match,display,touch
+board/sow/four_rows/Quela	compile,start,match,display,touch
+board/sow/four_rows/Quendo	compile,start,match,display,touch
+board/sow/four_rows/Quiela	compile,start,match,display,touch
+board/sow/four_rows/Ryakati	compile,start,match,display,touch
+board/sow/four_rows/Spreta	compile,start,match,display,touch
+board/sow/four_rows/Sute	compile,start,match,display,touch
+board/sow/four_rows/Tchela	compile,start,match,display,touch
+board/sow/four_rows/Tshuba	compile,start,match,display,touch
+board/sow/four_rows/Tsoro	compile,start,match,display,touch
+board/sow/four_rows/Tsoro (Additional Capture)	compile,start,match,display,touch
+board/sow/four_rows/Tsoro (Baia)	compile,start,match,display,touch
+board/sow/four_rows/Tsoro (Reentered Captures)	compile,start,match,display,touch
+board/sow/other/Cirgol	compile,start,match,display,touch
+board/sow/other/Katro	compile,start,match,display,touch
+board/sow/other/Mbelele	compile,start,match,display,touch
+board/sow/other/Okwe (Achalla)	compile,start,match,display,touch
+board/sow/other/Pic	compile,start,match,display,touch
+board/sow/other/Sat Gol	compile,start,match,display,touch
+board/sow/other/Sowing	compile,start,match,display,touch
+board/sow/three_rows/Abalala'e	compile,start,match,display,touch
+board/sow/three_rows/Gabata (Adowa)	compile,start,match,display,touch
+board/sow/three_rows/Gabata (Aksum)	compile,start,match,display,touch
+board/sow/three_rows/Rab'e	compile,start,match,display,touch
+board/sow/three_rows/Selus	compile,start,match,display,touch
+board/sow/three_rows/Selus (Massawa)	compile,start,match,display,touch
+board/sow/three_rows/The Concentration Game	compile,start,match,display,touch
+board/sow/two_rows/Adi	compile,start,match,display,touch
+board/sow/two_rows/Adidada	compile,start,match,display,touch
+board/sow/two_rows/Adjiboto	compile,start,match,display,touch
+board/sow/two_rows/Ako Okwe	compile,start,match,display,touch
+board/sow/two_rows/Altiev	compile,start,match,display,touch
+board/sow/two_rows/Andada	compile,start,match,display,touch
+board/sow/two_rows/Andot	compile,start,match,display,touch
+board/sow/two_rows/Aw-li On-nam Ot-tjin	compile,start,match,display,touch
+board/sow/two_rows/Awagagae	compile,start,match,display,touch
+board/sow/two_rows/Awari	compile,start,match,display,touch
+board/sow/two_rows/Azigo	compile,start,match,display,touch
+board/sow/two_rows/Baqura	compile,start,match,display,touch
+board/sow/two_rows/Bay Khom	compile,start,match,display,touch
+board/sow/two_rows/Bechi	compile,start,match,display,touch
+board/sow/two_rows/Bosh	compile,start,match,display,touch
+board/sow/two_rows/Boukerourou	compile,start,match,display,touch
+board/sow/two_rows/Buqruru	compile,start,match,display,touch
+board/sow/two_rows/Ceelkoqyuqkoqiji	compile,start,match,display,touch
+board/sow/two_rows/Chongka'	compile,start,match,display,touch
+board/sow/two_rows/Chonka	compile,start,match,display,touch
+board/sow/two_rows/Chungcajon	compile,start,match,display,touch
+board/sow/two_rows/Dabuda	compile,start,match,display,touch
+board/sow/two_rows/Daramuti	compile,start,match,display,touch
+board/sow/two_rows/Das Bohnenspiel	compile,start,match,display,touch
+board/sow/two_rows/Deka	compile,start,match,display,touch
+board/sow/two_rows/Dongjintian	compile,start,match,display,touch
+board/sow/two_rows/Duene	compile,start,match,display,touch
+board/sow/two_rows/En Gehe	compile,start,match,display,touch
+board/sow/two_rows/English Wari (St. Lucia)	compile,start,match,display,touch
+board/sow/two_rows/Enindji	compile,start,match,display,touch
+board/sow/two_rows/Erherhe	compile,start,match,display,touch
+board/sow/two_rows/FairKalah	compile,start,match,display,touch
+board/sow/two_rows/Fergen Gobale	compile,start,match,display,touch
+board/sow/two_rows/Foji	compile,start,match,display,touch
+board/sow/two_rows/Fondji	compile,start,match,display,touch
+board/sow/two_rows/French Wari	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Adegrat)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Ansaba)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Ghinda)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Oromo)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Shoa I)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Shoa and Adegrat)	compile,start,match,display,touch
+board/sow/two_rows/Gabata (Wuqro)	compile,start,match,display,touch
+board/sow/two_rows/Galatjang	compile,start,match,display,touch
+board/sow/two_rows/Gamacha	compile,start,match,display,touch
+board/sow/two_rows/Gamacha (Nobility)	compile,start,match,display,touch
+board/sow/two_rows/Gifia	compile,start,match,display,touch
+board/sow/two_rows/Halusa	compile,start,match,display,touch
+board/sow/two_rows/Hoyito	compile,start,match,display,touch
+board/sow/two_rows/Hufesay	compile,start,match,display,touch
+board/sow/two_rows/I	compile,start,match,display,touch
+board/sow/two_rows/I Pere	compile,start,match,display,touch
+board/sow/two_rows/Intotoi	compile,start,match,display,touch
+board/sow/two_rows/Iyogh	compile,start,match,display,touch
+board/sow/two_rows/J'erin	compile,start,match,display,touch
+board/sow/two_rows/J'odu	compile,start,match,display,touch
+board/sow/two_rows/Jimafesosh	compile,start,match,display,touch
+board/sow/two_rows/Kalah	compile,start,match,display,touch
+board/sow/two_rows/Kanji Guti	compile,start,match,display,touch
+board/sow/two_rows/Kapana Bona	compile,start,match,display,touch
+board/sow/two_rows/Kara	compile,start,match,display,touch
+board/sow/two_rows/Katrayo	compile,start,match,display,touch
+board/sow/two_rows/Kay	compile,start,match,display,touch
+board/sow/two_rows/Khrour	compile,start,match,display,touch
+board/sow/two_rows/Khutka Boia	compile,start,match,display,touch
+board/sow/two_rows/Kiuthi	compile,start,match,display,touch
+board/sow/two_rows/Koro	compile,start,match,display,touch
+board/sow/two_rows/Kotu Baendum	compile,start,match,display,touch
+board/sow/two_rows/Kpo	compile,start,match,display,touch
+board/sow/two_rows/La'b Akila	compile,start,match,display,touch
+board/sow/two_rows/Lam Waladach	compile,start,match,display,touch
+board/sow/two_rows/Lamosh	compile,start,match,display,touch
+board/sow/two_rows/Laomuzhu	compile,start,match,display,touch
+board/sow/two_rows/Leyla	compile,start,match,display,touch
+board/sow/two_rows/Leyla Gobale (Gabradarre)	compile,start,match,display,touch
+board/sow/two_rows/Leyla Gobale (Somaliland)	compile,start,match,display,touch
+board/sow/two_rows/Li'b al-'Aqil	compile,start,match,display,touch
+board/sow/two_rows/Li'b al-Ghashim	compile,start,match,display,touch
+board/sow/two_rows/Lontu-Holo	compile,start,match,display,touch
+board/sow/two_rows/Luuth	compile,start,match,display,touch
+board/sow/two_rows/Main Chongkak	compile,start,match,display,touch
+board/sow/two_rows/Mangala (Bedouin)	compile,start,match,display,touch
+board/sow/two_rows/Mangala (Suez)	compile,start,match,display,touch
+board/sow/two_rows/Mangala (Turkey)	compile,start,match,display,touch
+board/sow/two_rows/Mank	compile,start,match,display,touch
+board/sow/two_rows/Mankala	compile,start,match,display,touch
+board/sow/two_rows/Mawkar Katiya	compile,start,match,display,touch
+board/sow/two_rows/Meusueb	compile,start,match,display,touch
+board/sow/two_rows/Mewegae	compile,start,match,display,touch
+board/sow/two_rows/Mewelad	compile,start,match,display,touch
+board/sow/two_rows/Motiq	compile,start,match,display,touch
+board/sow/two_rows/Ntyenge	compile,start,match,display,touch
+board/sow/two_rows/O An Quan	compile,start,match,display,touch
+board/sow/two_rows/Obridje	compile,start,match,display,touch
+board/sow/two_rows/Okwe (Nigeria)	compile,start,match,display,touch
+board/sow/two_rows/Omangunta Peeta	compile,start,match,display,touch
+board/sow/two_rows/Oure Ngat	compile,start,match,display,touch
+board/sow/two_rows/Ovalhu	compile,start,match,display,touch
+board/sow/two_rows/Oware	compile,start,match,display,touch
+board/sow/two_rows/Pachgarhwa	compile,start,match,display,touch
+board/sow/two_rows/Pallankuli	compile,start,match,display,touch
+board/sow/two_rows/Papan Dakon	compile,start,match,display,touch
+board/sow/two_rows/Puhulmutu	compile,start,match,display,touch
+board/sow/two_rows/Qelat	compile,start,match,display,touch
+board/sow/two_rows/Qelat (Beni Amir-Mensa)	compile,start,match,display,touch
+board/sow/two_rows/Raja Pasu Mandiri	compile,start,match,display,touch
+board/sow/two_rows/Rio Kadalis	compile,start,match,display,touch
+board/sow/two_rows/Shono	compile,start,match,display,touch
+board/sow/two_rows/Sonka	compile,start,match,display,touch
+board/sow/two_rows/Sungka	compile,start,match,display,touch
+board/sow/two_rows/Tap Urdy	compile,start,match,display,touch
+board/sow/two_rows/Tapata	compile,start,match,display,touch
+board/sow/two_rows/Ti	compile,start,match,display,touch
+board/sow/two_rows/Toguz Kumalak	compile,start,match,display,touch
+board/sow/two_rows/Tuz	compile,start,match,display,touch
+board/sow/two_rows/Um el Banat	compile,start,match,display,touch
+board/sow/two_rows/Um el Tuweisat	compile,start,match,display,touch
+board/sow/two_rows/Um el-Bagara	compile,start,match,display,touch
+board/sow/two_rows/Um el-Bil	compile,start,match,display,touch
+board/sow/two_rows/Unnee Tugalluulax	compile,start,match,display,touch
+board/sow/two_rows/Uril	compile,start,match,display,touch
+board/sow/two_rows/Uthi	compile,start,match,display,touch
+board/sow/two_rows/Vai Lung Thlan	compile,start,match,display,touch
+board/sow/two_rows/Wa'ache Waledat	compile,start,match,display,touch
+board/sow/two_rows/Walak-Pussa	compile,start,match,display,touch
+board/sow/two_rows/Wari	compile,start,match,display,touch
+board/sow/two_rows/Waurie	compile,start,match,display,touch
+board/sow/two_rows/Whyo	compile,start,match,display,touch
+board/sow/two_rows/Woli	compile,start,match,display,touch
+board/sow/two_rows/Wore	compile,start,match,display,touch
+board/sow/two_rows/Wouri	compile,start,match,display,touch
+board/sow/two_rows/Yovodi	compile,start,match,display,touch
+board/sow/two_rows/Yovodji	compile,start,match,display,touch
+board/sow/two_rows/Yucebao	compile,start,match,display,touch
+board/space/blocking/4 Squared	compile,start,match,display,touch
+board/space/blocking/Agapi	compile,start,match,display,touch
+board/space/blocking/Amazons	compile,start,match,display,touch
+board/space/blocking/Bamboo	compile,start,match,display,touch
+board/space/blocking/Banqi	compile,start,match,display,touch
+board/space/blocking/Blue Nile	compile,start,match,display,touch
+board/space/blocking/Claustro	compile,start,match,display,touch
+board/space/blocking/Co Chan Cho	compile,start,match,display,touch
+board/space/blocking/Col	compile,start,match,display,touch
+board/space/blocking/Cram	compile,start,match,display,touch
+board/space/blocking/Do Guti	compile,start,match,display,touch
+board/space/blocking/Dodo	compile,start,match,display,touch
+board/space/blocking/Domineering	compile,start,match,display,touch
+board/space/blocking/Dorvon Cag	compile,start,match,display,touch
+board/space/blocking/Duidoku	compile,start,match,display,touch
+board/space/blocking/Epoxy	compile,start,match,display,touch
+board/space/blocking/Ex Nihilo	compile,start,match,display,touch
+board/space/blocking/First Attack	compile,start,match,display,touch
+board/space/blocking/Forge	compile,start,match,display,touch
+board/space/blocking/Game of Dwarfs	compile,start,match,display,touch
+board/space/blocking/Garrisons	compile,start,match,display,touch
+board/space/blocking/Gopher	compile,start,match,display,touch
+board/space/blocking/Gurvan Xudag	compile,start,match,display,touch
+board/space/blocking/Hex Amazons	compile,start,match,display,touch
+board/space/blocking/Ho-Bag Gonu	compile,start,match,display,touch
+board/space/blocking/Isolation	compile,start,match,display,touch
+board/space/blocking/Janes Soppi (Symmetrical)	compile,start,match,display,touch
+board/space/blocking/Jostle	compile,start,match,display,touch
+board/space/blocking/L Game	compile,start,match,touch
+board/space/blocking/Lewthwaite's Game	compile,start,match,display,touch
+board/space/blocking/Madelinette	compile,start,match,display,touch
+board/space/blocking/Migration	compile,start,match,display,touch
+board/space/blocking/Mu Torere	compile,start,match,display,touch
+board/space/blocking/NoGo	compile,start,match,display,touch
+board/space/blocking/Orthokon	compile,start,match,display,touch
+board/space/blocking/Oumoul Kono	compile,start,match,display,touch
+board/space/blocking/Overflow	compile,start,match,display,touch
+board/space/blocking/Pathway	compile,start,match,display,touch
+board/space/blocking/Pentomino	compile,start,match,display,touch
+board/space/blocking/Pong Hau K'i	compile,start,match,display,touch
+board/space/blocking/Quantum Leap	compile,start,match,display,touch
+board/space/blocking/Ratio	compile,start,match,display,touch
+board/space/blocking/Root	compile,start,match,display,touch
+board/space/blocking/Roots	compile,start,match,display,touch
+board/space/blocking/Shred	compile,start,match,display,touch
+board/space/blocking/Shut Off His Lights	compile,start,match,display,touch
+board/space/blocking/Slimetrail	compile,start,match,display,touch
+board/space/blocking/Snailtrail	compile,start,match,display,touch
+board/space/blocking/Snort	compile,start,match,display,touch
+board/space/blocking/Snowpaque	compile,start,match,display,touch
+board/space/blocking/Spots	compile,start,match,display,touch
+board/space/blocking/Susan	compile,start,match,display,touch
+board/space/blocking/T'uk T'uk	compile,start,match,display,touch
+board/space/blocking/TacTix	compile,start,match,display,touch
+board/space/blocking/Temeen Tavag	compile,start,match,display,touch
+board/space/blocking/Toads and Frogs	compile,start,match,display,touch
+board/space/blocking/Tron	compile,start,match,display,touch
+board/space/blocking/Tugul Shodra	compile,start,match,display,touch
+board/space/blocking/Un	compile,start,match,display,touch
+board/space/blocking/Wong	compile,start,match,display,touch
+board/space/connection/00'Y'	compile,start,match,display,touch
+board/space/connection/Abak	compile,start,match,display,touch
+board/space/connection/Atoll	compile,start,match,display,touch
+board/space/connection/Bide	compile,start,match,display,touch
+board/space/connection/Bipartisan Y	compile,start,match,display,touch
+board/space/connection/Bipod	compile,start,match,display,touch
+board/space/connection/Chameleon	compile,start,match,display,touch
+board/space/connection/Coil	compile,start,match,display,touch
+board/space/connection/ConHex	compile,start,match,display,touch
+board/space/connection/Cross	compile,start,match,display,touch
+board/space/connection/Crossway	compile,start,match,display,touch
+board/space/connection/Defector Y	compile,start,match,display,touch
+board/space/connection/Diagonal Hex	compile,start,match,display,touch
+board/space/connection/DuploHex	compile,start,match,display,touch
+board/space/connection/Esa Hex	compile,start,match,display,touch
+board/space/connection/Fractal	compile,start,match,display,touch
+board/space/connection/Gale	compile,start,match,display,touch
+board/space/connection/Gonnect	compile,start,match,display,touch
+board/space/connection/Gyre	compile,start,match,display,touch
+board/space/connection/Havannah	compile,start,match,display,touch
+board/space/connection/Hex	compile,start,match,display,touch
+board/space/connection/Madrod	compile,start,match,display,touch
+board/space/connection/Master Y	compile,start,match,display,touch
+board/space/connection/Nex	compile,start,match,display,touch
+board/space/connection/Onyx	compile,start,match,display,touch
+board/space/connection/Pippinzip	compile,start,match,display,touch
+board/space/connection/Pippinzip (Zipline variant)	compile,start,match,display,touch
+board/space/connection/Resolve	compile,start,match,display,touch
+board/space/connection/Scaffold	compile,start,match,display,touch
+board/space/connection/Spaji	compile,start,match,display,touch
+board/space/connection/Span	compile,start,match,display,touch
+board/space/connection/Spire	compile,start,match,display,touch
+board/space/connection/Sponnect	compile,start,match,display,touch
+board/space/connection/Spought	compile,start,match,display,touch
+board/space/connection/Tabu Y	compile,start,match,display,touch
+board/space/connection/Tara	compile,start,match,display,touch
+board/space/connection/Three-Player Hex	compile,start,match,display,touch
+board/space/connection/Trax	compile,start,match,display,touch
+board/space/connection/Troll	compile,start,match,display,touch
+board/space/connection/Unlur	compile,start,match,display,touch
+board/space/connection/Weave	compile,start,match,display,touch
+board/space/connection/Y	compile,start,match,display,touch
+board/space/connection/Y (Hex)	compile,start,match,display,touch
+board/space/group/Abande	compile,start,match,display,touch
+board/space/group/Abrobad	compile,start,match,touch
+board/space/group/Adere	compile,start,match,display,touch
+board/space/group/Bounce	compile,start,match,display,touch
+board/space/group/Brain Coral	compile,start,match,display,touch
+board/space/group/Brood	compile,start,match,display,touch
+board/space/group/Catchup	compile,start,match,display,touch
+board/space/group/Elea	compile,start,match,display,touch
+board/space/group/Feed the Ducks	compile,start,match,display,touch
+board/space/group/Groups	compile,start,match,display,touch
+board/space/group/Gygoreg	compile,start,match,display,touch
+board/space/group/Hermit	compile,start,match,display,touch
+board/space/group/Lines of Action	compile,start,match,display,touch
+board/space/group/Make Muster	compile,start,match,display,touch
+board/space/group/Manalath	compile,start,match,display,touch
+board/space/group/Manifold	compile,start,match,display,touch
+board/space/group/Meridians	compile,start,match,display,touch
+board/space/group/Mono	compile,start,match,display,touch
+board/space/group/Odd	compile,start,match,display,touch
+board/space/group/Omega	compile,start,match,display,touch
+board/space/group/Omny	compile,start,match,display,touch
+board/space/group/Product	compile,start,match,display,touch
+board/space/group/RootZone	compile,start,match,display,touch
+board/space/group/Sibling	compile,start,match,display,touch
+board/space/group/Signum	compile,start,match,display,touch
+board/space/group/Spaiji	compile,start,match,display,touch
+board/space/group/Spao	compile,start,match,display,touch
+board/space/group/Speedo	compile,start,match,display,touch
+board/space/group/Spice	compile,start,match,display,touch
+board/space/group/Symple	compile,start,match,display,touch
+board/space/group/Taiji	compile,start,match,display,touch
+board/space/group/Vigilance	compile,start,match,display,touch
+board/space/group/Yoin	compile,start,match,display,touch
+board/space/line/3 6 9	compile,start,match,display,touch
+board/space/line/3D Tic-Tac-Toe	compile,start,match,display,touch
+board/space/line/A Simple Game	compile,start,match,display,touch
+board/space/line/Achi	compile,start,match,display,touch
+board/space/line/Agilidade	compile,start,match,display,touch
+board/space/line/Akidada	compile,start,match,display,touch
+board/space/line/All Queens Chess	compile,start,match,display,touch
+board/space/line/Alquerque de Tres	compile,start,match,display,touch
+board/space/line/Altan Xaraacaj	compile,start,match,display,touch
+board/space/line/Andantino	compile,start,match,display,touch
+board/space/line/Aqrad	compile,start,match,display,touch
+board/space/line/Bolotudu	compile,start,match,display,touch
+board/space/line/Boop	compile,start,match,display,touch
+board/space/line/Bravalath	compile,start,match,display,touch
+board/space/line/Broken Line	compile,start,match,display,touch
+board/space/line/Callanish	compile,start,match,display,touch
+board/space/line/Centrifugal Force	compile,start,match,display,touch
+board/space/line/Centripetal Force	compile,start,match,display,touch
+board/space/line/Complica	compile,start,match,display,touch
+board/space/line/Connect Four	compile,start,match,display,touch
+board/space/line/Connect6	compile,start,match,display,touch
+board/space/line/CustAndantino	compile,start,match,display,touch
+board/space/line/Dai Hasami Shogi	compile,start,match,display,touch
+board/space/line/Dala	compile,start,match,display,touch
+board/space/line/Dara	compile,start,match,display,touch
+board/space/line/Dig Dig	compile,start,match,display,touch
+board/space/line/Djara-Badakh	compile,start,match,display,touch
+board/space/line/Dra	compile,start,match,display,touch
+board/space/line/Driesticken	compile,start,match,display,touch
+board/space/line/Dris at-Talata	compile,start,match,display,touch
+board/space/line/Engijn Zirge	compile,start,match,display,touch
+board/space/line/Epelle	compile,start,match,display,touch
+board/space/line/Fanorona Telo	compile,start,match,display,touch
+board/space/line/Fart (5x5)	compile,start,match,display,touch
+board/space/line/Fart (7x7)	compile,start,match,display,touch
+board/space/line/Fettas	compile,start,match,display,touch
+board/space/line/Fivalath	compile,start,match,display,touch
+board/space/line/Five Men's Morris	compile,start,match,display,touch
+board/space/line/Gekitai	compile,start,match,display,touch
+board/space/line/Gobblet Gobblers	compile,start,match,display,touch
+board/space/line/Gomoku	compile,start,match,display,touch
+board/space/line/Gurgaldaj	compile,start,match,display,touch
+board/space/line/Jeson Zam	compile,start,match,display,touch
+board/space/line/Kassle	compile,start,match,display,touch
+board/space/line/Katsela	compile,start,match,display,touch
+board/space/line/Keryo-Pente	compile,start,match,display,touch
+board/space/line/Ketatu	compile,start,match,display,touch
+board/space/line/La Chascona	compile,start,match,display,touch
+board/space/line/Les Pendus	compile,start,match,display,touch
+board/space/line/Liu Tsi	compile,start,match,display,touch
+board/space/line/Marelle Quadruple	compile,start,match,display,touch
+board/space/line/Marelle Triple	compile,start,match,display,touch
+board/space/line/Mbenga Alignment Game	compile,start,match,display,touch
+board/space/line/Millieu	compile,start,match,display,touch
+board/space/line/Minefield	compile,start,match,display,touch
+board/space/line/Mlabalaba	compile,start,match,display,touch
+board/space/line/Morabaraba	compile,start,match,display,touch
+board/space/line/Moxie	compile,start,match,display,touch
+board/space/line/Mulabalaba	compile,start,match,display,touch
+board/space/line/Mylna	compile,start,match,display,touch
+board/space/line/Nao Guti	compile,start,match,display,touch
+board/space/line/Nerenchi Keliya	compile,start,match,display,touch
+board/space/line/Neutreeko	compile,start,match,display,touch
+board/space/line/Ngre E E	compile,start,match,display,touch
+board/space/line/Ngrin	compile,start,match,display,touch
+board/space/line/Nine Holes	compile,start,match,display,touch
+board/space/line/Nine Men's Morris	compile,start,match,display,touch
+board/space/line/Niranchy	compile,start,match,display,touch
+board/space/line/Notakto	compile,start,match,display,touch
+board/space/line/Nzengue (Small)	compile,start,match,display,touch
+board/space/line/Order and Chaos	compile,start,match,display,touch
+board/space/line/Pentago	compile,start,match,display,touch
+board/space/line/Pentalath	compile,start,match,display,touch
+board/space/line/Pente	compile,start,match,display,touch
+board/space/line/Picaria	compile,start,match,display,touch
+board/space/line/Plotto	compile,start,match,display,touch
+board/space/line/Pushing Me XO	compile,start,match,display,touch
+board/space/line/Quarto	compile,start,match,display,touch
+board/space/line/Queen's Four	compile,start,match,display,touch
+board/space/line/Quixo	compile,start,match,display,touch
+board/space/line/Ring	compile,start,match,display,touch
+board/space/line/Ringo	compile,start,match,touch
+board/space/line/Roll-Ing to Four	compile,start,match,display,touch
+board/space/line/Round Merels	compile,start,match,display,touch
+board/space/line/Sam K'i	compile,start,match,display,touch
+board/space/line/San-Noku-Narabe	compile,start,match,display,touch
+board/space/line/Score Four	compile,start,match,display,touch
+board/space/line/Selbia	compile,start,match,display,touch
+board/space/line/Shah	compile,start,match,display,touch
+board/space/line/Shisima	compile,start,match,display,touch
+board/space/line/Shiva	compile,start,match,display,touch
+board/space/line/Six Insect Game	compile,start,match,display,touch
+board/space/line/Six Men's Morris	compile,start,match,display,touch
+board/space/line/Six-Penny Madell	compile,start,match,display,touch
+board/space/line/Spaniel	compile,start,match,display,touch
+board/space/line/Sparro	compile,start,match,display,touch
+board/space/line/Spava	compile,start,match,display,touch
+board/space/line/Splade	compile,start,match,display,touch
+board/space/line/Splice	compile,start,match,display,touch
+board/space/line/Spline	compile,start,match,display,touch
+board/space/line/Spline+	compile,start,match,display,touch
+board/space/line/Spree	compile,start,match,display,touch
+board/space/line/Squava	compile,start,match,display,touch
+board/space/line/Sujjua	compile,start,match,display,touch
+board/space/line/Symbol S.2	compile,start,match,display,touch
+board/space/line/T'mbl	compile,start,match,display,touch
+board/space/line/Taktik	compile,start,match,display,touch
+board/space/line/Tant Fant	compile,start,match,display,touch
+board/space/line/Tapatan	compile,start,match,display,touch
+board/space/line/Tauru	compile,start,match,display,touch
+board/space/line/Tavan Tal	compile,start,match,display,touch
+board/space/line/Teeko	compile,start,match,display,touch
+board/space/line/Three Men's Morris	compile,start,match,display,touch
+board/space/line/Tic Tactics	compile,start,match,display,touch
+board/space/line/Tic-Tac-Chess	compile,start,match,display,touch
+board/space/line/Tic-Tac-Die	compile,start,match,display,touch
+board/space/line/Tic-Tac-Four	compile,start,match,display,touch
+board/space/line/Tic-Tac-Mo	compile,start,match,display,touch
+board/space/line/Tic-Tac-Toe	compile,start,match,display,touch
+board/space/line/Tic-Tac-Toe Misere	compile,start,match,display,touch
+board/space/line/Traffic Lights	compile,start,match,display,touch
+board/space/line/Trianon	compile,start,match,display,touch
+board/space/line/Triodi	compile,start,match,display,touch
+board/space/line/Triodi (Chios)	compile,start,match,display,touch
+board/space/line/Triodi (Diagonal)	compile,start,match,display,touch
+board/space/line/Tsoro Yemutatu	compile,start,match,display,touch
+board/space/line/Tsoro Yemutatu (Triangle)	compile,start,match,display,touch
+board/space/line/Tsoro Yemutwelve	compile,start,match,display,touch
+board/space/line/Tuk Tak	compile,start,match,display,touch
+board/space/line/Tule Paid	compile,start,match,display,touch
+board/space/line/Twelve Men's Morris	compile,start,match,display,touch
+board/space/line/Ultimate Tic-Tac-Toe	compile,start,match,display,touch
+board/space/line/Unfair	compile,start,match,display,touch
+board/space/line/Vertiges	compile,start,match,display,touch
+board/space/line/Wali	compile,start,match,display,touch
+board/space/line/Wari (Alignment)	compile,start,match,display,touch
+board/space/line/Winkers	compile,start,match,display,touch
+board/space/line/Wure Dune	compile,start,match,display,touch
+board/space/line/Xanan Zirge	compile,start,match,display,touch
+board/space/line/Xonin Shatar (Complex)	compile,start,match,display,touch
+board/space/line/Xonin Shatar (Simple)	compile,start,match,display,touch
+board/space/line/Yavalade	compile,start,match,display,touch
+board/space/line/Yavalanchor	compile,start,match,display,touch
+board/space/line/Yavalath	compile,start,match,display,touch
+board/space/line/Yavalax	compile,start,match,display,touch
+board/space/line/Zurgaan Tal	compile,start,match,display,touch
+board/space/pattern/Archworm	compile,start,match,display,touch
+board/space/pattern/Azteka	compile,start,match,display,touch
+board/space/pattern/Diamond	compile,start,match,display,touch
+board/space/pattern/Hexade	compile,start,match,display,touch
+board/space/pattern/Kensington	compile,start,match,display,touch
+board/space/pattern/Quantik	compile,start,match,display,touch
+board/space/pattern/Spyramid	compile,start,match,display,touch
+board/space/pattern/Upper Hand	compile,start,match,display,touch
+board/space/territory/Atari Go	compile,start,match,display,touch
+board/space/territory/Ataxx	compile,start,match,display,touch
+board/space/territory/BlooGo	compile,start,match,display,touch
+board/space/territory/Bug	compile,start,match,display,touch
+board/space/territory/Can The Sardines	compile,start,match,display,touch
+board/space/territory/Cavity	compile,start,match,display,touch
+board/space/territory/Chucka	compile,start,match,display,touch
+board/space/territory/Compart	compile,start,match,display,touch
+board/space/territory/Dorvolz	compile,start,match,display,touch
+board/space/territory/Flower Shop	compile,start,match,display,touch
+board/space/territory/Flume	compile,start,match,display,touch
+board/space/territory/Go	compile,start,match,display,touch
+board/space/territory/Goats Wintering	compile,start,match,display,touch
+board/space/territory/HexGo	compile,start,match,display,touch
+board/space/territory/HexTrike	compile,start,match,display,touch
+board/space/territory/Infuse	compile,start,match,display,touch
+board/space/territory/Inkblots	compile,start,match,display,touch
+board/space/territory/Lava	compile,start,match,display,touch
+board/space/territory/Lifeline	compile,start,match,display,touch
+board/space/territory/Lotus	compile,start,match,display,touch
+board/space/territory/MacBeth	compile,start,match,display,touch
+board/space/territory/Mig Mang	compile,start,match,display,touch
+board/space/territory/Mity	compile,start,match,display,touch
+board/space/territory/One-Eyed Go	compile,start,match,display,touch
+board/space/territory/Paintbucket	compile,start,match,display,touch
+board/space/territory/Paintscape	compile,start,match,display,touch
+board/space/territory/Patok	compile,start,match,display,touch
+board/space/territory/Phantom Go	compile,start,match,display,touch
+board/space/territory/Pula	compile,start,match,display,touch
+board/space/territory/Pyrga	compile,start,match,display,touch
+board/space/territory/Quathaxx	compile,start,match,display,touch
+board/space/territory/Redstone	compile,start,match,display,touch
+board/space/territory/Refugia	compile,start,match,display,touch
+board/space/territory/Residuel	compile,start,match,touch
+board/space/territory/Reversi	compile,start,match,display,touch
+board/space/territory/Rolit	compile,start,match,display,touch
+board/space/territory/Spargo	compile,start,match,display,touch
+board/space/territory/Spirit	compile,start,match,display,touch
+board/space/territory/Spodd	compile,start,match,display,touch
+board/space/territory/Sprite	compile,start,match,display,touch
+board/space/territory/Stargazers	compile,start,match,display,touch
+board/space/territory/SupplierSabotage	compile,start,match,display,touch
+board/space/territory/SupplyChains	compile,start,match,display,touch
+board/space/territory/Trike	compile,start,match,display,touch
+board/space/territory/Tumbleweed	compile,start,match,display,touch
+board/space/territory/Verge	compile,start,match,display,touch
+board/space/territory/Virus	compile,start,match,display,touch
+board/space/territory/Walking Dots	compile,start,match,display,touch
+board/space/territory/Weiqi	compile,start,match,display,touch
+board/war/custodial/Alea Evangelii	compile,start,match,display,touch
+board/war/custodial/AlmaTafl	compile,start,match,display,touch
+board/war/custodial/ArdRi	compile,start,match,display,touch
+board/war/custodial/Awithlaknakwe	compile,start,match,display,touch
+board/war/custodial/Bizingo	compile,start,match,display,touch
+board/war/custodial/Boseog Gonu	compile,start,match,display,touch
+board/war/custodial/Brandub	compile,start,match,display,touch
+board/war/custodial/Breakthru	compile,start,match,display,touch
+board/war/custodial/Castello	compile,start,match,display,touch
+board/war/custodial/El-Mthaltha	compile,start,match,display,touch
+board/war/custodial/Gundru	compile,start,match,display,touch
+board/war/custodial/HeXentafl	compile,start,match,display,touch
+board/war/custodial/Hnefatafl	compile,start,match,display,touch
+board/war/custodial/Khamousiyya	compile,start,match,display,touch
+board/war/custodial/Kharebga (5x5)	compile,start,match,display,touch
+board/war/custodial/Kharebga (7x7)	compile,start,match,display,touch
+board/war/custodial/Ludus Latrunculorum	compile,start,match,display,touch
+board/war/custodial/Maak Yek	compile,start,match,display,touch
+board/war/custodial/Poprad Game	compile,start,match,display,touch
+board/war/custodial/Sabou'iyya	compile,start,match,display,touch
+board/war/custodial/Seega	compile,start,match,display,touch
+board/war/custodial/Shantarad	compile,start,match,display,touch
+board/war/custodial/Tablut	compile,start,match,display,touch
+board/war/custodial/Tawlbwrdd	compile,start,match,display,touch
+board/war/direction/linear/Fanorona	compile,start,match,display,touch
+board/war/direction/linear/Vela	compile,start,match,display,touch
+board/war/direction/push/Shobu	compile,start,match,display,touch
+board/war/leaping/diagonal/Alquerkonane	compile,start,match,display,touch
+board/war/leaping/diagonal/American Pool Checkers	compile,start,match,display,touch
+board/war/leaping/diagonal/Bashni	compile,start,match,display,touch
+board/war/leaping/diagonal/Brazilian Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Canadian Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Coc-Inbert	compile,start,match,display,touch
+board/war/leaping/diagonal/Dam	compile,start,match,display,touch
+board/war/leaping/diagonal/Dama (Italy)	compile,start,match,display,touch
+board/war/leaping/diagonal/Dama (Philippines)	compile,start,match,display,touch
+board/war/leaping/diagonal/Damas	compile,start,match,display,touch
+board/war/leaping/diagonal/Damenspiel	compile,start,match,display,touch
+board/war/leaping/diagonal/Damspel	compile,start,match,display,touch
+board/war/leaping/diagonal/Diagonal Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Doov	compile,start,match,display,touch
+board/war/leaping/diagonal/Dum Blas	compile,start,match,display,touch
+board/war/leaping/diagonal/English Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Frisian Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Guerrilla Checkers	compile,start,match,display,touch
+board/war/leaping/diagonal/International Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Jekab	compile,start,match,display,touch
+board/war/leaping/diagonal/Lasca	compile,start,match,display,touch
+board/war/leaping/diagonal/Main Dam	compile,start,match,display,touch
+board/war/leaping/diagonal/Makvoer	compile,start,match,display,touch
+board/war/leaping/diagonal/Maleys	compile,start,match,display,touch
+board/war/leaping/diagonal/Moo	compile,start,match,display,touch
+board/war/leaping/diagonal/Pleasant Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Seesaw Draughts	compile,start,match,display,touch
+board/war/leaping/diagonal/Shashki	compile,start,match,display,touch
+board/war/leaping/diagonal/The Babylonian	compile,start,match,display,touch
+board/war/leaping/diagonal/Unnamed Dutch Draughts Game	compile,start,match,display,touch
+board/war/leaping/lines/Ahtarah Guti	compile,start,match,display,touch
+board/war/leaping/lines/Alquerque	compile,start,match,display,touch
+board/war/leaping/lines/Awithlaknan Mosona	compile,start,match,display,touch
+board/war/leaping/lines/Bara Guti	compile,start,match,display,touch
+board/war/leaping/lines/Bara Guti (Bihar)	compile,start,match,display,touch
+board/war/leaping/lines/Bis Gutiya	compile,start,match,display,touch
+board/war/leaping/lines/Buudal	compile,start,match,display,touch
+board/war/leaping/lines/Challis Ghutia (Titagarh)	compile,start,match,display,touch
+board/war/leaping/lines/Claim Jumpers	compile,start,match,display,touch
+board/war/leaping/lines/Crand	compile,start,match,display,touch
+board/war/leaping/lines/Dablot Prejjesne	compile,start,match,display,touch
+board/war/leaping/lines/Dam (Singapore)	compile,start,match,display,touch
+board/war/leaping/lines/Dam Hariman	compile,start,match,display,touch
+board/war/leaping/lines/Dama (Alquerque)	compile,start,match,display,touch
+board/war/leaping/lines/Dash Guti	compile,start,match,display,touch
+board/war/leaping/lines/Egara Guti	compile,start,match,display,touch
+board/war/leaping/lines/Ethiopian Capture Game	compile,start,match,display,touch
+board/war/leaping/lines/Felli	compile,start,match,display,touch
+board/war/leaping/lines/Fetach	compile,start,match,display,touch
+board/war/leaping/lines/Game of Solomon	compile,start,match,display,touch
+board/war/leaping/lines/Gol Ekuish	compile,start,match,display,touch
+board/war/leaping/lines/Hewakam Keliya	compile,start,match,display,touch
+board/war/leaping/lines/Kaua Dorki	compile,start,match,display,touch
+board/war/leaping/lines/Kharbaga	compile,start,match,display,touch
+board/war/leaping/lines/Kharberg	compile,start,match,display,touch
+board/war/leaping/lines/Kolowis Awithlaknannai	compile,start,match,display,touch
+board/war/leaping/lines/Kotu Ellima	compile,start,match,display,touch
+board/war/leaping/lines/La Dama	compile,start,match,display,touch
+board/war/leaping/lines/Lam Pusri	compile,start,match,display,touch
+board/war/leaping/lines/Lau Kata Kati	compile,start,match,display,touch
+board/war/leaping/lines/Meurimueng-rimueng Peuet Ploh	compile,start,match,display,touch
+board/war/leaping/lines/Mogul Putt'han	compile,start,match,display,touch
+board/war/leaping/lines/Mughal Pathan	compile,start,match,display,touch
+board/war/leaping/lines/Nei-Pat-Kono	compile,start,match,display,touch
+board/war/leaping/lines/Padaivettu	compile,start,match,display,touch
+board/war/leaping/lines/Pam Pait	compile,start,match,display,touch
+board/war/leaping/lines/Pasang	compile,start,match,display,touch
+board/war/leaping/lines/Peralikatuma	compile,start,match,display,touch
+board/war/leaping/lines/Permainan-Tabal	compile,start,match,display,touch
+board/war/leaping/lines/Pretwa	compile,start,match,display,touch
+board/war/leaping/lines/Ram Tir	compile,start,match,display,touch
+board/war/leaping/lines/Ratti-Chitti-Bakri	compile,start,match,display,touch
+board/war/leaping/lines/Satoel	compile,start,match,display,touch
+board/war/leaping/lines/Spoing	compile,start,match,display,touch
+board/war/leaping/lines/Sumi Naga Game (War)	compile,start,match,display,touch
+board/war/leaping/lines/Tavelspel	compile,start,match,display,touch
+board/war/leaping/lines/Terhuchu	compile,start,match,display,touch
+board/war/leaping/lines/Terhuchu (Small)	compile,start,match,display,touch
+board/war/leaping/lines/Throngs	compile,start,match,display,touch
+board/war/leaping/lines/Tsukkalavde	compile,start,match,display,touch
+board/war/leaping/lines/Tuknanavuhpi	compile,start,match,display,touch
+board/war/leaping/lines/Zamma	compile,start,match,display,touch
+board/war/leaping/orthogonal/Cage	compile,start,match,display,touch
+board/war/leaping/orthogonal/Caturvimsatikosthakatmiki Krida	compile,start,match,display,touch
+board/war/leaping/orthogonal/Challis Ghutia	compile,start,match,display,touch
+board/war/leaping/orthogonal/Chameleons	compile,start,match,display,touch
+board/war/leaping/orthogonal/Choko	compile,start,match,display,touch
+board/war/leaping/orthogonal/Dama	compile,start,match,display,touch
+board/war/leaping/orthogonal/Dama (Comoros)	compile,start,match,display,touch
+board/war/leaping/orthogonal/Dama (Kenya)	compile,start,match,display,touch
+board/war/leaping/orthogonal/Fenix	compile,start,match,display,touch
+board/war/leaping/orthogonal/HexDame	compile,start,match,display,touch
+board/war/leaping/orthogonal/Jumping Beans	compile,start,match,display,touch
+board/war/leaping/orthogonal/Kanguruh	compile,start,match,display,touch
+board/war/leaping/orthogonal/Konane	compile,start,match,display,touch
+board/war/leaping/orthogonal/Koruboddo	compile,start,match,display,touch
+board/war/leaping/orthogonal/Laram Wali	compile,start,match,display,touch
+board/war/leaping/orthogonal/Leap Frog	compile,start,match,display,touch
+board/war/leaping/orthogonal/Louis XVI	compile,start,match,display,touch
+board/war/leaping/orthogonal/Mraha wa Bwe	compile,start,match,display,touch
+board/war/leaping/orthogonal/Natt Klab ash-Shawk	compile,start,match,display,touch
+board/war/leaping/orthogonal/Omnidirectional Draughts	compile,start,match,display,touch
+board/war/leaping/orthogonal/Queah Game	compile,start,match,display,touch
+board/war/leaping/orthogonal/Seesaw	compile,start,match,display,touch
+board/war/leaping/orthogonal/T'oki	compile,start,match,display,touch
+board/war/leaping/orthogonal/Tablo	compile,start,match,display,touch
+board/war/leaping/orthogonal/Tama	compile,start,match,display,touch
+board/war/leaping/orthogonal/Tides	compile,start,match,display,touch
+board/war/leaping/orthogonal/Tre Guti	compile,start,match,display,touch
+board/war/leaping/orthogonal/Xarajlt	compile,start,match,display,touch
+board/war/leaping/orthogonal/Yote	compile,start,match,display,touch
+board/war/leaping/orthogonal/Zuz Mel (5x5)	compile,start,match,display,touch
+board/war/leaping/orthogonal/Zuz Mel (7x7)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chandaraki	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chatrang	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chatur	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga (12x12)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga (14x14)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga (Kridakausalya 14x14)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga (Kridakausalya)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Chaturanga (al-Adli)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Cittabhramanrpasya Khelanam	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Hindustani Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Krida Buddhibalasrita	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Main Chator	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Main Chator (Batak)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Main Chator (Selangor)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Mak Ruk	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Ouk Chatrang	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Parsi Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Persian Chess with a Queen	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Qatranj	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Rumi Shatranj	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Santaraj	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Sarvatobhadra	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Saxun	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shataranja	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatr ikh Padan	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj (12x12)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj (14x14)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj (Algeria)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj (Iraq)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj (Turkey)	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj Diwana Shah	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj al-Husun	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj al-Kabir	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj al-Mustatila	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj ar-Rumiya	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatranj at-Tamma	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shatren	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Shodra	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Sittuyin	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Tepong	compile,start,match,display,touch
+board/war/replacement/checkmate/chaturanga/Tsatsarandi	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/1D Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Acedrex (Alfonso)	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Acedrex de los Cuatros Tiempos	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Alice Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Amazon Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Atomic Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Beirut Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Brusky Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Chessence	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Chex	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Currierspiel	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Cylinder Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/De Vasa Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Dice Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Double Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Dragonchess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Fischer Random Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Forcado	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Four-Player Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Glinski Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Grande Acedrex	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Half Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Horde Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Korkserschach	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Kriegspiel (Chess)	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Level Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Lombard Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Long Assize	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Loop Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Los Alamos Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Maharajah Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/McCooey Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Medieval Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Mini Hexchess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Nodal Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Official Football Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Omega Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Phase Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Promotion Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Quick Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Russian Fortress Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Scachs	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Schachzabel	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Shafran Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Shakhmaty	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Shatera	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Short Assize	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Social Distance Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Spartan Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Starchess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Stratomic	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Symmetric Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Ultimate Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Unachess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Viking Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Wellisch Chess	compile,start,match,display,touch
+board/war/replacement/checkmate/chess/Welschschach	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Chu Seireigi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Dai Seireigi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Dice Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Hasami Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Hexshogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Kyoto Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Minishogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Seireigi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Tai Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Taikyoku Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Tenjiku Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Tobi Shogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Unashogi	compile,start,match,display,touch
+board/war/replacement/checkmate/shogi/Yonin Seireigi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Janggi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Loop Xiangqi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Manzhouqi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/MiniXiangqi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Qi Guo Xiangxi	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Xiang Hex	compile,start,match,display,touch
+board/war/replacement/checkmate/xiangqi/Xiangqi	compile,start,match,display,touch
+board/war/replacement/eliminate/all/A K'aak'il	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Ad elta stelpur	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Addi Kul	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Aj Sakakil	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Aj Sayil	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Aj Sina'anil	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Aj T'iwil	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Annuvin	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Apocalypse	compile,start,match,display,touch
+board/war/replacement/eliminate/all/At-Tab wa-d-Dukk	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Awangdu	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Barbarian	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Battleships	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Bheri Bakhri	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Boolik	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Boxijn Barildaan	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Bul	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Catapult	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Chaturaji	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Chukaray	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Crusade	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Daldos	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Daldosa	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Deleb	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Diagonals (2002)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Fang	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Fission	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Four-Player Chaturanga (al-Biruni)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Icebreaker	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Issiren	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Ja-Jeon-Geo-Gonu	compile,start,match,display,touch
+board/war/replacement/eliminate/all/KiKiBunBun	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Kioz	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Kiust Oyun	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Los Palos	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Mapuche Game	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Mehen	compile,start,match,display,touch
+board/war/replacement/eliminate/all/MensaSpiel	compile,start,match,display,touch
+board/war/replacement/eliminate/all/NotChess	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Oust	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Puluc	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Quad Wrangle	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Rampart	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sahkku	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (El Oued Capture)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (Mauritania)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (Mzab)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (Tidikelt)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (Tozeur)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sig (Western Sahara)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sijat El Taba	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Siryu (War)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Skirmish (GDL)	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Surakarta	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Sweep Burrow	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Tab	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Tablas Astronomias	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Tank Tactics	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Tibetan Jiuqi	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Toono	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Triad	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Triple Tangle	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Udat Pagada	compile,start,match,display,touch
+board/war/replacement/eliminate/all/Zola	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Cannon	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Capture the Queen	compile,start,match,display,touch
+board/war/replacement/eliminate/target/King And Courtesan	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Kriegsspiel	compile,start,match,display,touch
+board/war/replacement/eliminate/target/L'attaque	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Let's Catch the Lion	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Lielow	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Mini Wars	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Monkey Queen	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Ploy	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Rithmomachia	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Shogun	compile,start,match,display,touch
+board/war/replacement/eliminate/target/Vanguard	compile,start,match,display,touch
+board/war/replacement/stalemate/Clobber	compile,start,match,display,touch
+board/war/replacement/stalemate/Press Ups	compile,start,match,display,touch
+board/war/replacement/stalemate/Workers and Soldiers	compile,start,match,display,touch
+dominoes/Block	compile,start,match,display,touch
+experimental/Adhesion	compile,start,match,display,touch
+experimental/Affinage	compile,start,match,display,touch
+experimental/Allemande	compile,start,match,display,touch
+experimental/Astralesce and Constellation	compile,start,match,display,touch
+experimental/Branching Coral	compile,start,match,display,touch
+experimental/Breakback	compile,start,match,display,touch
+experimental/Breakthrough Checkers	compile,start,match,display,touch
+experimental/Breakthrough Chess	compile,start,match,display,touch
+experimental/Chains of Thought	compile,start,match,display,touch
+experimental/Conflagration and Keep-a-riding	compile,start,match,display,touch
+experimental/Dogtown Clans	compile,start,match,display,touch
+experimental/Don't Mosey and The Last Scavenger	compile,start,match,display,touch
+experimental/Double-Move Situ	compile,start,match,display,touch
+experimental/Double-Run Stone	compile,start,match,display,touch
+experimental/Ecosys	compile,start,match,display,touch
+experimental/Equi Game System	compile,start,match,display,touch
+experimental/Faraday	compile,start,match,display,touch
+experimental/Flowers	compile,start,match,display,touch
+experimental/Freeze Frenzy	compile,start,match,display,touch
+experimental/Goldilocks Stones	compile,start,match,display,touch
+experimental/Greater	compile,start,match,display,touch
+experimental/Greater Even Loss	compile,start,match,display,touch
+experimental/Greater Loss	compile,start,match,display,touch
+experimental/Greatest Loss	compile,start,match,display,touch
+experimental/Havabu	compile,start,match,display,touch
+experimental/Hexifact	compile,start,match,display,touch
+experimental/HopThrough	compile,start,match,display,touch
+experimental/Hops-a-Daisy Generalized	compile,start,match,touch
+experimental/Hordes Realm	compile,start,match,display,touch
+experimental/Morpharaoh	compile,start,match,display,touch
+experimental/Mutant Y^3	compile,start,match,display,touch
+experimental/N-Mesh	compile,start,match,display,touch
+experimental/Netted	compile,start,match,display,touch
+experimental/OffShore	compile,start,match,display,touch
+experimental/Or Thella	compile,start,match,display,touch
+experimental/Parry	compile,start,match,display,touch
+experimental/Polypods	compile,start,match,display,touch
+experimental/Rabbit Warrens	compile,start,match,display,touch
+experimental/Rascals	compile,start,match,display,touch
+experimental/Skirt	compile,start,match,display,touch
+experimental/SnipSnip	compile,start,match,display,touch
+experimental/Sprout-R-Out	compile,start,match,display,touch
+experimental/Squish	compile,start,match,display,touch
+experimental/Tennessee Waltz	compile,start,match,display,touch
+experimental/The SmallHolder	compile,start,match,display,touch
+experimental/Tri-It-Out	compile,start,match,display,touch
+experimental/Unlace	compile,start,match,display,touch
+experimental/Veloop (Hex)	compile,start,match,display,touch
+experimental/Veloop (Square)	compile,start,match,display,touch
+experimental/Watershed	compile,start,match,display,touch
+experimental/Wild Draughts	compile,start,match,display,touch
+experimental/Windflowers	compile,start,match,display,touch
+experimental/Wrigglers	compile,start,match,display,touch
+experimental/Wrigglers Squared	compile,start,match,display,touch
+experimental/YavaGo	compile,start,match,display,touch
+experimental/Zombego	compile,start,match,display,touch
+experimental/graph_theory/Ciri Amber	compile,start,match,display,touch
+experimental/graph_theory/CrossGeo	compile,start,match,display,touch
+experimental/graph_theory/Ilpion	compile,start,match,display,touch
+experimental/graph_theory/LastEdge	compile,start,match,display,touch
+experimental/graph_theory/Line and Cross	compile,start,match,display,touch
+experimental/graph_theory/Nedilmarth	compile,start,match,display,touch
+experimental/graph_theory/Nein Ari	compile,start,match,display,touch
+experimental/graph_theory/OddEvenTree	compile,start,match,display,touch
+experimental/graph_theory/Onek Rong	compile,start,match,display,touch
+experimental/graph_theory/Oriath	compile,start,match,display,touch
+experimental/graph_theory/Radran	compile,start,match,display,touch
+experimental/graph_theory/SpanRups	compile,start,match,display,touch
+experimental/graph_theory/Windir	compile,start,match,display,touch
+math/Aksadyuta	compile,start,match,display,touch
+math/Iterated Prisoners Dilemma	compile,start,match,display,touch
+math/Mastermind	compile,start,match,display,touch
+math/So Long Sucker	compile,start,match,display,touch
+math/graph/CoDi	compile,start,match,display,touch
+math/graph/Contagion	compile,start,match,display,touch
+math/graph/Crossline	compile,start,match,display,touch
+math/graph/DisPath	compile,start,match,display,touch
+math/graph/Dots and Boxes	compile,start,match,display,touch
+math/graph/Hackenbush	compile,start,match,display,touch
+math/graph/Hamiltonian Maze	compile,start,match,display,touch
+math/graph/Icosian	compile,start,match,display,touch
+math/graph/MaxMatch	compile,start,match,display,touch
+math/graph/Sim	compile,start,match,display,touch
+math/graph/Two-Colour	compile,start,match,display,touch
+math/graph/Wagner	compile,start,match,display,touch
+math/hand/Chopsticks	compile,start,match,display,touch
+math/hand/Morra	compile,start,match,display,touch
+math/hand/Rock-Paper-Scissors	compile,start,match,display,touch
+math/nim/Chomp	compile,start,match,display,touch
+math/nim/Fibonacci Nim	compile,start,match,display,touch
+math/nim/Nim	compile,start,match,display,touch
+puzzle/deduction/Anti-Knight Sudoku	compile,start,match,display,touch
+puzzle/deduction/Fill A Pix	compile,start,match,display,touch
+puzzle/deduction/Futoshiki	compile,start,match,display,touch
+puzzle/deduction/Hoshi	compile,start,match,display,touch
+puzzle/deduction/Kakuro	compile,start,match,display,touch
+puzzle/deduction/Killer Sudoku	compile,start,match,display,touch
+puzzle/deduction/Latin Square	compile,start,match,display,touch
+puzzle/deduction/Magic Hexagon	compile,start,match,display,touch
+puzzle/deduction/Magic Square	compile,start,match,display,touch
+puzzle/deduction/N Queens	compile,start,match,display,touch
+puzzle/deduction/Samurai Sudoku	compile,start,match,display,touch
+puzzle/deduction/Slitherlink	compile,start,match,display,touch
+puzzle/deduction/Squaro	compile,start,match,display,touch
+puzzle/deduction/Sudoku	compile,start,match,display,touch
+puzzle/deduction/Sudoku Mine	compile,start,match,display,touch
+puzzle/deduction/Sudoku X	compile,start,match,display,touch
+puzzle/deduction/Sujiken	compile,start,match,display,touch
+puzzle/deduction/Takuzu	compile,start,match,display,touch
+puzzle/deduction/Tridoku	compile,start,match,display,touch
+puzzle/planning/2048	compile,start,match,display,touch
+puzzle/planning/BoxOff	compile,start,match,display,touch
+puzzle/planning/Buttons And Lights	compile,start,match,display,touch
+puzzle/planning/Chase	compile,start,match,display,touch
+puzzle/planning/Chess Puzzle	compile,start,match,display,touch
+puzzle/planning/Chuka	compile,start,match,display,touch
+puzzle/planning/Insanity	compile,start,match,display,touch
+puzzle/planning/Jiu Zi Xian Qi	compile,start,match,display,touch
+puzzle/planning/Knight's Tour	compile,start,match,display,touch
+puzzle/planning/Labirintus	compile,start,match,display,touch
+puzzle/planning/Lam Turki	compile,start,match,display,touch
+puzzle/planning/Lights Out	compile,start,match,display,touch
+puzzle/planning/Mawryngkneng Solitaire Game	compile,start,match,display,touch
+puzzle/planning/Maze	compile,start,match,display,touch
+puzzle/planning/Minesweeper	compile,start,match,display,touch
+puzzle/planning/Monty Hall Problem	compile,start,match,display,touch
+puzzle/planning/Morpion Solitaire	compile,start,match,touch
+puzzle/planning/N Puzzles	compile,start,match,display,touch
+puzzle/planning/Nao Gutiya Baithaneka	compile,start,match,display,touch
+puzzle/planning/Peg Solitaire	compile,start,match,display,touch
+puzzle/planning/Pentalpha	compile,start,match,display,touch
+puzzle/planning/Safe Passage	compile,start,match,display,touch
+puzzle/planning/Shisen-Sho	compile,start,match,display,touch
+puzzle/planning/Shogi Puzzle	compile,start,match,display,touch
+puzzle/planning/Spalone	compile,start,match,display,touch
+puzzle/planning/Spuzzle	compile,start,match,display,touch
+puzzle/planning/Tchoukaillon	compile,start,match,display,touch
+puzzle/planning/Theseus and the Minotaur	compile,start,match,display,touch
+puzzle/planning/Tower of Hanoi	compile,start,match,display,touch
+puzzle/planning/Wumpus World	compile,start,match,display,touch
+simulation/Game of Life	compile,start,match,display,touch
+subgame/race/escape/GrandTrictracSubgame	compile,start,match,display,touch
+subgame/race/escape/JulbaharSubgame	compile,start,match,display,touch
+subgame/race/escape/MahbousehSubgame	compile,start,match,display,touch
+subgame/race/escape/MughrabiehSubgame	compile,start,match,display,touch

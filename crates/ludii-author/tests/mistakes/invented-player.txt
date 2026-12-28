@@ -1,0 +1,5 @@
+line 5, column 25: error: Expected a player, such as P1, Mover or Next, or a direction, such as N, Forward or Orthogonal, or (flips ...), or a move in (piece ...), but found 'Both', which is not a word of the language. A piece that every player has belongs to Each: (piece "Pawn" Each)
+    in: Both
+    takes: (piece <text in quotes (name)> [<a player, such as P1, Mover or Next (role)>] [<a direction, such as N, Forward or Orthogonal (dirn)>] [<(flips ...) (flips)>] [<a move (generator)>] [maxState:<a number>] [maxCount:<a number>] [maxValue:<a number>])
+
+1 mistake

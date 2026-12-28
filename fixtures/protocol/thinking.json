@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "request": 6,
+  "result": {
+    "done": false,
+    "is": "thinking",
+    "playouts": 964
+  },
+  "v": 1
+}

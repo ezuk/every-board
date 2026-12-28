@@ -1,0 +1,4 @@
+line 9, column 30: error: '(win ...)' is not part of the language. Somebody wins with (result ... Win): (result Mover Win)
+    in: (win Mover)
+
+1 mistake

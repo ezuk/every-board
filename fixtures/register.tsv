@@ -1,0 +1,566 @@
+# path, SHA-256, bytes, source. Written by tools/fixtures.py
+boards.tsv	bc9f6f76ff654ac33f47cd87a02af3270ef0f694cee45b453e7dc0c923ce020e	70380	Written by ludii check boards accept
+checklist.tsv	e01b8dee942b6fe491323035c79c3016a5d197b05798a7a57e58a3570af44c10	229975	Written by ludii checklist accept
+endings/board/hunt/El Cazador/default.txt	c3eae30b41ffd0c4cb00f63cd02ad717704ad7c6911168a06b2f7632f3756ca5	821	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Gasetavl/default.txt	d0420b5a2537c2e376c73a8c3a07334664ef27cd3367c66d393aacc76cae9587	46428	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Gasetavl (Gedved)/default.txt	bafa18249aaf1fa84c34331ee99eaba84dada1a374b740f3f0e66e9e83e45ef5	1197	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Gioco dell'Orso/default.txt	bc50b93961bc39805b9d1c785b41122d0c24da0024c27224463ec87ee0b2bd77	4909	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Hund efter Hare (Vendsyssel)/default.txt	8234384749983597644a84a43ba91c529d050eb0dee848ff05470cf25f2ebee1	354	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Jeu de Renard/default.txt	3d39cc3a8894f613a6c8056c70b73654f8b509b362ed1c10c1ff3efee72aa41a	396	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Komikan/default.txt	5426c0523eee2a216b6b5d2a5170894d11466d6ff290c9d3bf02981978422fdd	704	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/Shui Yen Ho-Shang/default.txt	830cb63031f293797af24125077d2b1740a019a8c32f07d334189f32065c43ea	1399	Played by Ludii itself, kept by ludii endings keep
+endings/board/hunt/To Kinegi tou Lagou/default.txt	245fa0b4fefa234cfa56ba026bd139261ebf6c34b3a72c9db53b28a004790ff9	3193	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Asi Keliya/default.txt	0554dadfd3d8ef9f6565f51e9ed33b4ebca9af4dbb855c661bccad60ce6bd421	11143	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Ghingskoot/default.txt	4a6b91832c4f89f26d2ae0b953ad069b8f802b7d14fd7605a0ee912abe87efa7	824	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Had/default.txt	ec380abdff7081da23bcfa65129e0cf3aac4d12790cbc0f1f30599675282092d	5237	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Los Doze Canes/default.txt	77a77b697cbe0c8f879f0d724e2fcf0cc8cbb4b2ea59ee2504c286936356766d	2055	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Pagade Kayi Ata (Sixteen-handed)/default.txt	0af6421f62ab3730f915541e53a352a36190324669e1d86f071183cbb0b39ddc	103049	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/escape/Pahada Keliya/default.txt	a1c93f942aa5d42a45ccf3fb723b7e607eaaffd1ad3d6a00d4c0bddca0ddbd6c	17706	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Barca/default.txt	c636f6c763923e7307edac440e22b5847f6d1c5303703e6a1c31029773a5fd5f	2393	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Chinese Checkers/default.txt	6281e725cb1c0dc9f044ea02c9a7ce2fd6af4748cadbb269fbf7472e662eb2b1	244262	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Halma/default.txt	1a8158f9c873ed20a3dc981cc9a533f348e862632803a7c6ea5faa200b5441b1	63135	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/O-Pat-Kono/default.txt	df2210311a1fe8968f141a2029f09b2715635240d17c28f4a60cc2b6412e92e6	1711	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Salta/default.txt	e34958549883010ed247c3a4c7563466885475cb5ebd71b3d94c152d8a8909d1	4489	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Shanzak Kammar/default.txt	14b76470a33aa26a05623dc289b3eeaff2dbe5bfff1004e58c8ea800915769d4	15788	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Suffragetto/default.txt	3158b8eb22f72feba43338894730248107d1943041d2bab2ae48291b3458b2ae	81021	Played by Ludii itself, kept by ludii endings keep
+endings/board/race/fill/Tandems/default.txt	c77cda4085421b46ebc6af0760a163fcc5f4968847df562b7a9e33066e3f90e3	1308	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Hus (Damara)/default.txt	25ceca7cdb3487a125ecb006861a3925f2fc62608745d33a0fe5ca945b8e4968	6101	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Katra/default.txt	ac9716e9c24f19b5ca90e067b32afb10513f3805adb3d6aca6ee75acc42196fc	8733	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Kisolo (Lali)/default.txt	1a3a0a7e64cbfb5b06e9c9263979ec0d0744035492d9fd7b386fa18083b83156	3757	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Lisolo/default.txt	0d18bf28ee2a203de051372b9095be2483eafce0a8dd21cc4cc0cf923b2c5d2c	6773	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Njombwa (One Counter)/default.txt	8a895d7abd1a990eec98e0df46bce39856407a7db1e9b469a4e7d8eb869bdbaa	1216	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Quela/default.txt	6dec31ebee4c4db939650575ddfda1117c830a72c1e59cb11dc0a58f8e392840	1333	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Quiela/default.txt	c08a7817cc8a3e2a815fd956ba77332529e5eb0808b16f1040c765fd64639ab0	738	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Ryakati/default.txt	7c8b60c4b692794adc339134cf58bf55369233da303e8b633c53c4f781003d53	1599	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/four_rows/Tsoro (Reentered Captures)/default.txt	303feda5b0140159925bcf2be04efed299a4b34518e8641e03b1aef3daecec58	1247	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/three_rows/Gabata (Adowa)/default.txt	f9ef6c57b441ac34afa5a6360b86a99d812b37664733bf2b68fe791c20973388	63750	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/three_rows/Gabata (Aksum)/default.txt	cfb917bd4f2390fbb3811a3201367d4dd107b2fb7d174f9da671587f153364fd	5836	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/three_rows/Rab'e/default.txt	cb6df0b5ce37327153f960e641ffd4a6d3823d4abeb6b60fc8c9cd8159a64e6a	19009	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/three_rows/Selus/default.txt	e9f1f97329b847ff56bf8367998f39e0be2c6ac516c4dc876ed662b8f80d59fc	12041	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/three_rows/Selus (Massawa)/default.txt	2aa03cba1eee80d0a94094aed6459b5eb85e3d88ff9efbc1fd2bfee5e8c99db4	1909	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Azigo/default.txt	cb55c34db38861ee5b11883f9434eb1ec9f45fd4b8616e913caf93dc4f1e17b8	29277	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Enindji/default.txt	cfc68c2aa33d2faa4466474509fe768280912ce385d4870a15de9844fbf6dde6	1977	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Gabata (Adegrat)/default.txt	c2d6cd66c46048b11de5b3ca84fa4794c869ae63ffff6f3cb163e73ce8064eb6	612	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Gabata (Shoa I)/default.txt	c725ef557c63ee162fa154ae04eecb85d3e3957c6765aae183b8ccd9183ae261	8657	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Gabata (Shoa and Adegrat)/default.txt	ab483bb4e6236e33bbcf3498c9cfc26ca6b3bc36a2aa021988b314e363050e92	3139	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Galatjang/default.txt	d80d6c44bea030765922ce52061c3018af45663bee3adb60bfa69d51dfd03d3b	3233	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Gifia/default.txt	c7efab65809c48d4e6e7366dd26b4e854e060c43daf2e9dcec914fd06197f133	571	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Hufesay/default.txt	3ac530ff42e8b1c73f3d0557b99c5f53c3f08ecb51830383eadd52691abcf667	1253	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Jimafesosh/default.txt	e18e1c09fc81022f579096c13c4439ad1eb65241bcbaefda63925ef2d91689ae	5300	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Khrour/default.txt	d527eb1ebe854d2356ea471b7903804988471eca1043d030a1aa3878936a0ec5	468	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Kiuthi/default.txt	8dfce07aad99de92a0b6ac0c749e129fca9d72d9b044cd5209bb4c893f76b870	1775	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Koro/default.txt	b032fec4d9e130aa9e913052f77aa4f2f99bf06a56bf44ca42cb322203241e28	468	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Lam Waladach/default.txt	3093a009b5f923b77bee1659b169e8d7f5822a8eaef883ee2b1987c0bd531e38	1566	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Laomuzhu/default.txt	05b2bfd7e3dd4d09fa39ae9375f3e5646a125b802d4c1a3ca3ab86c36f8aad40	577	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Leyla Gobale (Gabradarre)/default.txt	b362c4fd7bce6cb5f9ef0f5b56d667b23fed899e79adaeb181ba89a9f239a110	1137	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Li'b al-'Aqil/default.txt	e4ba0ca4b0b2455fed2a2f4e8210f5c6472271fa4e935c3bb72a681a43e7c9c9	1882	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Li'b al-Ghashim/default.txt	769051b14170b359f0802aac29f1b91fdea73ac70fcf9c921c2fbcf0db76bd33	803	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Motiq/default.txt	e49f03b2210e472a00cc7ac1eb6399e218c329e1e56210baaebaa98368d789f9	3463	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Omangunta Peeta/default.txt	c101ecafd5a4dff14e40720384bc42b9188b4460584e216b9f30df75ffb20776	1133	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Ovalhu/default.txt	42b6393c50eb1e88792e72425f75905918d86345bc57f8386ad342944d0c81c4	16750	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Papan Dakon/default.txt	39a80828885746a3c70715f85ff8b4ccb523c1ef9c027067e76fb9dd99569c23	11839	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Qelat/default.txt	d6de3246b68486795a85ceac3ea9093f851a292f92d63d78f1cb99c34858b056	1715	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Qelat (Beni Amir-Mensa)/default.txt	3ded1bdea9385df4bf0d9f8333d769fa8a2acdd135e70498b5584b701484121a	1061	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Raja Pasu Mandiri/default.txt	d12227bd755c3586f37749ce6d9857603ca84c019bea00729962c482e4c6a87a	29397	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Sonka/default.txt	e65b71adf3cb163764edb63d7f47414a17a19b50f895cc50dae79023bb97aadb	1351	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Sungka/default.txt	90d3e1182bf5a2c7aa18b2efa14a1f82539a4759755c75b9d9f94cd2784ec5a2	3250	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Um el Banat/default.txt	3ebda31ed09926d98013ec6e4f26c53f6e1133912975735e0a89400fe0e82d40	123904	Played by Ludii itself, kept by ludii endings keep
+endings/board/sow/two_rows/Yucebao/default.txt	58f10cb91a86ffa7a857413ea1cfe33b03e470c74a8a2726a9a6b33b9727dbbf	678	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/blocking/Janes Soppi (Symmetrical)/default.txt	3adf0e70184561f2022a7fc0e0db50b0c568da2609143a35e8fc1307ec025e77	335	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/blocking/T'uk T'uk/default.txt	1122bd57c7ba28b04026743a963645790a075719a66b70b7ebd6677893e44605	473	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/connection/ConHex/default.txt	652fde103d98324a8abe541678d6213e6fc4728654a6ab724a260e85a262fab6	717	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/group/Groups/default.txt	4e20c5a7e4dd2593cdea4620b3707db98f799cd8f657cfc0fc8db85dd7bb6f2a	269	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Marelle Quadruple/default.txt	3f6347b45f08964bb5c7584a2b27b50b7854ceea2066b42082ad00375f3ac281	421	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Mbenga Alignment Game/default.txt	0ebbb65363142a36aa57e8f60c98f5cc69e3b33f9eff4f5642f4405988d39271	299	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Ngre E E/default.txt	ea8fce983db21cc88a01656eb0ef72eee9949463b4fb7007d0827961c5d37291	286	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Nzengue (Small)/default.txt	6aa1561b64dedd3f0d9074177f4e9e2da82fd78f70a4cf5c0b7325bffd0d382a	293	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Selbia/default.txt	fdee5f71b28ef6e882ce070bf8126129dce5666d65282ee8d0efba6c6ba24c54	284	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/line/Vertiges/default.txt	aa5016af0534756dfff1efab7654513bed9df9851e7576f012e9cffbe8d2d806	366	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/pattern/Azteka/default.txt	aa76861cf675baa3f2c64e961be1be9abfc6bfb40899b50cb73f1dcc380f06b4	911	Played by Ludii itself, kept by ludii endings keep
+endings/board/space/pattern/Diamond/default.txt	32c3bca1611368ec27586b3eaf7bb74429369676a90ee623b64bd8889dc614c9	356	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/custodial/Awithlaknakwe/default.txt	513d33f40eeec0f3ca138f460280bc542a1462a05611a34cb8b26d4e207ea519	16969	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/custodial/Bizingo/default.txt	eb597f5f5e1d662cd09057d4f183cefe65c84124f2cebdb715e8a76d48974efb	2598	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/custodial/Ludus Latrunculorum/default.txt	1285333b5433435237654cc9f2500aa04f14100449d1bab0cb585f11571a209a	56625	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/custodial/Poprad Game/default.txt	41a954793b73d95fbfed608ed73eedf5bfc28e88a20975727c58722a91c4bba0	14327	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/custodial/Shantarad/default.txt	6723ba51f7ae9a44c4c7465da84b3f16c26ee5b88b01410fc22174a76639c745	1546	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/leaping/lines/Buudal/default.txt	7000cec515b40d53b57b388af39767f9c6522a1d0942ca8ed7c5f56647ae407c	764	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/leaping/lines/Tavelspel/default.txt	ad7ec05a724015f8133ba45f858ca9fcc9c23f464f625edcea5a697a96126450	48437	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/leaping/orthogonal/Kanguruh/default.txt	4ef1d6df35f55d3b83d2b4caf674eb264a8b74e509d72945e98a4a8e052bd892	1648	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Chandaraki/default.txt	88b9de8909f2ec530cd4476db79ec5bd8dd2e4feafabe4370730ebcbf5b3654a	434	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Chaturanga (14x14)/default.txt	da6d4a789291f7229bea5b736c38fe1bf4a22fe137452c590b6ec1b71dcdc5a1	1818	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Main Chator/default.txt	d84f4a108759d602ad14dd2d6c39b271da38248786d4488454f038be115ee187	1092	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Mak Ruk/default.txt	6e189032593f7ca926de0cc9c4cf5a4053efbb6f1c70b273ed866187e2538103	1397	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Ouk Chatrang/default.txt	b8477197845f417c4ee8de4928f586d37374f34577fd749f05e7ba547f1218ff	876	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Parsi Chess/default.txt	a2e57ef6bfacd5ded61c2762d79ecf73e552220f3cf50c323c4376714bc4c938	324	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Persian Chess with a Queen/default.txt	3dff70be95064dd3b5423c04f88ae1b2f352c7fb70f6e44144011e340ee1932e	393	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Qatranj/default.txt	ec30fb2545ec1fb44250bafe2171c2783b66ac8aa570980a69c3393310dacd9a	1009	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Rumi Shatranj/default.txt	17fd7ff81677647fe5c4c70cfe23b73a74448c17d7835b3c473a0d6d40a73a99	5374	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Santaraj/default.txt	832f14092344d443e351c3b524b98bb14033ebece4fde5e7e6bb13e247b560c5	2563	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Saxun/default.txt	1406fce54b457334cee8e4f95f2bbc62e094804c1aa75002ef7df40ae7c3ec64	318	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatr ikh Padan/default.txt	ebdbe2741fc31d7fb0bb370079fd66aa65219d22d3986b135f17466c56958907	814	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj (12x12)/default.txt	e85a3005dba6e5a2d3139f3200ad1308e76b26e6819f08acbb3422c6642c04bb	705	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj (14x14)/default.txt	617ea7ff6e626d307205a21eb4a7f15046f49d8d8a1d83a000b0a786007b57ac	2455	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj (Turkey)/default.txt	bd45e6106821a74f97efdef2c8406572dad897fa0300385349606bbc8945a015	6135	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj al-Husun/default.txt	a7329b26fd96625c9a74314a44d85b4c221046e6dfa70254ac92d913ebdab03d	3362	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj al-Kabir/default.txt	b5abd7f705fa8b417f671f82eb969884b95e4f6d55e6f03f1b46dbf9c51ed8f9	26207	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj ar-Rumiya/default.txt	8236552234314b1d62dc183b1dc74d22dd2b977509e61c45c6760207f4b52e90	743	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatranj at-Tamma/default.txt	21995384a4ab0c94ac7ea70cd966e70ae30f910435946657aa1afd715d5becd2	3896	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shatren/default.txt	3f94151861c795f3dffa9b45c5d54b5c9a63f6853dc95fdfdab05fc00677be02	374	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Shodra/default.txt	070392638004ab9685f3c13d71157fcab5c2a0d5cc9ebb1c88e2a83a0ec0d951	8011	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Sittuyin/default.txt	4f3df8daa1fdc6c15476e1c14eeaa3f0a2a04fd8a5242ee2bc5a11d76d08c712	5193	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Tepong/default.txt	0833be9649e3916df1d6fedeb13fc78e3d86ce6dca0b77ce7e441ba8d62ec832	695	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chaturanga/Tsatsarandi/default.txt	4691d5943516d09bfc8f32992c71b60b40007dd7de67b3d055344f5c64796bc8	322	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Acedrex (Alfonso)/default.txt	6907de6cbf0f87ec507d6b3673602513cf80ad256b770b667614d3cde3a8e3d3	2556	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Acedrex de los Cuatros Tiempos/default.txt	ab47f7332febfba1e977f52e777acb69d394310db119d3aee57499962ba17327	3679	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Alice Chess/default.txt	0f4fc8128f2298c56bc18926dab4a9a008346446240a86719bfd74e396173886	1810	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Amazon Chess/default.txt	0093140ee485fbc9104e61f1a4b5ab01f37ae62d9df4e10c880402a1bd0b862d	517	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Brusky Chess/default.txt	daba0b52a551b04bed131c22085fd885644cf2baac1373ae352e1aa8499b83a9	319	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Chess/default.txt	e137c36106d5d0c6f97cb9e85aa4179c43a78d78ad11dffdc42de081e584956f	480	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Currierspiel/default.txt	5e5a4846f97a6fe931525ff9e504d9bf30ad86ebb02745d1add737393f161bb7	3883	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Cylinder Chess/default.txt	34800f26cd6774b75264be88dc5f63f52e3696e3e624cc900c630d7aca70baed	515	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Dragonchess/default.txt	8b195a06d4889c0abb430406d2b8e380d8a2894c1d77034b044c55dde6169a6d	2644	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Fischer Random Chess/default.txt	5ac150c13b110592b49fe23710e6c9dd2d19ec71606e736a785233a61c877ce9	1252	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Forcado/default.txt	fe951d7bbd58f78a2893d68c43869ebcd4272ab1dde9b985174b63ecd385b4a1	3540	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Four-Player Chess/default.txt	173e015807e1a6954e91aa95e281e2885bb4a2d5f26dbe3846f20ce180a5015b	2323	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Half Chess/default.txt	dd5d37af979b6f1a93876f8d65465bc42c88e9d58c9503f410d8daf82b8fc81d	369	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Horde Chess/default.txt	2ea3159682eaefcd84ef9cc1e1d431d019e6f807056df269019b78b95732e1ac	458	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Korkserschach/default.txt	da81392e5837365174bd2c01d988aec7f000e48efc2c9a7c93c3cebe42c18ee6	984	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Level Chess/default.txt	345389a0578df3f562feb43ad8fdee3d9fa010969864d0215bb6c09e223e7970	44391	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Los Alamos Chess/default.txt	cc2da9a790c6e1c5ce895bac8ba9b145c0b06f2bee64a56d6b52b9bcd495817e	352	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/McCooey Chess/default.txt	fda2dbf19388fea68e1018a5158eeb60068fab6d944f7b5db4b0b4774f47e8f5	925	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Mini Hexchess/default.txt	d1c4085d8fc912301a43460d0ab93559dfb8687a49527718b05eb7f337734d5d	262	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Omega Chess/default.txt	0b38f85c6dabbd26785d164bdd816366e2829ac53931f329decd40a8bdb1c769	517	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Promotion Chess/default.txt	fbe017a3b690de46ec547ff96656b032439d4e18881d40686ce100daa4100234	377	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Russian Fortress Chess/default.txt	49ee339414dbc46f9ef2e012a862bd1c39c18bbb619451a3b4a96b99a82d3aee	55624	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Schachzabel/default.txt	c4d3c0ca2b874d009035e303809bef2a182d4f96af99bc0f938ca1c6c896f230	514	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Shatera/default.txt	33332d753acd9ccefd70a928fb5e2fe97133287b044dd7ebb3a38fd6483bc84c	371	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Social Distance Chess/default.txt	fb27e9b228a5a856b48fb12fb93cd35cf539abac9f7ea6bec92a801fd2c350c1	2891	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Spartan Chess/default.txt	aa086105c563673386cbb0d30f1e54807d504777d2054340c7d403ab817fccb1	2517	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Ultimate Chess/default.txt	bd5ee5877c6404230ed4fab1779c35791981ea093a4ddb276748a3958939862d	5720	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Viking Chess/default.txt	b0a63585717be107f0cf069625ba11409c672a00f4e662318cbe30c12f14af1f	1568	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Wellisch Chess/default.txt	775380eef8af289ade3a81f495edaf37c26ac233201b1c1a6b2138eb4f6c720c	11894	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/chess/Welschschach/default.txt	ca8ade9c33d101eb6a8e23a055a41388fed9c850822bbb033c36478b40c978e1	809	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/shogi/Taikyoku Shogi/default.txt	a66359505540b3088609a5ec5e3623bdd78a3d251f052b27d270ddad86373896	32968	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/shogi/Tobi Shogi/default.txt	f053bd6a8b22e649becb56867236b0989105d936495d3d6aab406a9ef01eaa7f	4526	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/xiangqi/Janggi/default.txt	4ebac3bece65f6570f545a48b41cc22bbcc0079da4e708f957ed5d7e51001a0d	2198	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/checkmate/xiangqi/Xiangqi/default.txt	4a6ccebe87237dff1c09336337cddca1a0e780fa6374f47bd396384a8c5dab80	6658	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Addi Kul/default.txt	1b2b0efd9a464f8188f15f4f6d558be93344bdd242dcc8a8b4f2a03d95fb1e40	1921	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Deleb/default.txt	fd713d0e61b9aa61f5ac06000ac9bd20423f1555218453a69b9786e93648cd90	16219	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Issiren/default.txt	43e3229924a3e279a0394b6383c5372550faa88263fb6428187f6316b603b16d	2058	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Mapuche Game/default.txt	4a758fd7a3ad8ffe48ad410cac4e46a823b0d3ef3245f9561f95b7f7c2de68b4	636	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Mehen/default.txt	736db8464e529e336fc65b46557876b7283aa81e0ade9823a33518bf3ddb6ac7	18644	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Sig (Mzab)/default.txt	6173ebdd22bd1db5ec5cb7203631221b2eaa0b65d983f2396941a90822eda2f3	16024	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/all/Sig (Tozeur)/default.txt	70be871ac105ecefaca89ecc7fc73cf159ae060509caa007e4ff683c8ad3d95c	2977	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/target/Kriegsspiel/default.txt	9bdcc03909002db4d1b098cdbfb9c1d37ba00da084833dc9bf002b332d008fc1	11053	Played by Ludii itself, kept by ludii endings keep
+endings/board/war/replacement/eliminate/target/Rithmomachia/default.txt	ba9cd14a7c7d509666b8c7b9a7cb503b1b2356b89b3dc4e481802a1c5753cc4b	46510	Played by Ludii itself, kept by ludii endings keep
+endings/experimental/Breakback/default.txt	7c5c358b7ef3898b5e916f956e17af271c883a826ba0ac5769ca5302ae8e5eb1	677	Played by Ludii itself, kept by ludii endings keep
+endings/experimental/Rabbit Warrens/default.txt	af8112ac4d9ef312e23774033930f161c13b8a186138e2ded818234a3342cb5b	445	Played by Ludii itself, kept by ludii endings keep
+endings/experimental/graph_theory/Radran/default.txt	c72120d4a410d0c497dbe9a06aefbb7c1eef0fc31275a40d964f7f5936a1b92e	896	Played by Ludii itself, kept by ludii endings keep
+endings/experimental/graph_theory/SpanRups/default.txt	698605d1e9d505b39dd6b321864851ec0b23e3f2bb0358e3d9845ab54d97a450	831	Played by Ludii itself, kept by ludii endings keep
+endings/math/graph/Hamiltonian Maze/default.txt	5e6d3641e10f43ac4cf1e98555c780b05cd90e9d54a5ed6ab9cb6415911e54b4	1067	Played by Ludii itself, kept by ludii endings keep
+endings/math/graph/Icosian/default.txt	3ff69f22d745f17932264adb7feff7a3099b81e162a4aa27173b68a1509c6942	669	Played by Ludii itself, kept by ludii endings keep
+endings/math/hand/Rock-Paper-Scissors/default.txt	e60044573dd3539a5e714761e51c47d1bb81249406c642c6836e86a99553d416	188	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Anti-Knight Sudoku/default 1.txt	0dfdb85998bc90c868fdf522dd5dc8520cc7a09c75567dd98c181ba04ce02852	2702	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Anti-Knight Sudoku/default 2.txt	e956a7ece623a14c5135541d60202d8f5e30d1f197b107d0777f3eac0c09a2e6	2849	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Fill A Pix/default 1.txt	6236960873651353600efa3ab922c54b4f3b1d5ea2bd8f7d286dc420509b385f	4504	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Fill A Pix/default 2.txt	4cb3c4d781c33b681ec5a7be6a7db3e6519c4b39e4361f238024becb3ba4863f	4360	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Futoshiki/Challenge 2 1.txt	a20a643f044281b64ddd4229aa909ba95fc439eb9ce867d2f1edab293f5f4b6a	1189	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Futoshiki/Challenge 2 2.txt	87d868706f9868c4b988db9e38febcc8ddd52443fe698c7cbab28c0c9af2f5e7	1069	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Futoshiki/default 1.txt	7bd127a1e2de72331ecbcfa59237c48af67defb76a9ed721d0dc58f1e2b40af9	1144	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Futoshiki/default 2.txt	4929d0c2507f30cfdaf81ac60ffd00f41fc6efb2fe60cf82c95ccdb47b09840d	1054	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Hoshi/default 1.txt	b51ad41f9df07988f0091aae389a72a255fc896cec39d4fb0636123ec8ef9aa1	1926	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Hoshi/default 2.txt	cd96980bd22f28f818aa7ea82b608ec2553078331a24bd4a2c09d58948dd0635	1758	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge 1 1.txt	ae08795a0f6777b879402fd52e2081e883683283b843a7204c753b662c8bc375	446	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge 1 2.txt	4777136a97e48a34b65b1d516522afc432a17e548fbebb7ef4f2e8692a18a50f	445	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge 2 1.txt	0bee5027788af40df91db69473b2e4a6e92728ded2d5b5488ac87d41691ff6f3	1170	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge 2 2.txt	4ed26459aed9a7903b69d636939fb27133697128adc110f3cb5f85d6d84ae03b	1051	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge Nikoli 1 34 1.txt	5e392ff93d7769f040a287401107d48857e9164f6487fb30b3dd79adbfd85532	3763	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/Challenge Nikoli 1 34 2.txt	cd1f277b8c9a8a7dedfcaa9066e728a8123fe976fc5b0983dce42e347b6952fe	3609	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/default 1.txt	988a1f377b207e87e9cae2d907e48ee8cd8f20b8ddb9b1032790cd0223412c1f	5046	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Kakuro/default 2.txt	43ef6940cd47e831b030bd7bf0c2a95f84f55a15b3c816d1676f6f509fe38a80	5093	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Killer Sudoku/default 1.txt	fbca37f2afa264ebf6c5caa49d60be03f02fe94ba8e140c70dbb1ede585d27e3	3930	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Killer Sudoku/default 2.txt	d7b661e6db225505ea6f14345f96125e4e205480e1b877435dcb073677fdff31	3723	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 10x10 1.txt	c25d96320e869afd4ae925b32212fc09603a902ec82097ba3986c25cf820e28e	4772	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 10x10 2.txt	69d8595a098f56def2149fe2e20c4d47a5a4f3b7fe56b3dc0298c8adabccb6b8	4776	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 11x11 1.txt	88bca8a4ebcd74e6cff3a3ce6db7d963cc537bedc25cec2d493a31aac803884c	5870	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 11x11 2.txt	ff8aefa281d0a2ea6cd8e52ddab753945d22f34e13b9e32536093085a44ff2af	5617	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 12x12 1.txt	60b8b4eb38eee2b72ddba3ae5fc4e0e1e4c47a3c50786553cfacb5badeac5886	6597	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 12x12 2.txt	d47d302afce78c30b4be0ec160f495f5da57113a7e140826ec436b86628bfe12	6877	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 13x13 1.txt	cd95fba7307bcaff34b6cfbf4af80f42f776bfd7748c85e8e5da3aef7b39f026	7698	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 13x13 2.txt	2593f137f34b0fd7a0e7108e3bad6dae2b4439a4f869723c1d1a56ae4b01d9ea	7915	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 14x14 1.txt	d655978db8b6c29e91fb18c3de238a934336657b4dd88c98243d1cc6b381c088	8916	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 14x14 2.txt	07fdb740bce536df5548838164b002af4b4e0d064b9cceba3bea7a4c0d35d456	8976	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 15x15 1.txt	1d92ec2f6538a2ef854893127edc021182f78a74e0a2f59f9ec17288b8484e3f	10385	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 15x15 2.txt	55d808ec7d66055a55a1f046a8b2b007810264e9c0df24f1c28631f4d9a8183b	10211	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 16x16 1.txt	23c06862b170261c91fe4888fe214c19f7e386a8f8b96f7a8db58e7f4e3cce89	11585	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 16x16 2.txt	cfb7d8252e37b00677e518846efb0ee09a867c6621fdf337d10f76468221ef68	11433	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 2x2 1.txt	1101e5504a3e6734c40cae36ccf85d240e34411bc7fc59c74bd3d7ef40ebc0ec	360	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 2x2 2.txt	6c9d27d7e08709600bc612aeda332ad3c48edbf4ab20c3f57b570f828f616d1d	359	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 3x3 1.txt	cdb777630fe88cf897e05dd82df4232c7dd9988040d33a3310f698180f17b3c5	531	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 3x3 2.txt	42b70f2595b0c06ea1bd44c31ce0bceef6b859569ec235004787e46086175c0e	503	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 4x4 1.txt	024419be2feb8f732fe468978397f6a35f3e734fa9cc202e9554290b56346ec1	933	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 4x4 2.txt	b28b3567eedd300253ce4c4edd514de1875b299b339e7f0d9a1481fe6298b70f	707	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 6x6 1.txt	da73f09531bdb4554d67c793f99cce675fea6dc86c76233d9d098f96eaa400c0	1686	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 6x6 2.txt	39fcb5c21a74c84152a744c9620628065be40855b1bbe4b80556015c2481b7c3	1702	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 7x7 1.txt	edc0cb727cbf1bc3a3032d5ecab2532a2b6c317f4425ab019cee7dcde0c5f379	2524	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 7x7 2.txt	d9486f4045757405b49932b05b50d2df74c7ea5cd8a4a4e09d4053e08c141a80	2552	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 8x8 1.txt	c3221ec5d8639b204abd9ad31938de86249370c0a5eea7a693127c7c5f1f2149	3273	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 8x8 2.txt	d1d4b1e59a48b6988b0894fa9cd3074a2190c2d933e4ee8d23447e7b4b244673	3357	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 9x9 1.txt	5e6aced83f4a76bba4c2f10b3d7a33cccf03559bb684022ac65497a3a10fea80	3903	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/Board Size 9x9 2.txt	6b30780c4d74434d7551e9eb59d6dc315f8a352275222d59f9b68a0a6f0c0deb	3777	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/default 1.txt	19bd64d16f734d3e008bed65cc38d71d9806f00d0829b117e79da4699852dea1	1393	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Latin Square/default 2.txt	5819d00d5207f2856ab240551f81f413428565971a6cb2ad43c6b43640494cdd	1214	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Hexagon/default 1.txt	93fc117cff09e230779c57c4a3a2173bf336a80c203e66a97aba69bf1ed60324	1174	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Hexagon/default 2.txt	7cdcef12520d35ade929ffd2ae5b1c729409e7c86be751f1f74cdfa3283524b8	989	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 4x4 1.txt	3a686bbd9e0c16f89e7291cb02bfa51a24e38337bcedec8481c7f4759fda5c0f	885	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 4x4 2.txt	aec8c61f745531c2a5a09567fb2ca102f81b9bd56f6ec707170a3bfb1ec911d6	824	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 5x5 1.txt	b381210427b0fdb5b8b06178245b0865b42319f06e60cac963f542ab48ed33ca	1412	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 5x5 2.txt	a5f8273b0dcdd4a3141c181f3bc796ae1149207528877dbd2ab341ae5ad7f1ce	1142	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 6x6 1.txt	d30b28b24f468405f2b05aa687ca02436e19d78a3d82b765455ca0b88bf075bc	2149	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 6x6 2.txt	80e0990dc68f886627b707f0b4a0465cfea8e620de2a07957f4b59b251fdcef9	1870	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 7x7 1.txt	35ead9898be06962ea7e83be54b3dad2331b34e50eafc3fa241170a8d4027ca6	2646	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 7x7 2.txt	047a55ff066c0c14ccc3cd05efdf7613c59c76e1ce6f64e5f30896048a53bdd9	2734	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 8x8 1.txt	3fab035968415aacf9ca7d03e9e862b56a659543ca9225d1fe0b6886f8276ab2	3515	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 8x8 2.txt	77957dbc2d415cfe84e8aa1baaa5d29f5fc45b45c569737feab68011c49b38e6	3442	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 9x9 1.txt	9953609e4d371e822e070a7aa05e73bcee7e7c28553ae503ba7054ed560c839d	4280	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/Challenge 9x9 2.txt	051d6d8104c7ade0a61dd893d10840ca09f5b0756fafcf7a8f0d1575cee0fcd5	4046	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/default 1.txt	ad6229543d0889cb6c957f72584e550f9494f99234efa0b41e946e12a4b699de	559	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Magic Square/default 2.txt	3a6fa2eb530999ccf905ea8521dbee15d9d534ca6660bf798a2fb758fa3f41bd	469	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 4x4 1.txt	7aa801ac29992f09d290aab41c3b151f958dfb85831d36a80304ed7f8205f5df	751	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 4x4 2.txt	e5c72319a1668a36b785816fc0b2e76119f0726d1501b0f7ba343861904434d2	778	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 5x5 1.txt	397c4371d12d5971dcb1ddc43b9e0a03dbeb90ba11b581fd5728337f1e181c4d	1007	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 5x5 2.txt	9a99cebf4c632e030a4148f28ff1b9fc93822789c125cc773c0677538321d7b0	756	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 6x6 1.txt	b15414d93fa409924f0a5aad699bfe3a26b04dca7956725f3ad49aecd906b0f3	1873	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 6x6 2.txt	45a9136832fba28e9e105702507cd4ef328bac233545fb8a4f676f95c6a06b87	1197	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 7x7 1.txt	fa7105a0843e485a347e2bd0e88f081764a49e75f3b64787e5b8e552ce707d3c	2178	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/Board Size 7x7 2.txt	c37bc86d6ec97c10f76f68a3a9b12d3439ba434a19b38cd9da9471141175c275	2473	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/default 1.txt	369e29e162ed0d2c64ecf5dcf3838cd8df66b216dd9c423f1b8651849a02c655	3089	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/N Queens/default 2.txt	c329e6c5e7a907038a75a619cf35c9efd0d35889714744d6d299827828ba971f	2937	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Samurai Sudoku/default 1.txt	d4dd61255bc562c4b0c73683dfd473a07e012a8e16a926530603a21a53e197f0	11936	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Samurai Sudoku/default 2.txt	b77e30b6c96ca169d9188fa187e9961a4adfe459b713fe3bbcd1d1e80ef862f2	11589	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/Challenge Janko.at 1.txt	c83f9ce061129db1f0d489f2179cb2bda78798979cc5bcd70c835f0c9062dfb8	2544	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/Challenge Janko.at 2.txt	121a52970e82295e1d3c223e739f5608801a8ecb5eaf949ce0589e177bd3861c	2536	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/Challenge test 1.txt	7e8fc42b8c4e4cffc8dc771cdbbdb2712417be2e8631a60889ef39cf9faf6893	752	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/Challenge test 2.txt	f81a6aa83d8035d34989d79ddb84f5261dbe4f48abd92828a25bb914488093ae	752	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/default 1.txt	0a05d4d42722e4b05a3c11c4eb7ba26cfb59b9e8ee0e7032110ba6d5a931609f	5366	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Slitherlink/default 2.txt	8fa9cb22ae19ea7a08b38244b1c15bdde7becc4e1d6c8db4aad158c3ac3185e5	5317	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Squaro/default 1.txt	81671f8447b30e21b9e9782e7ddb7f200d0acad55d9c83de34626409a60eee60	1715	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Squaro/default 2.txt	c329f3d907763b91ffe431e74e1f455b4475e465f01bbf90bcebbcc929151af3	1685	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku/Challenge Easy 1.txt	2f83683b2044c915a9f756bb0cf696d0797ddd690e3c32a636fda35969a43711	2517	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku/Challenge Easy 2.txt	3833721205bc2187e7b2aa151af8c7774ba68d0faeede5b1b66ead937bf51b01	2636	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku/default 1.txt	2d45caaeafa3035656c7611777c4a5af2e65d0618a002b5e62e3d60acf8480df	2990	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku/default 2.txt	169b5f306df04456e87ec1f45e3fa2a6f7edf9095d07a581cc6e6e50271e891d	2987	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku Mine/default 1.txt	8fb1e2a59be58915d1f12db4957a8f4ea782c37b515b208f97de98fb4e455a33	3747	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku Mine/default 2.txt	2399bc9e9fbfcacc1284146454dbda8985f36e8e403c66e3cf80421007113437	3677	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku X/default 1.txt	8bf6eb4d5d4ac35c30a50e1049ba6c4691531f63045a9d0e3a14ae399ac1cbd1	3229	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sudoku X/default 2.txt	92ff2f8f5c06cd0c01d2e64a83a5e243f63811f3fc192a906923da98272d8fb4	3105	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sujiken/default 1.txt	7e34914f4541bf80ac7180862d6f0d867d11e4c812e2642c2c3f6b966772ddb2	1396	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Sujiken/default 2.txt	61024d08eb8211f38474f35e9784dd5b73c093642d2d675bc98efe30c7e0963f	1101	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Takuzu/default 1.txt	022bbce557e7c5d03771ae45c6ebbe13451db61f8cf97cc93237f9dc744882df	3673	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Takuzu/default 2.txt	3640421f88bcd685cd81fe991d4560184d830fb0d0b7a28e1ce7c02ca4684a0b	3674	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Tridoku/default 1.txt	a529a34f36417fab84f389ae07e7593e50dc1099fc0624152c568b7300e3af18	2027	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/deduction/Tridoku/default 2.txt	903fab7548cec379f7aa32401027ca11ed8acc456f1530da0e2f4f837403bedf	1998	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/2048/default.txt	ac9878cefeb109ace822824b0cdcc27a7187a70791b73d24f50331dffd7dc3bc	25408	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/BoxOff/default.txt	07e4ea35c56e5a8fea8f198f98e6d09a259a1981029eca512ffef705a446c509	817	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Buttons And Lights/default.txt	3032b42d83eadd6518d87d196c134cef201070daedb67ae56636fcd31dee8c9d	319	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Chase/default.txt	5f4be504d7b43235119a7b04ef9de04bab4c9e946724767669c7cb453ac6b321	451	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Chuka/default.txt	f210a2b52cdd28470393f6fa78c9e8e055a80c212814d12fa9cb127c3bf8f0ba	410	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Insanity/default.txt	17c7669e4c428d278473dd082700da69f1f567edac3999575e15353bf47bbcce	883	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Jiu Zi Xian Qi/default.txt	80c38c4fc428b3bf2dfd4c79c87c9a25e85fe399682817acac65b0bf62b52049	394	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Knight's Tour/default.txt	5b9d328b0efb7d1f317fde6f39387bf306396b730a4f1381daaca10b5f243a45	1823	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Labirintus/default.txt	ac9c653968f891b8b1eda22134a9b5984f51813e78c14ec0eee51d6dc1769b5e	467	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Lights Out/default.txt	14e7def92542904e365320d0da5e39d6897bd80b07d8d3c547055603df943708	2291	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Maze/default.txt	c3729790a58a63b7f504dff8ce7dbbfc3e9d7dffc6b92867953bfd1b50139ab9	3765	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Minesweeper/default.txt	ea63faf420c82b7d34aaa4e978febdb435da128ef3bb7ec87f14d0203692c884	981	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/N Puzzles/default.txt	40f7b046c230102b1215eb0646ac590f2f55c716a86a71b6700823f1e058aca9	18005	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Nao Gutiya Baithaneka/default.txt	4843ecfad965cd0b1a3e4ac1dd9447fe7c54dbdd9179474b37d3cd9cf5ba7f49	639	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Peg Solitaire/default.txt	d3a5feb5f708aea4ff55918b970f0387d816b8bd8a227e0ce1bf05bb2aafb722	999	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Pentalpha/default.txt	8134b6c6259e84f89cd8e43652340440eed1cbb48f4365a97305f4d632cab2ca	625	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Safe Passage/default.txt	ed9bf229308d92383c2f6073f07983efde95ca785deccd0097d6a817c9076143	18449	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Shisen-Sho/default.txt	8d3de6255a05a53a35af6c8c3f3be676300446c40470090676b9e6eeb63468e1	2401	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Spalone/default.txt	ef3bca3138044448f8dcbce5ca05e7792e7ba2a60e8202ee8768c05ba7434a83	953	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Theseus and the Minotaur/default.txt	e33926110fa1b64e5defdc3834b354c700d6e0b5a56c58be6cfc57d039dd39ab	975	Played by Ludii itself, kept by ludii endings keep
+endings/puzzle/planning/Tower of Hanoi/default.txt	92328eb44f3f6f0bf3fc9bdeb6a3c0000e17f38fb74ce29686d0c2a6565df390	341	Played by Ludii itself, kept by ludii endings keep
+endings.tsv	9534bfc57c92eca715b27769036174f5be1206785f758ae3257162cf67dcef77	8672	Written for this project, checked by ludii check endings
+games/Falling Balls.lud	f634f2d1c4ee7b13ccbaf852eba217034808eebbe3fa9f1c6436b92976d1a311	803	Written for this project
+games/Far Values on Stacks.lud	e2ac34da0d4e0dc6a493af0483a9287e5c94d98f06790d7ebfe68c8335a41724	1394	Written for this project
+games/Far Values.lud	d0bae648d928f44ed60611ea3197c91299d473d34db887045bf4017328b62616	1351	Written for this project
+games/Ferry to Avoid.lud	454c7b0151112f554a2598954f098ea7814cda88b430a4b7cae55c72e91993a0	848	Written for this project
+games/Ferry.lud	c3707041b40267217fd3e8e4222e71b1e043df8bd096498314bb30d1a36e2370	912	Written for this project
+games/Four Stones to Avoid.lud	b1edade386acdd5d2d40cc8c16a47297dfaa0c1bb2d4b32bd2616147d275b4b7	340	Written for this project
+games/Four Stones.lud	db492fee3a43d725b51c788d284b612ab3cc568fb9b4ec84df271cc637b7b596	332	Written for this project
+games/Held Sites.lud	6d7c8066cad7cf31a25c2ee58a117105df1c957479ed9fe2439f83049f88a99d	2026	Written for this project
+games/Left Behind.lud	dda5adf257b243d696722487c9f0f639382d687c8f8cf39138560f7b02cb44eb	1978	Written for this project
+games/Line Layers.lud	f4e337c7c5a900199c7738cd4ca4dd6b478e89f4ca9670393bdb615728f5650f	2102	Written for this project
+games/Line Stacks.lud	6a504e300af4c05870969de45a2e83a0279450c8e1d3c6f07ad95fa56ef62d6f	1843	Written for this project
+games/Lines.lud	f328f1da6aecd6cf4c612ef6a15e60355dedcbb20bf17fc503d068c410c8e359	2342	Written for this project
+games/Quiet Stacks.lud	73532b4fe7233948ffc1ced14db5f8d8cedc803c198a1cd80c3c239c19c002c7	1027	Written for this project
+games/Still Life.lud	8d7ef00106c3d69cd1c8135504e2dd0c367b3645066839e958719300cacbc0d2	601	Written for this project
+games/Threats.lud	37a1751a46e1ea973c90f367ee7cf5495fd2a1e17320a53a4e6dcee72fcf4dc3	2077	Written for this project
+games/Three Runners.lud	e76a62bcd7999b49e9945a70ba04670440e2bf85acdff32160fd87fbbf6ed32a	720	Written for this project
+games/Two Rounds.lud	084c723bcd4b828882855b1c2fc82e9e4b741b586fd029d5aedec79a9db3791e	333	Written for this project
+games/Votes in Phases.lud	2e89b450b2b9bd697d023452e5961a90cc034f043a2553c17d9e9cc437f0b86b	1161	Written for this project
+games/Weather Vanes.lud	c41813fa6a1e655b388243046652e3433d863045f34b112deee72de49cc1e255	821	Written for this project
+games/Whose Hands.lud	16e4e9523f21c8dc05462842b5a6c480f2a8195a054de2f4bce0f9e24b901fc3	1041	Written for this project
+inventory.tsv	683090418c3c7deb5e64441820d18197b194ebcd1ac5763000e27c0897563954	465221	Written by ludii inventory accept
+nasty/circle.lud	14ff4bd271d40e1e7c2a6b107648e3eaec20b7e36990c5dc811514e8856e3108	196	Written for this project
+nasty/cut-short.lud	dd104c4843db94d3839bd4f468146a75ac3fc4f2d321ac46dd97c427f54562a1	133	Written for this project
+nasty/deep-brackets.lud	bc99b6b41a49b81e8f9f19c734b64bb9132aad2d48d21fa68a40d9658cab75aa	10016	Written for this project
+nasty/deep-rules.lud	619e78fe11fd89269575584a1ad6c48b282944f81287fc87047564692d3467f2	2465	Written for this project
+nasty/deep-sum.lud	4c58d3df30e02004e197ef86b9410ba7ebca08c24ad36459f7d47fc0bee6c141	1115	Written for this project
+nasty/doubling.lud	223555d9dd5a943c45424083e4f9b6f460e6483bbb31827de4def7ef58f5e30c	222	Written for this project
+nasty/endless-turn.lud	d5a600fc8f8e3b18d21d439681b23aa9d5a20569c3fef743505803ce9734b761	276	Written for this project
+nasty/hostile.lud	5b8fc2171c6035975e78d299030a8c01cf4c15237b2b20b5f36383bbba5cde45	771	Written for this project
+nasty/huge-board.lud	73b90b6fc22fa98f6771a89bd363528586e93202c27c249089f92b994e7ba295	194	Written for this project
+no-computer.tsv	d74d5b272e05fc7308ae034228ce5343bdb08679ec95badaffa39f47564145aa	125	Written by ludii opponents accept
+not-carried-out.tsv	7eeb7dfead8dcd1214ca43c089585d8ca358155a678c1c540877d03fde49a87a	354	Written by tools/oracle/carried.py accept, with reasons by hand
+odd-boards.tsv	644cf8906a3161ec6fba9eb0153770c2832f4eab20b927ad93b507d38152b41c	126330	Written by ludii check boards odd accept, from tools/oracle/boards.sh odd
+painting.txt	633c07f2cecbf49d201a30aef4c82f010e8bf051516b9b9aa1c84693378c5cbd	947	Written by ludii paint sample accept
+protocol/closed.json	0c32d698ee29c724a8c220e273489db9d31a244b328cd11f6a894dd6035bee15	80	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/coached.json	5112eecc12bd3da120369e5a75c6b3be27bb4eefaa9e500739381305742b7d28	4333	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/coordinates.json	7eff8d87c48db3bcc96da9a59c2082ba19aa8956b0b2e55755f980937fe851c5	9283	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/hello.json	b73f09cac0c6010d7692bf612b9c71f386d588f38c967ac80e674fe57945ba24	143	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/history.json	84bd49117b1d809395b0a56042cc844d9f48e08b475c120a21f8563c62ff95ea	177	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/lacking.json	854b5ecfbcdeda6b84f33e206ecbf21a644534bbdd6ffd420ff5b685817535ed	302	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/lesson.json	473eb8a2c388c1a02c5d1735e2cc07cdb2454ef8482575879475c2269a9e5c2e	5253	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/library.json	641ce38346c008880e79fa40f02763ca487d827e85dbeaf22bd7809df8b11f68	312	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/mistake.json	524575b43ec7e4e2401eda3dabf3430b52f53de4501f286de461eff68786c754	631	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/moved.json	36595f628c42af52cbbb5f507fb9f54051c0f19ce22acf34b7e674e2e85333ef	5640	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/options.json	e872070de6fe9235317e3c7ad7b8c62827c83bad1ba8f66a1ca700f62b67d11c	1445	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/page.json	d9820b9bd69fe2b7b646794b5be623125231e80989b06cd1050291ab3769ffaa	701	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/recall.json	dc1a5eff7f13f3a8d06b61d9aa7df3dba0d3004b2e353a0ad4177a47ed8e04ae	3365	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/report.json	639c11585ae6d8394d7bd0bab5efe7f0f364b202268ddc995528a3a17a70f2ee	1358	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/save.json	0d66571759278b9914fba943f5de14f38fa7e7fd2d608ffd1d9f20bfbb1e6096	1960	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/stale.json	23aee276e965c038d8ea00dd84af24306f996256c81cb8d8b6387f2c7c5ecca2	133	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/thinking.json	5daad573384798ecd312a6b147f3453b752fb9a7472d6ae44887b3e9672caef4	123	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+protocol/view.json	9d498bc0297e65a0f1a4a8c255b1057c5dbb60e3601d07e1c793da0224141c18	6348	Written by the tests of ludii-app with UPDATE_EXAMPLES=1
+recordings/board/hunt/Wolf and Sheep/RandomTrial_0.txt	ff835370a78f1489627e978b9878e7e2142be213c6d0c4693ca0bc190dcd6f6c	12696	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/board/race/escape/Dodgem/RandomTrial_0.txt	66cc5898c54c1138b691de5af2c36ce91dc6cf29e83861886cc560f55bbf76b7	2105	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/board/race/score/Pasa/RandomTrial_0.txt	2f0d1338405c0b0ce982251d4d26146006f4efa4292716446e9061c3261e3ba1	22447	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/board/space/blocking/Isolation/RandomTrial_0.txt	b70c9f5aeb0ba8aa70d5976e3c9ff04bd6a597f3e01faa07b63472ae26beddcf	10161	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/board/space/blocking/Tron/RandomTrial_0.txt	898886e02aa9fcd3e22eeceaad75727ff5880f7b0244bfb269ec5c02f8aeaf2f	1216	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/board/war/replacement/stalemate/Clobber/RandomTrial_0.txt	9422a9ca9b7288d4160d6fb6cf2f27115f3651e30adec8b90a07106f426062c8	17843	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/experimental/Greater/RandomTrial_0.txt	8c9b289db4a710f12c93d73c24ecd6a3275588e16078a953e1cdce9ad6f55aad	2834	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/math/Iterated Prisoners Dilemma/RandomTrial_0.txt	f43594c6edf8e57a62827d448a6995e9554f62f513dabb8f21f649191385470e	3875	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/math/hand/Chopsticks/RandomTrial_0.txt	9a24552e451b7611cdcd75016416f8becbd67271d181cb2c2f2b2c425d1fc637	2704	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/math/nim/Nim/RandomTrial_0.txt	7fe674c90cdc77144db0748c873b4c8e788293badcba63411c486dc0148329d7	4206	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/puzzle/planning/Buttons And Lights/RandomTrial_0.txt	5e2810509817300f0d634c79bfb4eb9eecb90d370d85e284651bee7180799270	1438	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+recordings/puzzle/planning/Monty Hall Problem/RandomTrial_0.txt	3a9aabc3dc5044073f67adbf03d5e6aaa2726c0c42c8be9a5d6052e430256f46	1171	Ludii, Player/res/random_trials, copied unchanged by tools/fixtures.py
+saves/iphone.ludsave	bcd404b26e639ecd65204b40be5914cc786e851b06451b44035a23b5522050f2	867	Exported by the apps themselves
+saves/website.ludsave	7dc7c000de3893539ece89fce20171510759bdd05318dda7d48fb78aa3bd7ff7	519	Exported by the apps themselves
+scenes/58 Holes.json	42c85f1de2fcf814ba865cd33f9b5d35864a61f145c994fb76236ca50803b7de	43290	Written by ludii check scenes accept
+scenes/Bagh Guti.json	ed4bb8b415a27eae669d1d89b0bac517f70046b679065d07133a43bb998f9d50	14880	Written by ludii check scenes accept
+scenes/Bide.json	2deeae10c0398b9f3838ff567b9b4db6d4145c064e2b62711bfda8ea49c6b5c0	66408	Written by ludii check scenes accept
+scenes/Block.json	00597d87c8b559d92d1091e37972ec6fc8a202bc0089ebac9ec4c16340f81ff2	207673	Written by ludii check scenes accept
+scenes/Futoshiki.json	b24fbfb0a4a88556c0e1433368d4613666f236ab3f25f4f2a894526029b9972d	14674	Written by ludii check scenes accept
+scenes/Geister.json	f1af8aaa4b76548de2e5c63f1acca7bcdd21cae796a8f2eb289e3d550e4aa81a	20686	Written by ludii check scenes accept
+scenes/Janggi.json	3fbac233fc516313e3e2f327f34defe2cd8540f39ce1cc1a118e58c87f77051f	55597	Written by ludii check scenes accept
+scenes/Katro Bevohoka.json	8a87816a83e4ec3c507cfbd97d6d1408e661c064f7bb4c1a555e5273ff9aa5cc	18728	Written by ludii check scenes accept
+scenes/Mini Wars.json	bc5e31be1b2913d3375a3d0cf6b55701eaf2dcb0ef45c11d699736190fb59c21	204992	Written by ludii check scenes accept
+scenes/Sim.json	d7d7fd2f3284a1946eb2534a0b3981755f185fd12e57e14acc180a76287b1111	8773	Written by ludii check scenes accept
+scenes/Trax.json	fe9087323f54cf60f279722d8fd43256b9c2f5dfef0a7aba683eb9367dcafe35	61133	Written by ludii check scenes accept
+scenes/Yahoudieh.json	95f5842c83544ad60f2567300cd4fe7646a49cb6db102dc04e96bdca28351918	27969	Written by ludii check scenes accept
+scoreboard.tsv	4d0ef593e9d6f983d11b9427ccb0a8652781518aa87a46879cc0fdc941312189	86889	Written by ludii score accept
+state/Battleships.txt	a004e314b31ab05a91f8e53709da53395f7fc614cafb199332fa07d76c9ee80c	43700	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Chess.txt	e890af28cfe39ed7dab8212cb61dd81d558710bbb578e126ca9f76cc08d8cda5	30992	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Minesweeper.txt	ca07340aad4d8242aebef40be76f9bfa35e865127331118db8ede2d98b2aedb5	42230	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Morra.txt	2d708e6a9a8d10d04ddf7fda6ae1f66320b024f5a900ed132a9f4df47e90feb8	30188	Written by Ludii itself through tools/oracle/StateProbe.java
+state/O An Quan.txt	8fd28763d376973b93770c8c45350efd2e0d35e64967ee1badcc3da2e8ca2e11	38531	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Pong Hau K'i.txt	2660485be1e403df567e5ab8bc55d0231b65e45aa2cee59168e92c5567160db6	24333	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Romavoa.txt	6eabb88187a4eb452a476418f695494a0e77a374c20f384dd31c02f2b4ef1511	45432	Written by Ludii itself through tools/oracle/StateProbe.java
+state/Sudoku.txt	f9668f228d4134434ee9e3185670ab3edeb0f2cc2f7d39263fd8d12e49772cf2	25733	Written by Ludii itself through tools/oracle/StateProbe.java
+traces/board/space/blocking/Tron.jsonl	2904d598a3516545c7d2d6f16b068424d012dc0531e88ada802dc58ef9234adb	13939	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/board/space/line/Tic-Tac-Toe.jsonl	10cf9c67dc9dcb79c4a8ef471e7a08038615ab9cc7abe74d99948954859479a7	22171	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Falling Balls 1.jsonl	1aa6edd838360f3b712051922c761274bea71f82f090fb65caefa78c40c54243	242184	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Far Values 1.jsonl	40dcdc8c4953649bf511c6587986cc9e765afbef3c109cb1b647a5bf57e55a24	49766	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Far Values on Stacks 1.jsonl	d91c0a5bb3ce2274d19a2eecbfe879f01779d5949c808a88dad524d95b422ea7	100715	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Ferry 1.jsonl	5fd90b4a32631188258407db8343649081d190f09d0af41e7dd6a2326d3c24f4	52896	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Ferry 2.jsonl	c3864b13c773fe26cc618f50dff8ba14226aa825d89fc20413258cc6364dc4df	49221	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Ferry 20.jsonl	349331ab6c779a204889b003d73c6f17521d9bef2842077b2d7732f01b4025c8	44080	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Ferry to Avoid 1.jsonl	cc0d9c30f0f1bf9006df7efbdb945a3738134f6f26dbfc480e2fefdbb742891d	52905	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Ferry to Avoid 2.jsonl	93779b59f2c210e74d52657888fcf00c23e6c6f1aac3421f1df06db371ae4523	49230	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Four Stones 1.jsonl	d2de5900b7a0cdc65c07d00b944863117ebf187f1b16384839b9890a3743d8ae	43626	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Four Stones 2.jsonl	8ed343c79aa5a253e888deed423f6f3cb7948c174ff2cfbdde76f941134af683	53080	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Four Stones to Avoid 1.jsonl	68cea0c37ceb9e99b67eca30b72cc63d5e8d20a279bf9c5b982b7a3120458fed	43635	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Four Stones to Avoid 2.jsonl	1608334b96555e9d41dc9461a96c239295609087797759acf5162d25368cc786	53089	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Held Sites 3.jsonl	0f21ae2a256ee9b752f6432bcb5b4f8989faff7eb9186dbe8e057885183ce40f	640694	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Left Behind 1.jsonl	6cfc1e44f039e27386990c622272553bd1c66d1ffb8a30046f2aecdc67b90c49	71066	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Line Layers 15.jsonl	ed7b077277c75f298a5312ecc5d0092227afbd6b6ea00f4206bf8bc572ebc8a2	464573	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Line Stacks 1.jsonl	ae8c2742c0165ba18ba63ab56b1c2c2f211ef57a8b04f76e9b826db37eff7a62	370279	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Lines 4.jsonl	3a7a60af01ac013a043171c6ba0e236bf0fc5d29679f9c7858cfb7789319c679	503331	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Quiet Stacks 1.jsonl	95bae8a16fe48c2195a706e0f535c505833f3f88540f90591c7e4d85e5837f7f	122911	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Still Life 1.jsonl	5a489dbd5a15256b1cb7cc692b4a43704dfbe55ef669fff1926160ad5170f7e4	1351	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Still Life 2.jsonl	1d820f49b7c7c253cb80eb294ed190c7684f25eccc4eea5af7f716a3edb17a8d	1351	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Threats 2.jsonl	c53965f95c2394fb559260b89c9fd2416518aad31a0166dfdffb7b3798e85bcb	266713	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Three Runners 1.jsonl	792a4799e2b34cf089e4c9fae33462934013d56789b74702714e7edfec729659	81724	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Three Runners 2.jsonl	98a042272d15963c150dcb41512ebf33d151bd2df21b57e8e9eed6806e3a6d03	145917	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Two Rounds 1.jsonl	97597a0f6347fe0a3258e649ca89387090ff0c1e35a129f9a6b3b9e0c007d7d6	56551	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Two Rounds 2.jsonl	ce990e2452e49d77df317200dc78017caf79a8a0c0ffad0c50226a6ffbd0e002	30470	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Votes in Phases 3.jsonl	b399a45b24df13d276a1926af2ba2217460c3c51e898bf407b67c2abf61d1825	48824	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Weather Vanes 1.jsonl	17c4bc8e5a259bf0c2f1e706f5a0d502d6bf1d1d851e607641b27ef8aa933ca7	202388	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/own/Whose Hands 2.jsonl	c5510c6d81ac4084f638b4731c39cc5c49527597724b281ffcbc5c7a72a4f54b	46546	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/puzzle/planning/Monty Hall Problem.jsonl	5c0932475989a12c996ca6fe47729208893c8ca1a349b69d0df65990fb153568	5721	Written by Ludii itself through tools/oracle/golden.sh accept
+traces/puzzles/Anti-Knight Sudoku/random 1.jsonl	97108554a6199d32d8cb500692b7ca9227767fbf5d33ba6d18628aeec019c1f6	12645	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Anti-Knight Sudoku/random 2.jsonl	5bd309aac7316a28a05bf4d1e4b0259ca6b418fe661c29fd3f5f498d63c1922a	12640	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Anti-Knight Sudoku/random 3.jsonl	b27678833698e88a492df83ec1e9ab30756920ccee420b7405b42af6fc3c61f5	12635	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Anti-Knight Sudoku/random 4.jsonl	46a8310eb03882b7bd178e7e4f8ac315742ce76ac11fee3a6ae6f6ad98789162	12625	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Anti-Knight Sudoku/random 5.jsonl	dcc9011c81421c643f3783ced9b3bdabc50190d2df8aafdeb832ebb23257b460	12649	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Anti-Knight Sudoku/solved.jsonl	243bd71bd147ff8aee8418e9162c5f1b072dc5d9a961ab6a421cb5c8bb0c729c	41617	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/random 1.jsonl	6be9c8992a5da072b4e81cb7d8a6b1cf291a5d91a1f6eb39284ea96294670121	11194	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/random 2.jsonl	8f8c5c8468245e2b333f59ac247ec88cda76051ab0344e1b8bf363be06a178e8	11183	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/random 3.jsonl	bb5fe52dcc96a535acc43da5500aa80312de16bab456b4c31b049a53f2eea90d	11184	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/random 4.jsonl	7be514e8c04c6f9cc588aebf39a666b24b0f3e4d1593698461b3586a9e751c01	11148	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/random 5.jsonl	098912ea333458ef1574d302599ebd13ffdd77d0bf39360e3c37b9fd67b8a1be	11129	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Fill A Pix/solved.jsonl	57fcebe93a2b61194aadecafb1366969302ef09bcb173b5978f27bde825ad22f	25312	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/option 1.jsonl	2a8bad4147af1ee6f6cd0f6265b7e195527d9418e317883599cf1a2db7d96c6b	3500	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/random 1.jsonl	91d4bd6a6ca228fa348c04da2701e52e898793184ff2548805183e81fa393ba4	11481	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/random 2.jsonl	db56ef8653eb9eb7cc020b09879f847f669bd89df573120dfc8d746c76d36af2	11442	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/random 3.jsonl	99d7c341faf8699d1f105f54257ee7938f19c2e4035c2d2dbb1c1186396084b8	11459	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/random 4.jsonl	5e89dfdeea0254a5fb1eb46ec42aecd4564db3be5707266c5a6399f5ada9d5a3	11451	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/random 5.jsonl	57c1b0a734e22578b727547688710bc6da7cdc02f771abc384524cf6e3554773	11462	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Futoshiki/solved.jsonl	81e348123029c7348405667330449ee7517bb57316fb4a18c258e6c0df711e0a	14790	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/random 1.jsonl	d09e7b23ba527499c938f1bcd9246a79d65f6639a3a9671856a78f0b93ff974b	12617	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/random 2.jsonl	b90df40137f03e92a11d6f25cc0120ba214f8cf6f816e4a5c94104cc056fc273	12604	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/random 3.jsonl	6fc6fe5def479800ef01e648fffc862e5553c86a8fea4cbad9b899bf541541a2	12608	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/random 4.jsonl	70b2ed0b711677bdee44be19a0e7cc1af764eee7027e0142ab50766dba4071aa	12612	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/random 5.jsonl	bc2ca4a5fbf75d9807f1bb1b395ca080be81a6bb70ec71c2ec12bdafd712f2a7	12629	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Hoshi/solved.jsonl	deddecb13495781886d56de401d89404ab4aa4d3b8348f85774db4d85944c836	25139	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/option 1.jsonl	6ca9f684c3d05eaeef7b504461201a3e89bb0b056b9102fc08286c8c7f8f6c3a	3269	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/option 2.jsonl	0c4e941bcd952cc1331ba97e4c78677f34d583060b7358e7aababca8e981c316	3303	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/option 3.jsonl	39bb5b878db8593134cb6a3371c581660b26c50158170abaf2cb9461373c80f3	3312	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/random 1.jsonl	f0cd614d0241f6344e4d9455906b8e4b5cda24e4cf0fd2e27a7b55e092882f57	11181	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/random 2.jsonl	6e188f1725027a0f483899809e6fe9e4f02804f922be9b9a8a41e7c2e48dd23e	11180	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/random 3.jsonl	432b09ba469d07f2ea99d583ed6a04b5f07b8ba969882a40806340163d278203	11190	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/random 4.jsonl	59b51217f82a0e19904ef876f42a76e6272f60b85c52668f77d78edd49f679d0	11222	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/random 5.jsonl	670b86127ef87c9a5de5a89adf6353a955694737071e252a4c19509ebcd3fd55	11202	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Kakuro/solved.jsonl	b33f0e2004786c3f01cda0ca9f609246345d320b4b0035eb312fd4f937b94da1	69508	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/random 1.jsonl	67e0455985b1881af607628f4092acf60fdb632ae831731202628375279fc565	11169	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/random 2.jsonl	c90e265c39cb786b61bea813016d37f493614305415a3e2fa4ba8178a8a766e3	11184	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/random 3.jsonl	477284f26028a5030534fc4d3a8455b21d6ee62070946e52fc0f6d21c816928d	11152	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/random 4.jsonl	7f537727268dab6b654f8828cfec35d01b7d103dc08aee30dd630b436dbc1734	11184	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/random 5.jsonl	9894284d70e11a2bccd43a127dd229c7403dc299b8ac5f366bb4a9a3bef675df	11159	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Killer Sudoku/solved.jsonl	33820ff866c956768a7d4569a058e77eddbcf3f1de6174048e4e1930b910bea6	53995	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 1.jsonl	2a801f0fb7f2d7fba6d8ec54d571aaed888a238577646a42f9620bfc1f6bd8ff	3277	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 10.jsonl	ff31bb70af1642db0560cfb30512ad4f8f41f63e27730a7b3e467615a62e41cb	3337	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 11.jsonl	b84ef85cde54316455485d8d5be5a732681342ac46203786d140a574ab8b7ac5	3314	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 12.jsonl	ba543ea3b8d0a29910ae7d76c3b9eb9f8bc8f8ed2c56649ae17d0f85b5f20a6d	3347	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 13.jsonl	98e7655bfa0ab5df2da1f0e7bcd1afb681aa1b7b93f8150b151dca3fd66ba135	3342	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 14.jsonl	1c0c1082119e6e1b0df7d1682e0b18bbbc87cc93c4ea378144fe8c958b66f67f	3336	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 15.jsonl	c03d9c527b9c45b27b93ab1e8648c3e95a46e9fdc5ca47ce0906ede4e89d2eb7	3340	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 16.jsonl	12e1ac3d5ed2a49605e65e081de3deb80d02102312ea0dd0cbfaafc4a3823ab8	3345	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 17.jsonl	ab8119af606b0f668a862e77088f5f04bb5689538e6df74af90a49131becc212	3343	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 18.jsonl	805d70a0d003a5c105a4e2bb4cfdf45e4c247a04473495ac5683f76d2dfa9cba	3348	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 19.jsonl	3238ef19fc140ea1ede8ac5dc798860556ef7da61f6d615017e2d2cf649e3c24	3344	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 2.jsonl	ae9cfd223168b36cfcfa1431aaccb02743d4cae55c3b0f862e48f62b0af0530f	3280	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 20.jsonl	c5ab051cdb7f41386e1df0282c080570284940445cf9833947a0fc586759a178	3353	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 21.jsonl	186604bea7f7d05fa60ec5710e9828e648d24ac1f0bc9f0b44feb3b4c2366363	3341	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 22.jsonl	a50bc3664e1df76a752c1e5d381b4ccec6eedb4dfb5bc1dae94bb92aba224a0d	3356	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 23.jsonl	d0668e69ae923f43c135e6b1abd53e9c1c05977a93e671b5c8a59904a09991a6	3353	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 24.jsonl	41456c3ed5bd2ddbe24ada799eb8fbb29d4e46a00b664addfd3894ca75a4649d	3356	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 25.jsonl	ad63410ee66039860095d003d4ee19d7e3b258eeb4188eb8a5f509c3c7e7e8ba	3354	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 26.jsonl	726c7d98a923aac021c2dfb1173eee15dd7f85e9a2fc5a4688f11552a2bd5f98	3358	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 27.jsonl	7017ef182f07c5ce842b639e2c2f61fc094effea380e10ef3275a61c78c2782f	3352	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 28.jsonl	a802baee478bc3d2d4a4a50dbe1c559c8c8c2679a785a132dab0cf1ba3ebe2ca	3362	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 3.jsonl	3c244c26e4ea2ac0d70d52f7748018f49a0905fb629a81566c510af3e5d52cdd	3285	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 30.jsonl	1072039684ec14110f76342d5e7170c67fbd062b09d99669dbee9ee4d6221785	3353	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 31.jsonl	71331c1d10a57b66f87657e5ac25087b7ab4613960748d2d858d8f82494b5495	3353	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 32.jsonl	c9d79d87348bd676c8dc7abd8e41e1381544c0a63a95e92e5402abf0ed6cc116	3370	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 33.jsonl	f90882de8069f4300e4eb53b081459e3b41d27435adb33e16a4aa04e7897f328	3367	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 4.jsonl	41ad825fe423e384f205a1803f86c0825ce11322d173e9e26fd4d62296c15435	3305	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 5.jsonl	77c248c0f77ee9e3078043dfec52a1f8643ce245ba9f4ed76ccabe52c9da5a14	3305	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 6.jsonl	e03743928bfb1e64729c44185799c4c9d31a1679a6429b187e79e5b1f36fe7d0	3308	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 7.jsonl	00d956e0daaaad0a943a0b81b446476e44e4ea3c1f7487a79370c69e15045c85	3318	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 8.jsonl	db642e04a8e275c14215c99cfd8167d3c4f8f6f4c1c8e8c67c4c42a3fc8d1ab6	3309	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/option 9.jsonl	3630b0904f2e0d9110a53cd7d43cd06b763af7a8a32ce7b9656c225df934572d	3323	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/random 1.jsonl	4813556fbb0a01f873e895e02b41dfe97ce4144f41db8bf9afd75f83b24754ac	11112	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/random 2.jsonl	0003d87d233204dc564e34ce2d666ce22a03f9d3b033e1d0745a94e18dccdb24	11123	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/random 3.jsonl	ab1dca2a5cefd3498ff38533cc688a084b52e1434314774402d5ede7d2f9dca4	11087	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/random 4.jsonl	84792eef9fd06b5aa0a544770268ef0f7e5cd8dc6c2fd91f3a8a4ede31e52fdc	11108	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/random 5.jsonl	c8ef228b0d3917f0387ad4e584de597b11167c6acea122ec9de7dc211af9c7e9	11121	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Latin Square/solved.jsonl	90dc518342e1b5044261b6507590dcbde9685f4214adfbc6cf4c1bfe42784423	17050	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/random 1.jsonl	81900b31d9c57bd900a86d917ef77030a40e8501594c4cdea55bfc76dcc90328	11128	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/random 2.jsonl	00977e3df46598ed0c250e2b137e9869db39edd76223c0c1989da93100177524	11101	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/random 3.jsonl	5c19ce928d205f65f9225d5b824805ee2e7572f92b6c784322307cbe87c4a1ba	11117	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/random 4.jsonl	70cdac5ecb5717f453066e5ee7671beee6f2328e3cf83ae04366f309ef3c0dbc	11132	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/random 5.jsonl	6b0fc8a66386c34f632302894ded32b34394c354ab50df962f593bd6a26209fe	11139	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Hexagon/solved.jsonl	ce2257c70092f62c48fc71971d89f5b943cfaaa64bf47a87bf03c13c64c1eacf	13144	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 1.jsonl	3a64f8e3237b7a4b438c2ceb4c1eb21faacc507f8428dd8842510d8cf0ed6caf	3293	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 2.jsonl	9a4ad2d0c1e90d77be58b8bcc88c22ac1508dc4a3edaf3dfe284caff58f05447	3312	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 3.jsonl	40f6e06fe252166df20fb67f045e689f9e7a00b18a8f4abb46e7bccfb0107875	3327	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 4.jsonl	5d5e546a47e373fc74a71f59ffb68c82c7255e507b2d55fd7e25372bf1c7507a	3318	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 5.jsonl	f7a19576a61258244fa466cd12825bfc5505df6afc7318c9507e38bcaa80cff3	3325	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/option 6.jsonl	4b9428fde0209bd02d8a89e1547b3b27ed2399e5149943097526b1e879c6b04e	3332	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/random 1.jsonl	a04c3bbe028a906be34c6562bc0b0ad698afb348a7778c13cb0197a08d73c40e	11067	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/random 2.jsonl	d329b5b5b6ed8eb7bd4027b71e25a082a9dcc1844a5fd05d8fb7b77a86efcf3a	11053	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/random 3.jsonl	3c126d21f0fd46072407d242dde74172ba5cdef200f213b5b210a4e2e5c57fcc	11064	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/random 4.jsonl	a8eee524c5b713f05eb54f9060aa0c19ebd04f56a0643c2f4ac8058e8b6d7ad9	11060	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/random 5.jsonl	8d37ab89a2736fcb8e511a9238918395798a121be74460d8e1c5acd387ff7e43	11060	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Magic Square/solved.jsonl	1e3380d18ada68f048942d9b67cd000092d2f529955d25c513fbff42b92b353a	6519	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/option 1.jsonl	f4a14624b99b5fe9ab3e1a9a324a88bef95ea424d20b56d74d224d065e571db3	3269	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/option 2.jsonl	0f269b2c0d101e97ced9843253242a8ac74582bf37b25de0a48db4772e3f56f0	3288	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/option 3.jsonl	e4502a379a04bcafcaf4ea21c34319e1f93220d9869ff3a72c02ed1b20bc3fbf	3287	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/option 4.jsonl	31f43586aa74a0b98a5a102250ea6c8e91466c61c4969c1469ae2340b56df00b	3298	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/random 1.jsonl	3a0ca54dcbd32c958a70c902a4dc33df2201e061c13660949166729ab6e72edc	11146	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/random 2.jsonl	c1a259098baef7c617c486d31fe378a1a67b381208b9c2ca1e5c44c580d8a1e9	11137	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/random 3.jsonl	78f47d425d2c6e711856975553ed44c9b5463809f99ce0677324c99b48b4453e	11164	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/random 4.jsonl	cf8ee96920b4778665c1fd98a982d60d23e6c73151165045e8e349ab5f16f812	11133	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/random 5.jsonl	5ac9ef17e21e5bac71e449da3ae7b5050d8e6ad009271d0ccc7e872f1aa12c05	11147	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/N Queens/solved.jsonl	65025217d27e555191508a9e996a408b5483836c6171d0aa63a3b31a6ad2d25e	42718	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/random 1.jsonl	35ccc817214d4e69acd22afd24be875513fc15a6c365be643c08bed5cdc6cd79	19154	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/random 2.jsonl	202b8404a3ca103d7e32163cbb09fac007bc20511271a5f8bda44851a7dfb8b4	19157	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/random 3.jsonl	781c84992c260bd65b3dad5b201371c9b25d2a0b40acf933f89c4b03d3c09b8a	19123	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/random 4.jsonl	51e60f2719240da7b51c88ac898de050b222026b84c843feb0dd3f74e2ec7505	19160	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/random 5.jsonl	c4a69106e57851baa294513a6441ee88729ffda204eb825234f1ceccbaa59deb	19163	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Samurai Sudoku/solved.jsonl	1e62ec6012e4d0138dc250697dcfd7e44427453ebff8a7cebeb1d1e2e5c5ae06	182132	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/option 1.jsonl	765e8329da1d44c4101cbfb689def2f027e4391807ba4da1f6d63c680640316d	3284	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/option 2.jsonl	79ac31eb93b3306ac3c1d30b37d3dad81ef3ededfcc7382ae41e9964f3846f52	3288	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/option 3.jsonl	a0d6732939062dcdcbe792e1ff319e1cccccf3a4442ef7c206d4be9474e30433	3351	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/random 1.jsonl	b2c57e652a82032867ccac663dc1761e5516357c108d40e6d6ef1a0ac8efbcaa	11219	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/random 2.jsonl	4558cc05689fcf6ef172c79eee6253f276787e1a5ec75a319905d1b2b47cb823	11159	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/random 3.jsonl	9c18febaa83031cbaa909cfb5e844bc8dfe862168bba63bb8ec3b6f6e4276a42	11199	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/random 4.jsonl	80a36c1c1fd3b181fabd89e53010c8fed1bbd58f4ee07cae9dfd56801d240d24	11154	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/random 5.jsonl	4e1298d89dd0b08a3352fc4a698c1dd4ee7f3cfb9a843204500295754291a301	11183	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Slitherlink/solved.jsonl	60c84c926a1c0cab4a3bcabec94986ca14d08d44cbb50afd43667dcd1ff14072	32599	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/random 1.jsonl	a352b385aab8579f88df95d23b7be79e53fc3da409a30597c4058f2af5e177e5	11198	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/random 2.jsonl	439657993994fdee6b1fe58efa739012877c984264cb0003f9bc7d96e73dc4c0	11183	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/random 3.jsonl	38153cdaf0dbdfaebd564898cb3364fe457c12f03831aef328c767cfdac325a9	11168	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/random 4.jsonl	50aca12b503d653fc3bb56cd663bf2077b234160a69064ab21b8aee7c98d0dce	11201	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/random 5.jsonl	4e74a33b9b0136055d8cf9f37e332ed1d3e89f859519d67d77826425f045abfa	11152	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Squaro/solved.jsonl	0328ca588cccfa68fc7ddf5b8580aead50ffb77b34a462209a1891df46853af1	23743	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/option 1.jsonl	7ff8096b72fa38389e2201b797ef013bbc31a1136b39b1c0de6f6da9b12e7406	5392	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/random 1.jsonl	9e4eb7f788a93126ab0902e32ff40bf7f6a2bea847101a8fe63e3a3828768dab	12645	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/random 2.jsonl	efe03b7d2835fefc947e89be2dab6249ce0e2ee8e5d14daa9900d863f4fab4f8	12634	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/random 3.jsonl	720272db97b318430bbcc20858a6fef67d4257c04991d7e7898fb8292957e904	12626	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/random 4.jsonl	6c8937e1f13f7c14dd44661fa5b01aaaad07420fcaa5d7a5c744dd57551ce7e6	12651	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/random 5.jsonl	dc91cde2577575428879fb30fd71f69d053adb803cc38ad7e39cae468b440a1a	12632	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku/solved.jsonl	02de02ca774999fd45f43d8d6d207e012a20faeb92af208557b760b9f9a556d0	41605	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/random 1.jsonl	e5291c959ee079be85e68c94a6ff3c8ae0ca02aaeeda780b7f793a6d8d790d42	11132	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/random 2.jsonl	46041b85d6ba49fc5b9760618f10a555a6ae2d2baff10bc10df28407145d0074	11171	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/random 3.jsonl	68c816a3f120703817f9720960e909fbc54b1fe7eb7593620cc5eefdc30e4eaa	11185	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/random 4.jsonl	950647d6349a62662031fcb82dc93d6b5d62422c06aaa3c1f1a638f894063707	11126	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/random 5.jsonl	6205b8f3d5586958d2f4717c9b835ae243924e6e23236e61a7ce7c3032db4a67	11167	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku Mine/solved.jsonl	9b5c8a6f31cc570be0e9d30c7b1f92123547701a817ecfc50ad798aeefabd21f	18686	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/random 1.jsonl	499defe0b03cbb43ddcd4c1a52da3297bd1f3510a11fc4bafc6f74d9c4103a15	12563	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/random 2.jsonl	36f4aa4757e1848a4d2f6543e7d0fdb887dded53d79e9cf578cfb3c47f02f13e	12537	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/random 3.jsonl	c20ece565b262a277e4b9a6c4dda2bb2de410ddf65c95ad9e85b47742003c3b5	12562	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/random 4.jsonl	5fadd3c337710433693976cc20a69c3b1c1511ab4f65feaaf7c1b6286d2b9085	12549	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/random 5.jsonl	d0e2b3734c4f54aa6d516ca2a93a1b567f32deeb8dd720f85879d594b4948602	12579	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sudoku X/solved.jsonl	40f14324456bc450b4ddf083da7932b8bb867c91cbcb32661ea2b0f45a496d70	42194	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/random 1.jsonl	d575489493067b9e49b45284577c70ba03b425057815308fed41783fc408462f	12609	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/random 2.jsonl	35433cf11154b7e222768e90e82025ac898b6f3cf178854f47a3b7f25e524801	12618	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/random 3.jsonl	32cf4e622fdd52dd4134f2f079e080b5b0500f28859289f05346a68d864c4273	12622	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/random 4.jsonl	625f006de7d026354547541b07b17fe28f5ca48916a241a888e1151fb2cdff50	12634	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/random 5.jsonl	6c64656f7f55e082514d560fc84fec061cff1fbe166fd5af872e7f2c6b77dac1	12620	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Sujiken/solved.jsonl	6ce69d2e41776bacde30f3e5d83919f861b0055bf53e285f2b34438ebfc7785f	17897	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/random 1.jsonl	bd4803c1de0f3f2abecc5a6eb616f81cfeea4a1cc19b1ecffebb36fabd44ee7b	12539	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/random 2.jsonl	e3f4052d82922daff99254e1a580b9a02cc3d7f1c3dcc7c7a31045bee3bf294b	12530	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/random 3.jsonl	fde59d61670f5a746c2afa2667ea575cf85591490098fe184da788471e7dd3f8	12525	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/random 4.jsonl	439a842ab11e79b865bacd6dcc2700472125503a63f54524746687f88d81f4ae	12537	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/random 5.jsonl	9c5f4880a777bd9f0beac6b49394e2af893b608c103cc192032d6e829a222f6f	12544	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Takuzu/solved.jsonl	a43d70558c5f589f8675e6616f485cec30d6f04d544fc4e4ba2e0f4a0ccd33a5	54681	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/random 1.jsonl	1b44ab52df3ca540045db32bb1f5f1aa8d7dab3567bdd604e8569a21be036ef0	14175	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/random 2.jsonl	55f32e893f7562bd79bd0a3608f9af4729a873f437667869d7dd39bc6e4ee503	14188	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/random 3.jsonl	4c7fdc969c5ee27a3c5584fe496ee656d774471a912fd2398ec4fd89e23bc2ad	14161	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/random 4.jsonl	962350d54bc05d3831010c8ef0212988bc2377e71e24dde850ae2cef16294890	14149	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/random 5.jsonl	cd6ac59c7e2bb046adfe5ae0e6e6c20eddf6c873deb82de20cf61d3ee06c0c78	14166	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten
+traces/puzzles/Tridoku/solved.jsonl	a36c863f733110df01dd5b710a46f2fcfdfd59d9edd3d06aeb4c2d597b3c7136	28657	Written by Ludii itself through tools/oracle/puzzles.py, shortened by ludii shorten

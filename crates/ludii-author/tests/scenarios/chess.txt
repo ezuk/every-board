@@ -1,0 +1,17 @@
+ok      A rook is stopped by its own pieces and takes others (3 expectations)
+ok      The fool's mate (2 expectations)
+ok      Taking in passing (4 expectations)
+FAILED  A mistake of the author
+        line 29: expect moves from E7: E6 E5 E4
+            not possible: E4
+            position: Pawn1 on A2 B2 C2 D2 F2 G2 H2 E4; Pawn2 on A7 B7 C7 D7 E7 F7 G7 H7; Rook1 on A1 H1; Rook2 on A8 H8; King1 on E1; King2 on E8; Bishop1 on C1 F1; Bishop2 on C8 F8; Knight1 on B1 G1; Knight2 on B8 G8; Queen1 on D1; Queen2 on D8
+        line 30: expect turn P1
+            it is not the turn of Player 1: Player 2 to move
+            position: Pawn1 on A2 B2 C2 D2 F2 G2 H2 E4; Pawn2 on A7 B7 C7 D7 E7 F7 G7 H7; Rook1 on A1 H1; Rook2 on A8 H8; King1 on E1; King2 on E8; Bishop1 on C1 F1; Bishop2 on C8 F8; Knight1 on B1 G1; Knight2 on B8 G8; Queen1 on D1; Queen2 on D8
+        line 31: expect moves 21
+            there are 20: A7-A5 A7-A6 B7-B5 B7-B6 B8-A6 B8-C6 C7-C5 C7-C6 D7-D5 D7-D6 E7-E5 E7-E6 F7-F5 F7-F6 G7-G5 G7-G6 G8-F6 G8-H6 H7-H5 H7-H6
+            position: Pawn1 on A2 B2 C2 D2 F2 G2 H2 E4; Pawn2 on A7 B7 C7 D7 E7 F7 G7 H7; Rook1 on A1 H1; Rook2 on A8 H8; King1 on E1; King2 on E8; Bishop1 on C1 F1; Bishop2 on C8 F8; Knight1 on B1 G1; Knight2 on B8 G8; Queen1 on D1; Queen2 on D8
+ok      A pawn that reaches the last row becomes another piece (6 expectations)
+ok      Other parts of a position can be set (2 expectations)
+
+1 of 6 scenarios went differently.

@@ -1,0 +1,209 @@
+{
+  "ok": true,
+  "request": 19,
+  "result": {
+    "is": "view",
+    "name": "Placing",
+    "session": 3,
+    "view": {
+      "canRedo": false,
+      "canUndo": false,
+      "choices": [],
+      "computer": false,
+      "computerRefusal": null,
+      "decisions": 0,
+      "lesson": {
+        "buttons": [
+          {
+            "act": "next",
+            "label": "Show me",
+            "main": true
+          }
+        ],
+        "goals": [
+          {
+            "done": false,
+            "label": "A turn"
+          },
+          {
+            "done": false,
+            "label": "The pieces"
+          },
+          {
+            "done": false,
+            "label": "How it ends"
+          }
+        ],
+        "heading": "Learn to play Placing",
+        "lines": [
+          "We will go through a turn, what the pieces do and how the game ends.",
+          "You are Player 1. The computer is Player 2, and plays simply."
+        ],
+        "quote": {
+          "from": "About the game",
+          "text": "Fill the board."
+        },
+        "step": "welcome"
+      },
+      "mover": 1,
+      "notes": [],
+      "over": false,
+      "passTo": null,
+      "picked": false,
+      "players": [
+        {
+          "colour": "#faf8fa",
+          "name": "Player 1",
+          "number": 1,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "human"
+        },
+        {
+          "colour": "#3e3160",
+          "name": "Player 2",
+          "number": 2,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "computer"
+        }
+      ],
+      "revision": 1,
+      "scene": {
+        "complete": true,
+        "drawings": [],
+        "night": {
+          "#3e3160": "#34212c",
+          "#474ea5": "#2d2238",
+          "#c9ccf2": "#b6895f",
+          "#faf8fa": "#faf3e6"
+        },
+        "panels": [
+          {
+            "backdrop": [
+              {
+                "fill": "#c9ccf2",
+                "path": "M2.54 102.54L102.54 102.54L102.54 2.54L2.54 2.54L2.54 102.54"
+              },
+              {
+                "path": "M35.873 102.54L35.873 2.54M69.207 102.54L69.207 2.54M2.54 69.207L102.54 69.207M2.54 35.873L102.54 35.873",
+                "stroke": {
+                  "ink": "#474ea5",
+                  "width": 0.6
+                }
+              },
+              {
+                "path": "M2.54 102.54L102.54 102.54L102.54 2.54L2.54 2.54L2.54 102.54",
+                "stroke": {
+                  "ink": "#474ea5",
+                  "width": 1.08
+                }
+              }
+            ],
+            "grained": [
+              0
+            ],
+            "height": 105.08,
+            "kind": "board",
+            "label": "Board",
+            "over": [],
+            "owner": 0,
+            "pieces": [],
+            "spots": [
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 85.87334
+                },
+                "label": "A1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 85.87334
+                },
+                "label": "B1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 85.87334
+                },
+                "label": "C1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 52.54
+                },
+                "label": "A2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 52.54
+                },
+                "label": "B2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 52.54
+                },
+                "label": "C2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 19.206665
+                },
+                "label": "A3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 19.206665
+                },
+                "label": "B3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 19.206665
+                },
+                "label": "C3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              }
+            ],
+            "under": [],
+            "width": 105.08
+          }
+        ],
+        "world": "iris",
+        "zoom": 4.0
+      },
+      "status": "Your move",
+      "you": 1
+    }
+  },
+  "v": 1
+}

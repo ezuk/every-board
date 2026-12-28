@@ -1,0 +1,22 @@
+// A slide that goes only one step
+//
+// Group: Moves
+// A slide goes over empty places by itself. The condition of (to ...) says where it stops, so a
+// slide to an empty place stops at the first one.
+
+(game "Slide With Empty"
+    (players 2)
+    (equipment { (board (square 5)) (piece "Rook" Each <Text:rule>) })
+    (rules
+        (start { (place "Rook1" {"A1" "B1"}) (place "Rook2" {"D5" "E5"}) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Slide Orthogonal)> "As it should be.")**
+        (item "Wrong" <(move Slide Orthogonal (to if:(is Empty (to))))> "As it is often written.")
+    }
+)

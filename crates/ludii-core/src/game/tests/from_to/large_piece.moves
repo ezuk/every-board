@@ -1,0 +1,43 @@
+setup
+[Move:mover=0,from=8,to=8,actions=[Add:type=Cell,to=8,what=2]]
+turn 8
+[Move:mover=1,from=0,to=0,state=0,actions=[Add:type=Cell,to=0,what=1,state=0,decision=true]]
+[Move:mover=1,from=1,to=1,state=0,actions=[Add:type=Cell,to=1,what=1,state=0,decision=true]]
+[Move:mover=1,from=1,to=1,state=3,actions=[Add:type=Cell,to=1,what=1,state=3,decision=true]]
+[Move:mover=1,from=2,to=2,state=3,actions=[Add:type=Cell,to=2,what=1,state=3,decision=true]]
+[Move:mover=1,from=3,to=3,state=0,actions=[Add:type=Cell,to=3,what=1,state=0,decision=true]]
+[Move:mover=1,from=3,to=3,state=1,actions=[Add:type=Cell,to=3,what=1,state=1,decision=true]]
+[Move:mover=1,from=4,to=4,state=1,actions=[Add:type=Cell,to=4,what=1,state=1,decision=true]]
+[Move:mover=1,from=4,to=4,state=2,actions=[Add:type=Cell,to=4,what=1,state=2,decision=true]]
+[Move:mover=1,from=4,to=4,state=3,actions=[Add:type=Cell,to=4,what=1,state=3,decision=true]]
+[Move:mover=1,from=5,to=5,state=2,actions=[Add:type=Cell,to=5,what=1,state=2,decision=true]]
+[Move:mover=1,from=5,to=5,state=3,actions=[Add:type=Cell,to=5,what=1,state=3,decision=true]]
+[Move:mover=1,from=6,to=6,state=1,actions=[Add:type=Cell,to=6,what=1,state=1,decision=true]]
+[Move:mover=1,from=7,to=7,state=2,actions=[Add:type=Cell,to=7,what=1,state=2,decision=true]]
+turn 4
+[Move:mover=2,from=0,to=0,actions=[Add:type=Cell,to=0,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=1,to=1,actions=[Add:type=Cell,to=1,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=2,to=2,actions=[Add:type=Cell,to=2,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=5,to=5,actions=[Add:type=Cell,to=5,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=7,to=7,actions=[Add:type=Cell,to=7,what=2,decision=true],[SetScore:player=2,score=31]]
+turn 3
+[Move:mover=1,from=4,to=0,state=0,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=0,state=0,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=4,to=1,state=0,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=1,state=0,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=4,to=1,state=3,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=1,state=3,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=4,to=2,state=3,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=2,state=3,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=4,to=5,state=2,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=5,state=2,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=4,to=3,state=1,actions=[Move:typeFrom=Cell,from=4,typeTo=Cell,to=3,state=1,decision=true],[SetScore:player=1,score=33]]
+turn 1
+[Move:mover=2,from=0,to=0,actions=[Add:type=Cell,to=0,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=3,to=3,actions=[Add:type=Cell,to=3,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=5,to=5,actions=[Add:type=Cell,to=5,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=6,to=6,actions=[Add:type=Cell,to=6,what=2,decision=true],[SetScore:player=2,score=31]]
+turn 0
+[Move:mover=1,from=2,to=5,state=2,actions=[Move:typeFrom=Cell,from=2,typeTo=Cell,to=5,state=2,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=2,to=1,state=0,actions=[Move:typeFrom=Cell,from=2,typeTo=Cell,to=1,state=0,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=2,to=4,state=1,actions=[Move:typeFrom=Cell,from=2,typeTo=Cell,to=4,state=1,decision=true],[SetScore:player=1,score=33]]
+[Move:mover=1,from=2,to=4,state=2,actions=[Move:typeFrom=Cell,from=2,typeTo=Cell,to=4,state=2,decision=true],[SetScore:player=1,score=33]]
+turn 2
+[Move:mover=2,from=0,to=0,actions=[Add:type=Cell,to=0,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=4,to=4,actions=[Add:type=Cell,to=4,what=2,decision=true],[SetScore:player=2,score=31]]
+[Move:mover=2,from=6,to=6,actions=[Add:type=Cell,to=6,what=2,decision=true],[SetScore:player=2,score=31]]

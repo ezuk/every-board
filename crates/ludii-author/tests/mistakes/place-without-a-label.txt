@@ -1,0 +1,5 @@
+line 5, column 18: error: There is no board or hand called "C1"
+    in: (place "King1" "C1")
+    hint: A place is written as coord:"C1", and several as a list: {"C1" ...}
+
+1 mistake

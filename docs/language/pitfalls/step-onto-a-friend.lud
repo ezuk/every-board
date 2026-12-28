@@ -1,0 +1,22 @@
+// A step onto a friend
+//
+// Group: Moves
+// A piece that arrives on another replaces it, whoever owns it. The condition of (apply ...) only
+// decides whether something is captured. That of (to ...) decides whether the move is allowed.
+
+(game "Step Onto A Friend"
+    (players 2)
+    (equipment { (board (square 4)) (piece "Pawn" Each <Text:rule>) })
+    (rules
+        (start { (place "Pawn1" {"A1" "B1"}) (place "Pawn2" {"C4" "D4"}) })
+        (play (forEach Piece))
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Step Orthogonal (to if:(not (is Friend (who at:(to)))) (apply (remove (to)))))> "As it should be.")**
+        (item "Wrong" <(move Step Orthogonal (to (apply if:(is Enemy (who at:(to))) (remove (to)))))> "As it is often written.")
+    }
+)

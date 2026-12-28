@@ -1,0 +1,12 @@
+(game "Small Latin Square"
+    (players 1)
+    (equipment {
+        (board (square 4) (values Cell (range 1 4)))
+        (regions {Columns Rows})
+    })
+    (rules
+        (start (set {{0 1} {5 2} {10 3} {13 4} {3 2}}))
+        (play (satisfy (all Different)))
+        (end (if (is Solved) (result P1 Win)))
+    )
+)

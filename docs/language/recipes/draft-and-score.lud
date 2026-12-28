@@ -1,0 +1,42 @@
+// Taking pieces of different worth from a common supply, points
+//
+// Words: draft, choose from the middle, common pool, worth points, victory points, most points win
+// Rules:
+// 1. Six tokens lie in the middle, worth 1, 2, 3, 4, 5 and 6.
+// 2. In turn a player takes any token from the middle into the own hand and scores what it is worth.
+// 3. Whoever takes two tokens next to each other in worth, one after the other in own turns, scores 3
+//    more.
+// 4. When no token is left, the player with more points wins.
+// Note: The worth is the value of the piece on its place, given at the start with value:. The worth of
+// the last token is remembered in a variable for each player. The effects in (and {...}) do not see each
+// other, so the comparison still finds the old number.
+
+(define "Worth" (value Piece at:(last To)))
+(define "Before" (if (is Mover P1) (var "Last1") (var "Last2")))
+
+(game "Six Tokens"
+    (players 2)
+    (equipment {
+        (board (rectangle 1 6))
+        (hand Each size:3)
+        (piece "Token" Shared)
+    })
+    (rules
+        (start {
+            (place "Token" 0 value:1) (place "Token" 1 value:2) (place "Token" 2 value:3)
+            (place "Token" 3 value:4) (place "Token" 4 value:5) (place "Token" 5 value:6)
+        })
+        (play
+            (move
+                (from (sites Occupied by:Shared container:"Board"))
+                (to (handSite Mover (/ (count Moves) 2)))
+                (then (and {
+                    (addScore Mover "Worth")
+                    (if (and (> "Before" 0) (= 1 (abs (- "Before" "Worth")))) (addScore Mover 3))
+                    (if (is Mover P1) (set Var "Last1" "Worth") (set Var "Last2" "Worth"))
+                }))
+            )
+        )
+        (end (if (no Pieces in:(sites Board)) (byScore)))
+    )
+)

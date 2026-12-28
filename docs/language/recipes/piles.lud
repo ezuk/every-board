@@ -1,0 +1,30 @@
+// Take any number from a pile, whoever takes the last one wins
+//
+// Words: heap, pile, take one or more, as many as you like, last to take wins, nim
+// Rules:
+// 1. There are three piles with 1, 3 and 5 stones.
+// 2. In turn a player takes any number of stones from one pile, at least one.
+// 3. Whoever takes the last stone wins.
+// Note: Equal pieces on one place are one pile with a count. The choice of the number is a second
+// decision about the same pile, so the turn is (move Select ...) followed by (move Bet ...).
+
+(game "Three Piles"
+    (players 2)
+    (equipment {
+        (board (rectangle 1 3))
+        (hand Shared)
+        (piece "Stone" Shared)
+    })
+    (rules
+        (start { (place "Stone" 0 count:1) (place "Stone" 1 count:3) (place "Stone" 2 count:5) })
+        (play
+            (if ("SameTurn")
+                (move Bet Mover (range 1 (count at:(var "Pile")))
+                    (then (fromTo (from (var "Pile")) (to (handSite Shared)) count:(amount Mover)))
+                )
+                (move Select (from (sites Occupied by:Shared container:"Board")) (then (and (set Var "Pile" (last To)) (moveAgain))))
+            )
+        )
+        (end (if (and (no Pieces in:(sites Board)) (is Prev Mover)) (result Mover Win)))
+    )
+)

@@ -1,0 +1,27 @@
+// An original game for tests: the order in which votes and proposals of all rules are numbered, and
+// moves that phases share.
+(game "Votes in Phases"
+    (players 3)
+    (equipment {(board (square 3)) (piece "Ball" Each)})
+    (rules
+        (start (place "Ball1" 0))
+        (play (if (is Proposed "A1")
+            (or (move Vote "A1") (move Vote "B1"))
+            (move Propose "C1" (then (vote "C1")))
+        ))
+        phases:{
+            (phase "One"
+                (play (or {
+                    (move Add (to (sites Empty)))
+                    (move Propose {"D1" "E1"} (then (if (is Proposed "F1") (propose "G1") (vote "H1"))))
+                    (move Vote "I1" (then (if (is Decided "J1") (moveAgain))))
+                }))
+                (end (if (is Decided "K1") (result Mover Win)))
+                (nextPhase (or (is Decided "L1") (is Proposed "C1")) "Two")
+            )
+            (phase "Two" (play (move Pass)) (nextPhase (is Decided "C1") "Three"))
+            (phase "Three" (play (or (move Add (to (sites Empty))) (move Propose "A1"))))
+        }
+        (end (if (or (is Full) (is Decided "M1")) (result Mover Win)))
+    )
+)

@@ -1,0 +1,15 @@
+game=board/space/line/Vertiges
+choice=default
+rng=-11,1,0,0,2,0,0,0
+setup=7c8f78cb41fae63c
+turn=170 118 fa67002dae37040e
+turn=161 110 dcf6c883f7e7e55f
+turn=163 90 1dd8b4b9b354e5d0
+turn=165 164 48b2de59e244e977
+turn=173 72 803504757fd75106
+turn=149 29 03fbf500ae4d9fa3
+turn=168 43 738c96968fae4b9c
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=-11,1,0,0,2,0,0,0

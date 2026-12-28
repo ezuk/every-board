@@ -1,0 +1,50 @@
+A file of scenarios is plain text with one instruction on each line. '#' starts a note.
+Every scenario starts anew from the opening of the game.
+
+  scenario <title>            Starts a scenario
+  option Board Size/7x7       Chooses an option. Options and rulesets come first
+  ruleset <name>              Chooses a ruleset
+  play E2-E4, E7-E5           Makes these moves, one after the other
+       D4                     A move that only happens on D4
+       pass, swap             These moves
+       A2-A3 + B7-B6          The moves of players who move together
+       A8 "queen"             The one of several moves there that has this word in it. Words count
+                              only whole: "Bet 1" is not "Bet 10"
+       "<text of a move>"     The move with this text, as 'moves' lists it
+  answer A1=2 B1=4            Gives these answers to places of a puzzle, one after the other
+  throw 3 5                   Throws the dice for the coming move until they show this, in any order.
+                              It goes last before 'play' or 'expect', after 'put' and 'turn'
+
+  clear                       Takes all pieces away
+  clear D4 E5                 Takes the pieces on these places away
+  put Rook1 on D4 E5          Puts a piece on each of these places. After them can follow
+                              x3 (so many), state 1, value 2 and turned 1
+  turn P1                     Says who moves next
+  score P1 10                 Sets the score, and in the same way: money P1 10, value P1 2,
+                              phase P1 Movement, counter 3, pot 5, variable <name> 4
+
+  expect moves: A1-A2 B1-B2   These are all legal moves, no more and no fewer
+  expect moves from D4: D5 D6 These are all places to which the piece on D4 can go
+  expect moves 20             How many there are. Also 'expect moves none', 'expect moves from D4 3'
+  expect legal E2-E4, D2-D4   Each of them is legal
+  expect illegal E2-E5        None of them is legal. In a puzzle also: expect illegal A1=2
+  expect turn P2              This player moves next
+  expect winner P1            How the game stands. Also 'expect loser P2', 'expect draw',
+                              'expect over' and 'expect going'. 'expect loser P1' is also for a
+                              puzzle that went wrong
+  expect score P1 10          The score
+  expect phase P1 Movement    The phase of a player
+  expect empty D5             Nothing is there
+  expect Pawn1 on D6          The piece is there
+  expect Seed on A1 x5        So many of them are there
+  expect Rook1 only on A1 H1  The piece is there and nowhere else
+  expect Pawn2 x7             So many are left in all
+  expect hidden D4 from P2    This player may not see which piece is there
+  expect shown D4 to P2       Nothing about the piece there is secret for this player
+
+Places are written as 'describe' lists them: D4, hand1:1 for the first place in the hand of player 1
+(or hand in a move, for whoever moves), or the number of a site. The point D4 of a board whose rules
+mean cells is point:D4, and the cell D4 of one whose rules mean points is cell:D4. Points and cells
+are numbered on their own, so the corners of the cell D4 have other names. A line is line:A1/B1 after
+the two points at its ends, or between:A1/B1 after the two cells beside it, or line:7. Pieces have the names
+that 'describe' gives them, such as Rook1. Players are P1, P2 or their names.

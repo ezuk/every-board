@@ -1,0 +1,37 @@
+// A board drawn as points and lines, with a route across it
+//
+// Words: irregular board, points joined by lines, map, network, connected spaces, diagram
+// Rules:
+// 1. The board has seven points. Point 0 is the den in the middle. The points 1 to 6 lie around it. Each
+//    is joined to the next, 6 to 1, and 1, 3 and 5 are joined to the den.
+// 2. The first player has three hunters on the points 3, 4 and 5 and begins. The second has a bear on 1.
+// 3. A piece goes along a line to an empty point.
+// 4. A side that cannot move loses. The bear wins when it reaches the den.
+// Note: The numbers of the points are their places in the list of vertices, from 0. Coordinates such as
+// "A1" are made from the positions, so the rules use the numbers.
+// Who begins is P1: give that number to the side that starts.
+
+(game "Small Bear"
+    (players 2)
+    (equipment {
+        (board
+            (graph
+                vertices:{ {2 2} {2 4} {4 3} {4 1} {2 0} {0 1} {0 3} }
+                edges:{ {1 2} {2 3} {3 4} {4 5} {5 6} {6 1} {0 1} {0 3} {0 5} }
+            )
+            use:Vertex
+        )
+        (piece "Hunter" P1 (move Step (to if:(is Empty (to)))))
+        (piece "Bear" P2 (move Step (to if:(is Empty (to)))))
+    })
+    (rules
+        (start { (place "Hunter1" (sites {3 4 5})) (place "Bear2" 1) })
+        (play (forEach Piece))
+        (end {
+            (if (= (where "Bear" P2) 0) (result P2 Win))
+            (if (no Moves Next) (result Mover Win))
+        })
+    )
+)
+
+(metadata (graphics { (show Edges Diagonal Hidden) }))

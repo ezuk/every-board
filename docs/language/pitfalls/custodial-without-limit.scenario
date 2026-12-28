@@ -1,0 +1,9 @@
+scenario Wrong: two are taken
+  option Text/Wrong
+  play D5-D1
+  expect Rook2 x0
+
+scenario Right: only one at a time
+  option Text/Right
+  play D5-D1
+  expect Rook2 x2

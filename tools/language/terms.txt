@@ -1,0 +1,116 @@
+# Words of rulebooks | the entries they lead to | a remark, if one is needed
+## The board
+points, intersections, crossings | SiteType | (board ... use:Vertex) plays on the points and use:Edge on the lines.
+hexagon board, hex board | hex
+triangle board | tri
+round board, circles, rings | concentric
+Morris board, mill board | "NineMensMorrisBoard" "ThreeMensMorrisBoard"
+Alquerque board, tiger and goats board, lines with diagonals, triangles, sheds or horns at the sides | "AlquerqueBoard" "AlquerqueBoardWithBottomAndTopTriangles" "AlquerqueBoardWithFourTriangles" wedge
+cross board, Pachisi, Ludo | "PachisiBoard" "CrossBoard"
+backgammon board, tables | "BackgammonBoard" "BackgammonTracks"
+Mancala board, pits, holes, stores | mancalaBoard
+irregular board, any other board | graph | List the points and the lines.
+missing squares, holes in the board, blocked corners | remove (board shape) | hole does it with an outline.
+special squares, throne, castle, palace, river, home, goal | regions
+route, path, lap, circuit | track (track)
+reserve, stock, off the board, in hand, supply | hand
+bar, where pieces that were hit wait | hand "HittingCapture" "BackgammonTracksWithBar"
+chequered board, dark squares, light squares | sites Phase "IsPhaseOne" board Checkered
+## Setting up
+starting position, setup | place start
+random setup | place Random
+players place their pieces first | phase (phase) nextPhase | One phase for placing, one for moving.
+unequal sides, hunters and prey, fox and geese | piece (equipment) place | Give each player pieces of its own: (piece "Fox" P1 ...).
+teams, partners | set Team (start rule) is Friend
+handicap, variants, other board sizes | - | Options and Rulesets in ../GRAMMAR.md
+## Moving
+place, put down, drop, lay | move Add | From a hand: move, with (from (handSite Mover)).
+step, one space, adjacent, king's move | move Step "StepToEmpty"
+slide, any distance, in a straight line, rook, bishop, queen | move Slide "ChessRook" "ChessBishop" "ChessQueen"
+jump, hop, leap over | move Hop "HopAllPiecesToEmpty"
+knight's move, camel, giraffe | move Leap "KnightWalk" "GiraffeWalk"
+fly, move to any empty place, relocate | move
+only forwards, no moving back | RelativeDirection player (player) | The player or the piece needs a direction.
+double step of a pawn | "DoubleStepForwardToEmpty"
+pawn, en passant, capture in passing | "ChessPawn"
+castling | set State fromTo | No ready-made rule: remember that a piece has moved, and move the rook in (then ...).
+flying king, long jump | "HopCaptureDistance"
+shoot, arrow, block a place | move Shoot shoot
+swap two pieces, exchange places, change places | move Swap swap Pieces
+draw a line, claim an edge, fence, wall | move Claim
+rotate a piece, turn a piece, face another way | move Set rotations set Rotation
+walk round a corner, bent move | StepType
+pass, skip a turn | move Pass all Passed passEnd | A player without a move passes without being told.
+## Capturing
+capture by replacement, take by moving onto | "StepToEnemy" "StepToNotFriend" "SlideCapture" remove (effect)
+capture by jumping, jump over an enemy | "HopCapture"
+multiple jumps, chain capture, continue jumping | "HopSequenceCapture" "HopSequenceCaptureAgain"
+forced capture, must capture, compulsory, mandatory, obligatory | priority
+largest capture, capture the most, majority rule | max Moves max Captures
+taken off at the end of the turn, removed later | WhenType sites ToClear
+custodian capture, sandwich, flank, surround on two sides | custodial "CustodialCapture"
+capture on both sides, intervention, enter between two enemies | intervene "InterveneCapture"
+surrounded group, no liberties, Go capture | enclose "EncloseCapture"
+surrounded piece, capture on four sides | surround "SurroundCapture"
+approach, withdrawal | directional
+capture by a mill, capture after a line | "ReplayIfLine3" "RemoveAnyEnemyPieceNotInLine3"
+hit, send back to the start, blot | "HittingCapture"
+push, shove | push
+pull, magnet | attract
+flip, reverse, turn over, outflank | flip flips
+convert, change the owner, defect | take Control
+captured pieces come back, drop prisoners, keep prisoners | fromTo handSite | Move the piece to a hand instead of removing it.
+promote, crown, king, upgrade | promote "PromoteIfReach" move Promote
+## Turns
+another turn, extra move, play again, bonus move | moveAgain "ReplayIfCanMove"
+two moves in a turn, move twice, several moves in one turn | moveAgain count MovesThisTurn "NewTurn" "SameTurn"
+first move, opening rule, first turn | count Moves count Turns
+pie rule, swap sides, swap rule | swap
+stage, part of the game, placement phase, movement phase | phase (phase) nextPhase
+no repetition, ko, superko | no Repeat
+suicide is forbidden, self-capture | do "HasFreedom" | Leave out moves with ifAfterwards:.
+same time, simultaneous | mode
+who starts, change the order of play | set NextPlayer
+remember, once per game, has not moved yet | set State set Var remember Value
+vote, agree, offer | move Propose move Vote is Decided
+## Dice and chance
+dice, die, throw, roll | dice roll forEach Die pips
+sticks, cowries, shells, binary lots | "StickDice" dice
+double, doublet, same number on both dice | all DiceEqual
+either die or both, use of each die | forEach Die "DieNotUsed" "ReplayNotAllDiceUsed"
+exact throw, bear off, leave the board | "IsEndTrack" "IsNotOffBoard" "EscapeWin"
+enter with a six, enter the board | is AnyDie handSite
+bet, stake, money, pot | move Bet amount pot set Amount
+## Sowing
+sow, seeds, relay sowing | sow | Relay sowing and captures are arguments of it.
+opposite hole | "OppositePit" "OppositePitTwoRows" "OppositeOuterPit"
+most seeds win, remaining seeds | "MancalaByScoreWhen" mapEntry
+## Winning and losing
+three in a row, line, five in a row | is Line "Line3Win"
+connect two sides, chain across the board | is Connected is Blocked
+ring, loop | is Loop
+pattern, shape, square of pieces | is Pattern
+largest group, biggest group | sizes Group count SizeBiggestGroup
+one group, unite, all connected | "SingleGroupWin" "IsSingleGroup"
+territory, area, empty places enclosed | size Territory
+reach the other side, reach the goal, breakthrough | "ReachWin" "PieceTypeReachWin"
+fill the goal, all pieces home | "FillWin" "AllOwnedPiecesIn"
+capture all, eliminate, wipe out | "CaptureAll" no Pieces
+capture the king, lose the leader | no Pieces | (no Pieces Next "King") asks whether it is gone.
+check, attacked, may not move into check | is Threatened "IsInCheck" do
+checkmate | "Checkmate"
+stalemate | "DrawIfNoMoves" no Moves
+cannot move, blocked, stuck, immobilised, last player able to move | "BlockWin" "NoMoves" no Moves
+misere, last player to move loses | "MisereBlockWin"
+points, score, most points | addScore score (number) byScore
+several winners, ranking, second place | result forEach (end rule)
+draw, tie | result | (result Each Draw)
+limit of turns, too long | count Turns value TurnLimit
+## Kinds of games
+secret, face down, hidden information, fog of war | set Hidden (effect) set Hidden (start rule)
+stacks, towers, piling up | size Stack topLevel move
+dominoes | dominoes sites LineOfPlay
+tiles with lines | tile path boardless
+playing cards | deck | Games with playing cards cannot be played in this version.
+puzzle, one player, Sudoku | satisfy
+several rounds, match | match

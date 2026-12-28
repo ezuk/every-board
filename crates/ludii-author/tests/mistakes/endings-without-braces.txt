@@ -1,0 +1,5 @@
+line 9, column 50: error: Expected a list in braces, each item an end rule, such as (if ...) for 'endRules' in (end ...), but found (if ...). A list needs braces around it, even with only one item: { ... }
+    in: (if (is Full) (result Mover Draw))
+    takes: (end [<an end rule, such as (if ...) (endRule)>] [<a list in braces, each item an end rule, such as (if ...) (endRules)>])
+
+1 mistake

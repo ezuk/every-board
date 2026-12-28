@@ -1,0 +1,79 @@
+scenario 1 and 3 Two pawns in hand, and only a six brings one in
+  throw 5
+  expect moves: pass
+  throw 6
+  expect moves: hand-A1
+
+# throw comes last, because a new turn throws the dice anew.
+scenario 2 The route of the first player
+  clear
+  put Pawn1 on D1
+  turn P1
+  throw 3
+  expect moves: D1-E3
+  clear
+  put Pawn1 on E4
+  turn P1
+  throw 5
+  expect moves: E4-A5
+
+scenario 2 The route of the second player
+  clear
+  put Pawn2 on A2
+  turn P2
+  throw 4
+  expect moves: A2-D1
+
+scenario 4 A pawn sends an enemy back, but does not end on a friend
+  clear
+  put Pawn1 on B1 D1
+  put Pawn2 on E2
+  turn P1
+  throw 2
+  expect moves: D1-E2
+  play D1-E2
+  expect Pawn2 on hand2:1
+  expect Pawn1 on E2
+
+scenario 5 A corner is safe
+  clear
+  put Pawn1 on C1
+  put Pawn2 on E1
+  turn P1
+  throw 2
+  expect moves: pass
+
+scenario 6 Home with the exact number or more
+  clear
+  put Pawn1 on A3 A4
+  turn P1
+  throw 2
+  expect moves: A3 A4-A2
+  clear
+  put Pawn1 on A3 A4
+  turn P1
+  throw 5
+  expect moves: A3 A4
+
+scenario 7 A six gives another turn
+  clear
+  put Pawn1 on A1
+  turn P1
+  throw 6
+  play A1-E3
+  expect turn P1
+
+scenario 8 No move, so a pass
+  throw 2
+  expect moves: pass
+  play pass
+  expect turn P2
+
+scenario 9 Both pawns home
+  clear
+  put Pawn1 on A2
+  put Pawn2 on C1
+  turn P1
+  throw 1
+  play A2
+  expect winner P1

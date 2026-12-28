@@ -1,0 +1,64 @@
+# The parts of a game. Checked with the engine and with docs/java/06-game-lifecycle.md.
+
+[game]
+text = "A whole game: its name, players, equipment and rules, in this order."
+params = { name = "The name.", players = "The players.", mode = "How the players take turns. [one after the other]", equipment = "Everything the game is played with.", rules = "The rules." }
+notes = ["Definitions, options and rulesets stand before or after it in the file, the metadata at the end. See GRAMMAR.md."]
+examples = ['''
+(game "Tic-Tac-Toe"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Disc" P1)
+        (piece "Cross" P2)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Line 3) (result Mover Win)))
+    )
+)''']
+["players (players)"]
+text = "How many players there are, 0 to 16, or which way each of them faces."
+params = { players = "One (player ...) for each.", numPlayers = "How many." }
+form.1.text = "With directions."
+form.2.text = "By number."
+notes = [
+  "The direction of a player is that of all pieces without one of their own. It is what Forward means for them. Without directions all pieces face N: write (players {(player N) (player S)}) as soon as something moves Forward.",
+  "Teams are made with (set Team ...) in the start rules.",
+]
+["player (player)"]
+text = "One player, with the direction that the pieces of the player face."
+remarks = ""
+params = { dirn = "The direction.", direction = "The direction." }
+notes = ["A name or a colour goes into the metadata: (player Name ...), (player Colour ...)."]
+[equipment]
+text = "Everything the game is played with: one board, and pieces, dice, hands, tracks, regions and maps."
+remarks = ""
+params = { items = "The parts, in any order." }
+notes = ["The pieces are numbered in the order in which they stand here, dice first. (piece \"Disc\" Each) counts once for every player."]
+["rules (rules)"]
+text = "How the game is set up, what a player can do, and how it ends."
+params = { meta = "Rules for every move, such as (swap) or (no Repeat).", start = "How the game is set up. [an empty board]", play = "What a player can do.", end = "How the game ends.", phases = "The phases, in order." }
+form.1.text = "The same moves all through the game."
+form.1.params = { play = "What a player can do." }
+form.2.text = "With phases."
+form.2.params = { play = "The moves for phases that have none of their own.", end = "The endings for phases that have none of their own." }
+examples = ['(rules (play (move Add (to (sites Empty)))) (end (if (is Line 3) (result Mover Win))))', '(rules (meta (swap)) (start (place "Disc1" (sites Bottom))) (play (forEach Piece)) (end (if (no Pieces Next) (result Mover Win))))', '(rules (start (place "Ball" "Hand" count:3)) phases:{ (phase "Placement" (play (move (from (handSite Mover)) (to (sites Empty)))) (nextPhase Mover (is Empty (handSite Mover)) "Movement")) (phase "Movement" (play (forEach Piece))) } (end (if (is Line 3) (result Mover Win))))']
+[play]
+text = "What the player to move can do. All the moves it gives are the choices."
+params = { moves = "The moves." }
+notes = ["A player without a move passes by force. When all players pass one after the other the game ends in a draw: say in (end ...) what happens to a player who cannot move, usually (if (no Moves Next) (result Next Loss)).", "A game in which a player may pass needs (move Pass) among the moves."]
+[mode]
+text = "How the players take turns."
+notes = [
+  "Alternating is the usual way and need not be written.",
+  "Simultaneous: all players choose a move and then all are made. Every move has to say whose it is: (or (move Select (from (sites P1)) P1) (move Select (from (sites P2)) P2)). Without that only the player to move has a choice.",
+  "Simulation, with (players 0): all moves that are found are made at once, as in the Game of Life.",
+]
+examples = ['(mode Simultaneous)', '(mode Simulation)']
+params = { mode = "The way." }
+
+[metadata]
+text = "What the file says about its game, and how the game looks. It is the last thing in a file and changes no rule."
+params = { info = "Name, rules in words, source and so on.", graphics = "How the game looks." }
+notes = ["(ai ...) and (recon ...) can stand here as well. They are for Ludii's own computer players and for research on lost games, and do nothing in this version."]

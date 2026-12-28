@@ -1,0 +1,4 @@
+line 9, column 32: error: '(phases ...)' is not part of the language. Write it as an argument: phases:...
+    in: (phases { (phase "A" (play (forEach Piece)))})
+
+1 mistake

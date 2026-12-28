@@ -1,0 +1,57 @@
+# The Ludii game description language, for Every Board
+
+> How to write a board game as a .lud file that opens, plays by its rulebook and shows well: a guide, tested recipes, pitfalls, the grammar and a reference of every rule, with the finished games of Ludii 1.3.14 as the measure.
+
+Begin with the guide. Every example was run with the engine of Every Board. A file is not done until the checker has read, tested and played it. The texts of the reference are based on Ludii, by Cameron Browne and the Ludii team at Maastricht University, CC BY-NC-ND 4.0, used with permission.
+
+## Guide
+
+- [From a rulebook to a correct file](GUIDE.md): the questions to ask of a rulebook, and the work in order
+- [Writing the file](guide/writing.md): the language in the order in which an author needs it
+- [Translating from other sources](guide/translating.md): Zillions files, GDL, diagrams, forum posts, code, other languages
+- [What cannot be written](guide/limits.md): the limits, and what to say then
+- [An example](guide/example.md): one game from its text to the hand-over
+- [Recipes](recipes/INDEX.md): small complete games for the patterns of rulebooks, with scenarios that prove them
+- [Pitfalls](pitfalls/INDEX.md): texts that are accepted and play wrongly, with the right ones
+
+## Language
+
+- [Syntax](GRAMMAR.md): how a file is written, definitions, options, rulesets, messages
+- [What exists and where](reference/INDEX.md): every rule by topic, and which file to load for which question
+- [Words of rulebooks](reference/terms.md): from what a player says to the name of the rule
+
+## Optional
+
+- [What a file says about its game](reference/about.md)
+- [Changing and joining boards](reference/board-changes.md)
+- [Shapes of boards](reference/board-shapes.md)
+- [Boards, tracks, regions and maps](reference/board.md)
+- [Capturing and changing pieces](reference/captures.md)
+- [Conditions: is](reference/conditions-is.md)
+- [Conditions: all, no, can, was and logic](reference/conditions.md)
+- [Numbers: counting and measuring](reference/counting.md)
+- [Ready-made definitions: boards and pieces](reference/definitions-boards.md)
+- [Ready-made definitions: rules](reference/definitions-rules.md)
+- [Directions](reference/directions.md)
+- [Moving and placing as an effect](reference/effects-moving.md)
+- [What a move changes besides pieces](reference/effects-state.md)
+- [Endings and scores](reference/end.md)
+- [The parts of a game](reference/game.md)
+- [Hidden information](reference/hidden.md)
+- [How pieces look](reference/looks-pieces.md)
+- [How a game looks](reference/looks.md)
+- [Matches of several games](reference/matches.md)
+- [Which moves are allowed](reference/moves-choice.md)
+- [The parts of a move](reference/moves-parts.md)
+- [What a player does: (move ...)](reference/moves.md)
+- [Numbers: arithmetic, lists and ranges](reference/numbers.md)
+- [Names of pieces that have a picture](reference/pictures.md)
+- [Pieces, hands, dice and cards](reference/pieces.md)
+- [Puzzles](reference/puzzles.md)
+- [Sets of places](reference/sites.md)
+- [Sowing](reference/sowing.md)
+- [Stacks and large pieces](reference/stacks.md)
+- [Setting up](reference/start.md)
+- [Phases, turns and repetition](reference/turns.md)
+- [Numbers: places, players and what is remembered](reference/values.md)
+- [Fixed words](reference/words.md)

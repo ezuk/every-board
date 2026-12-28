@@ -1,0 +1,8 @@
+scenario Wrong: pawns instead of discs
+  option Text/Wrong
+  expect Disc1 x0
+
+scenario Right: three discs each
+  option Text/Right
+  expect Disc1 on hand1:1 x3
+  expect Disc2 on hand2:1 x3

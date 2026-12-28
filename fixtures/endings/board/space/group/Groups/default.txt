@@ -1,0 +1,12 @@
+game=board/space/group/Groups
+choice=default
+rng=27,0,0,0,2,0,0,0
+setup=8b309b16cbb72972
+turn=36 21 5c53c7435c6b5cae
+turn=40 35 1e0b69677f218bf3
+turn=33 15 40b27d962df5afde
+turn=42 18 54cf485ad4f46d0f
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=27,0,0,0,2,0,0,0

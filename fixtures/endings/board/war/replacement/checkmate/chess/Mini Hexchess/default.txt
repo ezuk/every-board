@@ -1,0 +1,11 @@
+game=board/war/replacement/checkmate/chess/Mini Hexchess
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=2b60dc51c3d0d41d
+turn=9 5 a5054d085f592717
+turn=10 6 40d10f69b09e116a
+turn=13 4 cb5ff20c10cd0312
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

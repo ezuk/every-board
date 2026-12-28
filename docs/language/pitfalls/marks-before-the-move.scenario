@@ -1,0 +1,9 @@
+scenario Wrong: the moved pawn has no mark
+  option Text/Wrong
+  play A1-A2, C3-C2
+  expect legal A2-A1
+
+scenario Right: it is marked and stays
+  option Text/Right
+  play A1-A2, C3-C2
+  expect loser P1

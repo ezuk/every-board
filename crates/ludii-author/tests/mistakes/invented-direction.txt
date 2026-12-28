@@ -1,0 +1,5 @@
+line 5, column 26: error: Expected a direction, such as N, Forward or Orthogonal, or (flips ...), or a move in (piece ...), but found 'North', which is not a word of the language. Directions are N, E, S, W and NE, or Forward and FL as the player sees it: (move Step N (to if:(is Empty (to))))
+    in: North
+    takes: (piece <text in quotes (name)> [<a player, such as P1, Mover or Next (role)>] [<a direction, such as N, Forward or Orthogonal (dirn)>] [<(flips ...) (flips)>] [<a move (generator)>] [maxState:<a number>] [maxCount:<a number>] [maxValue:<a number>])
+
+1 mistake

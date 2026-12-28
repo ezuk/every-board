@@ -1,0 +1,112 @@
+# Changing and joining boards. Checked with the engine and with docs/java/03-graph-building.md.
+
+["add (board shape)"]
+text = "Adds points, lines and cells to a shape."
+remarks = ""
+params = { edges = "The lines to add.", cells = "The cells to add.", graph = "The shape. [nothing]", vertices = "The points to add, each as {x y}.", edgesCurved = "Curved lines, each with four pairs: both ends, and the direction in which the line leaves each end.", connect = "Whether the points of vertices: are joined to all points about as near as the points of the shape are to each other. [False]" }
+rename = {}
+notes = [
+  "edges: takes places, {{x y} {x y}} for a line, or the numbers of points, {a b}. cells: takes the corners of a cell in the same two ways. Points that are not there yet are added.",
+  "Give the corners of a cell clockwise, as in the examples. The other way round the new cell has no neighbours, and takes them from the cell beside it. With numbers of points the lines around it have to be there already, with places they are added.",
+  "The parts are done in this order: curved lines, points, lines, cells.",
+  "New points get the next numbers. (renumber ...) puts all in order.",
+]
+[clip]
+text = "Takes away the points inside an outline, with the lines and cells that need them. It is the opposite of (keep ...)."
+params = { graphFn = "The shape.", graph = "The shape.", poly = "The outline." }
+notes = ["Java's comment says that it clips the graph to the shape, but here as in Java what is inside goes.", "Curved lines become straight."]
+[keep]
+text = "Takes away the points outside an outline, with the lines and cells that need them."
+params = { graphFn = "The shape.", graph = "The shape.", poly = "The outline." }
+notes = ["Curved lines become straight."]
+[hole]
+text = "Takes away the cells whose middle is inside an outline."
+remarks = ""
+params = { graphFn = "The shape.", graph = "The shape.", poly = "The outline." }
+notes = ["For play on cells. The points of the cells stay.", "The cells that are left are numbered anew without gaps, but keep their names: in a (square 4) without its middle, \"D2\" is place 5."]
+["remove (board shape)"]
+text = "Takes away points, lines and cells."
+remarks = ""
+params = { cells = "The cells to take away.", edges = "The lines to take away.", vertices = "The points to take away.", graphFn = "The shape.", graph = "The shape.", trimEdges = "Whether lines without a cell go as well when cells are taken away. [True]", poly = "The outline inside which all points go." }
+form.1.text = "The parts that are named."
+form.2.text = "All points inside an outline, with what needs them."
+notes = [
+  "cells: takes numbers, or the corners of each cell. edges: takes pairs of points, by number or by place. vertices: takes numbers or places.",
+  "Cells go first, then lines, then points. The numbers in one list are those from before; those of the next list are not, because what is left is numbered anew. Use one kind, or one (remove ...) inside another.",
+  "The name of a place that is gone is left out of (sites {\"B1\" ...}) without a word.",
+]
+["union (board shape)"]
+text = "Puts shapes side by side as separate boards, even where they overlap."
+remarks = ""
+params = { graphA = "The first shape.", graphB = "The second shape.", graphs = "The shapes.", connect = "Whether points that are near are joined. [False]" }
+form.1.text = "Of two."
+form.2.text = "Of several."
+notes = ["Points at the same place stay two points without a line between them. Usually (merge ...) is wanted.", "The numbers of the second shape follow those of the first."]
+[merge]
+text = "Joins shapes. Points at the same place become one."
+remarks = ""
+params = { graphA = "The first shape.", graphB = "The second shape.", graphs = "The shapes.", connect = "Whether points of the shapes that are about one step from each other are joined by a line. [False]" }
+form.1.text = "Of two."
+form.2.text = "Of several."
+notes = ["Move the parts with (shift ...) first. A (square 3) that is played on points is 2 wide.", "The points of the first shape come first in the numbers. (renumber (merge ...)) puts them in order from the bottom left."]
+examples = ['(merge (square 5 diagonals:Alternating) (shift 0 4 (square 5 diagonals:Alternating)))', '(merge { (rectangle 6 2) (square 4) (rectangle 7 2) })']
+[intersect]
+text = "The points and lines that all the shapes have."
+remarks = ""
+params = { graphA = "The first shape.", graphB = "The second shape.", graphs = "The shapes." }
+form.1.text = "Of two."
+form.2.text = "Of several."
+[shift]
+text = "Moves a shape."
+remarks = ""
+params = { dx = "How far to the right.", dy = "How far up.", dz = "How far to the front. [0]", graph = "The shape." }
+notes = ["Only useful for a part of (merge ...), (union ...) or (intersect ...)."]
+examples = ['(shift 0 2 (square 5))']
+[rotate]
+text = "Turns a shape about its middle, against the clock."
+remarks = ""
+params = { degreesFn = "By how many degrees.", graph = "The shape." }
+notes = ["The places keep their numbers, but the directions are those after the turn: after (rotate 90 (hex 5)) a cell has neighbours in N and S. (renumber (rotate ...)) numbers them from the bottom left again."]
+examples = ['(rotate 90 (hex 5))', '(rotate 45 (square 5))']
+[scale]
+text = "Stretches a shape."
+params = { scaleX = "How many times as wide.", scaleY = "How many times as high. [scaleX]", scaleZ = "How many times as deep. [1]", graph = "The shape." }
+[skew]
+text = "Slants a shape."
+params = { amount = "How far. 1 makes 45 degrees.", graph = "The shape." }
+[dual]
+text = "Puts a point in the middle of each cell and joins those whose cells share a line."
+remarks = ""
+params = { graph = "The shape." }
+notes = ["Write use:Vertex, unless the new cells are wanted."]
+[complete]
+text = "Joins every point to every other."
+params = { graph = "The shape.", eachCell = "Whether only the points of each cell are joined. [False]" }
+[subdivide]
+text = "Cuts every cell into triangles that meet in its middle."
+remarks = ""
+params = { graph = "The shape.", min = "Only cells with at least so many sides. [1]" }
+[splitCrossings]
+text = "Puts a point wherever two lines cross."
+params = { graph = "The shape." }
+[makeFaces]
+text = "Works out the cells from the lines again."
+params = { graph = "The shape." }
+[renumber]
+text = "Numbers the places in order, from the left to the right and from the bottom up."
+remarks = ""
+params = { siteTypeA = "The first kind of place. Without one all kinds are numbered.", siteTypeB = "The second kind of place.", siteTypeC = "The third kind of place.", graph = "The shape." }
+notes = ["Needed after (merge ...), (add ...) and (rotate ...) if the numbers matter, as for tracks."]
+[trim]
+text = "Takes away points without lines, and lines that hang loose."
+remarks = ""
+params = { graph = "The shape." }
+[layers]
+text = "Puts several copies of a shape on top of each other."
+remarks = ""
+params = { layers = "The number of copies.", graph = "The shape." }
+[layers."fix"]
+'(layers 3 (square 3)))' = '(layers 3 (square 3))'
+[recoordinate]
+text = "Names the places anew."
+params = { graph = "The shape." }

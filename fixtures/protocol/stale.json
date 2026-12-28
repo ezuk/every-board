@@ -1,0 +1,9 @@
+{
+  "error": {
+    "kind": "stale",
+    "message": "The game has moved on since then"
+  },
+  "ok": false,
+  "request": 7,
+  "v": 1
+}

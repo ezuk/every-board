@@ -1,0 +1,22 @@
+// An effect that needs what the one before it did
+//
+// Group: Effects
+// In (and {...}) all effects are worked out before the first one happens. If one needs the result of
+// another, use (seq {...}).
+
+(game "Effects That Do Not See Each Other"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Disc" Each) })
+    (rules
+        (start { (place "Disc2" {"A2" "B1"}) (place "Disc1" {"C3"}) (set Score Each 0) })
+        (play (move Add (to (sites Empty)) (then <Text:rule>)))
+        (end (if (is Full) (byScore)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(seq { (remove (sites Around (last To) Orthogonal)) (if (no Pieces Next) (addScore Mover 5)) })> "As it should be.")**
+        (item "Wrong" <(and { (remove (sites Around (last To) Orthogonal)) (if (no Pieces Next) (addScore Mover 5)) })> "As it is often written.")
+    }
+)

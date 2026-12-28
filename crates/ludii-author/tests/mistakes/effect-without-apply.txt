@@ -1,0 +1,5 @@
+line 7, column 117: error: Expected (apply ...) for 'effect' in (to ...), but found (remove ...). Write '(apply (remove ...))'
+    in: (remove (to))
+    takes: (to [<one of Cell, Edge, Vertex (type)>] [<a set of sites (region)>] [<a number (loc)>] [level:<a number>] [<(rotations ...) (rotations)>] [if:<a condition>] [<(apply ...) (effect)>])
+
+1 mistake

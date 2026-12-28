@@ -1,0 +1,28 @@
+(game "Pinch Four"
+    (players 2)
+    (equipment {
+        (board (hex 4))
+        (piece "Disc" Each)
+    })
+    (rules
+        (play
+            (move Add (to (sites Empty))
+                (then
+                    (custodial
+                        (from (last To))
+                        (between if:(is Enemy (who at:(between))) (apply (remove (between))))
+                        (to if:(is Friend (who at:(to))))
+                    )
+                )
+            )
+        )
+        (end (if (is Line 4) (result Mover Win)))
+    )
+)
+(metadata
+    (info {
+        (description "A small game written for this showcase. It is played on a hexagon of 37 cells.")
+        (rules "Take turns placing a disc. A lone enemy disc pinched between your new disc and another of yours is taken off. Four of your discs in a row win.")
+        (credit "Written for the showcase")
+    })
+)

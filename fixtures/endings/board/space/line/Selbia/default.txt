@@ -1,0 +1,13 @@
+game=board/space/line/Selbia
+choice=default
+rng=2,0,0,0,2,0,0,0
+setup=7bbe953e4976c27e
+turn=9 4 ad43d35c4662fcfc
+turn=8 6 df70ee23ebd42451
+turn=7 3 1f51f4b59443c758
+turn=6 4 e448850943239d3b
+turn=5 3 27542f3dcd376544
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=2,0,0,0,2,0,0,0

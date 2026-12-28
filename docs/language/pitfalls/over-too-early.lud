@@ -1,0 +1,26 @@
+// A game that is over as soon as one side is stuck
+//
+// Group: Endings
+// A rulebook that ends the game when nobody can move means both players. (no Moves Next) is true
+// when only one of them is stuck. Players without a move pass by themselves, so ask for (all
+// Passed).
+
+(game "Over Too Early"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 4))
+        (piece "Pawn" Each (move Step Forward (to if:(is Empty (to))) (then (addScore Mover 1))))
+    })
+    (rules
+        (start { (place "Pawn1" {"A1" "B3"}) (place "Pawn2" {"A2" "D4"}) (set Score Each 0) })
+        (play (forEach Piece))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(if (all Passed) (byScore))> "As it should be.")**
+        (item "Wrong" <(if (no Moves Next) (byScore))> "As it is often written.")
+    }
+)

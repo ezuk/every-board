@@ -1,0 +1,11 @@
+scenario Wrong: the row of the other player is not seen
+  option Text/Wrong
+  play A2
+  expect Disc2 only on C1 C2 C3
+  expect going
+
+scenario Right: it wins
+  option Text/Right
+  play A2
+  expect Disc2 only on C1 C2 C3
+  expect winner P2

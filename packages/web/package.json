@@ -1,0 +1,16 @@
+{
+  "name": "ludii-engine",
+  "version": "0.1.0",
+  "description": "The Ludii game engine in WASM: any Ludii game file, played by commands in JSON.",
+  "type": "module",
+  "license": "CC-BY-NC-ND-4.0",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./engine/ludii_bg.wasm": "./engine/ludii_bg.wasm"
+  },
+  "files": ["index.js", "index.d.ts", "engine", "types", "LICENSE", "NOTICE.md", "THIRD-PARTY.md"]
+}

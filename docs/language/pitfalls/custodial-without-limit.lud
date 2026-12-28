@@ -1,0 +1,22 @@
+// A capture between two that takes a whole row
+//
+// Group: Captures
+// (custodial ...) takes every enemy between the piece and the next friend, however many there are.
+// (between (max 1) ...) limits it to one.
+
+(game "Custodial Without Limit"
+    (players 2)
+    (equipment { (board (square 5)) (piece "Rook" Each (move Slide Orthogonal (then <Text:rule>))) })
+    (rules
+        (start { (place "Rook1" {"A1" "D5"}) (place "Rook2" {"B1" "C1"}) })
+        (play (forEach Piece))
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(custodial (from (last To)) Orthogonal (between (max 1) if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Friend (who at:(to)))))> "As it should be.")**
+        (item "Wrong" <(custodial (from (last To)) Orthogonal (between if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Friend (who at:(to)))))> "As it is often written.")
+    }
+)

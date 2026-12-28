@@ -1,0 +1,12 @@
+(game "T"
+    (players 2)
+    (equipment {
+        (board (square 8))
+        (piece "Pawn" Each (move Hop (between if:(is Enemy (between)) (remove (between))) (to if:(is Empty (to)))))
+    })
+    (rules
+        (start (place "Pawn1" (sites Bottom)))
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

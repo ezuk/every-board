@@ -1,0 +1,9 @@
+scenario Wrong: a cross does not count
+  option Text/Wrong
+  play C1
+  expect going
+
+scenario Right: it counts
+  option Text/Right
+  play C1
+  expect winner P1

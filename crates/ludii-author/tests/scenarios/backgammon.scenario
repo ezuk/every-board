@@ -1,0 +1,14 @@
+scenario Both dice are used, one after the other
+  throw 6 5
+  expect turn P1
+  play A1-F2
+  expect Disc1 on F2
+  expect turn P1
+
+scenario A single disc goes to the bar
+  clear
+  put Disc1 on A1
+  put Disc2 on F2
+  turn P1
+  throw 1 3
+  expect turn P1

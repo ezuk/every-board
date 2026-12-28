@@ -1,0 +1,10 @@
+(define "Holder" (var "Holder"))
+
+(game "Pass It On"
+    (players 3)
+    (equipment { (board (square 3)) (piece "Disc" Each) })
+    (rules
+        (play (if (= (mover) "Holder") (move Pass) (move Add (to (sites Empty)) (then (set Var "Holder" (mover))))))
+        (end (if (is Full) (result Mover Win)))
+    )
+)

@@ -1,0 +1,4 @@
+# Parts of the language that games name but no compared play carries out. Written by: tools/oracle/carried.py
+# part, games that name it, reason
+game.rules.end.BaseEndRule	1204	It only holds the result of an end rule. The rules around it decide
+game.rules.meta.Meta	59	It only holds the list of the rules for every move, and each of those is carried out

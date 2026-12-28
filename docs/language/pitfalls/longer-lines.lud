@@ -1,0 +1,21 @@
+// A line that is too long
+//
+// Group: Endings
+// (is Line 3) is true for longer lines too. If a rulebook wants exactly three, write exact:True.
+
+(game "Longer Lines"
+    (players 2)
+    (equipment { (board (square 4)) (piece "Disc" Each) })
+    (rules
+        (start { (place "Disc1" {"A1" "B1" "D1"}) (place "Disc2" {"A3" "C4"}) })
+        (play (move Add (to (sites Empty))))
+        (end (if <Text:rule> (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(is Line 3 Orthogonal exact:True)> "As it should be.")**
+        (item "Wrong" <(is Line 3 Orthogonal)> "As it is often written.")
+    }
+)

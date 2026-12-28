@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "request": 9,
+  "result": {
+    "is": "history",
+    "turns": [
+      {
+        "label": "Place disc on B2",
+        "player": 1
+      }
+    ]
+  },
+  "v": 1
+}

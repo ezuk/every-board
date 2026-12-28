@@ -1,0 +1,46 @@
+// Unequal sides: one hunter that captures, many hunted that block
+//
+// Words: fox and geese, tiger and goats, unequal, one player has one piece, trapped, cannot move, lines with diagonals
+// Rules:
+// 1. The fox starts in the middle, the geese on the two far rows. Pieces move along the lines of the board.
+// 2. The geese begin. A goose steps down or sideways, never back up and never diagonally.
+// 3. The fox steps in any direction along a line.
+// 4. The fox may jump over a neighbouring goose along a line to the empty point behind, and takes it.
+//    It may go on jumping, but does not have to.
+// 5. Whoever cannot move loses. The fox also wins when fewer than four geese are left.
+// Note: Each player gets pieces of another kind: (piece "Fox" P2 ...). On points, moves without a
+// direction follow the lines of the board, and with diagonals:Alternating the slanting ones too. All
+// would also go where no line is drawn.
+
+(define "Jump"
+    (move Hop
+        #1
+        (between if:(is Enemy (who at:(between))) (apply (remove (between))))
+        (to if:(is Empty (to)))
+        (then (if (can Move (hop (from (last To)) (between if:(is Enemy (who at:(between)))) (to if:(is Empty (to)))))
+            (moveAgain)
+        ))
+    )
+)
+
+(game "Small Hunt"
+    (players {(player S) (player N)})
+    (equipment {
+        (board (square 5 diagonals:Alternating) use:Vertex)
+        (piece "Goose" P1 (move Step (directions {Forward Leftward Rightward}) (to if:(is Empty (to)))))
+        (piece "Fox" P2 (or (move Step (to if:(is Empty (to)))) ("Jump" (from))))
+    })
+    (rules
+        (start { (place "Goose1" (expand (sites Top))) (place "Fox2" (centrePoint)) })
+        (play
+            (if ("SameTurn")
+                (or ("Jump" (from (last To))) (move Pass))
+                (forEach Piece)
+            )
+        )
+        (end {
+            (if (no Moves Next) (result Mover Win))
+            (if (< (count Pieces P1) 4) (result P2 Win))
+        })
+    )
+)

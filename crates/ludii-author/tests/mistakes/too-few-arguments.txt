@@ -1,0 +1,8 @@
+line 5, column 47: error: There is no definition called "IsEmptyOrEnemy"
+    in: "IsEmptyOrEnemy"
+
+line 10, column 14: warning: The definition "Checkmate" uses 1 argument, and no finished game gives it only 0. What is left out stays empty
+    in: ("Checkmate")
+    hint: Its arguments: #1 = The name of the piece to check
+
+1 mistake

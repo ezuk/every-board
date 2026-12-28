@@ -1,0 +1,21 @@
+// Nobody plays. A piece with fewer than two neighbours dies, and this block never does.
+(define "Neighbours"
+    (count Sites in:(intersection (sites Around #1) (sites Occupied by:All)))
+)
+
+(game "Still Life"
+    (players 0)
+    (equipment {
+        (board (square 4))
+        (piece "Disc" Shared)
+    })
+    (rules
+        (start (place "Disc" (sites {5 6 9 10})))
+        (play
+            (forEach Site (sites Board)
+                (if (and (is Occupied (to)) (< ("Neighbours" (to)) 2)) (remove (to)))
+            )
+        )
+        (end (if (= (count Moves) 100) (result Mover Draw)))
+    )
+)

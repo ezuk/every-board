@@ -1,0 +1,4 @@
+module LudiiC {
+  header "ludii.h"
+  export *
+}

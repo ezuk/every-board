@@ -1,0 +1,409 @@
+# The ready-made definitions in other words. Checked with their texts in games/def.
+['"IsInCheck"']
+text = "Whether an enemy could take a piece now."
+arguments = { 1 = "The name of the piece, without the number.", 2 = "Whose piece it is.", 3 = "Another place for the piece, as at:, or the moves that count as a danger. Optional." }
+examples = ['("IsInCheck" "King" Next)', '("IsInCheck" "King" Mover at:(to))']
+['"IsEnemyAt"']
+text = "Whether the piece at a place belongs to an enemy. False for an empty place."
+arguments = { 2 = "The level, as level:. Optional, else the top piece." }
+['"IsFriendAt"']
+text = "Whether the piece at a place belongs to the player to move or the team. False for an empty place."
+arguments = { 2 = "The level, as level:. Optional, else the top piece." }
+['"AllOwnedPiecesIn"']
+text = "Whether all pieces of the player to move are inside some places. Also true without pieces."
+['"DieNotUsed"']
+text = "Whether the die of this turn is still to be used, inside (forEach Die ...)."
+['"HandEmpty"']
+text = "Whether the hand of a player is empty."
+arguments = { 1 = "The player, as a word or a number." }
+['"HandOccupied"']
+text = "Whether there is anything in the hand of a player."
+arguments = { 1 = "The player, as a word or a number." }
+['"HasFreedom"']
+text = "Whether the group of the piece that just moved touches an empty place."
+arguments = { 1 = "Which directions connect a group. Optional." }
+['"IsEmptyAndNotVisited"']
+text = "Whether a place is empty and was not visited in this turn."
+['"IsPhaseOne"']
+text = "Whether a cell has the colour 1, the light one on a chess board."
+['"IsPhaseZero"']
+text = "Whether a cell has the colour 0, the dark one on a chess board."
+['"IsPieceAt"']
+text = "Whether a piece of a name and an owner stands on a place."
+arguments = { 1 = "The name of the piece, without the number.", 2 = "Its owner.", 3 = "The place.", 4 = "The level, as level:. Optional." }
+['"IsSingleGroup"']
+text = "Whether all pieces of a player are connected."
+['"NoPieceOnBoard"']
+text = "Whether the board is empty."
+examples = ['("NoPieceOnBoard")']
+['"NoSites"']
+text = "Whether a set has no places."
+['"IsEmptyOrSingletonStack"']
+text = "Whether a place is empty or has a stack of one piece."
+['"IsSingletonStack"']
+text = "Whether a place has a stack of exactly one piece. A pile of equal pieces in a game without stacks counts as one."
+['"IsTopLevel"']
+text = "Whether (level) is the top of a stack."
+['"NoEnemyOrOnlyOne"']
+text = "Whether a place has no enemy on it, or a single one. The usual condition for landing in games like backgammon."
+notes = ["It counts the pieces of a stack, so the game needs stacks: stacks.md says how. A pile of equal pieces in a game without stacks counts as one."]
+['"IsEndTrack"']
+text = "Whether a place from (trackSite ...) or \"NextSiteOnTrack\" is the finish."
+['"IsNotEndTrack"']
+text = "Whether a place from (trackSite ...) or \"NextSiteOnTrack\" is not the finish."
+['"IsNotOffBoard"']
+text = "Whether a place from (trackSite ...) or \"NextSiteOnTrack\" exists: the throw does not go past the end."
+['"IsOffBoard"']
+text = "Whether a place from (trackSite ...) or \"NextSiteOnTrack\" does not exist: the throw goes past the end."
+['"NewTurn"']
+text = "Whether this is the first move of a turn."
+['"SameTurn"']
+text = "Whether the player to move has just moved as well: a later move of a turn of several moves."
+['"LastDirection"']
+text = "The direction of the last move."
+arguments = { 1 = "The kind of place, Cell or Vertex." }
+['"DraughtsEquipment"']
+text = "The equipment of a draughts game: a board, \"Counter\" for both players facing each other, \"DoubleCounter\" for the promoted ones, and as a region of each player the row where that player starts."
+gives = "all equipment"
+frame = "all equipment"
+arguments = { 1 = "The shape of the board.", 2 = "Which places are played on, as use:. Optional.", 3 = "One more part of the equipment. Optional." }
+['"CrossBoard"']
+text = "A board in the shape of a cross, made of squares."
+arguments = { 1 = "The width of an arm.", 2 = "The width of the board.", 3 = "Which places are played on, as use:. Optional.", 4 = "The diagonals, as diagonals:. Optional." }
+['"LascaBoard"']
+text = "The board of Lasca: the 25 dark squares of a board of 7 x 7, as points."
+['"StarBoard"']
+text = "A star with a point at every crossing of its lines."
+arguments = { 1 = "The number of tips." }
+['"AlquerqueBoard"']
+text = "Rows and columns of points with a diagonal in every cell, so that lines meet in every second point."
+arguments = { 1 = "Points in a column.", 2 = "Points in a row." }
+['"AlquerqueBoardWithBottomAndTopTriangles"']
+text = "The Alquerque board of 5 x 5 points with a triangle above and one below."
+['"AlquerqueBoardWithBottomTriangle"']
+text = "The Alquerque board of 5 x 5 points with a triangle below."
+['"AlquerqueBoardWithEightTriangles"']
+text = "The Alquerque board of 5 x 5 points with a triangle at each side and a small one at each corner."
+['"AlquerqueBoardWithFourTriangles"']
+text = "The Alquerque board of 5 x 5 points with a triangle at each side."
+['"NineMensMorrisBoard"']
+text = "The board of Nine Men's Morris: three squares, one inside the other, with 24 points."
+['"ThreeMensMorrisBoard"']
+text = "The board of Three Men's Morris: 3 x 3 points with the diagonals."
+['"ThreeMensMorrisBoardWithLeftAndRightTriangles"']
+text = "The board of Three Men's Morris with a triangle at the left and at the right."
+['"BackgammonBoard"']
+text = "A backgammon board of 2 x 13 points. Places 6 and 19 are the bar, 0 to 12 the lower row, 13 to 25 the upper one."
+['"FortyStonesWithFourGapsBoard"']
+text = "A ring of 40 stones with four gaps, played on the lines."
+arguments = { 1 = "The tracks of the board, as one (track ...) or a list of them in braces. Optional." }
+['"KintsBoard"']
+text = "A square of 40 lines with curved corners, for the North American races with sticks as dice, played on the points."
+['"PachisiBoard"']
+text = "The cross of Pachisi with cells: arms of 3 x 8 and a middle."
+arguments = { 1 = "The tracks of the board, as one (track ...) or a list of them in braces. Optional." }
+['"TableBoard"']
+text = "A board like that of backgammon without a bar: 24 points, 0 to 11 in the lower row and 12 to 23 in the upper one."
+['"StickDice"']
+text = "Sticks that fall on one of two sides, worth 0 or 1."
+arguments = { 1 = "How many sticks." }
+['"CrossGraph"']
+text = "The shape of \"CrossBoard\"."
+arguments = { 1 = "The width of an arm.", 2 = "The width of the board.", 3 = "The diagonals, as diagonals:. Optional." }
+['"LascaGraph"']
+text = "The shape of \"LascaBoard\"."
+['"AlquerqueGraph"']
+text = "The shape of \"AlquerqueBoard\"."
+arguments = { 1 = "Points in a column.", 2 = "Points in a row." }
+['"AlquerqueGraphWithBottomAndTopTriangles"']
+text = "The shape of \"AlquerqueBoardWithBottomAndTopTriangles\"."
+['"AlquerqueGraphWithBottomTriangle"']
+text = "The shape of \"AlquerqueBoardWithBottomTriangle\"."
+['"AlquerqueGraphWithFourTriangles"']
+text = "The shape of \"AlquerqueBoardWithFourTriangles\"."
+['"ThreeMensMorrisGraphWithLeftAndRightTriangles"']
+text = "The shape of \"ThreeMensMorrisBoardWithLeftAndRightTriangles\"."
+['"ChessBishop"']
+text = "A piece that moves like the bishop of chess."
+['"ChessKing"']
+text = "A piece that moves like the king of chess, without castling. It may move into check: the rule against that belongs in the play."
+['"ChessKnight"']
+text = "A piece that moves like the knight of chess."
+['"ChessPawn"']
+text = "A piece that moves one step forward and captures slantwise forward, without the double step, capturing in passing and promotion."
+['"ChessQueen"']
+text = "A piece that moves like the queen of chess."
+['"ChessRook"']
+text = "A piece that moves like the rook of chess, without castling."
+['"ShogiGold"']
+text = "A piece that steps like the gold general of shogi."
+['"TwoPlayersNorthSouth"']
+text = "Two players: the pieces of P1 face north, those of P2 south."
+['"LastDistance"']
+text = "How many steps the last move was long."
+arguments = { 1 = "Which steps count, such as Orthogonal. Optional." }
+['"NextSiteOnTrack"']
+text = "The place that is some steps further on a track."
+arguments = { 1 = "The number of steps, such as (pips).", 2 = "The place to start from, as from:. Optional, else (from).", 3 = "The name of the track. Optional, else that of the player to move." }
+['"OccupiedNbors"']
+text = "How many pieces of a player stand next to a place."
+['"LastHoleSowed"']
+text = "The last place that a seed was sown on, as a set of one place."
+gives = "sites"
+frame = "sites"
+['"OppositeOuterPit"']
+text = "The hole in the outer row that is opposite a hole of the inner row, on a board of four rows."
+frame = "number on a mancala board"
+notes = ["The file has to say how many holes a row has: (define \"Columns\" 8)."]
+['"OppositePit"']
+text = "The hole in the next row, up for P1 and down for P2."
+frame = "number on a mancala board"
+notes = ["The file has to say how many holes a row has: (define \"Columns\" 6)."]
+['"OppositePitTwoRows"']
+text = "The hole in the other row, on a board of two rows."
+frame = "number on a mancala board"
+notes = ["The file has to say how many holes a row has: (define \"Columns\" 6)."]
+['"CaptureAll"']
+text = "A player without pieces loses."
+arguments = { 1 = "The player who loses without pieces, such as Next." }
+['"CaptureAllTeam"']
+text = "A team wins when no enemy has a piece."
+['"Checkmate"']
+text = "The player who just moved wins when the piece of the next player can be taken and no move saves it."
+['"HavingLessPiecesLoss"']
+text = "A player with too few pieces loses."
+arguments = { 1 = "The player who loses, such as Next.", 2 = "With so many pieces or fewer the player loses." }
+['"MancalaByScoreWhen"']
+text = "Ends the game when something is true. The player who holds more seeds wins."
+frame = "end rule on a mancala board"
+notes = ["The file has to say how many seeds a player has: (define \"PiecesOwnedBy\" (count at:(mapEntry #1))), where a map leads from the player to the store."]
+['"NoMovesLossAndLessNumPiecesPlayerLoss"']
+text = "The next player loses without a move, and a player with too few pieces loses."
+gives = "all end rules in braces"
+frame = "end rules in braces"
+['"NoMovesLossAndNoPiecesPlayerLoss"']
+text = "The next player loses without a move, and a player without pieces WINS, against the name."
+gives = "all end rules in braces"
+frame = "end rules in braces"
+['"NoMovesP1NoPiecesP2"']
+text = "P2 wins when P1 cannot move; P1 wins when P2 has no pieces."
+gives = "all end rules in braces"
+frame = "end rules in braces"
+['"NoMovesP2NoPiecesP1"']
+text = "P1 wins when P2 cannot move; P2 wins when P1 has no pieces."
+gives = "all end rules in braces"
+frame = "end rules in braces"
+['"EscapeTeamWin"']
+text = "A team wins when it has no pieces left."
+['"EscapeWin"']
+text = "The player who just moved wins with no pieces left: all have left the board."
+['"FillWin"']
+text = "The player who just moved wins when the pieces stand exactly on some places, no more and no fewer."
+arguments = { 1 = "The places." }
+['"PieceTypeReachWin"']
+text = "A player wins when a piece stands on one of some places."
+arguments = { 1 = "The name of the piece, with the number of its player.", 2 = "The places.", 3 = "The player who wins." }
+examples = ['("PieceTypeReachWin" "King2" (sites Corners) P2)']
+['"ReachWin"']
+text = "A player wins when the last move ended on one of some places."
+['"BlockWin"']
+text = "The player who just moved wins when the next player cannot move."
+['"DrawIfNoMoves"']
+text = "The game is a draw when a player cannot move."
+['"ForEachNonMoverNoMovesLoss"']
+text = "Every player except the one who just moved loses without a move. For more than two players."
+['"ForEachPlayerNoMovesLoss"']
+text = "Every player without a move loses. For more than two players."
+['"ForEachPlayerNoPiecesLoss"']
+text = "Every player without pieces loses. For more than two players."
+['"Line3Win"']
+text = "The player who just moved wins with a line of three through the place of the move."
+arguments = { 1 = "More arguments of (is Line ...), such as Orthogonal or a player. Optional." }
+['"MisereBlockWin"']
+text = "The player who just moved wins without a move of the own."
+['"NoMoves"']
+text = "What happens to the next player who cannot move: Loss, Win or Draw."
+arguments = { 1 = "Loss, Win or Draw." }
+['"SingleGroupWin"']
+text = "A player whose pieces are all connected wins."
+['"PhaseMovePiece"']
+text = "A phase in which the pieces move by their own rules."
+['"CustodialCapture"']
+text = "Captures enemies between the piece that just moved and another one of the same side."
+['"CustodialCapturePieceType"']
+text = "Captures a kind of enemy piece between the piece that just moved and another one of the same side."
+examples = ['("CustodialCapturePieceType" "King")']
+['"EncloseCapture"']
+text = "Captures groups of enemies that touch no empty place, as in Go."
+['"HittingCapture"']
+text = "Sends an enemy at the end of the move to another place, usually the hand of its owner."
+gives = "apply"
+frame = "apply"
+arguments = { 1 = "Where the piece goes that is hit." }
+['"HittingStackCapture"']
+text = "Sends a whole stack with an enemy on top to another place."
+gives = "apply"
+frame = "apply"
+arguments = { 1 = "Where the pieces go that are hit." }
+['"InterveneCapture"']
+text = "Captures the two enemies between which the piece just moved."
+['"SurroundCapture"']
+text = "Captures enemies that are surrounded by the pieces of the player who just moved."
+['"ReplayIfCanMove"']
+text = "Another move if some moves are possible, such as another capture."
+arguments = { 1 = "The moves, as an effect without the word move: (hop (from (last To)) ...).", 2 = "What happens otherwise. Optional." }
+['"ReplayIfLine3"']
+text = "Another move after a line of three, usually to remove a piece."
+arguments = { 1 = "The directions of the line. Optional.", 2 = "More arguments of (is Line ...). Optional." }
+['"ReplayInMovingOn"']
+text = "Another move when the last move ended on one of some places."
+['"ReplayNotAllDiceUsed"']
+text = "Another move until every die is used."
+['"RollEachNewTurnMove"']
+text = "Rolls the dice at the start of a turn only, then gives the moves. For turns of several moves with one roll."
+['"RollMove"']
+text = "Rolls the dice before every move, then gives the moves."
+['"MoveToEmptyOrOccupiedByLargerPiece"']
+text = "Moves a piece to an empty place or onto a larger piece, where the pieces are defined from small to large."
+arguments = { 1 = "Where the piece comes from." }
+['"HopAllPiecesToEmpty"']
+text = "A hop over any pieces to an empty place, without capture."
+['"HopCapture"']
+text = "A hop over an enemy to the empty place behind it. The enemy is taken."
+['"HopCaptureDistance"']
+text = "A hop over an enemy from any distance to any empty place behind it. The enemy is taken."
+['"HopCaptureDistanceNotAlreadyHopped"']
+text = "Like \"HopCaptureDistance\", but no piece that is taken at the end of the turn can be jumped again."
+arguments = { 2 = "Directions of the hop.", 3 = "The consequences, as (then ...). Optional." }
+['"HopDiagonalCapture"']
+text = "A diagonal hop over an enemy to the empty place behind it. The enemy is taken."
+['"HopDiagonalSequenceCapture"']
+text = "A diagonal hop with capture, and another move if the same piece can capture again. The first move of the turn."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopDiagonalSequenceCapture\" ~ ~ at:EndOfTurn)." }
+['"HopDiagonalSequenceCaptureAgain"']
+text = "The next hop of the piece that has just captured, for the later moves of the turn after \"HopDiagonalSequenceCapture\"."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopDiagonalSequenceCaptureAgain\" ~ ~ at:EndOfTurn)." }
+['"HopFriendCapture"']
+text = "A hop over a piece of the own side, which is taken, to the empty place behind it."
+['"HopInternationalDraughtsStyle"']
+text = "A diagonal hop with capture where the taken pieces leave the board at the end of the turn and cannot be jumped twice."
+['"HopOnlyCounters"']
+text = "A hop over an enemy \"Counter\", which is taken, to the empty place behind it. Other pieces cannot be taken."
+['"HopOrthogonalCapture"']
+text = "An orthogonal hop over an enemy to the empty place behind it. The enemy is taken."
+['"HopOrthogonalSequenceCapture"']
+text = "An orthogonal hop with capture, and another move if the same piece can capture again. The first move of the turn."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopOrthogonalSequenceCapture\" ~ ~ at:EndOfTurn)." }
+['"HopOrthogonalSequenceCaptureAgain"']
+text = "The next hop of the piece that has just captured, after \"HopOrthogonalSequenceCapture\"."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopOrthogonalSequenceCaptureAgain\" ~ ~ at:EndOfTurn)." }
+['"HopRotationalCapture"']
+text = "A hop on a round board, along a ring or from ring to ring, over an enemy to the empty place behind it. The enemy is taken."
+['"HopRotationalSequenceCapture"']
+text = "A hop with capture on a round board, along a ring or from ring to ring, and another move if the same piece can capture again."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopRotationalSequenceCapture\" ~ ~ at:EndOfTurn)." }
+['"HopRotationalSequenceCaptureAgain"']
+text = "The next hop of the piece that has just captured, after \"HopRotationalSequenceCapture\"."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopRotationalSequenceCaptureAgain\" ~ ~ at:EndOfTurn)." }
+['"HopSequenceCapture"']
+text = "A hop with capture in any direction, and another move if the same piece can capture again. The first move of the turn."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopSequenceCapture\" ~ ~ at:EndOfTurn).", 4 = "What happens when the piece cannot capture again, such as another effect. Optional." }
+['"HopSequenceCaptureAgain"']
+text = "The next hop of the piece that has just captured, for the later moves of the turn after \"HopSequenceCapture\"."
+arguments = { 1 = "How far the piece can be from the enemy, as before:(count Rows). Optional, else it has to be next to it.", 2 = "How far behind the enemy it can land, as after:(count Rows). Optional, else right behind it.", 3 = "at:EndOfTurn to take the pieces only when the turn is over. Optional, else at once. ~ leaves an argument out: (\"HopSequenceCaptureAgain\" ~ ~ at:EndOfTurn).", 4 = "What happens when the piece cannot capture again, such as another effect. Optional." }
+['"HopStackEnemyCaptureTop"']
+text = "A hop of a whole stack over an enemy. Only the top piece of the enemy is taken, and it goes under the own stack."
+['"HopStackEnemyCaptureTopDistance"']
+text = "Like \"HopStackEnemyCaptureTop\" from any distance."
+['"LeapCapture"']
+text = "A leap to an empty place or onto an enemy, which is taken."
+['"LeapToEmpty"']
+text = "A leap to an empty place."
+['"PromoteIfReach"']
+text = "Changes the piece that just moved into another when it ends on one of some places. For (then ...)."
+arguments = { 1 = "The places.", 2 = "The name of the new piece, without the number.", 3 = "What happens otherwise. Optional." }
+['"RemoveAnyEnemyPiece"']
+text = "Takes any enemy piece from the board."
+['"RemoveAnyEnemyPieceNotInLine3"']
+text = "Takes any enemy piece that is not part of a line of three."
+['"DoubleStepForwardToEmpty"']
+text = "A move of two places forward over an empty one, as for the first move of a pawn."
+['"SlideCapture"']
+text = "A slide over empty places, which can also end on the first enemy, which is taken."
+['"StepBackwardToEmpty"']
+text = "A step straight back to an empty place."
+['"StepDiagonalToEmpty"']
+text = "A diagonal step to an empty place."
+['"StepForwardToEmpty"']
+text = "A step straight ahead to an empty place."
+['"StepForwardsToEmpty"']
+text = "A step to an empty place in any direction that goes ahead."
+['"StepOrthogonalToEmpty"']
+text = "An orthogonal step to an empty place."
+['"StepRotationalToEmpty"']
+text = "A step on a round board, along a ring or from ring to ring, to an empty place."
+['"StepStackToEmpty"']
+text = "A step of a whole stack to an empty place."
+['"StepToEmpty"']
+text = "A step to an empty place."
+['"StepToEnemy"']
+text = "A step onto an enemy, which is taken."
+['"StepToNotFriend"']
+text = "A step to an empty place or onto an enemy, which is taken."
+['"BeforeAfterCentreSetup"']
+text = "Fills the board except the middle: P1 on the places before it, P2 on those after it."
+gives = "start"
+frame = "start"
+['"BlackCellsSetup"']
+text = "Counters on the dark cells of the first rows of each player, as in draughts."
+gives = "start"
+frame = "start"
+notes = ["The pieces are \"Counter1\" and \"Counter2\"."]
+['"BottomTopSetup"']
+text = "Pieces on all cells of the first rows of each player."
+gives = "start"
+frame = "start"
+arguments = { 1 = "How many rows.", 2 = "The piece of P1, with the number.", 3 = "The piece of P2, with the number." }
+['"WhiteCellsSetup"']
+text = "Counters on the light cells of the first rows of each player."
+gives = "start"
+frame = "start"
+notes = ["The pieces are \"Counter1\" and \"Counter2\"."]
+['"DominoWalk"']
+text = "The shape of a domino of 2 x 4 places."
+['"GiraffeWalk"']
+text = "The leap of a giraffe: four ahead and one to the side."
+['"KnightWalk"']
+text = "The leap of a knight: two ahead and one to the side."
+['"LWalk"']
+text = "The shape of a large L."
+['"TWalk"']
+text = "The shape of a large T."
+['"BackgammonTracks"']
+text = "The two routes of backgammon, for \"BackgammonBoard\": the players run against each other."
+['"BackgammonTracksSameDirectionOppositeCorners"']
+text = "Both players run the same way round, from opposite corners, for \"BackgammonBoard\"."
+['"BackgammonTracksSameDirectionOppositeCornersWithBars"']
+text = "Both players run the same way round from opposite corners and begin on the bar, 6 and 19, for \"BackgammonBoard\"."
+['"BackgammonTracksSameDirectionOppositeCornersWithBars2"']
+text = "Like \"BackgammonTracksSameDirectionOppositeCornersWithBars\", the other way round and with an end."
+['"BackgammonTracksSameDirectionWithBar"']
+text = "Both players run the same way from the same corner and begin on the bar, for \"BackgammonBoard\"."
+['"BackgammonTracksSameDirectionWithHands"']
+text = "Both players run the same way from the same corner and begin in their hands, 26 and 27, for \"BackgammonBoard\"."
+['"BackgammonTracksWithBar"']
+text = "The routes of backgammon with the bar as the start of each, for \"BackgammonBoard\"."
+['"BackgammonTracksWithHands"']
+text = "The routes of backgammon with the hands, 26 and 27, as the start, for \"BackgammonBoard\"."
+['"TableTracksOpposite"']
+text = "The players run against each other, P1 from 0 and P2 from 12, for \"TableBoard\"."
+['"TableTracksOpposite2"']
+text = "The players run against each other, P1 from 11 and P2 from 23, for \"TableBoard\"."
+['"TableTracksOppositeWithHands"']
+text = "Like \"TableTracksOpposite\" with the hands, 24 and 25, as the start."
+['"TableTracksOppositeWithHands2"']
+text = "Like \"TableTracksOpposite2\" with the hands, 24 and 25, as the start."
+['"TableTracksSameDirectionOppositeCorners"']
+text = "Both players run the same way round, P1 from 11 and P2 from 12, for \"TableBoard\"."
+['"TableTracksSameDirectionWithHands"']
+text = "Both players run the same way from the same corner and begin in their hands, 24 and 25, for \"TableBoard\"."

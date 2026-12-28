@@ -1,0 +1,45 @@
+// An original game for tests: every way of asking about lines of stacks.
+// Keeps where (to) is after each question, under its name if the answer is yes.
+(define "Note" (if #1 (remember Value #2 (to)) (remember Value "not" (to))))
+
+(define "Checks"
+    (forEach Site (sites {1}) (and {
+        ("Note" (is Line 3) "plain")
+        ("Note" (is Line 3 Orthogonal) "orthogonal")
+        ("Note" (is Line 3 Diagonal) "diagonal")
+        ("Note" (is Line 3 All) "all")
+        ("Note" (is Line 3 E) "east")
+        ("Note" (is Line 3 exact:True) "exact")
+        ("Note" (is Line 3 Mover) "mover")
+        ("Note" (is Line 3 P1) "first")
+        ("Note" (is Line 3 what:(id "Ball" Mover)) "what")
+        ("Note" (is Line 3 whats:{(id "Ball1") (id "Disc2")}) "whats")
+        ("Note" (is Line 3 through:4) "through")
+        ("Note" (is Line 2 if:(is Even (to))) "if")
+        ("Note" (is Line 2 top:True) "top")
+        ("Note" (is Line 3 Next top:True) "topNext")
+        ("Note" (is Line 3 byLevel:True) "level")
+        ("Note" (is Line 3 exact:True byLevel:True) "levelExact")
+        ("Note" (is Line 2 Orthogonal byLevel:True) "levelTwo")
+        ("Note" (is Line 3 N byLevel:True) "levelNorth")
+        ("Note" (is Line 3 Mover byLevel:True) "levelMover")
+        ("Note" (is Line 1) "one")
+    }))
+)
+
+(game "Line Stacks"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Ball" Each) (piece "Disc" Each) })
+    (rules
+        (play (or
+            (move Add
+                (piece {(id "Ball" Mover) (id "Disc" Mover)})
+                (to (sites Board) if:(< (size Stack at:(to)) 4))
+                stack:True
+                (then ("Checks"))
+            )
+            (if (> (count Moves) 15) (move Remove (sites Occupied by:Next) (then ("Checks"))))
+        ))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)

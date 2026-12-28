@@ -1,0 +1,21 @@
+scenario 1 A tile covers three squares and can lie in four ways
+  expect moves from A1 1
+  expect legal A1 "covers A1, A2 and B2", B1 "covers B1, A1 and A2"
+  play A1 "covers A1, A2 and B2"
+  expect Corner1 on A1
+  expect turn P2
+
+scenario 2 No overlapping and nothing beyond the edge
+  play A1 "covers A1, A2 and B2"
+  expect illegal B2
+  expect illegal E5 "covers E6"
+
+scenario 3 Without room for a tile the player to move loses
+  play C3 "covers C3, C4 and D4"
+  play E2 "covers E2, E1 and D1"
+  play C1 "covers C1, C2 and D2"
+  play B4 "covers B4, B5 and C5"
+  play B3 "covers B3, B2 and A2"
+  expect going
+  play E4 "covers E4, E3 and D3"
+  expect winner P2

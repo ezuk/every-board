@@ -1,0 +1,44 @@
+scenario 1 The four move in turn
+  play B1-B2
+  expect turn P2
+  play A3-B3
+  expect turn P3
+  play C5-C4
+  expect turn P4
+  play E3-D3
+  expect turn P1
+
+scenario 2 Taking pieces of the other team, not of the partner
+  clear
+  put Pawn1 on B2
+  put Pawn2 on A2
+  put Pawn3 on C2
+  put Pawn4 on B3
+  turn P1
+  expect moves from B2: A2 B1 B3
+  play B2-A2
+  expect Pawn2 x0
+  expect Pawn1 only on A2
+
+scenario 3 The partner goes on alone
+  clear
+  put Pawn1 on B2
+  put Pawn2 on A2
+  put Pawn3 on E5
+  put Pawn4 on E1
+  turn P2
+  play A2-B2, E5-E4, E1-E2
+  expect going
+  expect moves: pass
+  play pass
+  expect turn P2
+
+scenario 4 Both partners win
+  clear
+  put Pawn1 on B2
+  put Pawn2 on A2
+  put Pawn3 on E5
+  turn P1
+  play B2-A2
+  expect winner P1
+  expect winner P3

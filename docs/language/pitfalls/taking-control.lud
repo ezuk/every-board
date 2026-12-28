@@ -1,0 +1,24 @@
+// Changing the owner changes nothing
+//
+// Group: Captures
+// (take Control ...) asks for one player. Enemy is not one, and the move disappears without a
+// message. In a game for two write of:Next.
+
+(game "Taking Control"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Disc" Each) })
+    (rules
+        (start { (place "Disc2" {"A2" "B1"}) (place "Disc1" {"C3"}) })
+        (play (move Add (to (sites Empty)) (then
+            (forEach Site (intersection (sites Around (last To) Orthogonal) (sites Occupied by:Next)) <Text:rule>)
+        )))
+        (end (if (is Full) (byScore { (score P1 (count Pieces P1)) (score P2 (count Pieces P2)) })))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(take Control of:Next by:Mover at:(site))> "As it should be.")**
+        (item "Wrong" <(take Control of:Enemy by:Mover at:(site))> "As it is often written.")
+    }
+)

@@ -1,0 +1,59 @@
+// Pieces come from the hand first and move later, a row of three takes an enemy
+//
+// Words: place in turn, stage one and two, mill, remove an enemy piece, not from a mill, may fly with three
+// Rules:
+// 1. Each player has five men in hand. The players put them on empty points in turn.
+// 2. When a player's hand is empty, that player moves a man along a line to a neighbouring empty point.
+// 3. Whoever makes a row of exactly three along a line takes one enemy man, but not one that stands in a row
+//    itself, unless there is no other.
+// 4. A player with three men left may move a man to any empty point.
+// 5. A player who is left with two men, or cannot move, loses.
+// Note: Each player has an own phase, so (nextPhase Mover ...). The turn that takes a man is a second
+// move of the same player, marked with (set Pending). (is Line 3) alone would also count rows of four:
+// exact:True does not.
+
+(define "AfterRow" (then (if (is Line 3 Orthogonal exact:True) (seq { (moveAgain) (set Pending) }))))
+(define "InRow" (is Line 3 Orthogonal through:#1 exact:True))
+(define "Take"
+    (move Remove
+        (if (can Move (remove (forEach (sites Occupied by:Next container:"Board") if:(not ("InRow" (site))))))
+            (forEach (sites Occupied by:Next container:"Board") if:(not ("InRow" (site))))
+            (sites Occupied by:Next container:"Board")
+        )
+    )
+)
+
+(game "Five Men"
+    (players 2)
+    (equipment {
+        (board (square 5) use:Vertex)
+        (hand Each)
+        (piece "Counter" Each)
+    })
+    (rules
+        (start { (place "Counter" "Hand" count:5) })
+        phases:{
+            (phase "Placing"
+                (play (if (is Pending) "Take" (move (from (handSite Mover)) (to (sites Empty)) "AfterRow")))
+                (nextPhase Mover (and (is Empty (handSite Mover)) (not (is Pending))) "Moving")
+            )
+            (phase "Moving"
+                (play
+                    (if (is Pending)
+                        "Take"
+                        (if (= 3 (count Pieces Mover))
+                            (forEach Piece (move (from) (to (sites Empty)) "AfterRow"))
+                            (forEach Piece (move Step Orthogonal (to if:(is Empty (to))) "AfterRow"))
+                        )
+                    )
+                )
+                (end {
+                    (if (= 2 (count Pieces Next)) (result Mover Win))
+                    (if (no Moves Next) (result Mover Win))
+                })
+            )
+        }
+    )
+)
+
+(metadata (graphics { (show Edges Diagonal Hidden) }))

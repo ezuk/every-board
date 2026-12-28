@@ -1,0 +1,11 @@
+scenario Wrong: the mover gets the win
+  option Text/Wrong
+  play A2-B2
+  expect Pawn2 on C3
+  expect winner P1
+
+scenario Right: the owner of the piece wins
+  option Text/Right
+  play A2-B2
+  expect Pawn2 on C3
+  expect winner P2

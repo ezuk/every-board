@@ -1,0 +1,5 @@
+line 9, column 34: error: 'length:' cannot be used at this point of (is ...)
+    in: 3
+    takes: (is <the word Line (isType)> [<one of Cell, Edge, Vertex (type)>] <a number (length)> [<a direction, such as N, Forward or Orthogonal (dirn)>] [through:<a number>] [throughAny:<a set of sites>] [<a player, such as P1, Mover or Next (who)>] [what:<a number>] [whats:<a list in braces, each item a number>] [exact:<a condition>] [contiguous:<a condition>] [if:<a condition>] [byLevel:<a condition>] [top:<a condition>] [throughHowMuch:<a number>] [isVisible:<a condition>] [useOpposites:<a condition>])
+
+1 mistake

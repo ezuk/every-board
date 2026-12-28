@@ -1,0 +1,83 @@
+scenario 1 Three seeds in each hole
+  expect Seed on B1 x3
+  expect Seed x24
+  expect empty A1 F1
+
+scenario 2 Seeds go around, past the stores
+  play D1
+  expect empty D1
+  expect Seed on E1 x4
+  expect Seed on E2 x4
+  expect Seed on D2 x4
+  expect empty F1
+  expect turn P2
+
+scenario 2 The starting hole is left out
+  clear
+  put Seed on E1 x8
+  put Seed on E2 x2
+  turn P1
+  play E1
+  expect empty E1
+  expect Seed on D1
+  expect Seed on E2 x4
+
+scenario 3 Two or three in the last hole of the other side are taken, and those before it
+  clear
+  put Seed on E1 x3
+  put Seed on E2 D2
+  put Seed on C2 x2
+  put Seed on B2 x4
+  turn P1
+  play E1
+  expect empty F1
+  expect Seed on A1 x7
+  expect empty C2 D2 E2
+
+scenario 3 A hole with another number stops it
+  clear
+  put Seed on E1 x3
+  put Seed on E2
+  put Seed on D2 x5
+  put Seed on C2 x2
+  put Seed on B2 x4
+  turn P1
+  play E1
+  expect Seed on A1 x3
+  expect Seed on D2 x6
+  expect Seed on E2 x2
+
+scenario 3 Nothing is taken on the own side
+  clear
+  put Seed on B1 C1 E2
+  turn P1
+  play B1
+  expect Seed on C1 x2
+  expect empty A1
+
+scenario 4 The other side must be fed
+  clear
+  put Seed on B1 E1
+  turn P1
+  expect moves: E1
+
+scenario 5 and 6 The next player cannot feed the other side
+  clear
+  put Seed on A1 x5
+  put Seed on F1 x3
+  put Seed on E1
+  turn P1
+  play E1
+  expect winner P1
+
+# The first position is set and so has no past. The second time it comes back is the first that counts.
+scenario 7 A position that comes back ends the game
+  clear
+  put Seed on A1 x7
+  put Seed on F1 x4
+  put Seed on E1 B2
+  turn P1
+  play E1, B2, B1, E2, C1, D2, D1, C2
+  expect going
+  play E1
+  expect winner P1

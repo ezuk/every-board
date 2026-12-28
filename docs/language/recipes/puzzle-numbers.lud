@@ -1,0 +1,25 @@
+// Fill in numbers so that every row, column and block has each of them once
+//
+// Words: puzzle, sudoku, fill in the numbers, each number once, given numbers, add up to, one solution
+// Rules:
+// 1. Each square of the board of 4 by 4 gets a number from 1 to 4.
+// 2. No number stands twice in a row, a column or a block of 2 by 2 squares.
+// 3. The two squares in the lower left corner of the board add up to 3 with each other.
+// 4. Some numbers are given.
+// Note: The rules are all in (satisfy ...). The regions Rows and Columns are ready-made, others are lists
+// of places, counted from 0 in the lower left corner. The checker finds the solutions.
+
+(game "Small Sudoku"
+    (players 1)
+    (equipment {
+        (board (square 4) (values Cell (range 1 4)))
+        (regions {Columns Rows})
+        (regions "Blocks" {(sites {0 1 4 5}) (sites {2 3 6 7}) (sites {8 9 12 13}) (sites {10 11 14 15})})
+        (regions "Pair" (sites {0 1}))
+    })
+    (rules
+        (start (set { {2 3} {7 1} {8 2} {13 3} }))
+        (play (satisfy { (all Different) (is Sum (sites "Pair") 3) }))
+        (end (if (is Solved) (result P1 Win)))
+    )
+)

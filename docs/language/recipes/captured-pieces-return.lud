@@ -1,0 +1,54 @@
+// Captured pieces change sides, wait in the hand and are dropped; promotion by choice
+//
+// Words: prisoners, captured pieces join your side, drop, parachute, reserve, may promote, turns back when captured
+// Rules:
+// 1. Each player has a king and two soldiers. A king steps in any direction, a soldier straight ahead.
+//    Both take by moving onto an enemy.
+// 2. A captured soldier or captain goes to the hand of the player who took it, as a soldier.
+// 3. Instead of moving, a player may put a soldier from the hand on any empty square but the far row.
+// 4. A soldier that ends its move on the far row may be turned into a captain, which steps like a king.
+//    If not, it stays where it is.
+// 5. Whoever takes the king wins.
+// Note: The captured piece is removed and a soldier of the capturing player is added in the hand. The
+// choice to promote is a second move, or (move Pass).
+
+(define "Take"
+    (to
+        if:(not (is Friend (who at:(to))))
+        (apply if:(is Enemy (who at:(to)))
+            (if (= (what at:(to)) (id "King" Next))
+                (remove (to))
+                (and (remove (to)) (add (piece (id "Soldier" Mover)) (to (handSite Mover))))
+            )
+        )
+    )
+)
+
+(game "Small Drops"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 5))
+        (hand Each)
+        (piece "Soldier" Each (move Step Forward "Take" (then (if (is In (last To) (sites Mover)) (moveAgain)))))
+        (piece "King" Each (move Step "Take"))
+        (piece "Captain" Each (move Step "Take"))
+        (regions P1 (sites Top))
+        (regions P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "King1" coord:"C1") (place "Soldier1" {"B2" "D2"})
+            (place "King2" coord:"C5") (place "Soldier2" {"B4" "D4"})
+        })
+        (play
+            (if ("SameTurn")
+                (or (move Promote (last To) (piece "Captain") Mover) (move Pass))
+                (or
+                    (forEach Piece)
+                    (move (from (handSite Mover) if:(is Occupied (from))) (to (difference (sites Empty) (sites Mover))))
+                )
+            )
+        )
+        (end (if (no Pieces Next "King") (result Mover Win)))
+    )
+)

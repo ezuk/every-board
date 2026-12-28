@@ -1,0 +1,4 @@
+line 8, column 9: error: '(turns ...)' is not part of the language. Players take turns without a rule for it. Only the opposite needs one: (moveAgain)
+    in: (turns alternate)
+
+1 mistake

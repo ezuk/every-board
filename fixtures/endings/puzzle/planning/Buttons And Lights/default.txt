@@ -1,0 +1,14 @@
+game=puzzle/planning/Buttons And Lights
+choice=default
+rng=5,0,0,0,1,0,0,0
+setup=4a3bb1615199fbb9
+turn=3 0 e8099ae4befc475f
+turn=3 1 53bd48ecde398e9b
+turn=3 2 a495e83d6245cab5
+turn=3 0 e8099ae4befc475f
+turn=3 1 53bd48ecde398e9b
+turn=3 0 e8099ae4befc475f
+winner=1
+endtype=NaturalEnd
+rankings=1
+rng_after=5,0,0,0,1,0,0,0

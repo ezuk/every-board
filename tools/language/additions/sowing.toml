@@ -1,0 +1,16 @@
+[sow]
+text = "Takes the pieces from a place and drops them one by one on the places that follow on a track, as in Mancala games. Then it can capture. It is what follows after the choice of a hole: (move Select (from (sites Mover) if:(< 0 (count at:(from)))) (then (sow)))."
+params = { start = "Where the pieces come from. [(last To)]", count = "How many are sown. [all pieces at the start]", numPerHole = "How many go on each place. [1]", trackName = "The track to follow, by name. [the first one of the board]", owner = "Whose track, by the number of the player. Its name has to contain the given name.", if = "Whether something is captured, asked after the sowing with (to) for the last place. [True]", sowEffect = "Another effect for each place where pieces are dropped, with (to) for the place.", apply = "The capture. Without it nothing is captured, and if, backtracking and forward do nothing.", includeSelf = "False to skip the start when the sowing comes round to it. [True]", origin = "True to drop the first piece on the start. [False]", skipIf = "Which places are skipped, with (to) for the place.", backtracking = "After a capture, go back place by place and capture again while this and the condition of if: are true.", forward = "After a capture, go on place by place and capture again while this and the condition of if: are true." }
+notes = [
+  "The board needs a track: mancalaBoard takes one, such as (mancalaBoard 2 6 store:None (track \"Track\" \"0,E,N,W\" loop:True)), or with stores, where the holes begin at 1, (mancalaBoard 2 6 (track \"Track\" \"1,E,N,W\" loop:True)). For a sowing that goes round it has to have loop:True.",
+  "In if: and apply: use (to) for the last place, not (last To), which is still the place that was chosen. The next move of the turn, the end rules and (nextPhase ...) get it with the definition \"LastHoleSowed\". In the (then ...) of the sowing that is still the chosen hole: store it there with apply:(and (set Var \"last\" (to)) ...) and read (var \"last\").",
+  "Captured pieces are moved with (fromTo (from (to)) (to (handSite Mover)) count:(count at:(to))) or (to (mapEntry (mover))) for a store.",
+  "The holes are points, not cells. The seeds in a hand are counted with (count Cell at:(handSite Mover)); without Cell the answer is 0.",
+  "To sow on with the pieces of the last hole (relay sowing), let the player move again with apply:(if (> (count at:(to)) 1) (moveAgain)), and let the next move start there: (move Select (from (if (\"SameTurn\") (\"LastHoleSowed\") (sites Mover)) if:(< 0 (count at:(from)))) (then (sow ...))).",
+  "In a (then ...) of the sowing (to) is nothing, and a condition with it is false without a message.",
+]
+examples = [
+  "(sow)",
+  "(sow (last To) count:3 includeSelf:False)",
+  "(sow if:(and (is In (to) (sites Top)) (or (= (count at:(to)) 2) (= (count at:(to)) 3))) apply:(fromTo (from (to)) (to (handSite Mover)) count:(count at:(to))) includeSelf:False backtracking:True)",
+]

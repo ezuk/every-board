@@ -1,0 +1,3 @@
+ok      The last seed takes two or three (2 expectations)
+
+All 1 scenarios went as expected.

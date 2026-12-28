@@ -1,0 +1,124 @@
+# Arithmetic, lists and ranges. Checked with the engine and with docs/java/09-value-functions.md.
+
+["%"]
+text = "What is left when a number is divided by another."
+params = { value = "The number.", modulo = "The number to divide by." }
+notes = ["For a negative number the answer is negative or 0."]
+["* (decimal number)"]
+text = "The product of decimal numbers."
+["* (number)"]
+text = "The product of numbers."
+params = { array = "A list of numbers." }
+form.1.text = "Two numbers."
+form.2.text = "Any number of them, in braces or as a list."
+["+ (decimal number)"]
+text = "The sum of decimal numbers."
+["+ (number)"]
+text = "The sum of numbers."
+params = { array = "A list of numbers, such as (sizes Group ...) or (results ...)." }
+form.1.text = "Two numbers."
+form.2.text = "Any number of them, in braces or as a list."
+examples = ["(+ (count Pieces Mover) 2)", "(+ {1 2 (mover)})", "(+ (results from:(sites Occupied by:Mover) to:0 (count at:(from))))"]
+["- (decimal number)"]
+text = "The first decimal number minus the second."
+["- (number)"]
+text = "The first number minus the second, or minus one number."
+params = { valueA = "The first number. [0]", valueB = "The second number." }
+examples = ["(- 1)", "(- (count Pieces Mover) (count Pieces Next))"]
+["/ (decimal number)"]
+text = "The first decimal number divided by the second."
+["/ (number)"]
+text = "The first number divided by the second, without what comes after the point."
+params = { a = "The first number.", b = "The second number. If it is 0 the game stops with an error." }
+examples = ["(/ (count Pieces Mover) 2)"]
+["^ (number)"]
+text = "The first number to the power of the second."
+["abs (number)"]
+text = "A number without its minus sign."
+[array]
+text = "A list of numbers: written out, or the places of a set."
+params = { region = "The places, in the order of their numbers.", ints = "The numbers." }
+form.1.text = "From a set of places."
+fix = { "(array (sites Board)))" = "(array (sites Board))" }
+form.2.text = "From numbers in braces."
+notes = ["Where a list of numbers is wanted, braces alone are often not enough: write (array {1 2 3})."]
+["difference (list of numbers)"]
+text = "A list without the numbers of another list, or without one number."
+params = { source = "The list.", subtraction = "The numbers to leave out.", intToRemove = "The number to leave out." }
+notes = ["Each number to leave out takes away one of its kind: {1 1 2} without {1} is {1 2}."]
+[exact]
+text = "A range of one number: exactly so many."
+params = { value = "The number." }
+["if (list of numbers)"]
+text = "One list or another, depending on a condition."
+params = { cond = "The condition.", ok = "The list if it is true.", notOk = "The list if it is not. [an empty list]" }
+["if (number)"]
+text = "One number or another, depending on a condition."
+params = { cond = "The condition.", valueA = "The number if it is true.", valueB = "The number if it is not." }
+["intersection (list of numbers)"]
+text = "The numbers that all of the lists have."
+form.1.text = "Two lists."
+form.2.text = "Any number of lists, in braces."
+["max (number)"]
+text = "The largest of some numbers."
+params = { array = "The list. For an empty one the answer is -1." }
+form.1.text = "Of two numbers."
+form.2.text = "Of a list."
+examples = ["(max (mover) (next))", "(max (sizes Group Orthogonal Mover))"]
+["max (range)"]
+text = "A range up to a number: at most so many."
+params = { max = "The largest number." }
+notes = ["Its smallest number is -1. (sites Distance ...) finds nothing with it: write (range 0 3) or (range 1 3) there."]
+["min (number)"]
+text = "The smallest of some numbers."
+params = { array = "The list. For an empty one the answer is -1." }
+form.1.text = "Of two numbers."
+form.2.text = "Of a list."
+examples = ["(min (mover) (next))", "(min (sizes Group Orthogonal Mover))"]
+["min (range)"]
+text = "A range from a number on: at least so many."
+params = { min = "The smallest number." }
+[range]
+text = "A range of numbers, the ends included."
+params = { min = "The smallest number.", max = "The largest number. [the smallest one]" }
+notes = ["A range between two dots, such as {3..6}, is something else: it is replaced by the numbers 3 4 5 6 when the file is read."]
+[results]
+text = "A list of numbers, worked out for each pair of places with (from) and (to) for them."
+params = { from = "The place or places for (from).", to = "The place or places for (to).", function = "The number for each pair." }
+notes = ["With one from: place it is the way to add something up over places: (+ (results from:0 to:(sites Occupied by:Mover) (row of:(to))))."]
+examples = ["(results from:(last To) to:(sites Around (last To)) (who at:(to)))"]
+[team]
+text = "The numbers of the players of the team that (forEach Team ...) is at."
+["union (list of numbers)"]
+text = "The numbers of several lists in one: those of the first and then the ones of the others that are not in it yet."
+form.1.text = "Two lists."
+form.2.text = "Any number of lists, in braces."
+["values Remembered"]
+text = "The numbers that (remember Value ...) stored, as a list."
+params = { name = "The name they were stored under. [the list without a name]" }
+["abs (decimal number)"]
+text = "A decimal number without its minus sign."
+["max (decimal number)"]
+text = "The largest of some decimal numbers."
+["min (decimal number)"]
+text = "The smallest of some decimal numbers."
+["^ (decimal number)"]
+text = "The first decimal number to the power of the second."
+[cos]
+text = "The cosine of a decimal number."
+[exp]
+text = "The exponential of a decimal number."
+[log]
+text = "The natural logarithm of a decimal number."
+[log10]
+text = "The logarithm of a decimal number to the base 10."
+[sin]
+text = "The sine of a decimal number."
+[sqrt]
+text = "The square root of a decimal number."
+[tan]
+text = "The tangent of a decimal number."
+[toFloat]
+text = "Turns a condition or number into a decimal number."
+[toInt]
+text = "Turns a condition or decimal number into a number."

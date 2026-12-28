@@ -1,0 +1,168 @@
+# Conditions that start with is. Checked with the engine and with docs/java/09-value-functions.md.
+
+["is Active"]
+text = "Whether a player is still in the game."
+params = { index = "The player, as a number.", role = "The player, as a word." }
+examples = ["(is Active P1)", "(is Active (next))"]
+["is Mover"]
+text = "Whether a player is the one to move."
+params = { index = "The player, as a number.", role = "The player, as a word." }
+notes = ["(is Mover (prev)) is true when the same player moved before, so this is not the start of a turn. The definition \"SameTurn\" is the same as (is Prev Mover)."]
+examples = ["(is Mover P1)", "(is Mover (prev))"]
+["is Next"]
+text = "Whether a player is the next to move."
+params = { index = "The player, as a number.", role = "The player, as a word." }
+examples = ["(is Next P1)", "(is Next Mover)"]
+notes = ["(is Next Mover) is true after (moveAgain)."]
+["is Prev"]
+text = "Whether a player made the last move."
+params = { index = "The player, as a number.", role = "The player, as a word." }
+notes = ["(is Prev Mover) is how to ask whether the turn goes on after (moveAgain).", "At the start of the game nobody has moved: (prev) is then 0, unless (set NextPlayer ...) or the like changed it."]
+["is Enemy"]
+text = "Whether a player is an enemy of the player to move."
+params = { index = "The player, as a number: (who at:...) for the owner of a piece.", role = "The player, as a word." }
+notes = ["Always (is Enemy (who at:(to))), never (is Enemy (to)), which compares the number of the place with the players and does not complain.", "It is false for an empty place and for neutral pieces, whose owner is player 0."]
+examples = ["(is Enemy (who at:(last To)))", "(is Enemy Next)"]
+["is Friend"]
+text = "Whether a player is the player to move or in the same team."
+params = { index = "The player, as a number: (who at:...) for the owner of a piece.", role = "The player, as a word." }
+notes = ["Always (is Friend (who at:(to))), never (is Friend (to)).", "(not (is Friend (who at:(to)))) is true for enemies, neutral pieces and empty places: the usual condition for the end of a chess move."]
+examples = ["(is Friend (who at:(last To)))", "(not (is Friend (who at:(to))))"]
+["is Blocked"]
+text = "Whether a player has no way left to connect some regions, over the own pieces and empty places."
+params = { number = "How many of the regions have to be connected. [all of them]", at = "Changes nothing.", directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", regions = "The regions.", role = "The player whose regions of the equipment are meant.", regionType = "A kind of region, such as Sides or Corners." }
+examples = ["(is Blocked {(sites Top) (sites Bottom)})"]
+frame = "condition"
+["is Connected"]
+text = "Whether the group of pieces at a place connects some regions, as in Hex. It looks at the pieces of the owner of that place."
+params = { number = "How many of the regions have to be connected. [all of them]", at = "A place in the group. [(last To)]", directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", regions = "The regions.", role = "The player whose regions of the equipment are meant.", regionType = "A kind of region, such as Sides or Corners." }
+notes = [
+  "For a role each player needs regions in the equipment: (regions P1 {(sites Side NE) (sites Side SW)}).",
+  "It looks at one group only, so ask it after each move, in the end rules: (end (if (is Connected Mover) (result Mover Win))).",
+  "A player who connects by the move of the opponent is not seen by (is Connected Mover).",
+]
+examples = ["(is Connected Mover)", "(is Connected {(sites Top) (sites Bottom)})", "(is Connected 3 Orthogonal Sides)"]
+["is CaterpillarTree"]
+text = "Whether the edges of a player are a tree in which every point is on one path or next to it."
+params = { who = "The player.", role = "The player, as a word." }
+examples = ["(is CaterpillarTree Mover)"]
+["is SpanningTree"]
+text = "Whether the edges of a player are a tree that reaches every point of the board."
+params = { who = "The player.", role = "The player, as a word." }
+examples = ["(is SpanningTree Mover)"]
+["is Tree"]
+text = "Whether the edges of a player have no loop. Several separate trees count as well."
+params = { who = "The player.", role = "The player, as a word." }
+examples = ["(is Tree Mover)"]
+["is TreeCentre"]
+text = "Whether the last move was at the centre of the tree that the edges of a player make."
+params = { who = "The player.", role = "The player, as a word." }
+examples = ["(is TreeCentre Mover)"]
+["is RegularGraph"]
+text = "Whether every point of the board has the same number of edges of a player."
+params = { who = "The player.", role = "The player, as a word.", k = "This has to be the number.", odd = "True: the number has to be odd.", even = "True: the number has to be even." }
+["is Crossing"]
+text = "Whether two edges cross each other."
+params = { edge1 = "The first edge.", edge2 = "The second edge." }
+["is Cycle"]
+text = "Whether the game goes in a circle: the last positions of a turn have now come three times, with the same moves between them. It is for ending a game that would never end."
+notes = ["(meta (no Repeat)) forbids to repeat a position. (is Repeat) asks whether the position was there before."]
+["is Repeat"]
+text = "Whether the position was there before."
+params = { repetitionType = "What has to be the same. Positional: the pieces. Situational: the pieces and the player to move. With InTurn only the positions of this turn count. [Positional]" }
+["is Decided"]
+text = "Whether more than half of the players voted for a proposal, when all had voted."
+params = { string = "The proposal." }
+["is Proposed"]
+text = "Whether something has been proposed and the vote on it is still open."
+params = { string = "The proposal." }
+["is Empty"]
+text = "Whether nothing is on a place."
+params = { at = "The place." }
+notes = ["As a set of places use (sites Empty): (to (sites Empty)) is much faster than (to (sites Board) if:(is Empty (to)))."]
+examples = ["(is Empty (to))", "(is Empty Vertex (to))"]
+["is Occupied"]
+text = "Whether something is on a place."
+params = { at = "The place." }
+examples = ["(is Occupied (to))"]
+["is Even"]
+text = "Whether a number is even."
+params = { value = "The number. It has to be given." }
+["is Odd"]
+text = "Whether a number is odd."
+params = { value = "The number. It has to be given." }
+examples = ["(is Odd (last To))"]
+["is Freedom"]
+text = "Whether a place of a set has an empty place directly north, south, west or east of it that touches the ground: made for balls that are stacked in the holes between others. For groups as in Go use (count Liberties ...) or the definition \"HasFreedom\"."
+params = { in = "The places.", toPlace = "A place that counts as occupied." }
+examples = ["(is Freedom (sites Occupied by:Mover))"]
+["is Full"]
+text = "Whether no place of the board is empty."
+["is In"]
+text = "Whether a place is in a set of places, or a number in a list."
+params = { site = "The place or number. [(to)]", sites = "Several places: all of them have to be in the set.", region = "The set of places.", array = "The list of numbers." }
+examples = ["(is In (to) (sites Top))", "(is In (last To) (sites Next \"Home\"))", "(is In {(last To) (last From)} (sites Bottom))"]
+["is LastFrom"]
+text = "Whether the last move started from a kind of place."
+["is LastTo"]
+text = "Whether the last move ended on a kind of place, such as an edge. It does not ask for a number: for that write (= (last To) ...)."
+examples = ["(is LastTo Edge)"]
+["is Line"]
+text = "Whether there is a row of pieces through a place, in a straight line without gaps."
+params = { length = "How many pieces the row needs. A longer row counts too, unless exact:True.", dirn = "The kind of line. [Adjacent, which has the diagonals on a square board of cells]", through = "The place that the row goes through. [(last To)]", throughAny = "Places, one of which has to be in the row.", who = "Whose pieces. [the piece that the last move put there]", what = "The piece, as a number.", whats = "The pieces that can be in the row, as numbers.", exact = "True if a longer row does not count. [False]", contiguous = "False if the row may have gaps. [True]", if = "What has to be true for each place, with (to) for it. [True]", byLevel = "In games of stacks: look for rows of pieces at the same height or going up. [False]", top = "In games of stacks: only the top pieces count. [False]", throughHowMuch = "How many of the kinds of piece in whats: the row needs.", isVisible = "In games of balls on balls: only count balls that are seen from above. [False]", useOpposites = "False to look in one direction only from the place, so that the row has to start there. [True]" }
+notes = [
+  "It asks about the last move, so it belongs into the end rules or a (then ...): (end (if (is Line 5) (result Mover Win))).",
+  "On a square board of cells (is Line 3) counts diagonals: write Orthogonal if they do not count. On points it does not: write (is Line 3 All) if they do.",
+  "Without who and what the row has to be of the same piece as the last one, not just of the same player. With several kinds of piece write the role: (is Line 4 Mover).",
+]
+examples = ["(is Line 3)", "(is Line 5 Orthogonal)", "(is Line 3 through:(last To) Mover)", "(is Line 5 exact:True)"]
+["is Loop"]
+text = "Whether the last piece closed a ring of pieces of its owner."
+notes = ["It is reliable on hexagons and on cells. On a square board played on points it misses rings that are closed at a corner."]
+params = { surround = "Whose pieces, or empty places with Neutral, have to be inside the ring.", surroundList = "Several of them.", directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", colour = "Whose ring, as a number. [the player to move]", start = "A place in the ring. [(last To)]", regionStart = "Several places to start from.", path = "True to follow the lines on tiles, as in Trax. [False]" }
+["is Pattern"]
+text = "Whether pieces stand in a shape, which is described as a walk from a place, with its rotations."
+params = { walk = "The walk: F is a step ahead, L and R are turns.", from = "Where the walk starts. [(last To)]", what = "The piece that has to be on every place, as a number. [the piece at the start]", whats = "The pieces on the places in turn, as numbers.", froms = "Several places to start from." }
+notes = ["{F R F R F} is a square of four pieces."]
+["is Pending"]
+text = "Whether the move before set something as pending with (set Pending)."
+notes = ["(set Pending) in a (then ...) and (is Pending) in the next move tell the next move that something special happened. It is forgotten as soon as the next move is made: ask in the play, not in the (then ...) of that move."]
+examples = ["(is Pending)"]
+["is Related"]
+text = "Whether two places are next to each other, or one place next to a place of a set."
+params = { relationType = "The kind of neighbour.", siteA = "The first place.", siteB = "The second place.", region = "The set of places." }
+examples = ["(is Related Orthogonal (to) (last To))", "(is Related Adjacent (to) (sites Occupied by:Next))"]
+["is Target"]
+text = "Whether the board has exactly the given pieces, as in puzzles where pieces have to be brought into a certain order."
+params = { containerIdFn = "Another board or hand, as a number. [0, the board]", containerName = "Another board or hand, by name.", configuration = "The numbers of the pieces, one for each place in order, with 0 for an empty place.", specificSite = "The only place that counts.", specificSites = "The places that count. The list of pieces is then for them." }
+["is Threatened"]
+text = "Whether an enemy could move to a place now, such as the place of a king that is in check."
+params = { what = "The piece in danger, as a number: (id \"King\" Mover).", at = "The place. [where the piece is, or all pieces without a piece]", in = "The places.", specificMoves = "The moves that count as a danger. [all moves of the enemies in the play of the game]" }
+notes = [
+  "(do ... ifAfterwards:(not (is Threatened ...))) forbids moves that leave the own king in check. The definitions \"IsInCheck\" and \"Checkmate\" are the usual form.",
+  "The enemies' moves are worked out for it, with everything in the play of the game. It is false inside itself: a piece that may not move because its own king would be in check still gives check.",
+]
+examples = ["(is Threatened (id \"King\" Mover) at:(to))", "(is Threatened (id \"King\" Mover))", "(is Threatened at:(last To))"]
+["is Triggered"]
+text = "Whether anything was set for a player with (trigger ...), and the player is still in the game."
+notes = ["The name is not looked at: any trigger for the player makes it true, here as in Java."]
+params = { event = "The name of the event, for the reader.", index = "The player, as a number.", role = "The player, as a word." }
+["is Visited"]
+text = "Whether the moving piece has been on a place already in this turn, when a turn has several moves."
+params = { value = "The place. It has to be given." }
+examples = ["(is Visited (to))"]
+["is Within"]
+text = "Whether a piece is on a place, or on one of a set."
+params = { what = "The piece, as a number: (id \"King\" Mover). It has to be given.", at = "The place. [(last To)]", in = "The places.", specificMoves = "Changes nothing." }
+examples = ["(is Within (id \"King\" Mover) in:(sites Top))"]
+["is Acute"]
+text = "Whether a place and two others that pass a condition make an angle below 90 degrees."
+["is Obtuse"]
+text = "Whether a place and two others that pass a condition make an angle above 90 degrees."
+examples = ["(is Obtuse at:(last To) (is Enemy (who at:(site))) (is Enemy (who at:(site))))"]
+["is Reflex"]
+text = "Whether a place and two others that pass a condition make an angle above 180 degrees."
+examples = ["(is Reflex at:(last To) (is Enemy (who at:(site))) (is Enemy (who at:(site))))"]
+["is Right"]
+text = "Whether a place and two others that pass a condition make a right angle."
+examples = ["(is Right at:(last To) (is Enemy (who at:(site))) (is Enemy (who at:(site))))"]

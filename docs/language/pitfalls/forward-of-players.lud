@@ -1,0 +1,22 @@
+// Forward without a direction of the player
+//
+// Group: Directions
+// Forward is where the player looks. With (players 2) nobody looks anywhere, and Forward means the
+// same for both. Give the players their directions.
+
+(game "Forward Of Players"
+    <Text:rule>
+    (equipment { (board (square 4)) (piece "Pawn" Each (move Step Forward (to if:(is Empty (to))))) })
+    (rules
+        (start { (place "Pawn1" {"A1" "B1"}) (place "Pawn2" {"C3" "D3"}) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(players {(player N) (player S)})> "As it should be.")**
+        (item "Wrong" <(players 2)> "As it is often written.")
+    }
+)

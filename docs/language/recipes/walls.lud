@@ -1,0 +1,49 @@
+// Step or place a wall, walls between squares, no player may be shut in
+//
+// Words: fence, wall, barrier between two squares, may not cross, must leave a path, limited supply
+// Rules:
+// 1. Each player has a pawn in the middle of the near row and three walls.
+// 2. In a turn a player either steps with the pawn to an empty neighbouring square, not diagonally, or
+//    puts a wall on a free line between two squares.
+// 3. No pawn crosses a wall.
+// 4. After a wall is put, each pawn must still have a way to its far row.
+// 5. Whoever reaches the far row first wins.
+// Note: Walls are pieces on Edge. (count Steps ...) with a (step ...) is Infinity if there
+// is no way.
+
+(define "Open"
+    (all Sites (intersection (sites Incident Edge of:Cell at:#1) (sites Incident Edge of:Cell at:#2))
+        if:(is In (site) (sites Empty Edge))
+    )
+)
+(define "HasWay"
+    (!= Infinity (count Steps (step Orthogonal (to if:("Open" (from) (to)))) (where "Pawn" #1) (sites #1)))
+)
+
+(game "Small Fences"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Pawn" Each (move Step Orthogonal (to if:(and (is Empty (to)) ("Open" (from) (to))))))
+        (piece "Rectangle" Shared)
+        (hand Each)
+        (regions P1 (sites Top))
+        (regions P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "Pawn1" {"C1"}) (place "Pawn2" {"C5"})
+            (place "Rectangle" (handSite P1) count:3) (place "Rectangle" (handSite P2) count:3)
+        })
+        (play
+            (or
+                (forEach Piece)
+                (do
+                    (move (from (handSite Mover) if:(is Occupied (from))) (to Edge (difference (sites Empty Edge) (sites Outer Edge))))
+                    ifAfterwards:(and ("HasWay" P1) ("HasWay" P2))
+                )
+            )
+        )
+        (end (if (and (is LastTo Cell) (is In (last To) (sites Mover))) (result Mover Win)))
+    )
+)

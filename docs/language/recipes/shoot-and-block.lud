@@ -1,0 +1,25 @@
+// Move, then block a square for ever; whoever cannot move loses
+//
+// Words: shoot an arrow, burn a square, block, removes a square, last player to move wins, trapped
+// Rules:
+// 1. Each player has two archers. The first player begins.
+// 2. An archer moves like a chess queen: any distance, straight or diagonally, over empty squares.
+// 3. Then the same archer shoots an arrow in the same way, from its new square to an empty square. The
+//    arrow stays there and blocks the square for ever.
+// 4. A player who cannot move loses.
+// Note: The turn has two moves: the second one starts at (last To). (is Even (count Moves)) tells them
+// apart here, but (is Prev Mover) is safer when moves can be passed.
+
+(game "Small Arrows"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Archer" Each (move Slide (then (moveAgain))))
+        (piece "Arrow" Neutral)
+    })
+    (rules
+        (start { (place "Archer1" {"B1" "D1"}) (place "Archer2" {"B5" "D5"}) })
+        (play (if ("SameTurn") (move Shoot (piece "Arrow0")) (forEach Piece)))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

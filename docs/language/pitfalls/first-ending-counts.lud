@@ -1,0 +1,21 @@
+// A full board that hides the winner
+//
+// Group: Endings
+// The first ending that is true counts, and it is looked at after every move. A draw for a full
+// board has to stand behind the wins, or a win with the last piece is lost.
+
+(game "First Ending Counts"
+    (players 2)
+    (equipment { (board (rectangle 1 3)) (piece "Disc" Each) })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <{ (if (is Line 2 Orthogonal) (result Mover Win)) (if (is Full) (result Mover Draw)) }> "As it should be.")**
+        (item "Wrong" <{ (if (is Full) (result Mover Draw)) (if (is Line 2 Orthogonal) (result Mover Win)) }> "As it is often written.")
+    }
+)

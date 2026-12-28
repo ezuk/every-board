@@ -1,0 +1,15 @@
+game=board/war/replacement/checkmate/chess/Shatera
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=2c9d510be0333d8f
+turn=20 9 aea0ebd1a7c0702d
+turn=30 29 56811070a484f77a
+turn=44 35 31b7023d84cb16a0
+turn=19 14 2158e1edc7c2cd40
+turn=19 10 5c9e8e2b8ba911ed
+turn=19 13 cc54594afe195b40
+turn=43 27 8e6f35d149bf5b3a
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

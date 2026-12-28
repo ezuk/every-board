@@ -1,0 +1,130 @@
+# Which moves are allowed. Checked with the engine and with docs/java/08-move-rules.md.
+
+[allCombinations]
+text = "Joins every move of one list with every move of another: each pair becomes one move that does both."
+params = { listA = "The first list.", listB = "The second list." }
+["and (effect)"]
+text = "Several effects, all of which happen. As a choice of a player it is the same as (or ...): one of the moves in it."
+params = { movesA = "The first effect.", movesB = "The second effect.", list = "The effects." }
+form.1.text = "Two effects."
+form.2.text = "Any number of effects, in braces."
+notes = ["All of them are worked out before any of them is done. When the second depends on what the first changes, use (seq {...}) or put the second into the (then ...) of the first."]
+examples = ["(and (remove (last To)) (addScore Mover 1))", "(and {(remove (last To)) (addScore Mover 1) (moveAgain)})"]
+[append]
+text = "Makes one move out of a whole list of moves: the player has one choice, which does all of them."
+params = { list = "The moves that become one." }
+notes = ["Without it (forEach Site ... (remove (site))) as the play is a choice between the places. In (then ...) there is no need for it."]
+[avoidStoredState]
+text = "Leaves out the moves that lead back to the position that (remember State) stored, for games where a turn of several steps may not end where it began."
+params = { moves = "The moves to choose from." }
+notes = ["A (then ...) inside it is never done, here as in Java."]
+[do]
+text = "Does something first and then works out the choices, such as rolling dice before moving. Or it leaves out the moves after which a condition is not true, such as moves that leave the own king in check."
+params = { prior = "With next: what is done first. Otherwise: the moves to choose from.", next = "The choices, worked out after the first part is done.", ifAfterwards = "What has to be true after a move for the move to be allowed." }
+notes = [
+  "(do (roll) next:...) rolls at the start of every turn. When a turn can have several moves, roll only at its start: (if (not (is Mover (prev))) (do (roll) next:...) ...), which is the definition \"RollEachNewTurnMove\".",
+  "With dice and no move that fits the roll, the player passes, and the roll is still shown.",
+  "Without next: and without ifAfterwards: it has no moves at all.",
+  "In ifAfterwards: the move is made, with the (then ...) that belongs to it, and (mover) is still the player who made it. A (then ...) of the (do ...) itself comes later: the condition does not see what it does.",
+]
+examples = [
+  "(do (roll) next:(forEach Piece))",
+  "(do (forEach Piece) ifAfterwards:(not (is Threatened (id \"King\" Mover) in:(sites Occupied by:Mover component:\"King\"))))",
+]
+[firstMoveOnTrack]
+text = "Goes along a track from its start and gives the moves of the first place that has any."
+params = { trackName = "The track. [the first one of the board]", owner = "Whose track.", moves = "The moves, with (site) for the place on the track." }
+notes = ["Read (site) in the moves: (forEach Piece) by itself does not look at the place.", "A (then ...) inside it is never done, here as in Java."]
+["forEach (effect)"]
+title = "forEach, over players (effect)"
+text = "The moves for each player of a list, with (player) for the number of the player."
+params = { players = "The players.", moves = "The moves." }
+notes = ["A (then ...) at its end is never done, here as in Java. One inside the moves is."]
+["forEach Direction"]
+text = "Goes in each direction from a place, step by step, and gives moves for the places that are reached. It is for pieces whose way depends on what stands on it, such as the horse of Xiangqi."
+params = { from = "Where it starts. [(from (from))]", dirn = "[Adjacent, which has the diagonals on a square board of cells]", between = "How far it goes, and what has to be on the way. [(exact 1)]", to = "The places that count, with (to) for the place, and in its apply part the moves from there.", moves = "The moves for each place, instead of a to part." }
+["forEach Group"]
+text = "The moves for each group of connected pieces, with (sites) for the places of the group."
+params = { directions = "What counts as connected. [Adjacent, which has the diagonals on a square board of cells]", if = "Which pieces belong to groups, with (to) for the place. [the pieces of the player to move]", moves = "The moves." }
+examples = ["(forEach Group Orthogonal (addScore Mover (count Sites in:(sites))))"]
+["forEach Piece"]
+text = "The moves of all pieces of a player: those written in the equipment with each kind of piece, or the ones given here. This is the play of most games in which pieces move."
+params = { on = "[both, which only matters on boards with pieces on several kinds of place]", item = "Only pieces with this name, without the number of the player.", items = "Only pieces with these names.", container = "Where the pieces are, as a number. [0, the board]", containerName = "Where the pieces are, by name, such as \"Hand\".", specificMoves = "The moves for each piece, with (from) for its place, instead of those of the equipment.", player = "Whose pieces.", role = "Whose pieces, as a word. [Mover]", top = "True to move only pieces that are on top of a stack. [False]" }
+notes = [
+  "Only pieces on the board move. Pieces in a hand need (move (from (handSite Mover)) ...) beside it, joined with (or ...).",
+  "A piece without moves in the equipment gives none.",
+]
+examples = [
+  "(forEach Piece)",
+  '(forEach Piece "Disc")',
+  "(forEach Piece (move Step (to if:(is Empty (to)))))",
+]
+["forEach Player (effect)"]
+text = "The moves for each player in turn, with (player) for the number of the player."
+params = { moves = "The moves." }
+notes = ["A (then ...) at its end is never done, here as in Java. One inside the moves is."]
+["forEach Site (effect)"]
+text = "The moves for each place of a set, with (site) for the place."
+params = { regionFn = "The places.", generator = "The moves for each place.", noMoveYet = "The moves if there are none for any place." }
+notes = ["(to) is the place as well.", "(site) also stands for the place inside rules of its own such as (forEach Site ...) in it. Keep an outer place in (var) or use (from) or (to) of the outer rule."]
+examples = ["(forEach Site (sites Around (last To)) (if (is Enemy (who at:(site))) (remove (site))))"]
+["forEach Team (effect)"]
+text = "The moves for each team, with (team) for the numbers of its players."
+params = { moves = "The moves." }
+["forEach Value (effect)"]
+text = "The moves for each number of a range or list, with (value) for the number."
+params = { values = "The numbers.", generator = "The moves for each number.", min = "The first number.", max = "The last number." }
+form.1.text = "For the numbers of a list."
+form.2.text = "For all numbers from the first to the last."
+examples = ["(forEach Value min:1 max:3 (add (piece \"Dot0\") (to (+ (last To) (value)))))", "(forEach Value (values Remembered) (addScore Mover (value)))"]
+["if (effect)"]
+text = "One list of moves if a condition is true, and another or none if it is not."
+params = { cond = "The condition.", list = "The moves if it is true.", elseList = "The moves if it is not. [none]" }
+notes = ["For more than two cases put another (if ...) in the last place."]
+examples = ["(if (is Mover P1) (moveAgain))", "(if (is Line 3) (moveAgain) (remove (last To)))"]
+["max Captures"]
+text = "Leaves only the moves that capture the most pieces. If none captures, all of them stay."
+params = { withValue = "True to count the values of the captured pieces instead of their number. [False]", moves = "The moves to choose from." }
+notes = ["It looks at one move at a time. For the longest row of jumps in a turn use (max Moves ...).", "A (then ...) inside it is never done, here as in Java. Put it into the moves."]
+examples = ["(max Captures (forEach Piece))"]
+["max Distance"]
+text = "Leaves only the moves that let the player use up the most of the dice in this turn, as in Backgammon."
+params = { trackName = "The track along which the way is measured. [the first one of the board]", owner = "Whose track.", moves = "The moves to choose from." }
+notes = ["The board needs a track.", "A (then ...) inside it is never done, here as in Java. Put it into the moves."]
+["max Moves"]
+text = "Leaves only the moves that lead to the longest turn: when a player has to take the longest row of jumps, as in International Draughts."
+params = { withValue = "True to count the values of the captured pieces instead of the number of moves. [False]", moves = "The moves to choose from." }
+notes = ["It plays every turn through to its end, so it is slow when turns can be long.", "A (then ...) inside it is never done, here as in Java. Put it into the moves."]
+examples = ["(max Moves (forEach Piece))"]
+["or (effect)"]
+text = "Several lists of moves, all of which the player can choose from. In (then ...) it is the same as (and ...): everything happens."
+params = { movesA = "The first list.", movesB = "The second list.", list = "The lists." }
+form.1.text = "Two lists."
+form.2.text = "Any number of lists, in braces."
+notes = ["As the play of a game write (or ...) with (move ...), for example (or (forEach Piece) (move Pass))."]
+examples = ["(or (move Add (to (sites Empty))) (forEach Piece))", "(or {(move Add (to (sites Empty))) (forEach Piece) (move Pass)})"]
+frame = "moves"
+[priority]
+text = "The moves of the first list that has any: the way to make captures compulsory."
+params = { list = "The lists, the most important first.", list1 = "The first list.", list2 = "The list that counts when the first is empty." }
+form.1.text = "Any number of lists, in braces."
+form.2.text = "Two lists."
+examples = [
+  "(priority (forEach Piece (move Step (to if:(is Enemy (who at:(to))) (apply (remove (to)))))) (forEach Piece (move Step (to if:(is Empty (to))))))",
+  "(priority {(forEach Piece \"Rook\") (forEach Piece \"Knight\") (move Pass)})",
+]
+[seq]
+text = "Effects that happen one after the other, where each sees what the ones before it changed."
+params = { moves = "The effects in order." }
+notes = ["It takes no (then ...).", "Each effect counts as a move of its own, so from the second one on (last To) and (last From) are no longer those of the player's move. Use (and {...}) if the effects do not need each other, or remember the place with (set Var ...) first."]
+[while]
+text = "Does something again and again while a condition is true."
+params = { condition = "The condition. It is asked before each round.", moves = "What is done." }
+notes = ["The moves have to change what the condition asks about. After 10,000 rounds the game stops with an error."]
+[random]
+text = "Moves chosen by chance."
+params = { probas = "The weight of each list.", num = "How many moves are drawn.", moves = "The moves." }
+notes = ["To let chance decide in this version, roll dice, use (sites Random ...) for a place or (value Random (range ...)) for a number."]
+["forEach, over players (effect)"]
+text = "Does something for each player of a list, with (player) for the player."
+params = { players = "The players.", moves = "What is done." }

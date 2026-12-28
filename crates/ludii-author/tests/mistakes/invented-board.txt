@@ -1,0 +1,7 @@
+line 4, column 16: error: '(grid ...)' is not part of the language. A board of squares is (square <rows>) or (rectangle <rows> <columns>): (rectangle 5 6)
+    in: (grid 5 5)
+
+line 8, column 29: error: '(empty ...)' is not part of the language. A site without a piece is (is Empty ...), and all of them are (sites Empty): (is Empty (to))
+    in: (empty)
+
+2 mistakes

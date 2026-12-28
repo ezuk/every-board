@@ -1,0 +1,14 @@
+game=board/war/replacement/checkmate/chess/Los Alamos Chess
+choice=default
+rng=-87,0,0,0,2,0,0,0
+setup=1dec81985087efba
+turn=10 7 3befd8a4ac6ccfe6
+turn=10 8 83680f257237c6c3
+turn=14 11 2b852da987f8f98b
+turn=3 2 0ae6ac0e3ca3bdbc
+turn=10 4 6a3eca5eab06332f
+turn=24 18 fb692262f3fbeb5f
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=-87,0,0,0,2,0,0,0

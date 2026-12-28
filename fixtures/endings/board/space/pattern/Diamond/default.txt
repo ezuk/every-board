@@ -1,0 +1,15 @@
+game=board/space/pattern/Diamond
+choice=default
+rng=-44,3,0,0,2,0,0,0
+setup=472d67b857724321
+turn=62 42 3efccb7eb3658e15
+turn=62 16 d9d7cc36e1520bf4
+turn=60 27 c3912655b6f812e1
+turn=59 6 77633d992e44ddd4
+turn=58 35 345476d10e948bbd
+turn=57 4 b82bd8b8b9a30e3c
+turn=56 31 717bede9d4b7b91f
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=-44,3,0,0,2,0,0,0

@@ -1,0 +1,156 @@
+# Numbers that say where things are. Checked with the engine and with docs/java/09-value-functions.md.
+
+[ahead]
+text = "The place some steps away from a place in a direction. If there is none, it is the place itself."
+params = { site = "The place to start from.", steps = "How many steps. [1]", directions = "The direction. The first one that fits counts. [Forward]" }
+[amount]
+text = "The amount that belongs to a player: money, or the last bet."
+params = { role = "The player, as a word.", player = "The player." }
+[arrayValue]
+text = "One number of a list, by its position."
+params = { array = "The list.", index = "The position, counted from 0. Outside the list the answer is -1." }
+["between (number)"]
+text = "The place in between that is being looked at: the place that a slide passes, a hop jumps over or a line captures, and in the apply part of (between ...) each place in turn."
+[centrePoint]
+text = "The place in the centre of the board. On a board with several of them it is the first one: (sites Centre) has all."
+[column]
+text = "The number of the column that a place is in, counted from 0. For -1 it is -1."
+params = { of = "The place." }
+[coord]
+text = "The place with a name such as \"A1\", or in a row and column."
+params = { coordinate = "The name of the place.", row = "The row, counted from 0.", column = "The column, counted from 0." }
+form.1.text = "By name. Letters are the columns and numbers the rows, counted from 1."
+form.2.text = "By row and column."
+notes = ["Without a place there the answer is -1."]
+[cost]
+text = "The cost of a place, or the sum of the costs of several, as (set Cost ...) set them."
+params = { type = "[Cell]", at = "The place.", in = "The places." }
+[counter]
+text = "A number that goes up by one with every move, until (set Counter ...) sets it to another value. It counts how long ago something happened, such as the last capture."
+notes = ["In the end rules it is one less than the number of moves since (set Counter): (= (counter) 49) is true after 50 of them. Without any (set Counter) it is -1 after the first move, 0 after the second, and so on.", "It is not there to hold a number of the game: for that use (set Var ...) and (var ...)."]
+[edge]
+text = "The edge between two points, or the edge that a move is about."
+params = { vA = "One end of the edge.", vB = "The other end." }
+form.1.text = "The edge between two points, or -1."
+form.2.text = "The edge of the move that is worked out."
+["from (number)"]
+text = "The place where the move starts that is being worked out: in the moves of a piece, the place of the piece."
+params = { at = "StartOfTurn for the place where the piece was at the start of the turn." }
+notes = ["After the move, in (then ...) and the end rules, write (last From)."]
+[handSite]
+text = "The place of a hand, which is how rules name a hand: (handSite Mover)."
+params = { indexPlayer = "Whose hand, as a number.", role = "Whose hand.", site = "Which place of the hand, counted from 0. [0]" }
+notes = ["In a hand with one place, all pieces of one kind lie on it as a pile. A hand for several kinds of piece needs as many places: (hand Each size:3).", "(handSite P1) is -1 if the player has no hand.", "On a board that is played on points or lines, such as (board ... use:Vertex) or a mancala board, write (count Cell at:(handSite P1)) and (who Cell at:(handSite P1)). Without Cell they are 0."]
+examples = ["(handSite Mover)", "(handSite P2 1)"]
+["id (number)"]
+text = "The number of a piece or a player, for rules that compare numbers: (= (what at:(to)) (id \"King\" Next))."
+params = { name = "The name of the piece.", who = "The player." }
+form.1.text = "A piece by its full name, with the number of the player: \"Pawn1\"."
+form.2.text = "A piece by its name and player, or a player."
+notes = ["With a player, the first piece counts whose name contains the text: \"King\" finds \"KingRook1\" too, if that comes first."]
+["last From"]
+text = "The place where the last move started."
+params = { afterConsequence = "True for the last thing that was moved in the (then ...) of the move. [False]" }
+notes = ["After a move that only adds a piece it is the place of the piece. At the start of the game it is -1."]
+examples = ["(last From)"]
+["last To"]
+text = "The place where the last move ended. It is the usual way to speak about the move in (then ...) and in the end rules."
+params = { afterConsequence = "True for the last thing that was moved in the (then ...) of the move. [False]" }
+notes = ["In the conditions of a move that is being worked out use (to). There (last To) is still about the move before.", "After a pass or at the start of the game it is -1."]
+examples = ["(last To)"]
+[layer]
+text = "The layer of a place on a board of several layers, counted from 0 at the bottom."
+params = { of = "The place." }
+[mapEntry]
+text = "The number that belongs to another in a map of the equipment, such as the store that belongs to a player."
+params = { name = "The map. [all maps, in order]", key = "The number to look up.", keyRole = "The player to look up." }
+notes = ["If the maps do not have the number, the answer is the number itself."]
+examples = ["(mapEntry (last To))", '(mapEntry "Entry" Mover)']
+[mover]
+text = "The number of the player to move. In (then ...) and in the end rules it is still the player who just moved."
+[next]
+text = "The number of the player who moves next. After (moveAgain) it is the same player."
+["phase (number)"]
+text = "The colour of a place, as a number: on a square board with one step of colour like a chess board, 0 and 1. Neighbours have different numbers."
+params = { of = "The place." }
+notes = ["This is not the phase of the game, which is written (phase \"Name\" ...) in the rules."]
+["player (number)"]
+text = "The player that a (forEach Player ...) or (forEach (players ...) ...) is at, as a number."
+[pot]
+text = "The amount in the pot, which (set Pot ...) sets."
+[prev]
+text = "The number of the player who made the last move."
+params = { type = "MoverLastTurn: the last other player who moved, also when a player has several moves in a turn. [Mover]" }
+[regionSite]
+text = "One place of a set, by its position when the places are in the order of their numbers."
+params = { region = "The places.", index = "The position, counted from 0. Outside the set the answer is -1." }
+[row]
+text = "The number of the row that a place is in, counted from 0 at the bottom. For -1 it is -1."
+params = { of = "The place." }
+["score (number)"]
+text = "The score of a player."
+params = { player = "The player.", role = "The player, as a word." }
+notes = ["The rules have to change it with (addScore ...) or (set Score ...). Pieces are not counted by themselves."]
+[site]
+text = "The place that a rule for each place is at: (forEach Site ...), (sites ... if:...), (all Sites ...)."
+[state]
+text = "The state of the piece on a place: a number that a rule can change, such as whether a king has moved."
+params = { at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]" }
+notes = ["A new piece has state 0 unless its rule says state:. A (set State at:...) changes it, and it moves along with the piece."]
+["to (number)"]
+text = "The place where the move ends that is being worked out."
+notes = ["After the move, in (then ...) and the end rules, write (last To)."]
+["track (number)"]
+text = "The track that a rule for each track is at. Only (forEach Track ...) in the end rules sets it."
+["trackSite EndSite"]
+text = "The last place of a track."
+params = { player = "Whose track.", role = "Whose track, as a word.", name = "The track, by name. [the first one that fits]" }
+["trackSite FirstSite"]
+text = "The first place of a track that passes a condition."
+params = { player = "Whose track.", role = "Whose track, as a word.", name = "The track, by name. [the first one that fits]", from = "Where to begin to look. [the start of the track]", if = "The condition, with (to) for the place. [True]" }
+notes = ["The answer is -1 if no place fits."]
+examples = ["(trackSite FirstSite)", "(trackSite FirstSite Mover if:(is Empty (to)))"]
+["trackSite Move"]
+text = "The place that lies some steps further on a track, for a piece that moves by dice."
+params = { from = "Where the piece is. [(from)]", role = "Whose track. [Mover]", player = "Whose track, as a number.", name = "The track, by name.", steps = "How many steps." }
+notes = ["It is Off (-1) beyond the end of a track without loop:True. \"IsOffBoard\" and \"IsNotOffBoard\" ask for that.", "The definition \"NextSiteOnTrack\" is the usual short form."]
+examples = ["(trackSite Move steps:(pips))", "(trackSite Move from:(last To) steps:2)"]
+[value]
+text = "The number that (forEach Value ...) is at, or the values of (results ...)."
+examples = ["(value)"]
+["value MoveLimit"]
+text = "The number of moves after which the game stops by itself as a draw."
+["value TurnLimit"]
+text = "The number of turns after which the game stops by itself as a draw."
+["value Pending"]
+text = "The number that the move before left with (set Pending ...), or 0 if there is none or several."
+["value Piece"]
+text = "The value of the piece on a place."
+params = { at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]" }
+notes = ["This is the value that a piece got when it was placed, with value: or (set Value at:...). It is not the value: written in (piece ...), which is not a number that rules can see here."]
+["value Player"]
+text = "A number that belongs to a player, which (set Value P1 ...) sets."
+params = { indexPlayer = "The player, as a number.", role = "The player, as a word." }
+["value Random"]
+text = "A random number from a range, the ends included."
+params = { range = "The numbers to draw from." }
+notes = ["Every time it is worked out it is another number. Keep it with (set Var ...) if it is needed twice."]
+examples = ["(value Random (range 3 5))"]
+[var]
+text = "A number that (set Var ...) stored."
+params = { key = "Its name. [the one without a name]" }
+[what]
+text = "The number of the piece on a place, or 0 if it is empty. Compare it with (id \"Name\" Player)."
+params = { at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [0, the bottom one]" }
+notes = ["In a game of stacks it is about the bottom piece unless level: is given, while (who at:...) is about the top one. For the top piece write level:(topLevel at:...)."]
+[where]
+text = "The place of a piece, or -1 if it is not there: for a piece of which there is one, such as a king."
+params = { namePiece = "The name, without the number of the player. A name that contains it is enough.", indexPlayer = "Whose piece, as a number.", role = "Whose piece.", state = "Only a piece in this state counts.", what = "The number of the piece." }
+form.1.text = "By name and player."
+form.2.text = "By number."
+notes = ["Only the board is searched. A piece in a hand is not found, and the answer is -1."]
+examples = ['(where "King" Mover)', '(where (id "King1"))']
+[who]
+text = "The number of the player whose piece is on a place, or 0 for an empty place or a neutral piece."
+params = { at = "The place.", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]" }
+notes = ["The usual question is (is Enemy (who at:(to))).", "For a hand beside a board that is played on points or lines write (who Cell at:(handSite P1)). Without Cell it is 0."]

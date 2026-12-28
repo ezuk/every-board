@@ -1,0 +1,9 @@
+scenario Wrong: the disc in the hand keeps the game going
+  option Text/Wrong
+  play A1-A2
+  expect going
+
+scenario Right: an empty side of the board is enough
+  option Text/Right
+  play A1-A2
+  expect winner P1

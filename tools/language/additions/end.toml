@@ -1,0 +1,42 @@
+# Endings and scores. Checked with the engine and with docs/java/06-game-lifecycle.md.
+
+[end]
+text = "Says when the game ends and who wins. The rules are asked after every move, in order."
+params = { endRule = "One rule.", endRules = "Several rules." }
+notes = [
+  "They are asked after the move and before the turn passes on: Mover is the player who has just moved, Next the one who would move next. A player who cannot move loses with (if (no Moves Next) (result Next Loss)).",
+  "With two players a win for one is a loss for the other. With more, a win or loss only takes that player out and the others play on until one is left.",
+  "The first rule that gives a player a result counts for that player.",
+  "Without a rule for it a game is a draw when all players pass in turn, after 1,250 turns for each player, or after 10,000 moves.",
+  "If nothing is set up and the very first move is a pass, the game ends as a draw at once, here as in Java.",
+]
+examples = ["(end (if (is Line 3) (result Mover Win)))", "(end {(if (is Line 3) (result Mover Win)) (if (is Full) (result Mover Draw))})"]
+["if (end rule)"]
+text = "Ends the game with a result when a condition is true."
+params = { test = "The condition.", sub = "A further rule, asked only when the condition is true.", subs = "Several further rules, of which the first that is true counts.", result = "The result, or the one that is left when no further rule is true." }
+notes = ["A (byScore ...) or (payoffs ...) as the result that is left after further rules is not counted, here as in Java: write it as a further rule of its own, (if True (byScore))."]
+examples = ["(if (no Moves Next) (result Next Loss))", "(if (all Passed) {(if (> (score P1) (score P2)) (result P1 Win)) (if (> (score P2) (score P1)) (result P2 Win))} (result Mover Draw))"]
+["forEach (end rule)"]
+text = "Asks an end rule for every player, or for every track, and gives each its result."
+params = { type = "NonMover: all players but the one who moved. Any other word: all players. [all players]", if = "The condition, with Player or (player) for the player.", result = "The result, with Player for the player." }
+examples = ["(forEach Player if:(no Pieces Player) (result Player Loss))", "(forEach NonMover if:(is Blocked Player) (result Player Loss))"]
+[result]
+text = "The result of a player or of everybody."
+params = { who = "The player: Mover, Next, P1, All and so on, or a team such as Team1 or TeamMover.", result = "Win, Loss or Draw. A Draw ends the game for everybody who has no result yet. Tie ends the game without any ranks: use Draw." }
+notes = ["(result Mover Draw) and (result All Draw) are the same.", "For teams only Win works: (result Team1 Loss) does nothing. Let the other team win instead."]
+examples = ["(result Mover Win)", "(result Next Loss)", "(result Mover Draw)"]
+[byScore]
+text = "Ends the game: the player with the highest score wins, and equal scores share a rank."
+params = { finalScore = "Scores to set first, one for each player.", misere = "True: the lowest score wins. [False]" }
+notes = ["It needs scores: from (addScore ...) or (set Score ...) during the game, or worked out here for each player."]
+examples = ["(byScore)", "(byScore {(score P1 (count Pieces P1)) (score P2 (count Pieces P2))})"]
+["score (score)"]
+text = "The final score of a player in (byScore ...)."
+params = { role = "The player.", score = "The score." }
+examples = ["(score P1 (count Pieces P1))"]
+[payoffs]
+text = "Ends the game: the player with the highest payoff wins. Payoffs are decimal numbers."
+params = { finalPayoffs = "The payoff of each player." }
+[payoff]
+text = "The payoff of a player in (payoffs ...)."
+params = { role = "The player.", payoff = "The payoff." }

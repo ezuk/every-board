@@ -1,0 +1,13 @@
+// An original game for tests: four in a row wins on a board of four by four.
+(game "Four Stones"
+    (players 2)
+    (equipment {
+        (board (square 4))
+        (piece "Disc" P1)
+        (piece "Cross" P2)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Line 4) (result Mover Win)))
+    )
+)

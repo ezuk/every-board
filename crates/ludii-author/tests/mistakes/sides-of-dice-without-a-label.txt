@@ -1,0 +1,5 @@
+line 5, column 35: error: Expected a player, such as P1, Mover or Next for 'role' in (dice ...), but found '6'. Write 'd:' in front of it
+    in: 6
+    takes: (dice [d:<a number>] [faces:<a list in braces, each item a number>] [facesByDie:<a list of lists in braces, each item a number>] [from:<a number>] [<a player, such as P1, Mover or Next (role)>] num:<a number> [biased:<a list in braces, each item a number>])
+
+1 mistake

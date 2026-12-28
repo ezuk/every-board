@@ -1,0 +1,36 @@
+scenario S1 and S2 The board and the setup
+  expect moves: B2-B3 C2-C3
+  expect Marker1 only on B1 C1 B2 C2
+  expect Marker2 only on B3 C3 B4 C4
+
+scenario S3 Three steps on an empty board, with turns
+  clear
+  put Marker1 on B1
+  put Marker2 on C4
+  turn P1
+# B1-B2-B3-: A3 B4 C3; B1-B2-A2-A3; B1-B2-C2-: C1 C3 D2; B1-C1-C2-: B2 C3 D2
+  expect moves from B1: A3 B4 C3 C1 D2 B2
+
+scenario S4 The first two points have to be empty
+  clear
+  put Marker1 on B1
+  put Marker2 on B2 C4
+  turn P1
+  expect moves from B1: B2 C3 D2
+
+scenario S5 and G1 Capturing, but not own pieces
+  clear
+  put Marker1 on B1 D2
+  put Marker2 on C3 A2
+  turn P1
+  expect moves from B1: A3 B4 C3 C1 B2
+  play B1-C3
+  expect Marker2 only on A2
+
+scenario S6 The last piece
+  clear
+  put Marker1 on B1
+  put Marker2 on C3
+  turn P1
+  play B1-C3
+  expect winner P1

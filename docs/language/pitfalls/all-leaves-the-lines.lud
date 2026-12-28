@@ -1,0 +1,26 @@
+// A step where the board has no line
+//
+// Group: Directions
+// On points a move without a direction follows the lines of the board, and slanting lines that are
+// drawn count: those of diagonals:Alternating and of a triangle. All also goes to points that no line
+// leads to, across the open areas of a triangle.
+
+(game "All Leaves The Lines"
+    (players 2)
+    (equipment {
+        ("AlquerqueBoardWithBottomAndTopTriangles")
+        (piece "Pawn" Each <Text:rule>)
+    })
+    (rules
+        (start { (place "Pawn1" {"C1"}) (place "Pawn2" {"C9"}) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Step (to if:(is Empty (to))))> "As it should be.")**
+        (item "Wrong" <(move Step All (to if:(is Empty (to))))> "As it is often written.")
+    }
+)

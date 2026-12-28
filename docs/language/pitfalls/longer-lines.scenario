@@ -1,0 +1,9 @@
+scenario Wrong: four wins as well
+  option Text/Wrong
+  play C1
+  expect winner P1
+
+scenario Right: four do not count
+  option Text/Right
+  play C1
+  expect going

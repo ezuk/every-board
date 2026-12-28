@@ -1,0 +1,13 @@
+game=board/war/replacement/checkmate/chaturanga/Saxun
+choice=default
+rng=71,0,0,0,2,0,0,0
+setup=48fa3f79e5a69ad5
+turn=20 16 f05ad0fe9d725efe
+turn=24 6 9f7d28d4f28ba1c3
+turn=26 6 cb5547a960b4c417
+turn=24 6 6c9e2e100048b408
+turn=32 27 3429fe874327735e
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=71,0,0,0,2,0,0,0

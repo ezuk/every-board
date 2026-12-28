@@ -1,0 +1,193 @@
+# The sets of words. Checked with the engine and with docs/java.
+
+["game.types.play.RoleType"]
+text = "Stands for a player, or for several."
+notes = [
+  "Which words work depends on the rule. A rule that needs one player takes Mover, Next, Prev, P1 to P16, Player and Team1 to Team16; for the others the number of the player is -1.",
+  "In (sites Occupied by:...), (count Pieces ...), (no Pieces ...) and the like all of them work.",
+]
+["game.types.play.RoleType".words]
+Mover = "The player to move. In (then ...) and in the end rules it is still the one who just moved."
+Next = "The player who moves next."
+Prev = "The player who moved before. When it is the same as Mover, the player is in the middle of a turn of several moves."
+"P1 to P16" = "A player by number."
+Player = "The player that (forEach Player ...) or the like is at."
+Each = "In the equipment: one for every player."
+Shared = "In the equipment: one that all players use."
+Neutral = "Nobody."
+All = "Everybody, with neutral pieces."
+Enemy = "The players who are not in the team of the player to move."
+Friend = "The player to move and the team."
+Ally = "The others in the team of the player to move. Without teams nobody."
+NonMover = "Everybody but the player to move. In (sites Occupied ...) and (count Pieces ...) neutral pieces are in it as well."
+"Team1 to Team16" = "The players of a team."
+TeamMover = "The team of the player to move."
+["game.types.board.SiteType"]
+text = "The kind of place."
+notes = ["(board ... use:Vertex) makes one kind the usual one. Everything that is written without a kind is about that kind."]
+["game.types.board.SiteType".words]
+Cell = "The areas of the board, such as the squares of a chess board."
+Edge = "The lines between points, such as those that are drawn in Dots and Boxes."
+Vertex = "The points where lines meet, such as those where stones go in Go."
+["game.types.board.RelationType"]
+text = "Which places are neighbours of each other."
+["game.types.board.RelationType".words]
+Orthogonal = "Cells that share an edge. Points that are joined by a line."
+Diagonal = "Cells that share a corner, across it. Points across a cell."
+OffDiagonal = "Cells or points that touch at a corner but not straight across it, as on boards of triangles."
+Adjacent = "All of the three for cells: whatever touches. For points only those that are joined by a line."
+All = "Every neighbour of any kind."
+["game.types.board.RegionTypeStatic"]
+text = "Groups of places that the board has by itself."
+["game.types.board.RegionTypeStatic".words]
+Rows = "Each row."
+Columns = "Each column."
+AllDirections = "The lines from each place."
+HintRegions = "The regions of the hints of a puzzle."
+Layers = "Each layer."
+Diagonals = "Each diagonal."
+SubGrids = "The large squares of a Sudoku."
+Regions = "The regions of the equipment."
+Vertices = "The points."
+Corners = "Each corner."
+Sides = "Each side."
+SidesNoCorners = "Each side, without the corners."
+AllSites = "All places."
+Touching = "The pairs of places that touch."
+["game.types.component.CardType"]
+text = "The cards of a deck."
+["game.functions.graph.generators.basis.hex.HexShapeType"]
+text = "The outline of a board of hexagons."
+["game.functions.graph.generators.basis.hex.HexShapeType".words]
+Square = "As many rows as cells in the first row; every second row is one shorter."
+Rectangle = "Rows and columns; every second row is one shorter."
+Diamond = "A slanted square, as for Hex. Takes one size."
+Triangle = "A triangle."
+Hexagon = "A hexagon, the usual one."
+Star = "A star with six points."
+Limping = "A hexagon with three sides of the size and three that are one longer, in turn. Takes one size."
+Prism = "A hexagon with one pair of long sides: rows of 3 4 5 5 5 4 3 for the sizes 3 and 5."
+["game.functions.graph.generators.basis.tri.TriShapeType"]
+text = "The outline of a board of triangles, counted in points."
+["game.functions.graph.generators.basis.tri.TriShapeType".words]
+Square = "As many rows as points in the first row; every second row is one shorter."
+Rectangle = "Rows and columns; every second row is one shorter."
+Diamond = "A slanted square, as many rows as columns. Takes one size."
+Triangle = "A triangle."
+Hexagon = "A hexagon, the usual one."
+Star = "A star with six points."
+Limping = "A hexagon with three sides of the size and three that are one longer, in turn. Takes one size."
+Prism = "A hexagon with one pair of long sides: rows of 3 4 5 5 5 4 3 for the sizes 3 and 5."
+["game.types.board.HiddenData"]
+text = "What is hidden from a player. Without a word everything is."
+["game.types.board.HiddenData".words]
+What = "Which piece it is. That there is one, and whose, can be seen."
+Who = "Whose piece it is."
+Count = "How many pieces there are."
+Value = "The value of the piece."
+Rotation = "Which way the piece is turned."
+State = "The state of the piece."
+["game.functions.intArray.players.PlayersTeamType"]
+text = "The teams, for (players Team1) and the like."
+["game.functions.intArray.players.PlayersTeamType".words]
+"Team1 to Team16" = "The players of a team."
+["game.util.directions.StackDirection"]
+text = "From which end a stack is gone through."
+["game.util.directions.StackDirection".words]
+FromBottom = "From the bottom up."
+FromTop = "From the top down."
+["game.types.board.StepType"]
+text = "The steps of a walk."
+["game.types.board.StepType".words]
+F = "One step ahead, in an orthogonal direction."
+L = "A turn to the left."
+R = "A turn to the right."
+["game.types.play.WhenType"]
+text = "When a captured piece goes."
+["game.types.play.WhenType".words]
+StartOfTurn = "At the start of the next turn."
+EndOfTurn = "At the end of the turn, when all its moves are made."
+["game.util.directions.AbsoluteDirection"]
+text = "Directions on the board, whatever way a piece faces."
+notes = [
+  "A single direction gives nothing, without a message, where the board does not have it. On a square board there are N, E, S, W and NE, SE, SW, NW.",
+  "On (hex 5) the six neighbours of a cell are E, W, NNE, NNW, SSE and SSW. NE does not exist there, and N, S, ENE, ESE, WSW and WNW are the diagonal places behind them. On a board turned with (rotate 90 ...) it is the other way round: N, S, ENE, ESE, WSW and WNW are the neighbours.",
+  "On triangles played on points, (tri 6) use:Vertex, the neighbours are E, W, NNE, NNW, SSE and SSW.",
+  "In, Out, CW and CCW are for round boards made with (concentric {...}). They are reliable on points and with a middle point, as on (board (concentric {1 8 8 8}) use:Vertex). Without the middle point every neighbour of an inner ring counts as Out, and on cells CW or CCW is missing in places, here as in Java.",
+  "Directions with a U or D are for boards of balls on balls.",
+]
+["game.util.directions.AbsoluteDirection".words]
+All = "Every neighbour: Orthogonal, Diagonal and OffDiagonal, and on boards of balls on balls those above and below."
+Adjacent = "Every place that touches this one. On a square board of cells the eight around it, on hexagons six, on points those joined by a line, and on a square of points the diagonal ones too."
+Orthogonal = "The places across a side of the cell, or joined to the point by a line."
+Diagonal = "The places at a corner. On a square board the four slanted ones, on hexagons the six places behind two neighbours."
+OffDiagonal = "Places that touch only at a corner and lie neither across a side nor straight across the corner, as on triangles."
+SameLayer = "Every neighbour on the same layer of a board of balls on balls."
+Upward = "The places in the layer above that rest on this one."
+Downward = "The places in the layer below that carry this one."
+Rotational = "On round boards CW, CCW, In and Out together."
+CW = "Clockwise along the ring of a round board."
+CCW = "Counterclockwise along the ring of a round board."
+In = "To the next ring inwards."
+Out = "To the next ring outwards."
+Axial = "No board has it: it gives nothing."
+Angled = "No board has it: it gives nothing."
+Base = "No board has it: it gives nothing."
+Support = "No board has it: it gives nothing."
+["game.util.directions.RelativeDirection"]
+text = "Directions as a piece sees them. They depend on the way that the piece faces, which is the direction in (piece \"Pawn\" P1 N ...) or that of its player, and N without either."
+notes = ["Forward and Backward give nothing where the board has no such direction. On (hex 5) that is so for a piece that faces N, because N is no neighbour there: use Forwards, FL and FR, let it face E or NNE, or turn the board with (rotate 90 (hex 5)).", "BL and BR are named as if the piece had turned round: for a piece that faces N, BL is SE and BR is SW."]
+["game.util.directions.RelativeDirection".words]
+Forward = "Straight ahead."
+Backward = "Straight back."
+Rightward = "To the right."
+Leftward = "To the left."
+Forwards = "All directions that go ahead: straight and slanted."
+Backwards = "All directions that go back."
+Rightwards = "All directions that go to the right."
+Leftwards = "All directions that go to the left."
+FL = "Ahead and to the left: the next direction left of straight ahead."
+FR = "Ahead and to the right."
+BL = "Back and to the side that is on the right of the piece: SE for a piece that faces N."
+BR = "Back and to the side that is on the left of the piece: SW for a piece that faces N."
+FLL = "The same as FL."
+FLLL = "The same as FL."
+FRR = "The same as FR."
+FRRR = "The same as FR."
+BLL = "The same as BL."
+BLLL = "The same as BL."
+BRR = "The same as BR."
+BRRR = "The same as BR."
+SameDirection = "The direction in which the piece has just moved."
+OppositeDirection = "The opposite of the direction in which the piece has just moved."
+["game.util.directions.CompassDirection"]
+text = "The directions of a compass, for players, pieces and sides of the board."
+["game.util.directions.CompassDirection".words]
+N = "North: up the page."
+NNE = "Between N and NE."
+NE = "North east."
+ENE = "Between NE and E."
+E = "East: to the right."
+ESE = "Between E and SE."
+SE = "South east."
+SSE = "Between SE and S."
+S = "South: down the page."
+SSW = "Between S and SW."
+SW = "South west."
+WSW = "Between SW and W."
+W = "West: to the left."
+WNW = "Between W and NW."
+NW = "North west."
+NNW = "Between NW and N."
+["game.functions.graph.generators.basis.tiling.TilingType"]
+text = "Tilings with more than one shape of tile. The digits are the shapes that meet in a corner."
+["game.functions.graph.generators.basis.tiling.TilingType".words]
+T31212 = "Triangles between shapes with twelve sides."
+T3464 = "Hexagons, squares and triangles, as in Kensington."
+T488 = "Octagons with squares between them."
+T33434 = "Squares and pairs of triangles."
+T33336 = "Hexagons with triangles around them."
+T33344 = "Rows of squares and rows of triangles in turn."
+T3636 = "Hexagons and triangles."
+T4612 = "Squares, hexagons and shapes with twelve sides."
+T333333_33434 = "Triangles, with squares between some of them."

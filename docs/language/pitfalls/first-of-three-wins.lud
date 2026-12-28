@@ -1,0 +1,25 @@
+// The first of three or more players who wins
+//
+// Group: Endings
+// With three or more players a win takes only the winner out, and the others play on for the next
+// place. If a rulebook ends the game with the first win, let all others lose in that moment.
+
+(game "First Of Three"
+    (players 3)
+    (equipment {
+        (board (square 3))
+        (piece "Pawn" Each (move Step N (to if:(is Empty (to)))))
+    })
+    (rules
+        (start { (place "Pawn1" {"A1"}) (place "Pawn2" {"B1"}) (place "Pawn3" {"C1"}) })
+        (play (forEach Piece))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(forEach Player if:(and (> (count Pieces in:(sites Top)) 0) (= 0 (count Pieces Player in:(sites Top)))) (result Player Loss))> "As it should be.")**
+        (item "Wrong" <(forEach Player if:(is In (where "Pawn" Player) (sites Top)) (result Player Win))> "As it is often written.")
+    }
+)

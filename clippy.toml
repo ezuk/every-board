@@ -1,0 +1,22 @@
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+# Board numbering depends on these results, so every platform must use the bundled versions.
+disallowed-methods = [
+  { path = "f64::sin", reason = "use ludii_core::maths" },
+  { path = "f64::cos", reason = "use ludii_core::maths" },
+  { path = "f64::tan", reason = "use ludii_core::maths" },
+  { path = "f64::atan", reason = "use ludii_core::maths" },
+  { path = "f64::atan2", reason = "use ludii_core::maths" },
+  { path = "f64::acos", reason = "use ludii_core::maths" },
+  { path = "f64::asin", reason = "use ludii_core::maths" },
+  { path = "f64::sin_cos", reason = "use ludii_core::maths" },
+  { path = "f64::powf", reason = "use ludii_core::maths" },
+  { path = "f64::hypot", reason = "use ludii_core::maths" },
+  { path = "f64::exp", reason = "use ludii_core::maths" },
+  { path = "f64::ln", reason = "use ludii_core::maths" },
+  { path = "f32::sin", reason = "use ludii_core::maths" },
+  { path = "f32::cos", reason = "use ludii_core::maths" },
+  { path = "f32::sin_cos", reason = "use ludii_core::maths" },
+  { path = "f32::atan2", reason = "use ludii_core::maths" },
+  { path = "f32::powf", reason = "use ludii_core::maths" },
+]

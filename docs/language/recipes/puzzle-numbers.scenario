@@ -1,0 +1,17 @@
+scenario 1 and 2 Numbers from 1 to 4, not twice in a row, a column or a block
+  expect legal A1=1, D4=2, D4=4
+  expect illegal A1=5
+  answer A1=1
+  expect illegal A2=1
+  expect illegal D1=1
+  expect illegal B2=1
+
+scenario 3 The pair adds up to 3
+  answer A1=1
+  expect illegal B1=4
+
+scenario 4 The solution
+  answer A1=1 B1=2 D1=4 A2=3 B2=4 C2=2 B3=1 C3=4 D3=3 A4=4 C4=1
+  expect going
+  answer D4=2
+  expect winner P1

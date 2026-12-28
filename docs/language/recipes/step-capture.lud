@@ -1,0 +1,37 @@
+// Step forward, capture by moving onto, reach the far row
+//
+// Words: moves one space, straight or diagonally ahead, captures by replacement, reaches the far row
+// Rules:
+// 1. Each player starts with pawns on the two rows nearest to them.
+// 2. A pawn moves one square ahead, straight or diagonally, to an empty square.
+// 3. A pawn captures by moving diagonally ahead onto an enemy. It never captures straight ahead.
+// 4. Whoever brings a pawn to the far row wins.
+// 5. A player without pawns loses.
+// Note: Ahead needs a direction for each player: (player N), (player S). Every (to ...) needs its
+// condition, else a pawn walks onto its own friends.
+
+(game "Pawn Race"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 6))
+        (piece "Pawn" Each
+            (or
+                (move Step (directions {Forward FR FL}) (to if:(is Empty (to))))
+                (move Step (directions {FR FL}) (to if:(is Enemy (who at:(to))) (apply (remove (to)))))
+            )
+        )
+        (regions P1 (sites Top))
+        (regions P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "Pawn1" (expand (sites Bottom)))
+            (place "Pawn2" (expand (sites Top)))
+        })
+        (play (forEach Piece))
+        (end {
+            (if (is In (last To) (sites Mover)) (result Mover Win))
+            (if (no Pieces Next) (result Mover Win))
+        })
+    )
+)

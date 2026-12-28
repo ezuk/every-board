@@ -1,0 +1,22 @@
+// A line of different pieces of one player
+//
+// Group: Endings
+// Without a player (is Line ...) wants a row of the same kind of piece as the one that has just
+// moved. If all pieces of a player count, name the player.
+
+(game "Lines Of Several Kinds"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Disc" Each) (piece "Cross" Each) })
+    (rules
+        (start { (place "Disc1" {"A1"}) (place "Cross1" {"B1"}) })
+        (play (move Add (piece (id "Disc" Mover)) (to (sites Empty))))
+        (end (if <Text:rule> (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(is Line 3 Mover)> "As it should be.")**
+        (item "Wrong" <(is Line 3)> "As it is often written.")
+    }
+)

@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "request": 13,
+  "result": {
+    "about": {
+      "aliases": [],
+      "author": "",
+      "credit": "",
+      "date": "",
+      "description": "",
+      "origin": "",
+      "publisher": "",
+      "rules": "",
+      "sources": []
+    },
+    "is": "page",
+    "name": "Scoring",
+    "options": [
+      {
+        "chosen": 1,
+        "heading": "Board",
+        "items": [
+          {
+            "description": "A small board",
+            "id": "Board/Small",
+            "label": "Small"
+          },
+          {
+            "description": "A large board",
+            "id": "Board/Large",
+            "label": "Large"
+          }
+        ]
+      }
+    ],
+    "players": 2,
+    "ruleset": 1,
+    "rulesets": [
+      {
+        "name": "Quick",
+        "number": 0
+      },
+      {
+        "name": "Long",
+        "number": 1
+      }
+    ],
+    "text": "(game \"Scoring\" (players 2)\n    (equipment {(board (square <Size>)) (piece \"Disc\" Each)})\n    (rules (start (set Score Each 3)) (play (move Add (to (sites Empty)) (then (addScore Mover 2))))\n        (end (if (is Full) (byScore)))))\n    (option \"Board\" <Size> args:{ <size> } {\n        (item \"Small\" <3> \"A small board\")* (item \"Large\" <5> \"A large board\") })\n    (rulesets { (ruleset \"Ruleset/Quick\" {\"Board/Small\"}) (ruleset \"Ruleset/Long\" {\"Board/Large\"}) })\n    (metadata (graphics (show Score Always scoreSuffix:\"Gold\")))"
+  },
+  "v": 1
+}

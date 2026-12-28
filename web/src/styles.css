@@ -1,0 +1,1964 @@
+/* Two looks: Studio by day and Lamplight by night. `docs/APPS.md` lists the colours. */
+
+@font-face {
+  font-family: 'Day';
+  src: url('@fontsource-variable/instrument-sans/files/instrument-sans-latin-ext-wght-normal.woff2')
+    format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face {
+  font-family: 'Day';
+  src: url('@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2')
+    format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+2122, U+2190-2193, U+2212;
+}
+@font-face {
+  font-family: 'Night';
+  src: url('@fontsource-variable/figtree/files/figtree-latin-ext-wght-normal.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+  unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face {
+  font-family: 'Night';
+  src: url('@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+2122, U+2190-2193, U+2212;
+}
+@font-face {
+  font-family: 'Night Title';
+  src: url('@fontsource/gloock/files/gloock-latin-ext-400-normal.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0100-02FF, U+1E00-1EFF;
+}
+@font-face {
+  font-family: 'Night Title';
+  src: url('@fontsource/gloock/files/gloock-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+2212;
+}
+
+:root {
+  --page: #ffffff;
+  --sheet: #ffffff;
+  --ink: #2b2140;
+  --quiet: #655b7b;
+  --line: #2b21401f;
+  --soft: #f3f1f5;
+  --act: #2b2140;
+  --on-act: #ffffff;
+  --glass: #ffffffb8;
+  --picked: #2b2140;
+  --danger: #b3261e;
+  --bare: #ffffff;
+  --shade: #2b2140;
+  --title: 'Day', system-ui, sans-serif;
+  --heavy: 700;
+  --role-target: #2b2140;
+  --role-selected: #ffc43a;
+  --role-recent: #ffd23f99;
+  --role-taken: #e2341d;
+  --role-edge: #ffffffe6;
+  --role-danger: #b3261e;
+  --role-label: #655b7b;
+  --small: 0.875rem;
+  --large: 1.3125rem;
+  --huge: 1.75rem;
+  --round: 1.625rem;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --page: #260f20;
+  --sheet: #3a1a30;
+  --ink: #f4e3d3;
+  --quiet: #cdb3a9;
+  --line: #ffffff24;
+  --soft: #ffffff14;
+  --act: #ff9b85;
+  --on-act: #2b0e1c;
+  --glass: #ffffff14;
+  --picked: #ff9b85;
+  --danger: #ffa59b;
+  --bare: #b98a5c;
+  --shade: #0a0208;
+  --title: 'Night Title', Georgia, serif;
+  --heavy: 400;
+  --role-target: #ff9b85;
+  --role-selected: #ffd9a0;
+  --role-recent: #ff9b8566;
+  --role-taken: #ff6a52;
+  --role-edge: #2a1210e6;
+  --role-danger: #ff8a7a;
+  --role-label: #cdb3a9;
+  color-scheme: dark;
+}
+
+/* Until the page has read what the player wants. */
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+    --page: #260f20;
+  }
+}
+
+/* The ground of each world, from the top to the bottom, and the edge of its boards. */
+[data-world='coral'] {
+  --from: #ffc2ab;
+  --to: #f99c83;
+  --side: #b9482f;
+}
+[data-world='pink'] {
+  --from: #f9cfe2;
+  --to: #f1a9c9;
+  --side: #a23b6b;
+}
+[data-world='brick'] {
+  --from: #fac9c3;
+  --to: #f0a29c;
+  --side: #9c3a3e;
+}
+[data-world='steel'] {
+  --from: #cfe2eb;
+  --to: #a3c4d4;
+  --side: #3b6b82;
+}
+[data-world='teal'] {
+  --from: #c6eae4;
+  --to: #92d2c9;
+  --side: #22756e;
+}
+[data-world='amber'] {
+  --from: #ffdf9e;
+  --to: #f9c25e;
+  --side: #a8621a;
+}
+[data-world='lilac'] {
+  --from: #ddd4fa;
+  --to: #bbabf0;
+  --side: #634bab;
+}
+[data-world='clay'] {
+  --from: #f9cfb1;
+  --to: #f0aa80;
+  --side: #9c4f26;
+}
+[data-world='sun'] {
+  --from: #ffe996;
+  --to: #ffd450;
+  --side: #94700f;
+}
+[data-world='sky'] {
+  --from: #c9e4fa;
+  --to: #98c9f1;
+  --side: #2c669f;
+}
+[data-world='mint'] {
+  --from: #c6eedc;
+  --to: #92daba;
+  --side: #2a7a55;
+}
+[data-world='leaf'] {
+  --from: #ddefb9;
+  --to: #bbdd84;
+  --side: #567a25;
+}
+[data-world='iris'] {
+  --from: #d3d7fa;
+  --to: #abb3f2;
+  --side: #474ea6;
+}
+
+[data-theme='dark'] [data-world] {
+  --side: #2d120c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page);
+  color: var(--ink);
+  font-family: 'Day', system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+[data-theme='dark'] {
+  font-family: 'Night', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+/* Lamplight falls on the table from above. */
+[data-theme='dark'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    110% 70% at 62% 12%,
+    #6b2a48 0,
+    #421a33 42%,
+    #260f20 78%,
+    #1c0a18 100%
+  );
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+h1 {
+  font-family: var(--title);
+  font-weight: var(--heavy);
+  font-size: var(--huge);
+  letter-spacing: -0.035em;
+}
+h2 {
+  font-size: var(--large);
+}
+h3 {
+  font-size: 1.0625rem;
+}
+
+[data-theme='dark'] :is(h1, h2, h3) {
+  font-family: var(--title);
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+
+p {
+  margin: 0;
+}
+
+.quiet,
+.count {
+  color: var(--quiet);
+  font-size: var(--small);
+}
+
+.text {
+  white-space: pre-line;
+}
+
+.danger-text {
+  color: var(--danger);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea,
+.button {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+.button,
+select {
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 1.375rem;
+  background: var(--soft);
+  font-weight: 600;
+}
+
+button,
+.button,
+.round {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  /* Quick presses are presses, never a zoom of the page. */
+  touch-action: manipulation;
+  transition:
+    transform 0.15s,
+    background-color 0.15s;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+button.main,
+.button.main {
+  background: var(--act);
+  color: var(--on-act);
+  font-weight: 650;
+}
+
+[data-theme='dark'] :is(button, .button).main {
+  background: linear-gradient(#ffb5a0, #ff8f78);
+  box-shadow: inset 0 1px 0 #ffffff80;
+}
+
+button.plain,
+.button.plain {
+  background: none;
+  padding-inline: 0.5rem;
+}
+
+button.danger {
+  box-shadow: inset 0 0 0 2px var(--danger);
+  background: none;
+  color: var(--danger);
+}
+
+.round {
+  flex: none;
+  /* It leaves room for the words beside it even in very large text. */
+  width: min(2.75rem, 60px);
+  height: min(2.75rem, 60px);
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--soft);
+}
+
+@media (hover: hover) {
+  :is(button, .round):not(.main, :disabled):hover {
+    background-color: color-mix(in srgb, var(--ink) 12%, transparent);
+  }
+}
+
+.icon {
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon.sign-play {
+  width: 1.125rem;
+  height: 1.125rem;
+  fill: currentColor;
+}
+
+.icon.sign-more {
+  stroke-width: 3.6;
+}
+
+select,
+textarea,
+.search {
+  max-width: 100%;
+}
+
+/* WebKit keeps its own low menus unless the look is taken over, arrow and all. */
+select {
+  appearance: none;
+  padding: 0.5rem 2.25rem 0.5rem 1.125rem;
+  background:
+    linear-gradient(45deg, transparent 50%, currentColor 50%) right 1.3rem center / 0.35rem 0.35rem
+      no-repeat,
+    linear-gradient(135deg, currentColor 50%, transparent 50%) right 0.95rem center / 0.35rem
+      0.35rem no-repeat,
+    var(--soft);
+  text-overflow: ellipsis;
+}
+
+option {
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--soft);
+  font-family: ui-monospace, monospace;
+  font-size: var(--small);
+}
+
+/* What a player writes about a problem is ordinary text. */
+.words {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.words textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.sheet details pre {
+  max-height: 40dvh;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: var(--small);
+}
+
+.switch {
+  appearance: none;
+  flex: none;
+  width: 3.25rem;
+  height: 2rem;
+  margin: 0;
+  border-radius: 1rem;
+  background: radial-gradient(circle at 1rem 50%, var(--page) 0.75rem, transparent 0.8rem)
+    var(--quiet);
+  cursor: pointer;
+  transition: background-position 0.15s;
+}
+
+.switch:checked {
+  background: radial-gradient(circle at 2.25rem 50%, var(--on-act) 0.75rem, transparent 0.8rem)
+    var(--act);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.button:focus-within {
+  outline: 3px solid var(--ink);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.bar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+pre {
+  margin: 0;
+  overflow: auto;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: var(--soft);
+  font-size: var(--small);
+  white-space: pre-wrap;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+svg text {
+  font-family: system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.finishes {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.finishes pattern path {
+  fill: none;
+  stroke: #2a0e06;
+}
+
+/* Boards. Each is a slab with an edge in the darkest colour of its world. */
+
+/* Two drawings on top of each other: the board, and all that is on it. */
+.panel {
+  position: relative;
+}
+
+.base {
+  position: absolute;
+  inset: 0;
+}
+
+.base + svg {
+  position: relative;
+}
+
+.ground {
+  fill: transparent;
+}
+
+/* Pieces on a board that lies on a table may stand out past its far edge. */
+.leaning svg {
+  overflow: visible;
+}
+
+.slab {
+  --edge: var(--side, #655b7b);
+  filter: drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 2px 0 var(--edge))
+    drop-shadow(0 4px 0 var(--edge)) drop-shadow(0 6px 0 var(--edge))
+    drop-shadow(0 18px 16px color-mix(in srgb, var(--edge) 50%, transparent));
+}
+
+[data-theme='dark'] .slab {
+  filter: drop-shadow(0 1px 0 #ffffff2e) drop-shadow(0 2px 0 var(--edge))
+    drop-shadow(0 4px 0 var(--edge)) drop-shadow(0 6px 0 #1d0a07) drop-shadow(0 22px 18px #0a0208b0);
+}
+
+.lying {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.leaning {
+  position: relative;
+  width: min(100cqw / var(--across), 100cqh / var(--down));
+  transform: perspective(1700px) rotateX(var(--lean)) rotateZ(var(--turn));
+}
+
+/* Library */
+
+.library,
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem max(1.25rem, env(safe-area-inset-right)) 4rem
+    max(1.25rem, env(safe-area-inset-left));
+}
+
+.library {
+  max-width: 100rem;
+  margin: 0 auto;
+}
+
+.settings {
+  max-width: 38rem;
+  margin: 0 auto;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.settings > button {
+  align-self: flex-start;
+}
+
+.settings h2 {
+  margin-top: 1.5rem;
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem 0.75rem;
+}
+
+.masthead > :is(.search, .own) {
+  grid-column: 1 / -1;
+}
+
+.masthead > .round {
+  grid-area: 1 / 2;
+}
+
+.masthead h1 {
+  font-size: min(2.125rem, 13vw);
+}
+
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search > .icon {
+  position: absolute;
+  left: 1.125rem;
+  color: var(--quiet);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 1rem 0.5rem 3rem;
+  border: 0;
+  border-radius: 1.5rem;
+  background: var(--soft);
+  appearance: none;
+}
+
+.search input::placeholder {
+  color: var(--quiet);
+  opacity: 1;
+}
+
+.own {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.own > button {
+  flex: 1 0 auto;
+  max-width: 100%;
+  padding-inline: 0.75rem;
+}
+
+@media (min-width: 900px) {
+  .library {
+    padding: 1.5rem 2.5rem 5rem;
+    gap: 1.75rem;
+  }
+
+  .masthead {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    gap: 0.75rem;
+  }
+
+  .masthead > :is(.search, .own, .round) {
+    grid-area: auto;
+  }
+
+  .search {
+    justify-self: center;
+    width: min(100%, 28rem);
+  }
+}
+
+.heroes {
+  display: grid;
+  gap: 1rem;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: linear-gradient(160deg, var(--from), var(--to));
+  container-type: inline-size;
+  text-decoration: none;
+}
+
+/* The board lies above the words, so that a long name never runs over it. */
+.hero .thumbnail {
+  position: relative;
+  flex: 1 0 auto;
+  height: 12.25rem;
+  margin: 0.5rem 1rem 0;
+}
+
+/* Not positioned, so that what reaches over the whole card does so. */
+.words-on {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 1.75rem 1.375rem 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.words-on :is(h2, strong) {
+  margin: 0.125rem 0 0.25rem;
+  max-width: 100%;
+  font-family: var(--title);
+  font-weight: var(--heavy);
+  font-size: min(var(--size, 2.25rem), var(--room, 150cqw) / var(--letters));
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.words-on h2 a {
+  text-decoration: none;
+}
+
+/* The whole card is the link, or the button, board and all. */
+.words-on :is(h2 a, button)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* A button that shrinks when pressed would take its reach along. */
+.words-on button:active:not(:disabled) {
+  transform: none;
+}
+
+.words-on .main {
+  max-width: 100%;
+  margin-top: 0.75rem;
+  min-height: 3.25rem;
+  border-radius: 1.625rem;
+  padding-inline: 1.375rem 1.625rem;
+  font-size: 1.0625rem;
+}
+
+/* Room for the round button beside the name. */
+.small .words-on {
+  --room: 118cqw;
+
+  padding-right: 5rem;
+}
+
+.hero .round {
+  position: absolute;
+  right: 1.125rem;
+  bottom: 1.125rem;
+  z-index: 2;
+  background: var(--glass);
+}
+
+@media (min-width: 700px) {
+  .heroes {
+    grid-template-columns: 1.7fr 1fr;
+  }
+
+  .hero {
+    min-height: 22rem;
+  }
+
+  .words-on {
+    padding: 1.5rem 2rem 1.75rem;
+  }
+
+  /* In the wide card the board lies beside the words. */
+  .hero:not(.small) .thumbnail {
+    position: absolute;
+    inset: -8% -6% -6% 36%;
+    height: auto;
+    margin: 0;
+  }
+
+  .hero:not(.small) .words-on {
+    --size: 4rem;
+    --room: 62cqw;
+
+    flex: 1;
+    max-width: 48%;
+    padding: 2rem 0 2rem 2rem;
+  }
+}
+
+/* By night there are no cards. Boards lie in the light of the lamp. */
+[data-theme='dark'] .hero {
+  overflow: visible;
+  background: none;
+}
+
+[data-theme='dark'] .hero .thumbnail::before,
+[data-theme='dark'] .preview::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(closest-side, #ffb79a4d, #ff9b851c 55%, transparent);
+}
+
+[data-theme='dark'] .words-on {
+  text-shadow: 0 1px 12px #260f20;
+}
+
+[data-theme='dark'] .words-on :is(h2, strong) {
+  letter-spacing: -0.01em;
+}
+
+[data-theme='dark'] .words-on {
+  --size: 2.5rem;
+}
+
+.words-on .main {
+  text-shadow: none;
+}
+
+@media (min-width: 700px) {
+  [data-theme='dark'] .hero:not(.small) .words-on {
+    --size: 5.5rem;
+    --room: 66cqw;
+  }
+
+  [data-theme='dark'] .hero:not(.small) .thumbnail {
+    inset: 0 0 0 40%;
+  }
+}
+
+.continue ul,
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.continue {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.continue ul {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(7.5rem, 9rem);
+  gap: 0.875rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+/* The kinds share a row that can be pushed on a phone. */
+.kinds {
+  display: flex;
+  gap: 0.5rem;
+  margin-inline: -1.25rem;
+  padding: 0.25rem 1.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.kinds > * {
+  flex: none;
+}
+
+.kinds [aria-pressed='true'],
+.kinds select.on {
+  background-color: var(--act);
+  color: var(--on-act);
+}
+
+@media (min-width: 900px) {
+  .kinds {
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+section > :is(h2, .heading) {
+  margin-bottom: 1rem;
+}
+
+.cards {
+  display: grid;
+  /* Two columns fit on the smallest phone. */
+  grid-template-columns: repeat(auto-fill, minmax(min(8.5rem, 100%), 1fr));
+  gap: 1.375rem 0.875rem;
+}
+
+@media (min-width: 600px) {
+  .cards {
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: 1.75rem 1.25rem;
+  }
+}
+
+.cards li {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 14rem;
+}
+
+.cards a,
+.continue li a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: var(--round);
+  text-decoration: none;
+}
+
+.thumbnail {
+  display: block;
+}
+
+.cards .thumbnail,
+.continue li .thumbnail {
+  aspect-ratio: 1;
+  /* A tall board must not make its card taller. */
+  min-height: 0;
+  overflow: hidden;
+  margin-bottom: 0.625rem;
+  padding: 12%;
+  border-radius: var(--round);
+  background: linear-gradient(160deg, var(--from), var(--to));
+}
+
+:is(.cards, .continue li) .thumbnail > svg {
+  overflow: visible;
+  filter: drop-shadow(0 3px 0 var(--side))
+    drop-shadow(0 8px 8px color-mix(in srgb, var(--side) 45%, transparent));
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.3, 1.2);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cards a:hover .thumbnail > svg {
+    transform: translateY(-4px) rotate(-3deg) scale(1.03);
+  }
+}
+
+[data-theme='dark'] :is(.cards, .continue li) .thumbnail {
+  padding: 7%;
+  background: radial-gradient(closest-side, #ffb79a2e, transparent);
+  overflow: visible;
+}
+
+[data-theme='dark'] :is(.cards, .continue li) .thumbnail > svg {
+  filter: drop-shadow(0 1px 0 #ffffff2e) drop-shadow(0 4px 0 #1d0a07)
+    drop-shadow(0 10px 9px #0a0208b0);
+}
+
+.name {
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+[data-theme='dark'] .cards a {
+  text-align: center;
+}
+
+[data-theme='dark'] .name {
+  font-family: var(--title);
+  font-weight: 400;
+  font-size: 1.1875rem;
+  letter-spacing: 0;
+}
+
+/* Game page */
+
+.page {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  overflow-y: auto;
+  background: var(--sheet);
+}
+
+[data-theme='dark'] .page {
+  background: radial-gradient(120% 26rem at 50% 8rem, #6b2a48 0, #421a33 60%, #2c1225 100%);
+}
+
+.leave {
+  position: fixed;
+  top: max(1rem, env(safe-area-inset-top));
+  margin-left: 1rem;
+  z-index: 3;
+  background: var(--glass);
+  backdrop-filter: blur(8px);
+}
+
+.about {
+  background: linear-gradient(160deg, var(--from, var(--soft)), var(--to, var(--soft)) 26rem);
+}
+
+[data-theme='dark'] .about {
+  background: none;
+}
+
+.preview {
+  position: relative;
+  height: min(23rem, 46dvh);
+}
+
+.preview .thumbnail,
+.preview > .lying {
+  position: absolute;
+  inset: 1.5rem 1.25rem 2.25rem;
+  height: auto;
+}
+
+.details {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+  min-height: 60dvh;
+  padding: 1.625rem 1.5rem 4rem;
+  border-radius: 2.125rem 2.125rem 0 0;
+  background: var(--sheet);
+}
+
+.details:first-child {
+  min-height: 100dvh;
+  padding-top: 5rem;
+  border-radius: 0;
+}
+
+[data-theme='dark'] .details {
+  background: none;
+  padding-top: 0.5rem;
+}
+
+.details > header {
+  display: grid;
+  gap: 0.5rem;
+  container-type: inline-size;
+}
+
+.details > header h2 {
+  font-family: var(--title);
+  font-weight: var(--heavy);
+  font-size: min(var(--size, 2.375rem), 172cqw / var(--letters));
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+[data-theme='dark'] .details > header {
+  text-align: center;
+}
+
+[data-theme='dark'] .details > header h2 {
+  --size: 2.875rem;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 900px) {
+  .page {
+    left: auto;
+    width: 29rem;
+    box-shadow: 0 0 5rem -1rem color-mix(in srgb, var(--shade) 45%, transparent);
+  }
+
+  .shelf.beside {
+    margin-right: 29rem;
+  }
+}
+
+.ways {
+  display: flex;
+  padding: 0.3125rem;
+  border-radius: 1.25rem;
+  background: var(--soft);
+}
+
+.ways button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-inline: 0.375rem;
+  border-radius: 1rem;
+  background: none;
+}
+
+.ways [aria-pressed='true'] {
+  background: var(--sheet);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--shade) 16%, transparent);
+}
+
+[data-theme='dark'] .ways [aria-pressed='true'] {
+  background: #ffffff2b;
+}
+
+.play {
+  position: sticky;
+  top: max(1rem, env(safe-area-inset-top));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 2;
+  /* Room for the way back when both are at the top. */
+  margin-left: 0;
+}
+
+.play > button {
+  width: 100%;
+  min-height: 3.75rem;
+  border-radius: 1.875rem;
+  font-size: 1.1875rem;
+}
+
+.play > button:disabled {
+  opacity: 1;
+  color: color-mix(in srgb, var(--on-act) 60%, transparent);
+}
+
+.waiting {
+  margin-top: -0.5rem;
+  text-align: center;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 650;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+}
+
+.row > span {
+  flex: 1 1 4.5rem;
+}
+
+.row > .wide {
+  flex-basis: 100%;
+}
+
+dl,
+dd {
+  margin: 0;
+}
+
+dl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+summary {
+  min-height: 2.75rem;
+  align-content: center;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.problem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.125rem;
+  border-radius: 1.25rem;
+  background: color-mix(in srgb, var(--danger) 9%, var(--sheet));
+  text-align: left;
+}
+
+.problem h3 {
+  color: var(--danger);
+}
+
+.problem > button,
+.problem > .button {
+  align-self: flex-start;
+}
+
+/* Table */
+
+.table {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto auto minmax(15rem, 1fr) auto auto auto auto auto;
+  grid-template-areas: 'head' 'others' 'othersh' 'board' 'shared' 'mineh' 'mine' 'talk' 'controls';
+  gap: 0.5rem;
+  /* With many hands each is lower, so that all of them and the board fit on a phone. */
+  --tallest-hand: min(16dvh, max(2.75rem, (100dvh - 36rem) / var(--hands, 1)));
+  --below: max(0.75rem, env(safe-area-inset-bottom));
+  --quiet: color-mix(in srgb, #2b2140 80%, var(--to));
+  --under: var(--to);
+  /* A table with many players or trays grows past the screen, and the page scrolls. */
+  min-height: 100dvh;
+  padding: max(0.625rem, env(safe-area-inset-top)) max(0.875rem, env(safe-area-inset-right)) 0
+    max(0.875rem, env(safe-area-inset-left));
+  background: linear-gradient(var(--from), var(--to) 72%);
+}
+
+[data-theme='dark'] .table {
+  --quiet: #d9c2b6;
+  --under: #2a1123;
+  background: radial-gradient(120% 60% at 50% 34%, #7a3150 0, #4a1d38 42%, #2a1123 72%);
+}
+
+/* With nothing beside the board, the players sit right at its edges. */
+@media (orientation: portrait) and (max-width: 899px) {
+  .table.only {
+    grid-template-rows:
+      auto minmax(0, 1fr) auto
+      minmax(15rem, min(var(--tall) * (100vw - 1.75rem), 100dvh - 23rem))
+      auto minmax(0, 1fr) auto auto;
+    grid-template-areas: 'head' '.' 'others' 'board' 'mine' '.' 'talk' 'controls';
+  }
+}
+
+.head {
+  grid-area: head;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+  min-width: 0;
+}
+
+.head h1 {
+  /* A long name, or large text, puts the name on a line of its own. */
+  flex: 1 1 min(4.5rem, 25vw);
+  min-width: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.table .head h1 {
+  font-size: var(--large);
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+[data-theme='dark'] .table .head h1 {
+  font-size: 1.5rem;
+  letter-spacing: 0;
+}
+
+.table .head :is(.round, button) {
+  background: var(--glass);
+}
+
+.players {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 0.375rem;
+  max-height: 8rem;
+  /* Room for the shadow. */
+  margin: 0 -0.75rem -0.75rem;
+  padding: 0 0.75rem 0.75rem;
+  overflow-y: auto;
+}
+
+/* Three beside each other on a phone. */
+.players.crowd .player {
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem 0.25rem 0.25rem;
+  font-size: var(--small);
+}
+
+.players.crowd :is(.swatch, .token) {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.players.others {
+  grid-area: others;
+}
+.players.mine {
+  grid-area: mine;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  min-width: 0;
+  padding: 0.3125rem 1rem 0.3125rem 0.3125rem;
+  border-radius: 1.375rem;
+  background: color-mix(in srgb, var(--glass) 55%, transparent);
+  font-weight: 600;
+}
+
+.player.active {
+  background: #ffffff;
+  box-shadow: 0 6px 16px -8px var(--side);
+}
+
+[data-theme='dark'] .player.active {
+  background: #ffffff2e;
+  box-shadow: inset 0 0 0 1.5px var(--act);
+}
+
+.player.active .who {
+  font-weight: 700;
+}
+
+/* Light falls on the disc as on the pieces. */
+.swatch {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background-image: radial-gradient(circle at 36% 28%, #ffffff66, transparent 52%, #1b133038);
+  box-shadow: 0 2px 4px #2b214059;
+  flex: none;
+}
+
+.list .swatch {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.token {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background: var(--bare);
+  flex: none;
+}
+
+.score {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.hands {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.hands:empty {
+  display: none;
+}
+
+.hands.others {
+  grid-area: othersh;
+}
+.hands.shared {
+  grid-area: shared;
+}
+.hands.mine {
+  grid-area: mineh;
+}
+
+/* Large enough for a finger if the width allows. A place is about 17 units wide. */
+.hand {
+  position: relative;
+  width: min(
+    100%,
+    calc(var(--units) * min(0.3rem, 0.54dvh)),
+    calc(var(--ratio) * var(--tallest-hand))
+  );
+  min-width: min(100%, calc(var(--ratio) * 2.75rem));
+  touch-action: pan-y;
+}
+
+/* Touches are for the panel under the finger, never for a piece that slides across it. */
+.surface svg,
+.hand svg {
+  pointer-events: none;
+}
+
+.board {
+  grid-area: board;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 0.5rem;
+  overflow: visible;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.table .board .base {
+  filter: drop-shadow(0 2px 0 var(--side)) drop-shadow(0 4px 0 var(--side))
+    drop-shadow(0 16px 14px color-mix(in srgb, var(--side) 50%, transparent));
+}
+
+.table .hand .base {
+  filter: drop-shadow(0 2px 0 var(--side));
+}
+
+[data-theme='dark'] .table .board .base {
+  filter: drop-shadow(0 1px 0 #ffffff38) drop-shadow(0 2px 0 #2d120c) drop-shadow(0 4px 0 #1d0a07)
+    drop-shadow(0 20px 18px #0a0208cc);
+}
+
+.table .pieces {
+  filter: drop-shadow(0 0.8px 0.6px color-mix(in srgb, var(--shade) 45%, transparent));
+}
+
+.bare {
+  fill: var(--bare);
+}
+
+/* For screen readers: the places that can be used, where they are on the board. */
+.option {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  /* Clear of what stays at the bottom of the screen. */
+  scroll-margin: 2rem 0 11rem;
+}
+
+.cursor {
+  fill: none;
+  stroke: #1b1330;
+  stroke-width: 3px;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 2px #ffffff);
+}
+
+/* Whose turn it is, what there is to decide and the buttons stay in sight on a long table. */
+.talk {
+  grid-area: talk;
+  display: grid;
+  gap: 0.375rem;
+  position: sticky;
+  bottom: calc(4rem + var(--below));
+  /* With large text the choices scroll, so that the board stays in sight too. */
+  max-height: 45dvh;
+  overflow-y: auto;
+  background: linear-gradient(transparent, var(--under) 1.25rem);
+}
+
+.controls {
+  grid-area: controls;
+  display: flex;
+  position: sticky;
+  bottom: var(--below);
+  margin-bottom: var(--below);
+  padding: 0.25rem;
+  border-radius: 1.875rem;
+  background: #ffffff;
+  box-shadow: 0 14px 30px -14px var(--side);
+}
+
+[data-theme='dark'] .controls {
+  background: #4a2440;
+  box-shadow:
+    inset 0 0 0 1px #ffffff14,
+    0 14px 30px -14px #000000;
+}
+
+.controls button {
+  flex: 1;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+  min-height: 3.25rem;
+  padding: 0.25rem;
+  border-radius: 1.625rem;
+  background: none;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+.say {
+  text-align: center;
+  min-height: 2.75rem;
+}
+
+.status {
+  font-family: var(--title);
+  font-weight: var(--heavy);
+  font-size: var(--large);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme='dark'] .status {
+  font-size: 1.5rem;
+  letter-spacing: 0;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.choices ul {
+  list-style: none;
+  margin: 0;
+  padding: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.375rem;
+}
+
+.choices ul.many {
+  align-self: stretch;
+  /* Half a row shows that there is more. */
+  max-height: 8rem;
+  overflow-y: auto;
+}
+
+/* Short names share a row, and long ones have one each. */
+.many li {
+  flex: 1 1 auto;
+  max-width: 100%;
+}
+
+.many button {
+  width: 100%;
+}
+
+/* Room for the choices, so that the board stays where it is when they come and go. */
+@media (orientation: portrait) and (min-height: 640px) and (max-width: 899px) {
+  .choices {
+    min-height: max(3.125rem, var(--room, 0px));
+  }
+}
+
+/* The board on the left as high as the screen, everything else in a column that may be longer. */
+@media (orientation: landscape) and (min-width: 30rem), (min-width: 900px) {
+  .table {
+    --tallest-hand: 40dvh;
+    grid-template-columns: minmax(0, 1fr) clamp(14rem, calc(100vw - 100dvh - 2.5rem), 22rem);
+    grid-template-rows: repeat(7, auto) minmax(0, 1fr) auto;
+    grid-template-areas:
+      'board head'
+      'board others'
+      'board othersh'
+      'board shared'
+      'board mineh'
+      'board mine'
+      'board talk'
+      'board .'
+      'board controls';
+    column-gap: 1.5rem;
+  }
+
+  .board {
+    position: sticky;
+    top: 0.625rem;
+    height: calc(100dvh - 2rem);
+  }
+
+  .hands {
+    justify-content: flex-start;
+  }
+
+  .talk {
+    max-height: 65dvh;
+    background: none;
+  }
+
+  .say {
+    margin-top: 0.75rem;
+    text-align: left;
+  }
+
+  .status {
+    font-size: 1.625rem;
+    line-height: 1.15;
+  }
+
+  [data-theme='dark'] .status {
+    font-size: 2rem;
+  }
+
+  .players {
+    max-height: 30dvh;
+  }
+
+  .choices {
+    align-items: flex-start;
+  }
+
+  .choices ul {
+    justify-content: flex-start;
+  }
+
+  .choices ul.many {
+    max-height: 40dvh;
+  }
+}
+
+/* Sheets and whole screens with one message */
+
+.sheet {
+  width: min(32rem, 100%);
+  max-width: 100%;
+  max-height: 85dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 1.875rem;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: 0 2rem 5rem -1rem #1b133099;
+}
+
+.sheet::backdrop {
+  background: #1b133080;
+}
+
+@media (max-width: 599px) {
+  .sheet {
+    margin: auto 0 0;
+    border-radius: 1.875rem 1.875rem 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet {
+    animation: rise 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  @keyframes rise {
+    from {
+      transform: translateY(2.5rem);
+    }
+  }
+}
+
+.sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1.25rem 1.375rem max(1.375rem, env(safe-area-inset-bottom));
+}
+
+.sheet-body > .bar-top h2 {
+  font-size: 1.5rem;
+}
+
+/* What to say in place of a list, and what to do about it */
+.aside {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Quiet rows that can be chosen */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list button {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+  font-weight: 600;
+  text-align: left;
+}
+
+.list > :last-child button,
+.list > button:last-child {
+  border-bottom: 0;
+}
+
+.list .count {
+  flex: none;
+  min-width: 1.5rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.list .what {
+  min-width: 0;
+}
+
+/* The board leaves room for the title and the button. */
+.earlier {
+  height: min(24rem, 85dvh - 10rem);
+}
+
+.earlier-hands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.earlier-hands figure {
+  margin: 0;
+}
+
+.earlier-hands .panel {
+  max-width: 100%;
+  height: 2.5rem;
+}
+
+.notice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 100dvh;
+  padding: 1rem;
+  text-align: center;
+}
+
+.pass {
+  background: linear-gradient(160deg, var(--from), var(--to));
+}
+
+[data-theme='dark'] .pass {
+  background: none;
+}
+
+.notice .problem {
+  max-width: 36rem;
+}
+
+.slow {
+  position: fixed;
+  inset: 0.75rem 0.5rem auto;
+  margin: 0 auto;
+  width: fit-content;
+  max-width: calc(100% - 1rem);
+  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+  border: 0;
+  border-radius: 1.875rem;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: 0 1rem 3rem -1rem #1b133099;
+}
+
+.slow:popover-open {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.drop {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border: 3px dashed var(--act);
+  background: color-mix(in srgb, var(--page) 90%, transparent);
+  font-size: var(--large);
+  font-weight: 650;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+
+  button {
+    transition: none;
+  }
+}
+
+/* A tutorial's card takes the place of the status and the choices. */
+
+.coach {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.875rem 1rem 0.75rem;
+  border-radius: 1.5rem;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: 0 14px 30px -14px var(--side);
+}
+
+.coach .said {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.coach h2 {
+  font-size: var(--large);
+  line-height: 1.2;
+}
+
+.coach figure {
+  margin: 0;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--soft);
+  font-size: var(--small);
+}
+
+.coach blockquote {
+  margin: 0;
+}
+
+.coach .buttons > button {
+  flex: 1 1 8rem;
+}
+
+.coach footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  font-size: var(--small);
+}
+
+.goals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.goals li {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--quiet);
+}
+
+.goals li.done {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.goals .icon {
+  width: 1rem;
+  height: 1rem;
+  stroke-width: 2.4;
+}
+
+.coach footer button {
+  min-height: 2rem;
+  font-size: var(--small);
+}
+
+/* Without the row of buttons, the card sits at the foot of the screen. */
+.table.learning .talk {
+  bottom: var(--below);
+  padding-bottom: var(--below);
+}
+
+/* On a tall screen the board stays in sight as a whole, and a long card scrolls below it. */
+@media (orientation: portrait) and (max-width: 899px) {
+  .table.learning,
+  .table.learning.only {
+    grid-template-rows: repeat(7, max-content) minmax(12rem, 1fr);
+    grid-template-areas: 'head' 'others' 'othersh' 'board' 'shared' 'mineh' 'mine' 'talk';
+    height: 100dvh;
+  }
+
+  .table.learning .board {
+    height: min(var(--tall) * (100vw - 1.75rem), 48dvh - var(--hands) * 2rem);
+  }
+
+  .table.learning .talk {
+    position: static;
+    align-content: start;
+    min-height: 0;
+    max-height: none;
+    background: none;
+    scroll-padding-bottom: 4rem;
+  }
+
+  /* The way onwards can be reached without scrolling. */
+  .table.learning .coach .buttons {
+    position: sticky;
+    bottom: 0;
+    margin: 0 -0.25rem;
+    padding: 0.25rem;
+    background: var(--sheet);
+  }
+}
+
+@media (orientation: landscape) and (min-width: 30rem), (min-width: 900px) {
+  .table.learning .talk {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+.play {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.play > button {
+  flex: 1 1 7rem;
+  width: auto;
+  white-space: nowrap;
+}
+
+.play > button.learn {
+  flex-basis: 12rem;
+  padding-inline: 1.25rem;
+  background: var(--sheet);
+  box-shadow: inset 0 0 0 2px var(--act);
+}
+
+/* Said only of a step that takes a while. */
+.coach .working {
+  margin: 0;
+  animation: late 0.2s 0.5s both;
+}
+
+@keyframes late {
+  from {
+    opacity: 0;
+  }
+}

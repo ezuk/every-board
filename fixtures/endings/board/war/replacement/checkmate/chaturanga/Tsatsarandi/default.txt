@@ -1,0 +1,13 @@
+game=board/war/replacement/checkmate/chaturanga/Tsatsarandi
+choice=default
+rng=5,1,0,0,2,0,0,0
+setup=644daab7c029a9b9
+turn=16 13 0acf841f3c171e76
+turn=8 6 f84ebf4a214174f3
+turn=19 18 8286b3b1df7d7e1a
+turn=13 6 9daf9738795dc3d7
+turn=23 20 9298ddd4b2afe85c
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=5,1,0,0,2,0,0,0

@@ -1,0 +1,15 @@
+game=puzzle/planning/Tower of Hanoi
+choice=default
+rng=4,0,0,0,1,0,0,0
+setup=73fcd242044df825
+turn=2 1 b94837b6bec7a202
+turn=3 0 3c8e4fc1b6ea3fc0
+turn=3 2 dfdb5e336af27f16
+turn=3 0 fefd1760852dcc96
+turn=3 0 9afdd868d354b5bc
+turn=3 2 f21a42abcc27bb5e
+turn=3 1 fefd1760852dcc96
+winner=1
+endtype=NaturalEnd
+rankings=1
+rng_after=4,0,0,0,1,0,0,0

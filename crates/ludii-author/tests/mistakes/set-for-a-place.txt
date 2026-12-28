@@ -1,0 +1,6 @@
+line 7, column 28: error: Expected one of Cell, Edge, Vertex or a number in (is ...), but found (sites ...). Did you mean '(site ...)'?
+    in: (sites Occupied by:Next)
+    takes: (is <one of Empty, Occupied (isType)> [<one of Cell, Edge, Vertex (type)>] <a number (at)>)
+    hint: This asks about one place. For a set count the pieces: (= 0 (count Pieces in:<set>)) if all are empty, (< 0 (count Pieces in:<set>)) if any is occupied
+
+1 mistake

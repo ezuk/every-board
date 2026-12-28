@@ -1,0 +1,44 @@
+// Stacks that move as far as they are high, controlled by the piece on top
+//
+// Words: stack, tower, pile, moves as many spaces as its height, controlled by the top piece, captures by covering
+// Rules:
+// 1. The board of 4 by 4 squares is full at the start, with the discs of both players taking turns like
+//    the squares of a chessboard.
+// 2. A stack belongs to the player whose disc is on top.
+// 3. A player moves one of the own stacks, whole, exactly as many squares as it has discs, straight in a
+//    row or column. What stands between does not matter.
+// 4. It has to end on another stack, of either side, and lies on top of it.
+// 5. A player who cannot move passes. When nobody can move, the player who controls more stacks wins.
+// Note: stack:True moves the whole stack, (size Stack at:(from)) is its height, and who looks at the
+// top. distance: in (sites Direction ...) means at most so far, so the exact distance is asked
+// with (count Steps ...).
+
+(define "Reach"
+    (forEach (sites Direction from:(from) Orthogonal)
+        if:(= (size Stack at:(from)) (count Steps Orthogonal (from) (site)))
+    )
+)
+
+(game "Small Towers"
+    (players 2)
+    (equipment {
+        (board (square 4))
+        (piece "Disc" Each)
+    })
+    (rules
+        (start {
+            (place "Disc1" (sites Phase 0))
+            (place "Disc2" (sites Phase 1))
+        })
+        (play
+            (forEach Piece
+                (move (from) (to "Reach" if:(is Occupied (to))) stack:True)
+                top:True
+            )
+        )
+        (end (if (all Passed) (byScore {
+            (score P1 (count Sites in:(sites Occupied by:P1 top:True)))
+            (score P2 (count Sites in:(sites Occupied by:P2 top:True)))
+        })))
+    )
+)

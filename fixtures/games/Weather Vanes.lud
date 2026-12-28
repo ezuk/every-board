@@ -1,0 +1,19 @@
+// An original game for tests: turn your vanes until all of them point the same way.
+(game "Weather Vanes"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Arrow" Each (or (move Set Rotation) (move Step Orthogonal (to if:(is Empty (to))))))
+    })
+    (rules
+        (start {
+            (place "Arrow1" coord:"A1" rotation:0) (place "Arrow1" coord:"B1" rotation:3) (place "Arrow1" coord:"C1" rotation:6)
+            (place "Arrow2" coord:"A3" rotation:4) (place "Arrow2" coord:"B3" rotation:7) (place "Arrow2" coord:"C3" rotation:2)
+        })
+        (play (forEach Piece (then (set Score Mover (rotation at:(last To))))))
+        (end (if
+            (all Sites (sites Occupied by:Mover) if:(= (rotation at:(site)) (rotation at:(last To))))
+            (result Mover Win)
+        ))
+    )
+)

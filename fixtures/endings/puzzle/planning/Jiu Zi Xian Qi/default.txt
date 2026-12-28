@@ -1,0 +1,17 @@
+game=puzzle/planning/Jiu Zi Xian Qi
+choice=default
+rng=4,0,0,0,1,0,0,0
+setup=15a83c8e1f991c96
+turn=10 2 72e0d3bc4f073176
+turn=2 0 60ec40f907d0fe19
+turn=2 1 0beffa4962a651b8
+turn=5 1 1f133a1851f23cfe
+turn=4 3 9b3ccb8970149a72
+turn=3 1 4220aab1ab17e4db
+turn=3 0 fd5612e9386a6562
+turn=1 0 1ec1c1967f4fb33d
+turn=1 0 ca0cbfebe68252f7
+winner=1
+endtype=NaturalEnd
+rankings=1
+rng_after=4,0,0,0,1,0,0,0

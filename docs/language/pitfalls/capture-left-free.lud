@@ -1,0 +1,27 @@
+// A capture that should be forced
+//
+// Group: Choice
+// In (or ...) the player may choose anything. (priority {...}) offers the first list that has a
+// move, and hides the others.
+
+(define "Captures"
+    (forEach Piece (move Hop Orthogonal (between if:(is Enemy (who at:(between))) (apply (remove (between)))) (to if:(is Empty (to)))))
+)
+(define "Steps" (forEach Piece (move Step Orthogonal (to if:(is Empty (to))))))
+
+(game "Capture Left Free"
+    (players 2)
+    (equipment { (board (square 4)) (piece "Disc" Each) })
+    (rules
+        (start { (place "Disc1" {"A1" "B1"}) (place "Disc2" {"A2" "D4"}) })
+        (play <Text:rule>)
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(priority { "Captures" "Steps" })> "As it should be.")**
+        (item "Wrong" <(or "Captures" "Steps")> "As it is often written.")
+    }
+)

@@ -1,0 +1,1 @@
+Calculating with numbers, lists of numbers and ranges. Signs stand in front: `(+ 1 2)`, `(- (count Rows) 1)`. They have names too, which mean the same: `add`, `sub`, `mul`, `div`, `mod`, `pow`. All numbers in the rules are whole; `(/ 7 2)` is 3. Decimal numbers are only for shapes and looks.

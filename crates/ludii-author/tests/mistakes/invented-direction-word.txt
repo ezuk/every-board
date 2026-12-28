@@ -1,0 +1,8 @@
+line 5, column 52: error: Expected a direction, such as N, Forward or Orthogonal, or a list in braces, each item a direction, such as N, Forward or Orthogonal, or a relative direction word, such as BL, BLL or BLLL, or a list in braces, each item a relative direction word, such as BL, BLL or BLLL, or something else in (directions ...), but found 'Orthogonally', which is not a word of the language. Did you mean 'Orthogonal'?
+    in: Orthogonally
+    takes: (directions [<a direction, such as N, Forward or Orthogonal (absoluteDirection)>] [<a list in braces, each item a direction, such as N, Forward or Orthogonal (absoluteDirections)>])
+       or: (directions [<a relative direction word, such as BL, BLL or BLLL (relativeDirection)>] [<a list in braces, each item a relative direction word, such as BL, BLL or BLLL (relativeDirections)>] [of:<one of Adjacent, All, Diagonal, OffDiagonal, Orthogonal>] [bySite:<a condition>])
+       or: (directions <one of Cell, Edge, Vertex (type)> from:<a number> to:<a number>)
+    hint: 1 more forms come as close: the command 'rule directions' lists them all
+
+1 mistake

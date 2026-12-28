@@ -1,0 +1,12 @@
+// What is the same for every build. What only the owner knows goes in Local.xcconfig.
+
+// The name of the app, written here only.
+APP_NAME = Every Board
+// The name under the icon of the build that tests all games
+TEST_APP_NAME = Board Test
+
+// The identifier that the owner chose. A phone also needs their team.
+APP_IDENTIFIER = ludii-ios
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

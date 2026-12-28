@@ -1,0 +1,22 @@
+// Pieces that cover several squares, turned as the player likes
+//
+// Words: domino, tile covering two squares, polyomino, rotate the tile, may not overlap, last to place wins
+// Rules:
+// 1. In turn a player puts a tile that covers three squares in a corner shape on empty squares of the
+//    board, turned in any way.
+// 2. Tiles never overlap and never stick out of the board.
+// 3. Whoever cannot place a tile loses.
+// Note: The walk of a tile leads from its first square to the others: F a step ahead, R and L a turn.
+// (sites LargePiece ...) are the squares that it would cover.
+
+(game "Corner Tiles"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (tile "Corner" Each {F R F} numSides:4)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

@@ -1,0 +1,8 @@
+line 8, column 15: error: Expected a move for 'moves' in (play ...), but found (place ...). It belongs in (forEach ...) or (start ...)
+    in: (place "Marker" (sites Empty))
+    takes: (play <a move (moves)>)
+
+line 9, column 18: error: '(line ...)' is not part of the language. Some pieces of the mover in a row are (is Line ...): (is Line 3)
+    in: (line 3)
+
+2 mistakes

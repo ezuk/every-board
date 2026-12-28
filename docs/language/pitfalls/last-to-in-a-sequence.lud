@@ -1,0 +1,26 @@
+// The last move is forgotten in a sequence
+//
+// Group: Effects
+// Each effect in (seq {...}) counts as a move of its own, so from the second one on (last To) is no
+// longer the place where the piece went. Use (and {...}) if the effects do not depend on each other,
+// and remember the place in a variable if they do.
+
+(game "Last To In A Sequence"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Disc" Each (if (= 0 (state at:(from))) (move Step (to if:(is Empty (to))) (then <Text:rule>))))
+    })
+    (rules
+        (start { (place "Disc1" {"A1"}) (place "Disc2" {"C3"}) (set Score Each 0) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(and { (addScore Mover 1) (set State at:(last To) 1) })> "As it should be.")**
+        (item "Wrong" <(seq { (addScore Mover 1) (set State at:(last To) 1) })> "As it is often written.")
+    }
+)

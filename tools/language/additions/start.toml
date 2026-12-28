@@ -1,0 +1,83 @@
+# Setting up. Checked with the engine and with docs/java/06-game-lifecycle.md.
+
+[start]
+text = "Says how the game is set up: which pieces stand where, first scores, teams, values. The rules are done one after the other."
+params = { rules = "The rules, in order.", rule = "One rule." }
+notes = ["Without it the board starts empty."]
+examples = ['(start {(place "Pawn1" (sites Bottom)) (place "Pawn2" (sites Top)) (place "Disc" "Hand" count:5)})', '(start (set Count 4 to:(sites Track)))']
+[place]
+text = "Puts pieces on the board or in the hands at the start."
+params = { item = "The name of the piece, with the number of its player.", container = "\"Hand\" to put it in the hand of each player.", loc = "The place, by number.", coord = "The place, by name.", count = "How many go on the place, as a pile. [1]", state = "The state of the piece. [0]", rotation = "The rotation of the piece. [0]", value = "The value of the piece. [0]", locs = "The places, by number.", region = "The places, as a set.", coords = "The places, by name.", counts = "One number, in braces, for the pile on every place." }
+form.1.text = "On one place."
+form.2.text = "On several places."
+notes = [
+  "The name has the number of the player at its end: \"Disc1\" and \"Disc2\" for (piece \"Disc\" Each), \"King1\" for (piece \"King\" P1). A Neutral piece ends in 0: \"Dot0\". A Shared piece has no number, and neither have the pieces of a game for one player.",
+  "For the hands leave the number out: (place \"Disc\" \"Hand\" count:9) gives every player nine of their own. (place \"Disc1\" \"Hand1\" ...) puts the wrong piece there if anything else comes before the discs in the equipment, here as in Java. For one hand, a Shared piece or a game for one player write (place \"Ball\" (handSite Shared) count:9).",
+  "One place by name needs coord: in front, several places in braces do not.",
+]
+examples = ['(place "Pawn1" (sites Row 1))', '(place "Pawn1" {"A2" "B2"})', '(place "King1" coord:"E1")', '(place "Pawn1" 0)', '(place "Pawn" "Hand" count:8)', '(place "Pawn1" (handSite P1) count:3)']
+["place Random"]
+text = "Puts pieces on places that are drawn by chance."
+params = { region = "The places to draw from. [all places of the board]", item = "The names of the pieces.", count = "How many of each. [1]", state = "The state of the pieces. [0]", value = "The value of the pieces. [0]", pieces = "The names of the pieces of the stack.", where = "The place of the stack.", items = "The pieces with a number for each." }
+form.1.text = "Single pieces on empty places."
+form.2.text = "One stack, in an order drawn by chance."
+form.3.text = "One stack, with a number for each kind of piece."
+examples = ['(place Random {"Pawn1" "Pawn2"} count:4)', '(place Random (sites Top) {"Pawn2"} count:3)', '(place Random {(count "Pawn1" 4) (count "Pawn2" 4)} 5)']
+["count (piece to place)"]
+frame = "piece to place"
+text = "A piece with a number, for a list in (place Random ...)."
+params = { item = "The name of the piece.", count = "How many." }
+["forEach (start rule)"]
+text = "Does a start rule once for each player of a list."
+params = { players = "The players.", startingRule = "The rule, with Player or (player) for the player." }
+examples = ["(forEach (players All) (set Score Player 10))"]
+["forEach Player (start rule)"]
+text = "Does a start rule once for each player."
+params = { startingRule = "The rule, with Player or (player) for the player." }
+examples = ["(forEach Player (set Score Player 10))"]
+["forEach Site (start rule)"]
+text = "Does a start rule once for each place of a set."
+params = { regionFn = "The places.", if = "Only places that pass this condition, with (site) for the place.", startingRule = "The rule, with (site) for the place." }
+["forEach Team (start rule)"]
+text = "Does a start rule once for each team."
+params = { startingRule = "The rule, with (team) for the players of the team." }
+examples = ["(forEach Team (forEach (team) (set Hidden What at:1 to:Player)))"]
+["forEach Value (start rule)"]
+text = "Does a start rule once for each number from one to another."
+params = { min = "The first number.", max = "The last number.", startingRule = "The rule, with (value) for the number." }
+examples = ['(forEach Value min:0 max:3 (place "Pawn1" (value)))']
+["set (start rule)"]
+text = "Puts the first piece of a player on places, without naming the piece."
+params = { role = "The player.", loc = "The place, by number.", coord = "The place, by name.", locs = "The places, by number.", region = "The places, as a set.", coords = "The places, by name." }
+form.1.text = "On one place."
+form.2.text = "On several places."
+notes = ["It takes the piece with the number of the player, counting pieces in the order of the equipment and dice first. (place \"Disc1\" ...) says it more clearly."]
+examples = ["(set P1 (sites Top))", "(set P1 Vertex 5)"]
+["set Amount"]
+text = "Gives players an amount to bet with."
+params = { role = "The player. [all of them]", value = "The amount." }
+["set Cost"]
+text = "Gives places a cost, which (cost ...) reads."
+params = { value = "The cost.", at = "One place.", to = "Several places." }
+["set Count (start rule)"]
+text = "Puts the same number of pieces on places, as seeds in the holes of a Mancala board."
+params = { value = "How many.", at = "One place.", to = "Several places." }
+notes = ["The pieces are of the last kind in the equipment. It is meant for games with one kind of piece, such as (piece \"Seed\" Shared)."]
+examples = ["(set Count 4 to:(sites Track))", "(set Count 5 at:10)"]
+["set Phase"]
+text = "Gives a place another colour of the board, which (phase of:...) reads."
+notes = ["(sites Phase ...), and (phase of:...) with a place that never changes in a comparison, such as (= (phase of:3) 1), are worked out before the setup and keep the colours of the board, here as in Java."]
+params = { value = "The colour, as a number.", at = "One place.", to = "Several places." }
+["set RememberValue"]
+text = "Stores numbers that (values Remembered ...) gives back."
+params = { name = "A name for the list.", value = "One number.", regionValue = "Places, whose numbers are stored.", unique = "True to leave out numbers that are stored already. [False]" }
+["set Score (start rule)"]
+text = "Gives players a score to start with."
+params = { role = "The player. It has to be given: Each for all of them.", value = "The score." }
+examples = ["(set Score P1 10)", "(set Score Each 25)"]
+["set Team (start rule)"]
+text = "Makes a team."
+params = { index = "The number of the team, from 1.", roles = "Its players." }
+notes = ["Every team needs a rule of its own: (set Team 1 {P1 P3}) (set Team 2 {P2 P4})."]
+["split Deck"]
+text = "Shares out a deck of cards."

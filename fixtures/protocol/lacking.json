@@ -1,0 +1,13 @@
+{
+  "error": {
+    "column": 28,
+    "file": "Own.lud",
+    "kind": "text",
+    "line": 4,
+    "message": "Expected (if ...) or a list in braces, each item (if ...) or (result ...) in (if ...), but found \"Mine\"",
+    "stage": "While reading the rules"
+  },
+  "ok": false,
+  "request": 15,
+  "v": 1
+}

@@ -1,0 +1,10 @@
+scenario The last seed takes two or three
+  clear
+  put Seed on F1 x3
+  put Seed on G2 x1
+  put Seed on F2 x2
+  put Seed on B2 x5
+  turn P1
+  play F1
+  expect Seed on A1 x5
+  expect empty G2 F2

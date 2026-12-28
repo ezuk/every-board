@@ -1,0 +1,17 @@
+// Text that would do harm if an app read it as more than text: markup, script addresses and
+// names that look like ways out of a folder.
+(define "../../Filled" (is Full))
+(game "<img src=x onerror=alert(1)>"
+    (players 2)
+    (equipment {(board (square 3)) (piece "<b>Disc</b>" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if ("../../Filled") (result Mover Win)))))
+(metadata (info {
+    (description "<script>alert(2)</script> javascript:alert(3)")
+    (rules "<a href=\"javascript:alert(4)\">Press here</a> to play.")
+    (author "</dd><script>alert(5)</script>")
+    (source "<a href=\"javascript:alert(6)\">A source</a>")
+    (source "data:text/html,<script>alert(7)</script>")
+    (credit "&lt;iframe src=//example.org&gt;")
+}))

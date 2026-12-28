@@ -1,0 +1,15 @@
+game=board/hunt/Hund efter Hare (Vendsyssel)
+choice=default
+rng=93,0,0,0,1,0,0,0
+setup=6fbc1a80e42d77e6
+turn=1 0 153f0e1d69c19426
+turn=5 2 cda7dd8c8c1a825f
+turn=4 2 2cd3caea260cc5be
+turn=7 0 cdd9f5259972dd9b
+turn=2 1 646b1d450339e03e
+turn=8 2 12d490a6d6477d9b
+turn=1 0 0a3223ea5cf656ad
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=93,0,0,0,1,0,0,0

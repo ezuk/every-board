@@ -1,0 +1,27 @@
+// A hand that seems to be empty
+//
+// Group: Places
+// On a board that is played on points, a rule about a place means a point. A hand is a cell, so its
+// pieces have to be asked for with Cell.
+
+(game "Hand Beside Points"
+    (players 2)
+    (equipment { (board (square 3) use:Vertex) (hand Each) (piece "Disc" Each (move Step (to if:(is Empty (to))))) })
+    (rules
+        (start { (place "Disc" "Hand" count:2) })
+        (play
+            (if <Text:rule>
+                (forEach Piece)
+                (move (from (handSite Mover)) (to (sites Empty)))
+            )
+        )
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(= 0 (count Cell at:(handSite Mover)))> "As it should be.")**
+        (item "Wrong" <(= 0 (count at:(handSite Mover)))> "As it is often written.")
+    }
+)

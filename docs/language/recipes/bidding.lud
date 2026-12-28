@@ -1,0 +1,38 @@
+// Name a stake, the higher stake wins the prize and is paid
+//
+// Words: bid, bet, stake, coins, auction, pay, go broke
+// Rules:
+// 1. Each player starts with ten coins. There are five rounds.
+// 2. In a round the first player names a stake, from nothing up to all own coins, then the second player.
+// 3. The higher stake wins the round and scores a point. The winner pays the stake. With equal stakes
+//    nobody scores or pays.
+// 4. After five rounds the player with more points wins.
+// Note: (move Bet Mover (range 0 ...)) lets the player choose the number, and (amount P1) is the choice.
+// The coins are a pile in the hand, so everybody sees them. Both stakes are compared after the second.
+
+(define "Pays"
+    (and (addScore #1 1) (fromTo (from (handSite #1)) (to (centrePoint)) count:(amount #1)))
+)
+
+(game "Small Auction"
+    (players 2)
+    (equipment {
+        (board (square 1))
+        (hand Each)
+        (piece "Coin" Shared)
+    })
+    (rules
+        (start { (place "Coin" (handSite P1) count:10) (place "Coin" (handSite P2) count:10) })
+        (play
+            (move Bet Mover (range 0 (count at:(handSite Mover)))
+                (then (if (is Mover P2)
+                    (if (> (amount P1) (amount P2))
+                        ("Pays" P1)
+                        (if (> (amount P2) (amount P1)) ("Pays" P2))
+                    )
+                ))
+            )
+        )
+        (end (if (= 10 (count Moves)) (byScore)))
+    )
+)

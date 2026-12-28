@@ -1,0 +1,50 @@
+# The parts of moves. Checked with the engine and with docs/java/08-move-rules.md.
+
+[apply]
+text = "Says what else happens when the move is made: something is removed, a state changes and so on. It is done before the piece moves, unlike (then ...)."
+params = { if = "In a to part of (move Step ...), (move Leap ...), (move) and (move Add ...): the effect is only done if this is true, and the move is a choice either way. In (move Slide ...): the move is only a choice if this is true. In (move Hop ...) leave it out: with it the hop only ends where the condition of the to part fails and this one is true.", effect = "What happens." }
+form.1.text = "A condition without an effect of its own."
+form.2.text = "Always done."
+form.3.text = "Done if the condition is true."
+notes = [
+  "A piece that is captured by replacement does not need to be removed first, but (apply (remove (to))) makes it a capture that rules can see, such as (sites ToClear) or a sound. Both ways leave the same board.",
+  "(apply (if A B C)) chooses between two effects.",
+  "In (move Add (to (sites ...) (apply ...))) with a set of places every choice comes twice, here as in Java. Use (then ...) there.",
+  "Several effects go into (and ...) with braces for more than two: (apply (and (remove (to)) (addScore Mover 1))).",
+]
+examples = ["(apply (remove (to)))", "(apply if:(is Enemy (who at:(to))) (remove (to)))", "(apply if:(is Mover P1))"]
+["between (between)"]
+text = "Says something about the places between the start and the end of a slide or hop, or about the pieces that are captured by a line."
+params = { before = "In a hop: how many empty places can come before the jumped row. [0]", range = "How many places: the length of a slide, of the jumped row or of the captured line.", after = "In a hop: how many empty places can come after the jumped row, before the end. [0]", if = "What has to be on each place, which is (between) in this condition.", trail = "In a slide: a piece, by number, that is left on every place that is passed.", effect = "What happens on each place." }
+notes = ["Rules that take a between part use only some of these arguments. The others change nothing."]
+examples = ["(between if:(is Enemy (who at:(between))) (apply (remove (between))))", "(between before:(count Rows) after:(count Rows) if:(is Enemy (who at:(between))))"]
+[flips]
+text = "Makes a piece two-sided, for (flip ...): the numbers are the two values of its state."
+examples = ["(flips 0 1)"]
+params = { flipA = "One state.", flipB = "The other state." }
+
+["from (from)"]
+text = "Says where a move starts: one place or a set of places, and what has to be true there."
+params = { region = "The places. Only (move ...), (move Select ...) and (fromTo ...) take a set.", loc = "The place. [(from), the piece whose moves are worked out]", level = "Which piece of a stack, counted from 0 at the bottom. [the top one]", if = "What has to be true, with (from) for the place." }
+notes = ["A place without a type is one of the kind the board is played on: Cell, or Vertex with use:Vertex."]
+examples = ["(from (last To))", "(from (last To) if:(is Occupied (from)))"]
+["piece (piece for a move)"]
+text = "Names a piece, or several, for a rule that places or changes pieces."
+params = { nameComponent = "Its full name, with the number of the player: \"Disc1\", or \"Dot0\" for a neutral piece.", component = "Its number, such as (id \"Disc1\") or (mover) for the first piece of the player.", nameComponents = "Several names.", components = "Several numbers.", state = "The state that the piece gets. [0]" }
+notes = ["For the piece of whoever moves write (piece (id \"Disc\" Mover)). A name without its number, (piece \"Disc\"), is no piece: the move does not exist, and nothing tells you. Only (promote ...) and (move Promote ...) want it so, with a role such as Mover behind the piece."]
+examples = ['(piece "Disc1")', '(piece {"Disc1" "King1"})', '(piece (id "Disc" Mover) state:1)']
+["player (player for a move)"]
+text = "Names a player by number, for a rule that needs one."
+params = { index = "The number, such as (mover), (next) or 2." }
+[then]
+text = "Says what happens after a move: captures, scores, another turn. In it (last To) is where the move ended and (last From) where it started."
+params = { moves = "What happens. Several effects go into (and ...), with braces for more than two.", applyAfterAllMoves = "In a game with moves at the same time: wait until all moves are made. [False]" }
+notes = [
+  "The move is already made: what was captured by replacement is gone, and (to) and (from) are no longer the places of the move. Write (last To) and (last From).",
+  "Every move that is found in it is done, one after the other: (then (forEach Site ... (remove (site)))) removes them all.",
+  "These rules lose a (then ...) that stands inside them, as in Java: surround, directional, set NextPlayer, set Counter, set Pot, set Pending, trigger, max, forEach Player, firstMoveOnTrack, avoidStoredState. Put what follows around them with (and ...).",
+]
+["to (to)"]
+text = "Says where a move ends: which places are allowed and what happens there."
+params = { region = "The places. Rules that go in a direction, such as (move Step ...), ignore them.", loc = "The place.", level = "The height in a stack where the piece goes, counted from 0 at the bottom. [on top]", rotations = "The directions that the piece can have after the move, each a choice of its own.", if = "What has to be true, with (to) for the place. In a slide: where it can stop on top of the empty places.", effect = "What happens there, before the piece arrives." }
+examples = ["(to if:(is Empty (to)))", "(to if:(not (is Friend (who at:(to)))) (apply (remove (to))))"]

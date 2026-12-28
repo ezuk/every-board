@@ -1,0 +1,7 @@
+scenario Wrong: no neighbours
+  option Text/Wrong
+  expect moves: pass
+
+scenario Right: the two in front
+  option Text/Right
+  expect moves from #0: #3 #4

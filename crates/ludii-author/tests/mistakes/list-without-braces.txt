@@ -1,0 +1,9 @@
+line 4, column 9: error: Expected a list in braces, each item a piece, board, hand or other equipment for 'items' in (equipment ...), but found (board ...). A list needs braces around it, even with only one item: { ... }
+    in: (board (square 5))
+    takes: (equipment <a list in braces, each item a piece, board, hand or other equipment (items)>)
+
+line 5, column 9: error: (equipment ...) has too many arguments. A list needs braces around it, even with only one item: { ... }
+    in: (piece "Marker" Each)
+    takes: (equipment <a list in braces, each item a piece, board, hand or other equipment (items)>)
+
+2 mistakes

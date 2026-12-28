@@ -1,0 +1,25 @@
+// Several moves in a turn, one in the first
+//
+// Words: two moves per turn, places two stones, except the first turn, may stop after one
+// Rules:
+// 1. The first player puts one stone on an empty square. After that each turn has two stones.
+// 2. Four own stones in a row win at once, also after the first of the two.
+// 3. A full board without such a row is a draw.
+// Note: (count Moves) is 0 before the first move of the game, and in (then ...) of a move it is still
+// what it was before the move. (count MovesThisTurn) counts in the same way, from the start of the turn.
+
+(game "Double Four"
+    (players 2)
+    (equipment { (board (square 6)) (piece "Disc" Each) })
+    (rules
+        (play
+            (move Add (to (sites Empty))
+                (then (if (and (> (count Moves) 1) (= (count MovesThisTurn) 0)) (moveAgain)))
+            )
+        )
+        (end {
+            (if (is Line 4) (result Mover Win))
+            (if (is Full) (result Mover Draw))
+        })
+    )
+)

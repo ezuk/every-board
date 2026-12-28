@@ -1,0 +1,1001 @@
+# Random equipment, with Java's digest. Written by: ludii check boards odd accept
+(board (brick Square (/ 3 2)) {(track "T2" "3,E" loop:False) (track "T3" "8,3,3,End")})	refused
+(board (celtic 4) use:Edge) (dominoes) (piece "Ball" P1) (tile "Tile" Shared {F L L F})	155ff47fa1f1cad4
+(board (rectangle 1 4) use:Vertex) (tile "Tile" P2 numSides:6)	5897ecae35e56c0e
+(board (scale .01 3 (keep (concentric Triangle rings:2) (poly {{2 4} {2 3} {1 3} {1 4}} rotns:5))) use:Vertex) (tile "Tile" Neutral numSides:4) (hand All size:1)	35730dbd5f16e68b
+(boardless Hexagonal 3) (hand P2 size:9)	84e754393945a9e9
+(board (complete (makeFaces (add (celtic {2 3 1 3 0 2 -1}) vertices:{{0.5 4}})) eachCell:False))	be0e786bee05dcab
+(board (celtic 3 3)) (piece "Ball" Neutral) (tile "Tile" All numSides:6) (piece "Ball3" P2)	9df03c6f12a6541c
+(board (makeFaces (skew -.5 (tiling T33434 -2 2))))	f0d478a850af7ce4
+(board (remove (tiling T488 2) cells:{2} edges:{{9 8} {5 5} {1 4}} vertices:{{3 2}}))	ad6263d3b7e8cc14
+(surakartaBoard (tri Triangle 3) loops:0) (deck)	027705335dc9a913
+(board (skew .5 (graph vertices:{{0 0 0} {0 1 0} {1 0 6} {1 1 6} {0 0 6} {0 1 6} {0 0 0} {0 1 0} {1 0 1} {1 1 1}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}})))	refused
+(board (concentric {16 4} stagger:True))	b6ee01693a758e44
+(board (subdivide (trim (graph vertices:{{0 1} {3.5 2} {1 1} {0 0} {3 2} {3 0} {2.5 2} {0.5 0}} edges:{{4 1}})) min:-1) use:Vertex) (tile "Tile" Each numSides:3) (piece "Ball" P2 N) (dice d:4 P1 num:3)	8cc20caf2a15dde6
+(board (concentric {8 2 0 16} stagger:True))	078e37e64c117059
+(board (rotate 360 (subdivide (quadhex (^ 4 1) thirds:False))) use:Edge) (deck)	9deb17fd529613bb
+(board (clip (spiral turns:4 sites:15 clockwise:False) (poly {{2.47 5.8} {0.3 4.58} {1.0 1.87} {5.09 0.99} {3.6 5.38} {1.06 2.6}})) use:Edge) (tile "Tile" P2 numSides:6)	92e2851958180dbf
+(board (brick 3 trim:True)) (dice d:6 Each num:4) (hand All size:4) (dominoes)	refused
+(board (add (shift .333 3 (tri Prism 2)) vertices:{{-1.5 0} {.333 (+ {.1 .2 .3})} {3 -1.5} {-2.75 2.5}} edges:{{7 9} {4 2} {9 8}} edgesCurved:{{{2.5 -2.75} {4 4.5} {4.5 3} {.333 0.5}}} connect:True))	59f4b0d1de4ef0b7
+(surakartaBoard (square 0) from:2)	cebcb3692158eb8e
+(board (trim (remove (wedge 4) (poly {{0 -2} {2 2} {-1 -2} {3 1}}) trimEdges:False)) use:Cell) (dice facesByDie:{{4 2 3} {1 1 6 1 5 3} {2 6 3 1}} P2 num:3) (tile "Tile" All {F F F})	refused
+(board (rectangle 2 4 diagonals:Implied)) (tile "Tile" P2 {F})	e2874347f6039342
+(board (merge (rotate 180 (concentric Triangle rings:(/ 3 2) joinCorners:False)) (concentric Triangle rings:(min 1 2) midpoints:True)) use:Cell) (hand Shared)	c09a1a2ea3d8ad9d
+(board (concentric Triangle rings:0 midpoints:True joinMidpoints:False) use:Edge)	c0a6b7ee1723bc1d
+(board (keep (graph vertices:{{1 1} {0 3} {3.5 0} {0 1}} edges:{{0 0} {0 3} {2 0} {2 0} {1 0} {3 1}}) (poly {{2 2}})) {(track "T3" "4,E3,E,NE,12,End" directed:False) (track "T1" "11,N" loop:False All directed:True)})	refused
+(board (splitCrossings (dual (renumber (wedge -2 3)))) use:Edge)	2a4ac506fac8d62b
+(board (square Limping 3 pyramidal:False))	88c1ed9a1efb0c30
+(board (hole (trim (merge (concentric Square rings:3 midpoints:True joinMidpoints:False) (hex (poly {{3.50 -0.89} {3.50 2.55} {3.19 2.55} {3.19 -0.89}})) connect:False)) (poly {{2.71 3.3} {4.8 4.88} {2.4 4.48} {3.09 0.46}} rotns:4)) use:Edge)	cd1cc424991d9c44
+(boardless Square 6) (piece "Ball" Neutral SE) (piece "Ball" Neutral) (tile "Tile" Neutral {R L F})	ea80a4b2ac4335b7
+(board (merge {(concentric Square rings:1 midpoints:False) (tiling T33434 3) (quadhex 1 thirds:True)} connect:True) use:Vertex) (deck) (tile "Tile" P2 numSides:6)	refused
+(board (renumber (splitCrossings (brick Diamond 2 1 trim:False))) use:Vertex)	41fe22380b5a5f8f
+(board (add (shift 2 3 (remove (spiral turns:1 sites:54) vertices:{0 0})) vertices:{{2.5 4}} edgesCurved:{{{-2.75 3} {5 4.5} {4 1.5} {.333 -1}}} cells:{{{1.5 2} {4 -1} {0.5 2} {-1 -1} {4.5 -1}} {{4.5 3} {0 4} {.5 1.5}}}) {(track "T2" {5 9 6 10}) (track "T3" "6,W3,NE,SW" loop:True Shared directed:False)})	refused
+(board (dual (rotate 720 (tiling T488 (/ 7 2)))) use:Vertex)	e6b78794f5791a74
+(board (trim (tiling T33434 2)))	a7557a9030a1c69a
+(board (add (add (graph vertices:{{3.5 0} {3.5 3} {2 3}} edges:{})) cells:{{{3.5 0} {4 2.5} {-1 -.5} {0.5 1} {2.5 0.5}} {{1.5 4.5} {3 0} {.333 2} {3 -1} {-1 4}}}))	4ae4d246b3ce3b14
+(mancalaBoard 6 5 store:None) (tile "Tile" Neutral {F}) (dominoes)	06fe2f1db59b3aad
+(board (tiling T333333_33434 3) use:Edge)	2ac63f39472b501d
+(board (rotate 90 (trim (concentric sides:4 rings:2)))) (piece "Ball3" Each) (dice d:4 faces:{5 6 4 9} P2 num:3) (deck)	4b91ebfa66f5c639
+(board (intersect (clip (concentric {0}) (poly {{4 4} {4 6} {3 6} {3 4}} rotns:0)) (subdivide (tiling T33336 3))) (track "T2" "12,N,N,S,9" directed:True) use:Cell)	refused
+(board (concentric sides:7 rings:2 midpoints:True)) (tile "Tile" Shared numSides:4) (tile "Tile" All numSides:4) (dominoes upTo:0)	bf1a8276702ad652
+(board (add (repeat 2 3 step:{{1 0} {0 (* .5 .5)}} (poly {{5 2} {1 0} {4 5} {5 1} {1 3}})) connect:False) use:Cell) (tile "Tile" Neutral numSides:6) (deck) (dominoes upTo:2)	refused
+(board (concentric Hexagon rings:(/ 7 2) joinCorners:False) use:Vertex) (hand P1)	fb72411ed35f9fd2
+(board (dual (concentric sides:(* {1 7 1}) rings:2 midpoints:False)) use:Vertex)	05095df657505314
+(board (brick Prism 2 trim:True) (track "T1" "4,E1,4,W,N3" loop:True) use:Vertex) (piece "Ball" Each) (dice num:1)	00d6f799b2f09a73
+(board (intersect (scale 1.5 -2.75 (wedge 3)) (graph vertices:{{0 0}} edges:{{0 0} {0 0} {0 1}})) use:Edge) (tile "Tile" P1 {F F}) (tile "Tile" Neutral {R R L}) (hand Shared size:2)	refused
+(board (splitCrossings (concentric sides:8 rings:4 joinMidpoints:False joinCorners:False)) use:Edge) (piece "Ball" Shared) (deck) (deck)	69ca85465c268332
+(boardless Square 6)	8599dd9c1fbec68c
+(board (graph vertices:{{3 0} {2 2} {0 3 .01}} edges:{}) use:Vertex) (tile "Tile" All numSides:3)	45aab04c93c0cc27
+(board (graph vertices:{{1 1} {2 2} {3 1} {1.5 0} {1 3} {1.5 2}} edges:{{2 3} {3 1} {5 1} {0 2} {3 4} {2 6} {6 4} {3 2} {4 0} {4 5}}) use:Edge)	9f49bd77dc1de628
+(board (renumber (shift 0 (/ 1 3) 3 (keep (regular 2) (poly {{1 2}})))))	a0f3bee7350de457
+(board (renumber (brick 3 (^ 1 1) trim:False))) (dice num:3)	c415f9ed3ccb6bb6
+(board (dual (remove (clip (rectangle (* {1 1 1}) diagonals:Implied) (poly {{1.5 1.95} {2.73 5.19} {0.5 4.99} {5.3 3.6} {1.44 5.31} {5.52 4.53}})) cells:{5} edges:{{8 11} {2 7} {2 2}} vertices:{{4.5 -1.5}})))	6252a8f68347428c
+(board (add (intersect (tiling T488 3) (tiling T3464 2)) edges:{{3 5} {3 4}} cells:{{{0 0.5} {2 2} {0 (* .5 .5)}}} connect:False))	051515c6bfb809f9
+(board (graph vertices:{{1 0 3} {1 1 3} {1 0 4} {1 1 4} {1 0 0} {1 1 0} {0 0 0} {0 1 0}} edges:{{0 1} {2 3} {4 5} {6 7}}) use:Edge)	7a1d4e915ac19eda
+(board (scale .5 (square (* {1 3 1}))) use:Cell) (hand Each size:5) (hand P1 size:4)	1e6e8f827e6805cd
+(board (makeFaces (shift 1.5 .1 (merge (tiling T3464 2) (square Limping 1)))))	d5bd77d3365f1649
+(board (complete (scale -1 0 (dual (tiling T4612 1)))))	94bb640104050f33
+(board (shift 1.5 .1 (shift -2.75 .5 (rectangle 4 3 diagonals:Concentric))) use:Edge) (tile "Tile" P2 numSides:4)	cab252ad3e1fb31a
+(board (quadhex 4) use:Cell) (piece "Ball" P2 N) (hand Neutral size:8) (dominoes upTo:3)	ce45bd5ba76bb67b
+(board (concentric Triangle rings:3 midpoints:False joinCorners:False)) (tile "Tile" All numSides:3) (piece "Ball" Each)	1811f38456bdee9b
+(board (repeat (min 2 5) 3 step:{{-1 3} {2 1.5}} {(poly {{2 5} {2 4} {5 4} {5 5}}) (poly {{-2 2} {3 2} {1 -2} {1 0} {0 3}})}) use:Vertex) (piece "Ball" Each) (tile "Tile" Shared numSides:6) (piece "Ball" Each)	bd5708290aaca1fe
+(board (subdivide (hex (poly {{2 0} {2 0} {1 0} {1 0}}))))	3d17ee125ddf6ec7
+(board (subdivide (rectangle 3 diagonals:Implied)) use:Vertex)	4e6ef37d1143429a
+(board (square {-1 2} diagonals:Alternating))	f58a55106be2c9ad
+(board (trim (concentric {3 2} stagger:True)))	eb07fd925875464a
+(board (trim (graph vertices:{{1 2} {1 3} {0.5 0} {3.5 1} {1 2} {3 0}} edges:{{5 0} {5 5} {2 0}})) use:Vertex) (tile "Tile" P1 numSides:4)	cf50a232c174cf75
+(board (concentric {16 4 6}) use:Vertex)	8e3794fa2e6d9911
+(board (tri 4 (/ 3 2)) use:Vertex)	9b9ee0dbcd4bd190
+(board (concentric Hexagon rings:2 joinCorners:False) use:Vertex) (deck) (dice facesByDie:{{0 3 4 4 4} {1 4}} num:2) (tile "Tile" Shared {R F R R L})	refused
+(board (dual (square (- 4 3))) use:Cell) (piece "Ball" Each)	f9db0bf05497e67d
+(board (brick Prism 2) use:Vertex)	8d7a16a6979abe5a
+(board (scale .333 (trim (wedge 4))))	114d3f2b1e479ebe
+(surakartaBoard (rectangle 3))	d154bdde2d686c36
+(board (repeat 3 (+ 0 3) step:{{1 .01} {-1 -2.75}} (poly {{3 1} {6 3} {5 4}} rotns:4)))	9406bf839661d102
+(board (skew -.5 (merge {(concentric {1 8} stagger:False)} connect:True)))	06cc3c0f6df2d06f
+(surakartaBoard (tri Triangle 3))	725f9ab141510955
+(board (rectangle 4 2)) (hand Each size:8)	9cb2630024537656
+(board (renumber Cell Edge (tiling T333333_33434 (* {1 3 1}))))	12564e23553c14ba
+(board (add (makeFaces (graph vertices:{{2.5 3} {2 1}} edges:{{1 1} {1 0} {1 0} {1 0} {0 1}})) vertices:{{2 0.5} {4 5} {5 3}} cells:{{{5 -1.5} {(/ 1 3) 1.5} {2 1} {.5 0}}}))	d185c8f30a719402
+(board (brick (min 3 6) 1 trim:True) use:Edge)	77def4cf32772a63
+(board (graph vertices:{{2 0} {1 3} {3 1} {0 0} {1.5 2} {2 2} {0 3 (- 1.0 .25)} {2 1}} edges:{{2 0} {7 0} {8 3} {7 2} {8 0} {3 2} {1 0} {2 5} {1 8} {8 4}}) use:Edge) (piece "Ball" Shared) (piece "Ball" P1 SE) (piece "Ball" Neutral N)	refused
+(surakartaBoard (tri {1 -1 -2 0 1 1 2})) (piece "Ball" P1 SE) (tile "Tile" Shared {F L F})	refused
+(board (tri {1 -1 3}) use:Vertex) (hand All) (dominoes)	6a770d1befbb2740
+(board (tiling T33344 3) use:Vertex)	e4a045c59e606290
+(board (scale -1 -.5 (shift 3 1 (square 0))) use:Edge) (dice d:8 from:1 num:4)	7bbb50ac67ad436d
+(board (merge (shift (- 1.0 .25) .25 (repeat 3 -1 step:{{1.5 -1} {2 -2.75}} {(poly {{0.36 0.22}})})) (remove (merge (graph vertices:{{0 1} {2.5 3} {0.5 3}} edges:{{2 0} {0 1} {2 2} {1 0} {1 0}}) (wedge 5 4)) trimEdges:False) connect:True) use:Vertex) (tile "Tile" All numSides:3) (deck)	c09d627dbc60fd5c
+(board (scale 1.5 (brick Diamond (+ 2 0) trim:False)) use:Cell) (tile "Tile" P2 {R F L}) (deck) (tile "Tile" Shared numSides:6)	5c7857b133faec5c
+(board (repeat 3 2 step:{{2 (/ 1 3)} {1.5 .1}} {(poly {{3.5 0.9} {1.98 5.8} {3.79 3.5} {0.9 3.19}}) (poly {{2 2} {1 3} {0 1} {1 2} {0 0} {1 0}})})) (hand P1 size:3)	refused
+(board (rotate 360 (skew -.1 (brick Prism 1 trim:True))) use:Cell)	f8b1a99e7d3282c0
+(board (graph vertices:{{1 0 0.15} {1 1 0.15} {1 0 0.1} {1 1 0.1} {0 0 0.2} {0 1 0.2} {1 0 0.0} {1 1 0.0} {0 0 0.3} {0 1 0.3} {1 0 0.2} {1 1 0.2}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) use:Vertex)	refused
+(boardless Triangular 6)	0ac9b4e82f307d56
+(mancalaBoard 5 6 {(track "T3" {End 11 12 8 End 2 2 6}) (track "T2" {9 End End 4 7 12 2} directed:True) (track "T3" "1,W1" loop:True directed:True)}) (hand Neutral) (hand Each size:6) (hand P1)	refused
+(board (clip (scale .333 1 (spiral turns:2 sites:53)) (poly {{-0.5 -1.0} {2.71 1.96} {1.3 3.1}}))) (piece "Ball" P1)	8145d001f4f21cbc
+(board (square {4 2 0 2}) use:Cell) (dice facesByDie:{{1 1 1 6} {3 2 2} {3 6} {1 3 6 3 0 4}} num:4) (deck) (hand P2 size:7)	98e6c9c64f50daa9
+(board (hex {4 4 3 2 1 2}) use:Cell)	c6602908d450f751
+(board (merge (tri {2 1 1 -1 4 4}) (regular 5))) (deck) (piece "Ball3" Shared SE)	7b217961940b50aa
+(board (shift 0 .01 (add (clip (concentric {12 3}) (poly {{0.6 5.41} {0.6 5.8} {1.29 5.8} {1.29 5.41}})))) use:Vertex)	e9f26c03ea595c6d
+(board (skew .25 (repeat 2 2 step:{{1.5 0} {2 (- 1.0 .25)}} {(poly {{0 4} {0 5} {6 4}})})) use:Edge)	refused
+(board (merge (square (poly {{2 2} {2 1} {2 3} {1 3}})) (square Diamond 1 diagonals:Radiating) connect:False) use:Cell) (deck) (hand Each)	9ba63af45b25bc08
+(board (union (concentric {3 1 2 16 12}) (wedge 1 -2) connect:False) {(track "T1" {1 End 8}) (track "T1" "4,W3,2,SE3,4" loop:True directed:False) (track "T1" "3,NW,SW1,End" loop:True Each)} use:Vertex) (tile "Tile" Shared {L L R L})	refused
+(board (brick Diamond (+ 0 2)) {(track "T3" "10,S2,7,W3,S" loop:False)} use:Edge) (dominoes) (hand Shared size:4)	refused
+(board (merge (dual (complete (rectangle (min 2 3) 3))) (hole (hex {2 1 2}) (poly {{5 6}}))) use:Cell)	45312713a760321d
+(board (spiral turns:2 sites:45 clockwise:True) use:Vertex) (tile "Tile" Neutral numSides:4)	3d59c528807f32b0
+(board (scale .25 (spiral turns:5 sites:9)) use:Cell)	c14d764c3a85a11c
+(board (remove (renumber (concentric {4 1 8})) vertices:{5 2 7 3 8 7}) use:Vertex) (dice d:2 faces:{1 3} num:3) (tile "Tile" Each {F R F F})	refused
+(board (add (repeat 1 2 step:{{2 .25} {1 1}} {(poly {{1.54 2.8} {1.54 1.11} {0.15 1.11} {0.15 2.8}}) (poly {{6 3} {6 5} {0 5} {0 3}})}) vertices:{{1 -1} {1.5 3.5} {5 1.5} {2 -.5}} edges:{{{5 -.5} {2.5 4.5}} {{-1.5 1} {-1.5 1}}} connect:False) (track "T2" "7,3,2"))	aa8f96a55f11e261
+(board (square -2 diagonals:Solid) {(track "T3" {10 6 12 12 5} loop:False Shared directed:True) (track "T3" "7,7" directed:False) (track "T1" "6,SW3,S" Neutral directed:True)})	refused
+(board (remove (dual (rectangle 2)) vertices:{{.25 3.5} {2.5 -1.5}}) use:Vertex)	490c1db8975d5dab
+(board (shift .25 (/ 1 3) (merge (clip (repeat 1 2 step:{{-1 .25} {-1 3}} {(poly {{1 1} {0 1} {2 2} {1 1} {2 3}})}) (poly {{3 2} {3 0} {0 2} {1 1} {2 0}})) (shift .333 .333 (remove (renumber (spiral turns:3 sites:48)) vertices:{0 0})))) use:Vertex) (deck) (dice d:4 num:3)	5fb2b4bdccbb70c5
+(board (square 4 diagonals:SolidNoSplit)) (dominoes upTo:5)	2484d3a128fda479
+(board (keep (dual (square 4)) (poly {{2.51 1.1} {3.0 -0.8} {2.80 2.28} {0.5 -0.89} {1.17 1.18} {3.28 0.02} {1.89 3.08}})) {(track "T1" "10,5,W,N,End" directed:True) (track "T3" {End 12 4 End 4} loop:False P2 directed:False)}) (dominoes)	refused
+(board (merge {(remove (renumber (concentric {4 4 1})) vertices:{0 0})}) use:Edge) (dice d:8 num:3) (deck) (tile "Tile" Shared numSides:3)	9811f100ac46c31d
+(mancalaBoard 7 7 numStores:0 {(track "T1" {End 12 1 3 9 6} directed:True)})	refused
+(board (remove (rotate 180 (wedge (- 4 3))) vertices:{{3 5}} trimEdges:False)) (dominoes)	e336a4bbce60a290
+(board (shift 2 .333 (wedge 2)) use:Vertex) (dominoes) (hand Shared)	784b49753f20c007
+(board (rotate 90 (wedge 4 2))) (dice facesByDie:{{2 1 6 4 5} {5 6}} num:2)	516476c7d52303ac
+(board (graph vertices:{{0 0 6} {0 1 6} {1 0 0} {1 1 0}} edges:{{0 1} {2 3}}) use:Cell) (deck) (tile "Tile" Each {F R}) (hand Each size:8)	refused
+(board (graph vertices:{{0 0 0.05} {0 1 0.05} {0 0 0.15} {0 1 0.15}} edges:{{0 1} {2 3}}) use:Vertex)	refused
+(mancalaBoard 3 4 {(track "T1" "0,N1,E1,NW3,End" loop:True P1)}) (dice num:2) (dice facesByDie:{{2 1 2} {0 2 4 0 6 6} {3 3 5}} num:3)	daceef1507a525a1
+(board (shift .333 -.5 .333 (hole (spiral turns:4 sites:60) (poly {{1 1} {1 1} {0 1} {2 1} {1 1} {1 1}}))) use:Vertex)	cff72d5851854ce2
+(board (add (graph vertices:{{1.5 3} {2.5 2} {1 1} {2 0}})) use:Edge) (hand P1 size:5)	e60cb7ceee9bc993
+(board (add (splitCrossings (repeat 2 (^ 2 1) step:{{1.5 0} {0 -2.75}} (poly {{0.9 1.84} {1.27 1.8}} rotns:0))) edgesCurved:{{{4 4} {-.5 0.5} {0 -1} {.25 1}}} cells:{{{3.5 2} {(+ {.1 .2 .3}) 4.5} {.01 0.5}}}) use:Cell)	3124f6bb22208236
+(board (union {(union (square 4) (tri Rectangle 3)) (keep (spiral turns:2 sites:51) (poly {{0 3} {-2 0} {-2 -3} {1 -1} {1 0} {-3 -3} {-3 0}})) (hole (regular 6) (poly {{2 -2} {2 -2} {1 -2} {1 -2}}))}) use:Edge)	043d21e4053cf68a
+(board (makeFaces (remove (spiral turns:1 sites:30 clockwise:False) vertices:{0 0})) use:Cell) (deck)	f0cbb3f1557ae330
+(board (intersect (complete (repeat 1 1 step:{{1 .25} {1 -2.75}} {(poly {{3 -1} {3 -2} {-3 -2} {-3 -1}}) (poly {{1.22 2.98} {1.22 3.26} {2.81 3.26} {2.81 2.98}})})) (graph vertices:{{0 0 0.0} {0 1 0.0} {1 0 0.3} {1 1 0.3} {1 0 0.0} {1 1 0.0} {1 0 0.0} {1 1 0.0} {0 0 0.25} {0 1 0.25} {1 0 0.1} {1 1 0.1}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})))	2b34fbc369f26ef2
+(board (repeat 1 1 step:{{-1 .333} {0 (* .5 .5)}} {(poly {{0.64 3.8} {0.64 0.6} {1.6 0.6} {1.6 3.8}} rotns:2)}) use:Cell) (deck) (dice facesByDie:{{5 6 1} {6 1} {4 3 6 2 3}} num:3) (piece "Ball3" Shared)	refused
+(board (add (wedge 1) edges:{{9 8}})) (hand All size:8) (deck) (dominoes)	992dcbd72d1a9c52
+(board (add (quadhex (min 1 1) thirds:False) vertices:{{1.5 .5}} cells:{{{1 -1.5} {.5 .25} {5 3.5}}})) (deck) (deck)	e96d7f683e236b54
+(board (intersect (graph vertices:{{1 0 6} {1 1 6} {0 0 3} {0 1 3}} edges:{{0 1} {2 3}}) (wedge 1)))	2b34fbc369f26ef2
+(board (trim (remove (renumber (concentric {8 4 8})) vertices:{8 9 8})) use:Vertex)	c4eef8aba11d76af
+(board (celtic 4 -1) use:Vertex) (hand P1 size:4)	refused
+(board (shift 1.5 -.5 (spiral turns:3 sites:24 clockwise:True)))	cc10beee2d563f98
+(board (dual (scale 2 (tiling T33344 2))))	f27582e20b6d2337
+(board (clip (brick Prism 2) (poly {{2 1} {3 1} {-1 1} {2 -3}})) use:Vertex)	f406bbe91a3e0962
+(board (scale 3 .25 (complete (square 3 diagonals:Alternating) eachCell:False)) use:Vertex)	175ee7b469b24d53
+(board (renumber Cell Vertex Edge (union (wedge 2 3) (graph vertices:{{1 0 0.3} {1 1 0.3} {1 0 0.25} {1 1 0.25} {0 0 0.25} {0 1 0.25} {0 0 0.25} {0 1 0.25} {1 0 0.1} {1 1 0.1} {0 0 0.0} {0 1 0.0}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}))))	refused
+(surakartaBoard (tri Limping 3 4) from:2) (dice facesByDie:{{2 5 5 3}} num:1) (deck)	21b01cf70b751faf
+(surakartaBoard (square (/ 11 2)) from:1) (deck)	c46ba60ec569ff07
+(board (wedge 2)) (tile "Tile" P1 numSides:3) (tile "Tile" All numSides:3) (tile "Tile" All numSides:3)	84095c9816ee937e
+(board (rectangle 1 3 diagonals:Alternating))	27dea2e1b37accb8
+(board (add (square {-1 0 2 2} diagonals:Concentric))) (dominoes upTo:1)	868b3caa53a2c28b
+(board (concentric {1 3 0 8} stagger:False) use:Vertex) (dice facesByDie:{{6 5} {4 6 4 2 0 1} {5 4 1 6 0 6} {0 1 2 5 3}} num:4)	f5e01e7d7e12d154
+(board (intersect {(keep (graph vertices:{{0 0 0.1} {0 1 0.1} {1 0 0.25} {1 1 0.25}} edges:{{0 1} {2 3}}) (poly {{1.77 -0.69} {1.77 1.5} {1.9 1.5} {1.9 -0.69}})) (rotate 360 (square (poly {{0.89 2.65} {3.55 4.24}})))}) (track "T3" {6 End 1 12 10 3 8} P1 directed:False))	07c0fad86dc03449
+(board (intersect (concentric {6 16} stagger:True) (regular 7)) use:Vertex) (dice d:2 faces:{2 8} num:1) (dice d:3 faces:{2 7 1} Shared num:2) (deck)	f9cc4f51de69a909
+(board (clip (keep (tri 3) (poly {{3.08 0.3} {3.24 0.7} {4.57 3.08} {0.6 0.4}})) (poly {{2 3} {2 2} {2 0} {2 2} {1 2}})))	de44eb4b1a5b4e9e
+(board (intersect (keep (regular 5) (poly {{1 2} {1 1} {2 5} {5 3}})) (scale 2 (repeat 1 1 step:{{-1 -2.75} {1.5 1.5}} {(poly {{1.8 -2.8} {1.8 1.0} {-0.28 1.0} {-0.28 -2.8}}) (poly {{0.08 5.20} {0.08 1.3} {0.42 1.3} {0.42 5.20}})})))) (dominoes upTo:3)	011eb0f71b4fa50c
+(board (add (makeFaces (merge (wedge 1 1) (graph vertices:{{0 0 0.8} {0 1 0.8} {1 0 0.2} {1 1 0.2} {0 0 0.4} {0 1 0.4} {1 0 0.2} {1 1 0.2}} edges:{{0 1} {2 3} {4 5} {6 7}}))) edges:{{{-.5 2} {1.5 .01}} {{.25 .5} {4.5 2.5}} {{.01 -1} {1 1.5}}}) {(track "T2" "12,W,E1,N,E1,End") (track "T3" {4 12 9 End 0} Neutral)} use:Vertex) (dice d:4 from:1 Shared num:1)	refused
+(board (remove (concentric {1 8}) vertices:{0 0}) use:Cell)	299c048d1d7b2742
+(board (graph vertices:{{1.5 3} {1.5 0 1.5} {1 0} {2 3} {2.5 2} {0 3} {1 2}} edges:{{7 2} {1 3} {0 5} {4 1} {3 2} {2 6} {5 3}}))	refused
+(board (remove (tiling T3464 1) (poly {{2.72 3.3} {2.72 2.16} {0.9 2.16} {0.9 3.3}}) trimEdges:False) use:Edge)	fd922b8452126478
+(board (add (regular 3) vertices:{{-1.5 4} {0.5 1} {0.5 1.5 .333} {.25 1}})) (piece "Ball" All)	refused
+(board (celtic 2))	f9fd92ecf5547bd1
+(board (shift 0 0 -.5 (scale .1 (graph vertices:{{0 3} {0.5 3} {0 2}} edges:{{0 1} {2 2} {1 2} {0 2} {2 0}}))) (track "T2" {4 7 5 2 12 End} loop:True Shared)) (hand Each)	9acd2aacb08249e3
+(board (shift 0 .25 (merge (celtic 1) (concentric sides:5 rings:1 joinMidpoints:False))) use:Edge) (hand Neutral size:4) (dice d:6 num:4) (deck)	32a51c7c7c52563d
+(board (quadhex 1 thirds:True) use:Cell) (tile "Tile" Each {F F R F F})	refused
+(board (renumber Edge Cell Vertex (quadhex 2))) (tile "Tile" Shared {L F L}) (tile "Tile" P1 {F R F F R}) (hand Shared)	bfaf7dd4cba9a31d
+(board (subdivide (renumber Edge Cell Vertex (complete (tri (poly {{5 2} {5 5} {1 1}})) eachCell:False))))	c2ebd05e9f1ecefa
+(board (concentric Triangle rings:3) (track "T3" "1,S,SE3,6,S1") use:Cell) (dice d:6 faces:{4 1 8 0 6 2} num:2)	852986fd3b40026d
+(mancalaBoard 4 2 store:Outer numStores:2)	c9de45799acda2e5
+(board (graph vertices:{{2 0} {2 2} {1 1} {0 1} {3.5 3 .25} {1.5 1} {0 3} {0.5 2}} edges:{{3 2} {6 2} {1 1} {4 2} {5 7} {7 2} {4 3} {4 1} {5 3} {3 4}}) {(track "T2" "9,N,S2" loop:False All)} use:Vertex) (deck) (deck) (dice num:3)	refused
+(board (add (tiling T488 1) vertices:{{1.5 3.5}} edges:{{{-1 0} {0 -1}}} edgesCurved:{{{3 0.5} {0 5} {4 3} {0 3}} {{-.5 .5} {3 0.5} {4.5 -1.5} {5 5}}} connect:False)) (hand P1) (tile "Tile" All {F F L L}) (tile "Tile" Neutral {R F})	cc3b0d5d123b6063
+(mancalaBoard 3 6 {(track "T3" {1 11 6 11 4 End} All directed:True) (track "T3" "6,W,9,W3,N,End" loop:False directed:False)}) (tile "Tile" All {R F F})	181fb95793058008
+(board (keep (square Square 2 diagonals:Solid) (poly {{-2.1 -0.5} {-2.1 0.6} {2.3 0.6} {2.3 -0.5}})) use:Vertex)	516c2ac31f09267b
+(board (intersect (graph vertices:{{0 2} {2 3} {2 1} {2.5 3} {3 3} {3.5 0}} edges:{{5 5} {1 5} {4 1} {4 5} {0 3}}) (concentric {16 1 4 0 8}))) (hand All) (piece "Ball" P1)	19e3b533cf696b84
+(board (shift .25 0 (graph vertices:{{0.5 3}})) use:Cell)	c4269cd636206136
+(board (skew 1 (wedge (- 8 3) 5)) use:Vertex)	e4f3067d7c26fa2b
+(board (add (scale -2.75 (remove (wedge 2) cells:{5 0 9 1} edges:{{{.333 .1} {4.5 0}}})) vertices:{{1 2.5} {-1 1.5} {1 4.5}} edges:{{9 7} {9 8} {4 7}} cells:{{{1.5 .5} {-1 2.5} {1 0}}} connect:False) use:Vertex)	d5771fa904ce4d95
+(board (wedge (min 5 8)))	52053b411f2144bb
+(board (concentric Square rings:(* {1 3 1})) use:Edge)	978a8bc094fbce54
+(board (remove (spiral turns:3 sites:51) vertices:{0}) use:Cell) (piece "Ball" Shared N) (tile "Tile" Neutral {R F F F}) (hand All size:6)	refused
+(board (square Diamond 3 diagonals:SolidNoSplit))	68177a2202fef055
+(board (square 1 pyramidal:False)) (tile "Tile" P1 {F F}) (tile "Tile" All {F R}) (tile "Tile" Each {F R})	ac4bc660a1515ebd
+(board (add (remove (renumber (spiral turns:5 sites:26 clockwise:False)) vertices:{0 0}) edges:{{{-.5 0} {2.5 0.5}} {{.333 4.5} {.01 1.5}} {{.5 3} {4.5 2}}}) use:Vertex) (dominoes) (hand Shared size:3) (hand Each size:8)	82a909be03c477ca
+(board (union (union (skew .25 (spiral turns:4 sites:42)) (renumber (remove (renumber (spiral turns:5 sites:7 clockwise:False)) vertices:{0})) connect:True) (union (dual (concentric Triangle rings:0 joinCorners:True)) (dual (graph vertices:{{1.5 0} {1 2} {3 3} {3 0} {1 1 .01}} edges:{{1 4} {3 3} {0 0} {3 4} {2 4}})))) use:Edge)	refused
+(board (splitCrossings (spiral turns:1 sites:11)))	d82e4c3ae6405d93
+(board (shift -2.75 0 (remove (keep (remove (concentric {4 8}) vertices:{0 0}) (poly {{3 1} {3 1} {-1 1} {-1 1}})) (poly {{0 1} {1 -2} {-1 3} {-2 -2} {-1 3} {1 0}}))) {(track "T1" "3,N1" loop:True) (track "T2" {9 8 3} loop:True) (track "T3" "12,NW3,S2,NE,4")} use:Edge)	refused
+(board (spiral turns:1 sites:48) use:Vertex)	260c7ea5e01eb9d4
+(board (concentric {4 12 8 0 4} stagger:False)) (tile "Tile" Shared numSides:3) (tile "Tile" Each numSides:3)	679b9379dbf30cd2
+(board (graph vertices:{{3 3} {3 0}} edges:{{0 0} {0 0} {0 0} {0 0} {1 0} {1 1} {1 1}}) use:Edge) (deck) (dominoes) (tile "Tile" P2 numSides:3)	f50dc4400b0ec773
+(board (remove (shift (- 1.0 .25) .1 .5 (wedge 5)) cells:{{{-1 5} {5 .333} {-1 .1} {0.5 4}}} edges:{{2 11}} vertices:{2 11} trimEdges:False))	7896047b51419ed5
+(board (dual (wedge 1)) use:Vertex)	a36946cad68f6666
+(board (remove (trim (wedge 5)) edges:{{{3 .25} {(* .5 .5) 3}} {{4 -1.5} {4.5 -1}} {{3.5 3} {2 (- 1.0 .25)}} {{3 5} {4.5 3}}} vertices:{{3.5 -.5}} trimEdges:True) (track "T3" {5 2 3 8 11} P1 directed:True) use:Edge) (deck) (tile "Tile" P2 {R F R R F})	refused
+(mancalaBoard 2 7 store:Outer (track "T1" "9,12,End" directed:False)) (hand Shared size:6)	cdedb11aa53812a0
+(board (remove (repeat 1 3 step:{{-1 0} {1 -2.75}} {(poly {{-1 3} {0 3} {1 1} {-1 0}} rotns:6)}) cells:{3} trimEdges:False) use:Vertex)	acfc719be3deff8a
+(board (remove (add (shift 3 -2.75 (spiral turns:1 sites:12 clockwise:False)) connect:False) cells:{1 1 4 12} vertices:{12 10}) use:Edge) (hand Shared) (hand Neutral)	21feb156a6b95b2b
+(board (makeFaces (tiling T3636 (/ 3 2))) {(track "T3" "5,0,End" directed:False) (track "T1" {End 6 7 10 10 9}) (track "T2" "8,N1,SE1" Each)}) (hand All)	refused
+(board (keep (tiling T33434 1 1) (poly {{1 0} {1 0} {1 0} {1 0}})))	4c4410d2834edea4
+(board (concentric Square rings:1 joinMidpoints:False)) (deck) (tile "Tile" P2 numSides:6) (piece "Ball" All)	14d68ec706ea9416
+(board (scale .333 .01 (clip (keep (concentric sides:4 rings:2) (poly {{4 0}})) (poly {{-0.88 0.31} {2.65 -0.4} {0.55 3.3} {0.2 -0.65} {0.0 0.75} {-0.32 0.8}} rotns:0))) use:Edge) (tile "Tile" All {R})	d168acbf72291021
+(board (renumber Cell (graph vertices:{{0 0 0.05} {0 1 0.05} {0 0 0.05} {0 1 0.05}} edges:{{0 1} {2 3}}))) (tile "Tile" All {L F F R})	refused
+(board (intersect (trim (tri {1 -2 2 1 -2 2})) (intersect (tri Square 1) (graph vertices:{{2 3} {3 2} {3 0} {2.5 1} {2 2} {0 3 -2.75} {2.5 2}} edges:{{3 2} {2 3} {4 4}})))) (dominoes upTo:4) (dice d:6 from:2 P1 num:2)	ade65e1101215b86
+(board (rectangle 3 diagonals:SolidNoSplit)) (piece "Ball" P1)	b1283c14fc038540
+(board (remove (spiral turns:2 sites:(^ 50 1)) vertices:{0}))	fcdefba86fa62a2a
+(board (renumber Cell Edge (graph vertices:{{0 0 0.8} {0 1 0.8} {1 0 0.8} {1 1 0.8} {0 0 0.8} {0 1 0.8} {1 0 0.2} {1 1 0.2}} edges:{{0 1} {2 3} {4 5} {6 7}})) use:Vertex) (tile "Tile" P2 numSides:6)	e801cec3bf214fcf
+(board (shift -1 0 (spiral turns:(/ 7 2) sites:2)) use:Edge)	a130a54d3c3098b8
+(board (union (regular 6) (celtic (poly {{2 1} {1 4}})) connect:True) use:Edge)	refused
+(board (intersect (remove (rectangle -1 2) edges:{{{-1.5 2} {3 4.5}}}) (add (rectangle (/ 5 2) 4) edges:{{{2 1.5} {3.5 -1.5}} {{1 2.5} {1.5 -1}}})))	2b34fbc369f26ef2
+(board (tiling T31212 2 3) use:Edge) (tile "Tile" P1 {F R L R}) (deck)	5890aefc0342e935
+(board (add (graph vertices:{{1 0 0.05} {1 1 0.05} {0 0 0.05} {0 1 0.05} {0 0 0.0} {0 1 0.0} {0 0 0.2} {0 1 0.2} {0 0 0.15} {0 1 0.15} {1 0 0.25} {1 1 0.25}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) edges:{{0 8} {1 7}}) use:Cell)	refused
+(board (rectangle 4 2) use:Edge)	98486ac7096ef7c8
+(board (remove (graph vertices:{{1 2} {1 3}} edges:{{0 0} {1 1} {1 0} {0 1} {0 0} {1 1} {1 1} {0 0} {0 0}}) (poly {{2.59 3.4} {3.98 2.2}})) use:Cell)	184f36b45e045534
+(board (trim (tri 1 1))) (deck) (tile "Tile" Each numSides:3) (dice d:3 from:0 num:3)	46f5a3f4e46ea56c
+(board (complete (hex Rectangle 2)))	7b7cee38907a2b0c
+(board (tiling T3636 2) {(track "T3" {0 3 End End 12 0 End 3} loop:False)}) (deck) (deck) (hand Shared size:8)	1aafb9bec11711bf
+(board (square Diamond 2))	c37d5bb4c3dd4dfa
+(board (clip (hex {4 -1 3 -1 4 2}) (poly {{0 -1} {0 3} {2 3} {2 -1}}))) (deck) (deck)	584c3067cc2ed92d
+(board (rotate 0 (concentric Triangle rings:4 joinCorners:True)) (track "T1" {10 End 4 3 11}) use:Cell) (deck) (dominoes) (tile "Tile" All numSides:4)	98ca1545c75de1da
+(board (add (remove (concentric {8 4 8}) vertices:{0}) cells:{{{0 -1} {3.5 0} {0 0} {-1 -.5}}})) (dice d:8 faces:{0 1 4 8 4 1 4 3} num:4) (tile "Tile" P1 {F L R R}) (dominoes)	3cc34fbff7b299da
+(board (remove (subdivide (tiling T333333_33434 2) min:2) cells:{11}))	af9fa67737b049ab
+(board (intersect {(concentric sides:7 rings:4 midpoints:False joinCorners:False) (graph vertices:{{1.5 2} {1 2 0} {3 0} {3.5 2} {0 1}} edges:{{3 2} {1 1} {3 1} {2 2} {0 1} {1 2} {3 2} {3 3} {3 4} {3 2}}) (repeat 1 3 step:{{1 (+ {.1 .2 .3})} {0 .333}} {(poly {{2.85 1.7} {2.6 1.1}}) (poly {{3 2}})})}) use:Vertex)	refused
+(board (brick Rectangle 3 2))	a42ffa7f878fe607
+(board (complete (tiling T33434 1 1) eachCell:True) use:Vertex)	5efa99b766b9be2f
+(board (tiling T33336 (* {1 1 1})) use:Edge) (tile "Tile" All {R})	c7e41817ed1b33ad
+(board (intersect (complete (intersect (graph vertices:{{0 0 0.3} {0 1 0.3} {1 0 0.3} {1 1 0.3} {0 0 0.0} {0 1 0.0} {1 0 0.1} {1 1 0.1} {0 0 0.25} {0 1 0.25} {0 0 0.25} {0 1 0.25}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) (graph vertices:{{0 0 0.05} {0 1 0.05} {1 0 0.05} {1 1 0.05} {0 0 0.25} {0 1 0.25}} edges:{{0 1} {2 3} {4 5}}))) (hole (merge {(regular 1)} connect:True) (poly {{5 3} {5 4} {4 4} {4 2}}))))	2b34fbc369f26ef2
+(board (trim (trim (repeat 2 3 step:{{0 .1} {1.5 .5}} (poly {{2 0} {3 2} {0 2} {1 1}})))) use:Edge)	c7c4c3d4298e5246
+(board (makeFaces (dual (concentric Hexagon rings:2 joinMidpoints:True))))	f06a8021b83645cf
+(board (merge (hex 3) (skew .25 (graph vertices:{{1 0 0.2} {1 1 0.2} {0 0 0.2} {0 1 0.2} {0 0 0.6} {0 1 0.6}} edges:{{0 1} {2 3} {4 5}}))) {(track "T3" "8,S,End" directed:False)})	refused
+(board (shift .5 0 .25 (brick Square 2 trim:True))) (dominoes upTo:2)	8f45e6574b9feaa0
+(board (remove (graph vertices:{{2 0} {3 0} {2 0} {1 1} {1.5 1} {3 3} {0 1}} edges:{{3 3}}) cells:{8 5} vertices:{{1 -1}} trimEdges:True) use:Vertex)	d7a56fd6f168b4be
+(board (square (poly {{1.6 0.75} {2.73 0.7}})))	f58a55106be2c9ad
+(board (skew .5 (renumber Cell Edge Vertex (square (poly {{2 0} {2 1} {1 1} {1 0}}) diagonals:Concentric)))) (piece "Ball" P1 SE) (tile "Tile" P1 {F R F F}) (hand Each)	refused
+(board (scale (- 1.0 .25) -1 (brick Spiral 1 trim:True)) use:Vertex)	b5b96bc5da3b91cf
+(board (shift 1.5 1.5 (scale (- 1.0 .25) (remove (renumber (spiral turns:2 sites:39)) vertices:{0}))) use:Vertex) (tile "Tile" Shared numSides:3) (dominoes upTo:0)	5f316baec71fb46a
+(board (intersect (wedge 4) (concentric {4 6 8} stagger:False))) (dice d:2 from:0 num:1) (hand Shared) (tile "Tile" Shared {F R F})	refused
+(board (remove (spiral turns:(min 2 4) sites:14) vertices:{8})) (tile "Tile" P2 numSides:4)	3ebe53889ac1d840
+(mancalaBoard 2 1)	c6c35e11672443e5
+(board (renumber Cell Vertex Edge (concentric {3})) use:Edge) (hand P1)	bb618e98e2ca4c77
+(board (scale (* .5 .5) (graph vertices:{{1.5 1} {2 2}} edges:{{1 0}})) use:Vertex) (dice d:4 from:2 P1 num:2) (dice d:2 from:2 P1 num:1)	d59438eb60762219
+(board (add (remove (remove (spiral turns:4 sites:33 clockwise:False) vertices:{0}) vertices:{{0 0.5} {-1 3}}) edges:{{6 5} {4 4}} edgesCurved:{{{-1 2} {3 .5} {1.5 4.5} {2 3}} {{0 2.5} {-2.75 4.5} {2 2.5} {2.5 2}}} cells:{{{4 2.5} {4.5 (/ 1 3)} {3.5 .5}}})) (deck) (dominoes) (dice facesByDie:{{4 1 1 6 5 0} {4 3 6 2 2 0} {2 3}} num:3)	88ec915e47a57563
+(board (graph vertices:{{0 1} {2 3} {3 3} {0.5 2} {3 1} {0.5 3}} edges:{{0 3} {4 0}})) (dice num:1)	226c8fcf9f40721d
+(board (keep (graph vertices:{{3 2} {3 3 -.5} {0 1} {1 0}} edges:{{3 1}}) (poly {{2 2} {2 0} {1 0} {1 2}})) use:Cell)	2546ee20495d5383
+(board (quadhex 3) use:Edge)	3be657a52d807664
+(board (brick Spiral 1 0) use:Cell)	389565fce7ab7870
+(board (shift 3 (+ {.1 .2 .3}) (rotate 360 (splitCrossings (quadhex (* {1 3 1}) thirds:False)))) use:Vertex)	77c1f1239990c1fd
+(board (complete (subdivide (rotate 37.5 (wedge 2)) min:-1)) use:Vertex)	758e24745bf0bd43
+(board (makeFaces (shift -1 .01 (square Limping (+ 3 0)))) use:Edge)	30cef5267ec89091
+(board (shift (+ {.1 .2 .3}) .333 .5 (complete (tiling T333333_33434 {4 -2 -1}) eachCell:True))) (tile "Tile" All {F})	b48366f9c41ff848
+(board (tri Square 3) use:Vertex)	d2992a053a1bd542
+(board (square 3 diagonals:Implied) use:Vertex) (dominoes upTo:3) (dominoes upTo:2) (dice facesByDie:{{6 3 1} {3 1 4 1 3 0} {3 0 5 3}} num:3)	e1604aaf54979f36
+(board (remove (rectangle 3 2) cells:{3 11 4})) (dice d:6 num:2) (dice d:8 faces:{6 7 1 8 9 2 3 3} num:2)	bdb8590c2ae0a218
+(board (remove (renumber (spiral turns:2 sites:49)) vertices:{0}))	7321f300b4797aea
+(board (dual (wedge 3 3)) use:Vertex)	ff4cf0df93d84862
+(board (keep (square Diamond -1) (poly {{-2 1} {-2 -3} {-2 -3} {-2 1}})) use:Vertex)	6cd3d18743833e71
+(board (shift -.5 1 .25 (renumber (wedge 1))) use:Cell)	0115fee79cbf6a86
+(board (skew 1 (remove (spiral turns:2 sites:58 clockwise:False) vertices:{0 0})) use:Edge) (dice d:3 num:4)	c5167522b9ce5804
+(surakartaBoard (square Square 1))	08f468de1e71f178
+(board (rotate 720 (add cells:{{{1 .5} {-1 .25} {4 5}}})) {(track "T2" {9 4 4 2} loop:True directed:True) (track "T1" "7,5,S1,SE1,End" Neutral directed:True) (track "T3" {11 3} All directed:False)} use:Vertex) (tile "Tile" P2 numSides:4)	refused
+(board (keep (complete (remove (graph vertices:{{1 0 4} {1 1 4} {1 0 0} {1 1 0} {1 0 0} {1 1 0} {0 0 1} {0 1 1}} edges:{{0 1} {2 3} {4 5} {6 7}}) cells:{{{2 5} {0 .01} {4 .5} {3 2}}} vertices:{2 3 3 3}) eachCell:False) (poly {{1.6 1.19} {3.6 1.30}})) use:Edge)	937de0a1c1f50d6a
+(board (renumber Edge (shift .01 1 (hex 1 4))))	93281ba2c543b9ed
+(mancalaBoard 6 5 store:None)	1e26ee22a3c726ed
+(board (dual (concentric Square rings:(- 4 0) midpoints:False)))	acbbe8c596786917
+(board (scale .5 (- 1.0 .25) (tiling T33336 2)) (track "T3" {8 6} Shared directed:False)) (dice d:8 faces:{1 1 0 5 3 4 6 9} Shared num:1)	297b0cf55d010865
+(board (add (tiling T488 2) edgesCurved:{{{2.5 0.5} {0.5 4.5} {4 -1} {-.5 .01}}}) use:Vertex) (tile "Tile" Shared numSides:3) (dominoes) (hand P1 size:6)	3bbc809be24db69a
+(board (add vertices:{{4.5 .25} {3.5 -1.5}} edges:{{7 8} {8 3}} connect:True)) (dominoes upTo:5) (tile "Tile" Each {F L R})	refused
+(board (makeFaces (union (celtic 4 4) (square {1 1}))))	87df9218de9b08a5
+(surakartaBoard (brick Square 1 trim:True) from:0)	9667f4b7aa395ffd
+(board (tiling T3636 (- 4 1) 1))	cf20eb36b482d18b
+(board (tri Rectangle 2) use:Cell) (tile "Tile" Neutral {L}) (hand Each size:6) (dice num:2)	e722f47111dc5278
+(board (tri 2 3) {(track "T1" {2 2 10}) (track "T2" "5,2" All)} use:Edge)	refused
+(board (square Square (min 3 4)) use:Vertex) (dominoes upTo:3)	a6788a87e745c448
+(board (brick Square 2 trim:True))	401e623105db1793
+(boardless Square 5)	5a0da12894811856
+(board (shift 1 1 (tri Prism 1)) use:Vertex)	fe78b7a052a851c7
+(boardless Triangular (/ 9 2)) (dice d:3 faces:{5 4 0} P2 num:4) (piece "Ball" Shared)	7e4196914d352aa3
+(board (merge (tiling T488 1) (brick 1 3) connect:True))	405bc8740e6a8d52
+(board (intersect (graph vertices:{{2 0 .01} {1 3} {1 2} {0 3} {3.5 1}} edges:{{3 4} {4 4} {4 4} {3 3} {1 1} {1 0} {1 2} {1 2}}) (square (poly {{-1.7 -0.99} {-1.7 -1.3} {2.9 -1.3} {2.9 -0.99}}) diagonals:Radiating)) use:Vertex) (deck)	8f3e3a1e5113eb23
+(board (graph vertices:{{0 0 0.0} {0 1 0.0} {0 0 0.2} {0 1 0.2} {1 0 1.2} {1 1 1.2} {1 0 1.2} {1 1 1.2} {0 0 1.0} {0 1 1.0}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}}))	refused
+(board (concentric Square rings:2 midpoints:True)) (tile "Tile" P2 numSides:3)	c95362e625397b9e
+(board (add vertices:{{2 2} {.333 .5} {1 .333}} cells:{{{3 0} {.01 0.5} {2.5 4} {-1 1}}}) (track "T1" "11,W1,S,S3,End" Neutral))	refused
+(board (scale 0 1 (square 1 diagonals:Radiating)) use:Vertex) (tile "Tile" Neutral numSides:4) (dice d:8 from:1 num:4)	6a346dd40d9e3ecd
+(board (subdivide (subdivide (hex Triangle 2)) min:1) use:Vertex)	6bd57252cd866e99
+(board (remove (renumber (concentric {8})) vertices:{0 9 3 4 5 5 8})) (hand P1) (deck) (tile "Tile" P1 numSides:3)	refused
+(board (remove (renumber (concentric {8})) vertices:{0 0}) use:Vertex)	e366ed19f1a0d026
+(board (dual (wedge 3))) (dice d:8 num:2) (tile "Tile" P2 numSides:4) (tile "Tile" P2 {F R})	refused
+(board (union (remove (repeat 2 1 step:{{1 2} {-1 .5}} {(poly {{4.88 5.84} {4.13 5.25}} rotns:-3) (poly {{5.5 1.9} {3.4 4.15} {2.4 5.3}})}) edges:{{{2.5 3} {1.5 4}} {{-1 -1} {-1 1}}}) (splitCrossings (square (poly {{-1 0} {-2 2}}) diagonals:Concentric))))	f3e81e14bc52bf44
+(board (tiling T33434 1)) (deck)	611aa15e3bed3b41
+(board (spiral turns:1 sites:16)) (tile "Tile" Shared numSides:4)	4d3ce0ab63554505
+(board (rotate 0 (remove (renumber (spiral turns:5 sites:6)) vertices:{0 0})) use:Vertex)	862d48b8762682c1
+(board (remove (tiling T33434 2 1) cells:{12 12 7 1} edges:{{10 4} {2 12} {0 1}}) {(track "T2" "7,0" loop:True) (track "T2" "8,N,4,End") (track "T3" "3,2" loop:True)} use:Cell) (hand Shared size:9)	ba27430a19809399
+(board (add (union (spiral turns:3 sites:9) (square (poly {{3.6 3.00} {3.6 3.2} {0.09 3.2} {0.09 3.00}}) diagonals:SolidNoSplit)) vertices:{{4.5 3} {2 -1.5} {-2.75 1} {-1 4}} edges:{{{3 1.5} {2.5 1}} {{2.5 -1.5} {1.5 -1}} {{4.5 2} {3.5 -1.5}}} connect:True) use:Cell) (hand P2 size:9)	bae202b25994d20f
+(mancalaBoard 6 4 (track "T2" {9 3 3 7 3 End 6 8})) (tile "Tile" Neutral numSides:6) (tile "Tile" Each numSides:3) (dice num:3)	3d6c2c59e97059fd
+(board (remove (tri (poly {{2 2} {2 2} {1 2} {1 2}})) (poly {{-0.61 -0.81}})))	7b30b3ec8bdbf053
+(board (trim (shift .01 .333 (brick 1 2 trim:True))) use:Vertex) (dominoes upTo:4) (tile "Tile" P2 numSides:6)	5641f1a4f1a218f9
+(board (trim (intersect (graph vertices:{{0 0 0.2} {0 1 0.2} {1 0 1.0} {1 1 1.0} {1 0 1.2} {1 1 1.2} {1 0 1.0} {1 1 1.0}} edges:{{0 1} {2 3} {4 5} {6 7}}) (remove (spiral turns:5 sites:38) vertices:{3 8 5 6}))) (track "T3" "10,E3,S,W1,6" loop:False Each directed:False)) (tile "Tile" P2 {F L})	refused
+(board (quadhex 1 thirds:True)) (dominoes) (dice facesByDie:{{6 6 5} {0 2} {1 2 5 3} {5 1 2 1}} P2 num:4) (dominoes upTo:1)	refused
+(board (tiling T3464 3)) (tile "Tile" Shared numSides:3) (piece "Ball" All N) (piece "Ball" P2)	53ff7f9122d0ffd7
+(board (intersect (spiral turns:5 sites:25 clockwise:False) (merge (graph vertices:{{0 0 0.4} {0 1 0.4} {0 0 0.4} {0 1 0.4} {1 0 0.8} {1 1 0.8} {0 0 0.6} {0 1 0.6} {1 0 0.4} {1 1 0.4}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}}) (regular Star 6) connect:False))) (dominoes upTo:4)	d71f11a6147e506b
+(board (complete (spiral turns:1 sites:-2 clockwise:False) eachCell:True) use:Cell)	refused
+(board (scale .333 (/ 1 3) (graph vertices:{{0 0 0.8} {0 1 0.8} {0 0 0.6} {0 1 0.6} {0 0 1.0} {0 1 1.0} {0 0 1.0} {0 1 1.0}} edges:{{0 1} {2 3} {4 5} {6 7}})) use:Vertex)	refused
+(board (skew 1 (graph vertices:{{1 0 0.3} {1 1 0.3} {0 0 0.2} {0 1 0.2} {0 0 0.3} {0 1 0.3} {1 0 0.2} {1 1 0.2} {0 0 0.3} {0 1 0.3} {1 0 0.25} {1 1 0.25}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})) use:Cell) (tile "Tile" P2 numSides:3) (piece "Ball" Each)	refused
+(board (splitCrossings (regular -1)))	514c58cb576e8cb2
+(board (complete (spiral turns:1 sites:31)) use:Edge) (tile "Tile" All numSides:4) (deck)	26f42f111a0feaf4
+(board (skew -.1 (wedge 4 4)) use:Vertex)	e866d9f17c15399d
+(board (intersect (complete (tiling T3464 2)) (repeat 1 1 step:{{-1 .1} {1 2}} {(poly {{-3 0} {-3 -3} {0 -3} {0 0}})}))) (dice P2 num:2)	6e71732cbf0248c9
+(board (intersect {(rectangle 2 (^ 2 1)) (remove (spiral turns:5 sites:56) vertices:{0}) (concentric Hexagon rings:3 joinCorners:True)})) (deck)	c72b3ee68e037095
+(boardless Hexagonal 7)	5a192cfd5efeffe6
+(board (union (tiling T3636 1) (graph vertices:{{3.5 0} {1 2 1} {2 2}} edges:{{2 1}})) use:Cell)	refused
+(board (rotate 45 (tiling T31212 {1 -1 3 2}))) (dice facesByDie:{{4 4} {1 4 4} {6 0 1 6 2}} num:3)	e9153f4e8a1005fd
+(board (wedge 4) use:Vertex) (dominoes upTo:5) (dominoes)	4221bfa065d9c0da
+(boardless Hexagonal 3)	52cc13b42fc9bd7a
+(board (trim (add (graph vertices:{{0 0 0.15} {0 1 0.15} {0 0 0.3} {0 1 0.3} {1 0 0.25} {1 1 0.25} {0 0 0.05} {0 1 0.05} {0 0 0.3} {0 1 0.3}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}}) edges:{{0 6} {4 4}} cells:{{{1.5 4} {-1.5 3} {-.5 .5} {0 2}}}))) (piece "Ball" P1) (tile "Tile" Each numSides:4)	refused
+(board (remove (tri Hexagon -2) edges:{{4 12} {8 11}} vertices:{{0.5 -.5}}) use:Edge) (piece "Ball" P2 N) (hand Each size:7)	c5799d365e848e9a
+(board (square {2 0 3 -1 4 2 2})) (dominoes upTo:3) (dice d:2 Shared num:2) (dice d:6 from:2 num:2)	9f4db021282efe62
+(surakartaBoard (tri (poly {{2.7 2.20} {1.0 2.19} {0.54 2.3} {1.31 1.58}} rotns:5)) loops:0)	64553f08acf58621
+(board (add (spiral turns:4 sites:25) vertices:{{-1 1.5} {.5 4.5} {3.5 5}} edges:{{{.01 2} {4.5 (+ {.1 .2 .3})}}} edgesCurved:{{{0 3} {3 -1.5} {2.5 0.5} {1.5 -1}} {{1 0.5} {2.5 3} {-2.75 2.5} {5 3}}} cells:{{{3 -1} {1.5 -1} {5 4.5}} {{3.5 .25} {.1 3} {.333 .1} {0.5 -1} {0 .1}}} connect:True)) (tile "Tile" Each {R L F F})	991f569a2e291f22
+(board (complete (repeat (- 2 0) 1 step:{{1 .1} {1 1}} (poly {{2.8 1.3}}))))	f7049cfb215fac13
+(board (scale .5 (add (celtic (* {1 3 1}) 3) cells:{{{4 -1.5} {1 (* .5 .5)} {.5 0.5} {0.5 3}} {{2.5 5} {2.5 3} {.01 1.5}}})) use:Vertex) (dominoes) (dice d:6 num:2)	2b0ecefa20480891
+(board (add (quadhex 4) cells:{{{3 -1.5} {-1.5 4.5} {3 -1} {1.5 (- 1.0 .25)} {-1.5 2}}}) use:Edge) (dominoes)	9c481d43c8a79f96
+(board (square 3)) (tile "Tile" Each {F F L L}) (deck)	2cdfa4ff854ca561
+(board (wedge (/ 3 2)))	d7c8bf048427f2c7
+(board (makeFaces (spiral turns:1 sites:24))) (deck)	47efa10d69873137
+(board (splitCrossings (makeFaces (scale .333 .25 (hex Limping 3)))) use:Edge)	c6b159b332cae916
+(board (graph vertices:{{0.5 1} {1 0}} edges:{{1 0} {0 1}}) {(track "T3" "7,6,E" loop:False Neutral) (track "T2" "5,5,E,N1,End" loop:False directed:False) (track "T2" "3,SW,8,0,End" loop:True P1 directed:True)} use:Edge) (deck)	refused
+(board (shift .333 -2.75 (complete (graph vertices:{{3 0}} edges:{{0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0}}))) use:Vertex) (tile "Tile" Shared {F L}) (piece "Ball" Each N)	refused
+(board (hole (regular 6) (poly {{0.36 4.0} {0.1 2.15} {2.39 2.1} {2.48 3.2}})) use:Edge) (piece "Ball" P2)	787698abf2fb7825
+(board (add (quadhex 4) vertices:{{-1 3}} connect:False))	783bee5e07cd0f8f
+(board (graph vertices:{{3 1} {1 2} {1.5 3} {1 1} {2.5 3} {0 2} {1 2} {1 2}} edges:{{5 5} {6 7} {0 0} {4 0} {6 6} {2 4} {1 6}}) use:Vertex) (tile "Tile" All numSides:3) (piece "Ball" Each) (tile "Tile" All {L F})	refused
+(board (repeat 1 2 step:{{-1 .25} {2 -.5}} (poly {{-1.20 -1.8} {1.1 -0.6} {-0.1 0.90} {1.78 -2.1}})))	5d1cef89ce36ca75
+(board (graph vertices:{{0 0 5} {0 1 5} {1 0 5} {1 1 5} {0 0 6} {0 1 6} {1 0 4} {1 1 4}} edges:{{0 1} {2 3} {4 5} {6 7}}))	b6ff65dfe34324ef
+(board (graph vertices:{{0 0} {3.5 2} {3 1} {3 3} {0 3} {2.5 2} {0 1} {2 1}} edges:{{1 0} {0 6} {2 4} {7 2} {6 2} {1 7} {2 0}}) use:Vertex)	792cbe0ac37f1b26
+(board (repeat 1 2 step:{{-1 -.5} {-1 .5}} {(poly {{2.6 0.27} {2.6 2.26} {-0.22 2.26} {-0.22 0.27}}) (poly {{2 1} {2 -2} {-2 -2} {-2 1}})}))	5c9ed3cc8d5c5ee3
+(mancalaBoard 6 3 {(track "T1" {End End 7 5 8 5 9 12} loop:False directed:True) (track "T1" "11,N,SW" P2) (track "T3" "6,6,9" directed:False)}) (tile "Tile" Neutral numSides:6)	58facc046fed4816
+(board (tiling T3464 1) (track "T2" "4,NW3,End" loop:False Each))	refused
+(board (union {(add (hex Star 1)) (renumber (repeat 3 -2 step:{{1 .5} {2 -2.75}} (poly {{2.0 0.95} {2.0 1.52} {1.5 1.52} {1.5 0.95}}))) (shift 1.5 .5 (concentric Triangle rings:3))}))	0862fdd8cf020184
+(board (makeFaces (hex (poly {{0.3 2.8} {0.3 -0.35} {-0.28 -0.35} {-0.28 2.8}})))) (hand All size:3)	b9c221e851dbbd93
+(board (hex {3}) use:Vertex)	1f09a5e29dcbc734
+(board (merge {(trim (graph vertices:{{1 0 0.0} {1 1 0.0} {0 0 0.15} {0 1 0.15} {1 0 0.1} {1 1 0.1} {0 0 0.2} {0 1 0.2}} edges:{{0 1} {2 3} {4 5} {6 7}})) (quadhex 4 thirds:False)}) use:Vertex)	444862c0a372ffea
+(board (union (renumber Cell Vertex Edge (tri {1 1 -1 1})) (shift (+ {.1 .2 .3}) .333 (- 1.0 .25) (square (poly {{2.5 3.5}})))))	2b34fbc369f26ef2
+(board (brick Rectangle 2 3 trim:False) use:Edge)	765b5939269ab42d
+(board (keep (rectangle 4 3) (poly {{-0.89 -0.62} {0.37 0.03} {3.94 -0.97} {2.90 2.9} {0.06 0.21} {0.75 0.5} {0.34 -1.0}} rotns:-1)))	e4fc8e713ac84eba
+(board (trim (scale .5 .1 (graph vertices:{{1 0} {2.5 0}} edges:{{0 0}}))) (track "T2" {12 1 11} Shared))	9b2fa3512bd0b37a
+(board (tri {-2}) use:Vertex) (dominoes) (tile "Tile" P2 numSides:4) (hand P1)	291c6e1173a6bf68
+(board (subdivide (square 2) min:1) use:Cell)	633cf51f3a32fe7e
+(board (keep (rotate 30 (tiling T33344 (/ 3 2) 2)) (poly {{0 0}}))) (tile "Tile" All {F}) (tile "Tile" All numSides:6) (piece "Ball" Each SE)	caab566b06a5c3ed
+(board (repeat 3 -1 step:{{-1 .333} {-1 (- 1.0 .25)}} (poly {{3 2} {2 1} {1 2} {3 1} {0 1}})) use:Vertex) (dominoes) (tile "Tile" P2 numSides:6) (dominoes)	refused
+(board (intersect (remove (renumber (concentric {1})) vertices:{2 6}) (graph vertices:{{2 2} {2.5 1} {2 3} {3 1} {1 1} {3.5 3} {2 1}} edges:{{5 1} {0 6} {3 6} {2 5} {4 2} {1 0} {1 4} {2 2} {5 3} {4 5}})) use:Vertex) (tile "Tile" P1 {R F})	refused
+(board (intersect {(scale .25 (rectangle 1 2 diagonals:Implied)) (merge (tiling T333333_33434 3 1) (wedge 4))}) use:Cell) (tile "Tile" P2 {F L R}) (hand All)	refused
+(board (trim (rectangle (+ 3 1) 2)) use:Cell) (deck)	982bbcf7fb23e753
+(board (shift .1 (+ {.1 .2 .3}) (tiling T3464 2)) use:Cell)	4d239d07744ae0b0
+(board (makeFaces (celtic 2 3)) use:Edge)	f49b40900717538c
+(board (hole (brick Limping 3 trim:True) (poly {{-2.94 -2.3} {2.26 2.00} {1.6 0.7} {1.11 2.2} {1.40 0.0} {-2.5 0.64} {1.6 0.1}} rotns:-3)) use:Cell)	c9e92006221c51a6
+(board (shift 0 (- 1.0 .25) (celtic 3 3)) use:Cell) (deck) (dice d:3 faces:{2 9 1} P1 num:4)	67b4f63def970947
+(board (celtic 1 3) {(track "T1" "2,N,N,W2" loop:True directed:True) (track "T2" "10,NW3,12" Each)} use:Edge) (hand P1) (tile "Tile" Neutral {L F F F L}) (dice d:6 faces:{4 6 8 4 9 0} num:1)	refused
+(board (union (complete (hex 1 2) eachCell:True) (trim (graph vertices:{{0 0 5} {0 1 5} {1 0 2} {1 1 2} {1 0 4} {1 1 4}} edges:{{0 1} {2 3} {4 5}}))) use:Vertex) (piece "Ball" Shared N)	aaacecdb5ad6c224
+(board (merge (square 4 diagonals:Radiating) (rectangle 2)) (track "T2" {10 End End}))	296413da377e56f0
+(board (keep (rectangle (* {1 1 1})) (poly {{1 3} {1 3} {2 1} {0 1} {1 2}}))) (hand Each)	3ef450d08d5fd0fb
+(board (union {(graph vertices:{{0 0 0.15} {0 1 0.15} {0 0 0.05} {0 1 0.05} {1 0 0.15} {1 1 0.15}} edges:{{0 1} {2 3} {4 5}}) (tiling T33344 3 2) (concentric {3 4 3 1} stagger:True)} connect:False) use:Cell) (dice d:2 from:2 num:1) (hand All size:9)	refused
+(board (tiling T4612 (/ 5 2))) (hand All size:5) (hand Neutral) (hand All size:3)	8b11668486ff8a57
+(board (shift -.5 .25 (spiral turns:3 sites:24 clockwise:False)) use:Vertex)	f1443a0f29e1b7a1
+(board (add (quadhex 2) vertices:{{3.5 .1}} edgesCurved:{{{.1 .5} {1 3.5} {0.5 -1.5} {.25 -2.75}}} cells:{{{0.5 2} {-1.5 0} {1 1} {2 5}}})) (deck)	ade3109338b4d40d
+(board (merge (celtic (poly {{2.1 -0.3} {0.83 1.44} {2.35 -0.8} {0.02 -0.9} {3.3 3.58} {2.0 2.06} {0.92 3.83}})) (tri 2)) use:Vertex) (piece "Ball3" Each)	131a3dabd5d51d80
+(board (square Limping 2 diagonals:Solid) (track "T3" {10 3 10} Shared) use:Vertex)	e8cc211449e03e74
+(board (trim (union {(celtic 4) (regular Star 2) (regular Star (+ 4 1))} connect:True))) (piece "Ball" Shared) (dominoes) (dice num:3)	e4d1ae5707354c98
+(surakartaBoard (square Diamond 4) from:2)	6dc376382581b6d6
+(board (subdivide (quadhex -1 thirds:True)) use:Vertex)	refused
+(board (concentric sides:4 rings:1) use:Vertex) (deck)	05ee744ce09ded6f
+(board (clip (tiling T4612 2 2) (poly {{3 6} {1 6} {3 2} {0 2} {1 5} {0 1}})))	409727a3375005ec
+(board (brick Prism (min 2 2)) use:Vertex)	8d7a16a6979abe5a
+(board (remove (renumber (spiral turns:4 sites:18)) vertices:{7}) use:Vertex) (deck) (tile "Tile" P2 numSides:3) (tile "Tile" Shared {F F R F})	refused
+(mancalaBoard 4 2)	c9de45799acda2e5
+(board (rectangle 3 1) use:Vertex)	14d8442f6e9f7645
+(board (intersect {(remove (renumber (concentric {1 4})) vertices:{0}) (tiling T31212 (poly {{3 0} {1 2} {3 0} {0 1} {1 2}})) (quadhex 1 thirds:False)})) (deck)	c72b3ee68e037095
+(board (quadhex 1 thirds:False) use:Cell) (hand Each size:6) (tile "Tile" Each numSides:3)	9135d1fd8d2066fb
+(board (complete (shift .1 (+ {.1 .2 .3}) (hex Triangle 1)) eachCell:True) use:Edge)	fc7466f186de4865
+(board (trim (wedge 1 3))) (dominoes) (deck) (dice d:3 faces:{2 2 4} num:1)	2568f50920a1b10b
+(board (merge (merge (graph vertices:{{1 0 0.3} {1 1 0.3} {0 0 0.2} {0 1 0.2} {0 0 0.1} {0 1 0.1} {0 0 0.2} {0 1 0.2} {1 0 0.25} {1 1 0.25} {1 0 0.05} {1 1 0.05}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) (spiral turns:0 sites:13 clockwise:True)) (dual (repeat 2 1 step:{{1.5 1} {-1 .25}} {(poly {{2 -3} {-2 -3} {1 -2} {-2 -1}}) (poly {{0 2} {0 1} {3 1} {3 3}})})) connect:True))	refused
+(board (skew -.5 (renumber Edge (tiling T333333_33434 1 3)))) (piece "Ball" P1) (dominoes)	5f1bd963b394ec5a
+(board (celtic {2 -2 4 2}) use:Cell) (tile "Tile" Shared numSides:6) (tile "Tile" P1 numSides:4) (hand Neutral)	5810a27346fc507a
+(board (celtic {-1 3 -1 -2 -2 2 3}))	407a0b2eb44d9815
+(mancalaBoard 4 1 store:Outer) (piece "Ball" P2)	8532add4ec044324
+(board (renumber Cell Vertex Edge (hole (spiral turns:4 sites:54) (poly {{-1 0} {0 -3} {0 3} {-3 2}}))) use:Cell)	9a2dd243d1da318f
+(board (complete (concentric Hexagon rings:3 joinMidpoints:False)) use:Edge) (dice d:3 faces:{5 9 6} Each num:3) (piece "Ball" Each)	refused
+(board (regular 3)) (tile "Tile" P2 numSides:3) (tile "Tile" Shared numSides:3) (piece "Ball" P2)	cf7581ec80f00d11
+(board (merge (concentric Triangle rings:4 midpoints:True joinMidpoints:False joinCorners:False) (square 4 pyramidal:False)))	e84c2c8f47171f74
+(surakartaBoard (rectangle 1 -1)) (deck) (tile "Tile" Neutral {F}) (dice d:8 num:2)	refused
+(board (complete (tiling T33434 1) eachCell:False))	190438c90462095b
+(board (union {(square 1 diagonals:Alternating) (brick Square 1 (+ -2 3) trim:True) (quadhex 2 thirds:False)}) use:Edge) (tile "Tile" Each numSides:6)	66b6e6bfd556017d
+(board (hex (poly {{-1.69 -1.4} {-0.8 -0.4} {0.1 -1.9} {-2.9 0.2}} rotns:4)) use:Cell) (dice num:2) (deck)	5d97cc8a3621da7c
+(board (add (wedge 3 3))) (dominoes) (dominoes upTo:2) (hand Neutral)	0399984c1c6b1541
+(board (hole (makeFaces (graph vertices:{{2.5 3} {0 0} {2 1} {0 3 -1} {3.5 3} {2 3} {1 0} {0 1}} edges:{{7 4} {7 4}})) (poly {{2 1} {0 3} {1 1} {2 1} {1 2}})) use:Vertex)	e0e30e9050915794
+(surakartaBoard (tri Triangle 6)) (piece "Ball" Neutral) (tile "Tile" Shared {R L F})	0e12d5ea0d082ddc
+(board (remove (wedge 4 4)))	54f6e394a6869e6b
+(board (graph vertices:{{3 3} {1 0} {0 3} {2.5 0} {2 0} {2 1}} edges:{{2 2} {4 1} {3 2} {4 1} {0 0} {2 3} {2 1} {1 5}}) use:Vertex) (dominoes) (dice d:8 num:4)	ed2355a1fa456def
+(board (hole (hole (square 2 diagonals:Alternating) (poly {{1.17 2.49} {1.3 1.83} {0.4 0.79} {1.6 2.80} {0.5 2.7} {0.7 2.7} {1.8 1.70}})) (poly {{1 4} {4 1} {3 4}})) use:Cell)	95c2d5a9f12e4a19
+(board (clip (tiling T4612 2) (poly {{4 1} {4 6} {5 6} {5 1}})) use:Edge) (tile "Tile" All numSides:6) (dominoes)	a50b91fef2e7f68a
+(board (remove (remove (tiling T488 3) edges:{{{0 .25} {.25 .01}} {{2 4.5} {.333 -1.5}}} trimEdges:True) vertices:{5 10 8}) use:Edge)	a13c3017fd2a11e9
+(board (tiling T3464 1))	c60d8390528cd678
+(board (union {(tiling T33336 3)} connect:False) {(track "T1" "8,W,NE2,N2,End" loop:False) (track "T1" {11 9 4 10} loop:False directed:False)} use:Vertex)	refused
+(board (renumber (repeat 2 3 step:{{-1 .01} {0 3}} {(poly {{-0.9 1.6}}) (poly {{3 4} {3 0} {5 0} {5 4}})})) use:Edge) (hand Neutral size:5)	3793ac63c67805cd
+(board (brick Square 2) use:Edge)	45503f41f68ce04d
+(board (skew -.1 (intersect {(hex Limping 2) (rectangle 1)})))	0d9b3d1b27703612
+(board (dual (square {-1 -2 1 4 3 3 1 3} diagonals:Radiating)))	10babbdbc7f610c0
+(board (makeFaces (remove (hex 3 (min 2 2)) cells:{4 7 12 11} trimEdges:True)) use:Vertex)	25a068eb3af494b3
+(board (add (tiling T33336 (+ -1 3))) use:Cell)	0b3fc215121d3547
+(board (remove (renumber (spiral turns:1 sites:27)) vertices:{6 5 1 9 6 5 0}) use:Vertex)	5844580ed6bb6459
+(board (shift -.5 .1 (+ {.1 .2 .3}) (graph vertices:{{1 0 0.25} {1 1 0.25} {0 0 0.2} {0 1 0.2} {0 0 0.15} {0 1 0.15} {0 0 0.1} {0 1 0.1} {1 0 0.25} {1 1 0.25}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}})) use:Vertex) (tile "Tile" P1 {F L F L}) (dice num:2) (piece "Ball" Shared)	refused
+(board (square 1) use:Edge)	4cd275b691bb0118
+(board (add (graph vertices:{{0 2}} edges:{{0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0}}) vertices:{{-1 .1} {3.5 1} {-1 5} {.5 -1}} edgesCurved:{{{0.5 .01} {1.5 1} {1 5} {-1 1.5}} {{1.5 0.5} {0 -1} {-2.75 1} {0 -1}}})) (dominoes) (deck) (dice d:6 from:0 P1 num:4)	37a01f132d339ebb
+(board (renumber Edge Vertex (graph vertices:{{0.5 1} {3 0} {0 0} {3.5 3} {1 0} {1 2} {2.5 1} {0.5 1}} edges:{{0 7} {0 0} {5 2} {5 1}})))	6cb30cb42ee64137
+(mancalaBoard 3 6 store:Outer {(track "T2" {10 9} loop:True P2 directed:False) (track "T1" {End 1} directed:True) (track "T2" {End 7 End 11 3 End 11} P1 directed:True)})	c39fdcfc98f8b09a
+(board (brick Diamond (+ 0 1)) use:Cell) (tile "Tile" P2 {R R F R}) (deck) (dominoes upTo:2)	3ffebf899d70298e
+(board (clip (spiral turns:(- 8 3) sites:51 clockwise:False) (poly {{2 0} {2 0} {-3 0} {-3 0}})) use:Edge)	9491ddbd175a8d2a
+(board (union {(square Limping 1 diagonals:Radiating) (quadhex 3 thirds:True) (tiling T33336 3)})) (piece "Ball" Shared) (hand P2)	717c715e738f9165
+(board (renumber Vertex Cell (wedge (/ 5 2) 2)) use:Vertex) (hand Neutral)	f981a012fdd9c551
+(board (brick Rectangle 1 2) use:Vertex)	df9d353768579c58
+(board (remove (renumber (spiral turns:1 sites:6)) vertices:{0 0}))	5eaf9e23ed2ff412
+(board (square 1) use:Vertex) (tile "Tile" P1 numSides:4) (tile "Tile" Neutral {R F})	refused
+(board (square {3 4 1 2} diagonals:Implied) use:Edge) (tile "Tile" Each {F R F L L})	c7921b649ef19172
+(board (merge (makeFaces (concentric Hexagon rings:1 midpoints:False joinCorners:False)) (skew -.1 (celtic (poly {{3 2} {0 1}} rotns:-3))) connect:False)) (deck)	9c5a738c3e33d71f
+(board (makeFaces (remove (shift (* .5 .5) 3 (/ 1 3) (square (poly {{3 4} {3 2} {0 2} {0 4}}))) edges:{{{1 1} {1 3}} {{3 5} {2.5 3}} {{.5 2} {5 3.5}} {{0.5 -1} {-1 4}}} vertices:{10 6 11})))	7e44a98ef958b697
+(board (concentric {1 4 16}) use:Cell) (dice num:4) (tile "Tile" Shared {F}) (dominoes)	7fa5b056c1607a08
+(board (regular 6)) (deck) (deck)	9136e31dc1d28282
+(board (subdivide (concentric sides:3 rings:4 midpoints:False joinCorners:True)) use:Cell)	5fa31718761cf63a
+(board (hex (poly {{-0.2 2.8} {-0.41 1.30} {2.3 0.8} {2.90 2.00}})))	4775542dd7a1090d
+(board (graph vertices:{{0.5 3} {2 0} {3 3} {1 3} {0 3} {3.5 0} {2.5 2}} edges:{{3 5} {5 4} {2 3} {3 1} {5 6}}) use:Edge)	d366048643db5303
+(board (hole (intersect (graph vertices:{{1 0 6} {1 1 6} {0 0 4} {0 1 4} {1 0 0} {1 1 0} {1 0 6} {1 1 6}} edges:{{0 1} {2 3} {4 5} {6 7}}) (hex (poly {{2 2} {2 1} {0 1} {0 2}}))) (poly {{-0.83 3.57} {-0.83 2.89} {-0.14 2.89} {-0.14 3.57}})))	2b34fbc369f26ef2
+(board (merge (spiral turns:4 sites:23) (hex {-1 0 3 0 2})))	59837acd8c0b212c
+(board (intersect (shift .333 1 (tri {-1 2 2 1 -2 1 4})) (scale .5 -.5 (graph vertices:{{0 3} {1 3} {3.5 1} {1 1} {1.5 1} {2 3} {3 1} {1 0}} edges:{{3 2} {4 0} {2 0}}))) use:Vertex)	061be4f7d3e3a001
+(board (splitCrossings (skew .25 (celtic 2))) use:Vertex)	9862373b0b389101
+(board (keep (scale .5 1 (wedge (+ 1 0) 3)) (poly {{1 -3} {1 -2} {-3 -2} {-3 -3}})) use:Vertex)	061be4f7d3e3a001
+(board (tiling T3636 (/ 3 2)))	41cb07e82ab2a3be
+(board (makeFaces (graph vertices:{{3 0} {1.5 0} {2 3} {3 3} {1.5 2} {2 0} {1 1}}))) (dice d:3 P1 num:1) (dice d:6 faces:{6 9 3 1 1 2} num:2) (hand Neutral)	e498ef68658116bd
+(board (rectangle 4 (/ 9 2)) use:Vertex) (piece "Ball" Shared) (deck)	e36d2be785bfda47
+(board (trim (merge (regular Star 6) (quadhex 4))) (track "T1" {11 End End} loop:False))	38284cf34d1c177c
+(board (skew 1 (dual (shift -2.75 -1 (brick Limping 2)))) use:Vertex)	c0bbd9695136a53e
+(board (scale .5 (wedge 1)) use:Vertex)	a36946cad68f6666
+(board (scale 1 (graph vertices:{{1 0 4} {1 1 4} {0 0 5} {0 1 5} {1 0 2} {1 1 2} {1 0 6} {1 1 6}} edges:{{0 1} {2 3} {4 5} {6 7}}))) (tile "Tile" All numSides:4)	4efd27a8d45ad6a9
+(board (rectangle 2 diagonals:Solid) use:Vertex)	eeb350be0e9d0466
+(board (square {4 3 -2 0 3 1} diagonals:Radiating) use:Edge) (tile "Tile" All numSides:6) (dominoes upTo:2)	c3041267549ee595
+(board (clip (regular 9) (poly {{2.89 1.22} {1.51 0.86} {1.99 2.94} {1.3 0.14} {2.0 0.73}})) use:Edge) (tile "Tile" Each numSides:3) (dice d:6 faces:{2 7 7 7 3 1} P2 num:1)	ec1519646b8e4fd0
+(board (square Diamond 2 diagonals:Concentric) use:Vertex) (dominoes upTo:1) (hand Shared)	6bcaab47f6982c92
+(board (shift 1.5 -2.75 (makeFaces (tri Star 1))) use:Vertex)	d5f7fe0697bc4258
+(board (graph vertices:{{1.5 1} {3 3} {3 1} {1 3} {2 3} {2.5 3} {1 1}} edges:{{3 4} {6 6} {5 4} {6 0} {3 2} {6 6} {1 6}}) use:Cell)	94b63d7ab4572861
+(board (spiral turns:4 sites:31) (track "T2" "6,4,3,N,End" loop:False) use:Vertex)	a63165af80fdd45c
+(surakartaBoard (square 4))	d8044b9260db5491
+(board (rectangle 1 4 diagonals:Solid))	aa5fe2bd14dfd10f
+(board (trim (tri 1 3)) use:Vertex)	e66c72f2e3c724ae
+(board (union {(intersect (wedge 2) (tiling T333333_33434 3)) (remove (renumber (concentric {1 1})) vertices:{0}) (regular 9)})) (tile "Tile" P2 numSides:4) (tile "Tile" P2 numSides:4)	8eebf657a62cad6a
+(board (splitCrossings (tiling T333333_33434 (/ 7 2) 1)) {(track "T1" {6 End 9} Each directed:True) (track "T1" {12 End 5 11} P1 directed:False) (track "T1" {0 6 11 10 End} loop:True)} use:Vertex) (tile "Tile" P2 {R}) (dominoes)	4a4c018add6f7ef3
+(board (merge {(graph vertices:{{1 1} {0.5 0} {3.5 0}} edges:{{0 2} {0 0}}) (tri (poly {{0 3} {0 3} {1 3} {1 3}})) (square Square 4 pyramidal:False)} connect:False)) (piece "Ball" Neutral) (deck) (tile "Tile" Neutral {F})	b73bcae86dd1182c
+(board (skew -.1 (scale .333 (dual (tri 1)))))	530268754f02ee61
+(board (intersect (clip (celtic 1 4) (poly {{3.87 2.0} {3.87 1.64} {0.3 1.64} {0.3 2.0}})) (keep (quadhex 3 thirds:True) (poly {{5 0} {5 4} {3 4} {3 0}}))) use:Vertex) (deck) (hand Neutral size:6)	63a5fd87586a77df
+(board (skew .5 (wedge 2 1)) use:Cell)	refused
+(board (quadhex 2))	bd030c5a4651e18c
+(board (subdivide (add (remove (spiral turns:4 sites:1 clockwise:True) vertices:{8}) cells:{{{3.5 1.5} {4.5 0} {1 4}}})))	a3fef3fc04611439
+(board (trim (concentric {12} stagger:True)) use:Vertex) (dice d:3 faces:{8 1 0} num:3) (tile "Tile" P1 {R F F F})	refused
+(board (shift 1.5 1 (scale -1 (brick Square 3))) use:Vertex)	54bfd3596f72f848
+(board (quadhex 4) use:Edge) (tile "Tile" P2 {F F L R}) (hand All) (hand Shared size:2)	622f4b44ffd0f6a8
+(board (makeFaces (scale -2.75 .333 (rectangle 4 2))) use:Edge) (hand Each) (tile "Tile" P1 numSides:6)	1bf41d2fdac7255a
+(board (shift (/ 1 3) -.5 (repeat 1 3 step:{{1 -2.75} {0 -.5}} (poly {{0.87 2.34} {0.1 0.14} {1.8 1.0}}))) use:Vertex) (tile "Tile" Shared numSides:4)	a121430a277b263b
+(board (hex Square 2) use:Vertex) (dice num:1) (dice num:4)	8cd3676cb6b18bdb
+(board (remove (remove (concentric {4}) vertices:{0}) (poly {{1 2} {1 1}}) trimEdges:False) use:Vertex) (hand Neutral)	ab1299f985801749
+(board (quadhex 3) use:Cell)	13fb4bd6d11b8a86
+(board (keep (remove (renumber (concentric {4 8 1})) vertices:{0}) (poly {{3 4} {3 5} {1 5} {1 4}})))	ada25e669a3612b6
+(board (makeFaces (celtic 3 3)) use:Cell) (hand P1 size:3) (dice facesByDie:{{4 5 1} {3 1 4 6} {3 4 5}} num:3) (hand All size:5)	43d8af3664a8112c
+(board (dual (keep (remove (renumber (concentric {1 8})) vertices:{0}) (poly {{0.85 1.50} {0.85 0.8} {0.73 0.8} {0.73 1.50}}))))	ada25e669a3612b6
+(board (wedge 5 (^ 3 1)) use:Cell)	175bcea4a938d657
+(board (scale .25 (tiling T31212 1 3)) use:Cell) (tile "Tile" P1 numSides:6)	990758afdd0bd8ed
+(mancalaBoard 3 7 store:Outer)	1682b3e3abf0a34e
+(board (clip (graph vertices:{{2 0} {0 1} {0.5 2} {2.5 3}} edges:{{3 0} {3 2} {2 0} {0 1} {0 2} {2 0} {0 0} {1 0} {2 1}}) (poly {{3 3} {1 2} {3 3}})))	e6de3ea7b495c5fa
+(boardless Hexagonal 9) (dominoes upTo:4) (piece "Ball" Each) (hand Shared)	3de007d54f537f0f
+(board (union (keep (remove (renumber (concentric {8 1})) vertices:{0}) (poly {{2.53 1.07} {2.53 2.1} {2.0 2.1} {2.0 1.07}})) (skew -.5 (square (poly {{5 0} {1 1} {4 3} {5 2} {3 2}})))))	31357e1ec7984fa0
+(board (splitCrossings (shift .5 1 (concentric Square rings:3))) use:Vertex) (deck)	e6643546731dac93
+(board (regular 9) use:Cell) (tile "Tile" P2 numSides:6) (tile "Tile" Shared {L R R F F}) (dice d:8 from:2 Each num:2)	refused
+(board (graph vertices:{{0 0 0.05} {0 1 0.05} {0 0 0.1} {0 1 0.1}} edges:{{0 1} {2 3}}) (track "T1" "12,NE,NE,SE,End" loop:True All)) (dice facesByDie:{{4 4} {4 2 2 2} {5 4 2 4 4}} num:3)	refused
+(board (skew -.1 (remove (spiral turns:5 sites:54) vertices:{3 5 12 12} trimEdges:True))) (tile "Tile" All {R R}) (hand Shared size:9)	refused
+(board (remove (concentric {8 8 1}) vertices:{0}))	730f92c8242f625a
+(board (remove (concentric {4}) vertices:{0 0}) use:Edge) (tile "Tile" P2 {F R F L L}) (dice num:1) (dominoes upTo:3)	refused
+(board (trim (concentric Square rings:1 joinMidpoints:True joinCorners:True)))	48619e118ce768ef
+(board (graph vertices:{{0 2} {0.5 1} {1 0} {1 2} {0 1} {0 0}} edges:{{3 3} {2 5} {0 5} {1 3}}) use:Edge)	9287852fbd091ec7
+(board (regular 8) (track "T2" {6 11 6 End 3} loop:True Each) use:Edge)	c088b3eca249bb87
+(board (remove (square (poly {{1 1}} rotns:-3) diagonals:SolidNoSplit) vertices:{11 9 8}) use:Cell)	36579cb714d3463e
+(board (spiral turns:5 sites:8 clockwise:False))	3c1d32082faa5ed8
+(board (rotate 360 (square 3)))	5d82882ef6daf1f3
+(surakartaBoard (rectangle 2 4))	6273b819466d3897
+(surakartaBoard (tri Triangle 5))	c562e6754ed2067e
+(board (remove (graph vertices:{{0 2} {0.5 0} {3.5 3}} edges:{{1 0}}) cells:{{{.5 2.5} {5 2.5} {-1.5 5} {5 (* .5 .5)}}} edges:{{{2 .01} {1 2.5}}} trimEdges:True) use:Edge)	refused
+(board (graph vertices:{{1 0 0.3} {1 1 0.3} {1 0 0.15} {1 1 0.15}} edges:{{0 1} {2 3}}) use:Edge) (hand P1 size:8) (tile "Tile" P2 numSides:6)	35c24d66f4cccda9
+(board (tiling T33434 1)) (tile "Tile" Each {F L}) (piece "Ball3" All) (hand Neutral)	c631844a315a7d75
+(board (remove (hex {2}) cells:{{{-.5 3.5} {(/ 1 3) 2} {3.5 2}}} vertices:{11} trimEdges:False) use:Cell)	refused
+(board (remove (renumber (concentric {8 1})) vertices:{0 0})) (dice num:1) (deck) (dominoes)	854e374e2f013c49
+(board (concentric {16 16 6} stagger:True) (track "T2" "7,3,E1,SE,10")) (deck)	d4b19d1fb6aa85ee
+(board (quadhex 4 thirds:True) use:Cell) (hand Neutral size:7)	7afd845fb795e37b
+(board (merge (remove (hole (tri Diamond 1) (poly {{-1.8 -2.59} {2.75 -0.73} {-1.12 1.1} {-1.0 -0.32} {-1.7 -1.2} {0.47 2.79}})) trimEdges:False) (wedge 2)))	676396dfaea998b5
+(board (graph vertices:{{1 0 0.0} {1 1 0.0} {1 0 0.4} {1 1 0.4} {1 0 0.8} {1 1 0.8} {0 0 0.6} {0 1 0.6} {1 0 0.2} {1 1 0.2} {0 0 0.8} {0 1 0.8}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) use:Vertex)	adca73bf959f8590
+(mancalaBoard 4 1 (track "T3" {8 12 8 8 0 End 6} loop:False directed:False))	9f17732fe1aac4c9
+(board (dual (add (quadhex 3) cells:{{{3.5 4} {3 5} {.01 -.5} {.333 4}}} connect:False)))	4ac18a06ba94074b
+(board (graph vertices:{{3 1} {2 3} {2.5 3} {1 2} {2 0}} edges:{{2 4} {2 4} {3 4}}))	97c502680d0f7667
+(board (graph vertices:{{1 0 0.4} {1 1 0.4} {1 0 1.0} {1 1 1.0}} edges:{{0 1} {2 3}})) (deck) (dice Shared num:2) (hand Each)	498f4fcbaf882c52
+(board (add (shift 1.5 .5 (regular 2)) connect:False)) (tile "Tile" P1 numSides:4) (deck) (dice facesByDie:{{2 6 0 3} {2 0 3 1}} num:2)	8ae21d9edca6fdc6
+(board (shift 1 1 (graph vertices:{{1 3} {2 3} {0 3} {3 3}} edges:{{1 1} {1 2} {3 0} {2 2} {2 2}})))	53922d1eed059a82
+(board (brick Square 3))	c0b93a052782b62d
+(board (merge {(graph vertices:{{0 3} {0 1} {0 2} {0 0} {0 1} {1 3}} edges:{{0 4} {4 5} {1 4} {5 1} {2 4} {3 0}}) (wedge 5)} connect:False)) (dice facesByDie:{{2 2 6 5 5 0}} num:1)	6b68151fe616870b
+(board (add (brick Rectangle 2) vertices:{{5 3} {1 2.5} {3 1}})) (deck) (tile "Tile" Each numSides:4)	5515d4b93e14892a
+(board (keep (trim (repeat 2 0 step:{{1.5 .333} {2 0}} {(poly {{2.3 1.1} {2.3 1.17} {2.93 1.17} {2.93 1.1}}) (poly {{2.7 0.2} {2.7 1.57} {1.35 1.57} {1.35 0.2}})})) (poly {{1.08 0.54} {1.08 -0.49} {-2.08 -0.49} {-2.08 0.54}})) use:Vertex)	c5c34ecbd2a01049
+(board (shift .01 .01 (spiral turns:1 sites:5)) use:Vertex)	94cbff6c4b21fac8
+(board (remove (add (remove (graph vertices:{{3 2 .333} {2 2} {3 0} {1.5 2}} edges:{{1 1} {2 3} {3 1} {3 3} {1 3}}) (poly {{2 4} {2 0} {3 0} {3 4}} rotns:5) trimEdges:False) vertices:{{3 4} {2.5 2 -.5} {5 (+ {.1 .2 .3})}} cells:{{{.25 1.5} {2 0} {-1 2.5}} {{2 4.5} {3 2.5} {(- 1.0 .25) -1}}}) (poly {{1 2}} rotns:2) trimEdges:False)) (dominoes upTo:5)	248c37e92de2b203
+(board (scale .1 .5 (splitCrossings (concentric Hexagon rings:4 joinCorners:False)))) (piece "Ball" P1 N) (piece "Ball" Each)	60720a1777344e23
+(board (wedge 3 1) use:Edge) (hand Shared) (dominoes) (tile "Tile" Neutral {F F R})	refused
+(board (complete (regular Star 7) eachCell:True)) (tile "Tile" P1 numSides:6) (piece "Ball" All) (piece "Ball" Shared SE)	6329607c1f7b42c9
+(board (quadhex 4))	3db345826e7dee3a
+(board (concentric Hexagon rings:2 midpoints:True) {(track "T2" {3 8 End 9} directed:False) (track "T2" "11,SW,W1,8,End" P1)}) (tile "Tile" Each {L F F F}) (dominoes)	refused
+(board (celtic 3 2)) (hand Each size:3) (piece "Ball" P1) (hand Neutral)	fa720ed586a6bc14
+(board (add (graph vertices:{{1.5 3} {0.5 2} {1 2} {3 0} {3.5 0} {0.5 1}} edges:{{4 5} {4 3} {5 3} {1 2} {1 5} {1 3} {5 0}}) vertices:{{-1.5 -1} {1 1 .5} {2.5 3}} cells:{{{1.5 0.5} {.5 2} {3 (+ {.1 .2 .3})}}} connect:False) use:Vertex)	refused
+(board (square 1)) (tile "Tile" All numSides:4)	d2b2c124ebb11d3d
+(mancalaBoard 7 7) (deck) (deck) (hand Neutral size:4)	refused
+(board (renumber Edge Cell Vertex (rectangle 1 3 diagonals:Alternating)) use:Vertex) (hand P1 size:6) (hand P2)	c3f473031d4bd67b
+(boardless Square 6) (hand P2)	fbbf3cb172e7ab31
+(mancalaBoard 2 5 (track "T1" "10,11,SE,W1,6" directed:True))	d4796fbb60c5f0ef
+(board (shift .5 1.5 (graph vertices:{{1 0}}))) (dice d:6 faces:{4 0 0 2 1 0} num:1)	b73bf144b5aab11e
+(surakartaBoard (tri (poly {{2.28 2.3} {2.28 0.5} {0.4 0.5} {0.4 2.3}})))	52bfb3667041c8fe
+(board (quadhex (^ 3 1)) use:Edge)	3be657a52d807664
+(board (hole (concentric Hexagon rings:3) (poly {{-2 -3} {-2 1} {-1 1} {-1 -3}}))) (tile "Tile" All numSides:6) (hand P2 size:8) (dice d:4 faces:{8 0 0 8} num:1)	146bbc34125039f1
+(board (spiral turns:4 sites:47) use:Edge) (hand P1 size:9)	28f123f36a8504fd
+(board (dual (concentric {4 8 8 3} stagger:False)) use:Cell)	943e76525b9e2b92
+(board (dual (clip (intersect {(brick Spiral 2 1) (brick Spiral 2 trim:True)}) (poly {{0.68 0.16}})))) (dominoes upTo:5) (tile "Tile" All numSides:6)	cb19425f751e379e
+(board (remove (tri (poly {{0 -1} {1 3} {2 2} {4 3}} rotns:4)) vertices:{12 6 0}))	970a990561d7b39e
+(board (add (square (poly {{2.5 -0.10} {2.78 -1.4} {-1.30 -2.06} {-0.81 0.4} {-2.55 0.48} {0.71 -1.77}}) diagonals:Implied) vertices:{{3 1}} edgesCurved:{{{-1.5 2.5} {5 3} {1 0} {1.5 0.5}}} connect:False))	8821f5498e7fc8ba
+(board (add (dual (remove (celtic 3 3) vertices:{{2 4} {.01 1} {-1 2}})) connect:False) (track "T2" {End 0} loop:False))	1c0a2e1e7b97991b
+(board (shift (* .5 .5) 1 (rotate 360 (repeat 2 (* {1 2 1}) step:{{2 .25} {-1 3}} {(poly {{1 -1} {2 0} {0 3}})}))) use:Edge)	30561490c83cf362
+(board (shift 2 .5 (hole (tiling T3464 2) (poly {{0.5 2.86} {0.5 0.4} {-1.1 0.4} {-1.1 2.86}}))) {(track "T2" {9 10 7 8 3 9 9 End} loop:False)}) (hand All) (deck)	c8cc241c057b0b86
+(board (graph vertices:{{0 0 0.15} {0 1 0.15} {1 0 0.15} {1 1 0.15} {0 0 0.1} {0 1 0.1} {1 0 0.2} {1 1 0.2} {0 0 0.15} {0 1 0.15} {1 0 0.15} {1 1 0.15}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}}) use:Vertex) (hand P2 size:2) (hand Shared size:4)	refused
+(board (graph vertices:{{1 2}} edges:{{0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0}}) use:Edge) (deck) (tile "Tile" P1 {L F F F F})	refused
+(board (scale 3 (repeat 1 2 step:{{1.5 1} {1 -2.75}} {(poly {{0.05 3.8} {0.05 5.92} {5.61 5.92} {5.61 3.8}}) (poly {{-0.0 1.48} {1.7 -0.6}} rotns:-2)})) use:Vertex)	38c227e5a9a54abe
+(board (brick Limping 2 trim:True) use:Vertex)	9376b6af9d5eccf9
+(board (spiral turns:1 sites:18)) (tile "Tile" All numSides:3) (tile "Tile" P2 numSides:4) (deck)	4aa21f1d4edab974
+(board (skew -.1 (complete (concentric sides:6 rings:2 joinCorners:True))) use:Edge) (deck)	62aa52fcf3f22682
+(board (regular 3))	f93a4f916f2dc854
+(board (spiral turns:-2 sites:17 clockwise:False) use:Edge)	90c2f88a11cec6ff
+(board (rectangle 1 diagonals:Alternating)) (dice d:4 from:1 num:2) (tile "Tile" Shared numSides:6) (dice d:3 num:3)	b27452544edf48a4
+(board (subdivide (keep (concentric {12 6 4}) (poly {{2 2} {1 1} {1 0} {2 2} {1 2}})) min:(- 4 0)) use:Vertex)	061be4f7d3e3a001
+(board (complete (tiling T488 1) eachCell:True))	c139039069a8f030
+(board (shift 2 2 -2.75 (rectangle 4 3)) use:Cell)	4d28b8bf55643313
+(board (shift 1 .01 (makeFaces (trim (quadhex 1 thirds:True)))) {(track "T1" "12,NE3,NW1" loop:False P1 directed:False) (track "T1" {End End 7 7 0 11 10} loop:False) (track "T3" "6,S,SW,3,SW1,End" directed:False)} use:Vertex)	refused
+(board (quadhex 1) use:Vertex) (tile "Tile" Each {F F}) (hand Neutral size:4)	51a833cda998e148
+(board (tiling T333333_33434 2 2))	7d3d4bbb829569da
+(board (remove (regular 3) edges:{{{2.5 (* .5 .5)} {5 0}} {{-1 0} {1 1}} {{2.5 3} {.333 0.5}} {{2 1.5} {2.5 2}}}) use:Vertex) (dominoes upTo:2) (piece "Ball" Shared N)	refused
+(board (renumber (merge (subdivide (concentric {8 6 2})) (hole (square (poly {{-3 -3} {-3 2} {2 2} {2 -3}})) (poly {{0 3} {0 -1} {0 -1} {0 3}}))))) (dominoes) (dice d:6 num:4) (tile "Tile" P1 numSides:3)	36c9af348ce2b988
+(board (graph vertices:{{2.5 2} {0 3}} edges:{{0 1} {0 0} {0 1} {1 0} {1 0} {1 1} {0 0}}) use:Vertex)	88568f5a7125a800
+(board (graph vertices:{{1 1} {1.5 3}} edges:{{1 0} {0 0} {1 0} {1 1}}))	e3951a29129a89c4
+(board (square Limping (min 2 3) diagonals:Radiating)) (hand Neutral size:1)	a9e1bfa7948bae99
+(board (splitCrossings (splitCrossings (square 2 diagonals:Implied))) use:Cell) (tile "Tile" Shared numSides:4) (tile "Tile" Each numSides:3)	acc28d3b9bf3fd6f
+(board (rotate 90 (keep (rotate 1 (tiling T33344 1)) (poly {{1.6 0.4} {0.91 1.85} {1.87 2.93}})))) (piece "Ball" Each) (tile "Tile" Neutral {R F F F R}) (dominoes)	refused
+(board (renumber Edge Cell (skew 1 (brick Spiral 2))))	2160d7d435294152
+(board (spiral turns:5 sites:29 clockwise:True)) (tile "Tile" P2 {R R F L})	refused
+(board (shift -1 -1 (rotate 60 (quadhex 2 thirds:False))) (track "T1" "2,E1,9,NE,End" P1))	371ed949b5ebcfbe
+(boardless Hexagonal 1) (hand Neutral size:6) (tile "Tile" P2 numSides:4) (tile "Tile" Each numSides:3)	70f7acf060aa195f
+(board (keep (hex 1) (poly {{0.2 1.96} {1.4 2.89} {3.0 0.41} {2.9 0.8} {2.7 0.19} {2.2 1.57} {0.4 0.9}}))) (dice d:6 num:1) (dominoes upTo:3) (piece "Ball" All)	a7e91b4293b199b6
+(board (tiling T33434 2 2) use:Cell) (hand All size:4)	64e5f1e397f7e325
+(board (remove (concentric {1 1 1}) vertices:{0})) (tile "Tile" All numSides:3)	67e259a4c4644deb
+(board (subdivide (square Limping 4 diagonals:SolidNoSplit) min:2)) (tile "Tile" Neutral numSides:6) (deck) (hand P2)	2adb07c2b4f0c3f1
+(board (remove (spiral turns:3 sites:40 clockwise:True) vertices:{4 9 2}) use:Cell)	13344224d1fd00f6
+(board (wedge 3 4)) (piece "Ball" Neutral) (tile "Tile" P2 {L F F F F})	refused
+(board (wedge 4))	17e9075f6a4fd5e0
+(board (complete (square (* {1 1 1}))) use:Vertex) (hand P1)	a25147bc40a9b4f6
+(mancalaBoard 1 6 store:None) (tile "Tile" Neutral {R L R}) (dominoes upTo:4) (tile "Tile" P1 numSides:6)	refused
+(board (scale 1 (repeat 2 2 step:{{2 .25} {-1 .1}} (poly {{3.98 3.37} {3.3 2.3} {3.56 1.20} {1.1 0.4} {1.67 0.2} {-0.4 0.16}}))))	885ae7338104d5ca
+(board (tiling T33344 3 3) use:Cell) (piece "Ball" P2) (dominoes upTo:5)	422740a3d6d958a8
+(board (subdivide (keep (scale .333 1.5 (regular 3)) (poly {{0.26 1.6} {0.26 2.08} {1.88 2.08} {1.88 1.6}})) min:2) use:Vertex) (deck) (dice num:1)	e66032774ccfe3a5
+(board (remove (brick Diamond (/ 5 2)) (poly {{-2.4 0.11} {-2.4 -0.8} {-0.08 -0.8} {-0.08 0.11}})) (track "T3" "3,E1,E2,End" loop:True Each directed:True) use:Vertex) (dice d:8 from:0 Each num:1) (dominoes)	refused
+(board (brick Rectangle 3 3 trim:True) use:Vertex)	2ebb2c33a892d8a1
+(board (hex (poly {{2 1} {4 4} {5 5} {4 1} {4 3}})) use:Edge)	c56c50361b3d326c
+(board (remove (remove (concentric {4}) vertices:{5 6 2 4 6 0}) cells:{{{3 5} {0.5 .1} {4.5 -1}}} edges:{{5 8}} vertices:{5 2 4 4}) use:Vertex)	9ed6fd8cddd83bd4
+(board (repeat 2 2 step:{{1.5 .1} {1.5 1}} {(poly {{1.9 0.9} {2.1 2.2} {0.4 0.46} {2.05 0.1} {1.56 1.65} {1.11 0.4} {1.37 2.6}} rotns:2) (poly {{0.71 1.0}})})) (dice facesByDie:{{0 2 4 2} {2 2 2 0} {6 3 0 1 0 1} {6 6 0 0 1 5}} num:4)	cc46a9550186d7c3
+(board (square Diamond 3 pyramidal:False) {(track "T1" {10 0 5 10 End} Shared) (track "T2" "3,4,E3,E,End")})	97bad49d968706ad
+(board (quadhex 2) (track "T3" "7,E,N2,NW,W,End" All) use:Vertex) (hand All) (dice d:6 from:1 num:2)	661679003718f9e5
+(boardless Triangular 5)	c83e3b3c57f78812
+(board (splitCrossings (hole (graph vertices:{{0 0 0.25} {0 1 0.25} {1 0 0.15} {1 1 0.15} {0 0 0.25} {0 1 0.25}} edges:{{0 1} {2 3} {4 5}}) (poly {{0 1} {0 0} {2 0} {2 1}} rotns:-1))))	refused
+(board (spiral turns:4 sites:45) {(track "T1" "2,W3,8,1" loop:True All)} use:Vertex)	06cc21fd5b744ed1
+(board (square Limping 4) {(track "T3" "10,E1" directed:True)})	2699d442285d59bd
+(board (union (remove (renumber (tiling T3464 1)) cells:{3} vertices:{4 3 7 1}) (merge {(complete (celtic {2 1 2 -2 0 2}) eachCell:True) (subdivide (tiling T3464 2) min:3) (skew -.5 (repeat 3 3 step:{{0 -2.75} {2 -.5}} {(poly {{1 2} {1 -2} {1 -2} {1 2}})}))} connect:True)))	d8040294e9a0db55
+(board (hole (square (poly {{0 2} {1 2} {0 2} {3 1} {0 2} {2 1} {2 3}})) (poly {{2 4} {2 1} {0 1} {0 4}}))) (dice d:6 num:4) (hand Each) (hand Each)	60d828bb94f0b85f
+(board (graph vertices:{{1.5 3} {0 3}} edges:{{0 1} {1 1} {1 1} {1 1}}))	f25d36b42da89a11
+(board (rectangle 3 2 diagonals:Concentric)) (piece "Ball" P2)	5805c320bb7c6853
+(board (complete (keep (spiral turns:4 sites:2 clockwise:False) (poly {{1.19 -0.99} {1.19 2.60} {1.13 2.60} {1.13 -0.99}})) eachCell:False))	2b34fbc369f26ef2
+(board (trim (add cells:{{{-1.5 3.5} {.5 3.5} {.01 0.5} {2 3}}}))) (hand Neutral) (piece "Ball" Neutral)	0027ac941457a3cb
+(board (wedge 5) use:Edge) (hand P2 size:5) (tile "Tile" P2 {F}) (hand Shared size:7)	refused
+(board (trim (add (remove (spiral turns:(- 2 1) sites:14 clockwise:True) vertices:{0 0}) edges:{{{-1 -1} {-.5 2}} {{-1 -1} {4 3.5}} {{5 0} {1 2}}})) use:Cell)	15665a2bb36cfbc6
+(board (spiral turns:(* {1 1 1}) sites:44) use:Vertex) (hand Neutral size:4) (tile "Tile" Neutral numSides:6) (tile "Tile" P1 {R F R F F})	refused
+(board (spiral turns:5 sites:55) use:Cell) (dominoes upTo:5) (dominoes) (tile "Tile" Each numSides:3)	fa57eadfe524db62
+(board (shift (+ {.1 .2 .3}) .333 (rotate 0 (remove (tiling T33434 (^ 2 1)) cells:{8 9 3}))))	e9d6ebc7341a3a04
+(board (graph vertices:{{1 0} {2.5 1} {2.5 2} {3.5 1} {1 0} {1 1}} edges:{{1 1}}) use:Vertex) (dice d:3 num:2) (dice d:4 num:2)	0d89319562558617
+(board (repeat 2 2 step:{{2 1.5} {2 .5}} {(poly {{-0.07 -0.3} {-0.07 1.8} {2.66 1.8} {2.66 -0.3}})}) use:Edge) (dominoes upTo:4) (tile "Tile" Neutral numSides:6)	6166672088508e24
+(board (concentric sides:(/ 11 2) rings:1)) (deck) (dominoes)	7a0bd3a0c3996db1
+(board (subdivide (concentric Square rings:2 joinMidpoints:True) min:5)) (dice d:6 from:2 num:3)	77e36af581df4b49
+(board (subdivide (concentric Square rings:1 midpoints:False)) use:Cell)	ad9a393e54db38b0
+(board (square Limping 4)) (dice facesByDie:{{1 6 0 3 5 4} {5 4 1} {0 3 4 3 0} {6 2}} num:4) (piece "Ball" P2 N)	a28729dcac8d303c
+(board (add (concentric {6 0 8}) vertices:{{1 -.5}}) use:Vertex) (tile "Tile" P2 numSides:4) (dice num:2)	602a68626a1835dd
+(board (regular (* {1 2 1})) use:Vertex) (dominoes upTo:0) (dominoes) (deck)	a155eb7d3043acbd
+(board (add (graph vertices:{{0 0 1} {0 1 1} {0 0 2} {0 1 2} {1 0 2} {1 1 2}} edges:{{0 1} {2 3} {4 5}}) vertices:{{.1 -1} {2 4}} edgesCurved:{{{5 4} {4.5 2} {-2.75 0} {.333 0.5}} {{3 2} {.25 4} {4 5} {2 0}}} cells:{{{1.5 5} {0.5 1} {3.5 2} {.5 .5}}}) use:Cell)	refused
+(board (hole (hole (square 3 diagonals:Radiating) (poly {{6 5}})) (poly {{2 2} {0 1} {-1 -1}})) use:Vertex)	5c9fdc452d0492cf
+(mancalaBoard 2 4 store:Outer)	7fb5be072e763f98
+(board (tiling T33434 (- 4 1)) use:Vertex) (deck) (hand P1)	7c9cd9ef38b6b560
+(board (scale (+ {.1 .2 .3}) (celtic {3 3 2 -2 -1 4 3})) use:Edge) (dice d:3 from:2 num:2) (dice d:3 from:2 P2 num:4) (tile "Tile" P1 numSides:6)	7ceb41d46bc6e6fa
+(board (add (spiral turns:4 sites:10) edges:{{{-2.75 4.5} {3 3.5}} {{-1.5 -.5} {-2.75 0}} {{3 4.5} {(+ {.1 .2 .3}) -1}}})) (hand P1)	a1255c9096c89a78
+(board (hex {-1 1 4 2 0}) use:Vertex)	b9695498b0949941
+(surakartaBoard (square 1 pyramidal:True) loops:0 from:3) (dice num:3) (piece "Ball" Each SE) (tile "Tile" All {R L L L F})	refused
+(board (remove (trim (hex {0 4 -1 3})) cells:{11 7 2 10} vertices:{{5 2.5}}))	4ff46e4c15126554
+(board (dual (graph vertices:{{3.5 3} {2 2} {0.5 3} {2 2} {0 0} {2 3}} edges:{{4 0} {1 1} {5 5} {4 3} {4 4}})))	a2a4731a3da801b8
+(board (trim (regular Star 0))) (dominoes) (piece "Ball" Each) (tile "Tile" P1 numSides:6)	35b4ecb2f8a57405
+(board (rotate 90 (splitCrossings (square (^ 1 1) diagonals:Concentric)))) (piece "Ball" All)	8ae68c4fb2c9449b
+(board (intersect (rectangle 2) (square (poly {{3 1} {3 2} {4 2} {4 1}} rotns:3) diagonals:Solid)) {(track "T1" "1,11,0,End" All) (track "T2" "3,SW,S,S1,4,End" Neutral)} use:Edge) (deck)	refused
+(board (remove (renumber (concentric {4 4})) vertices:{0}) {(track "T2" "3,E,NW3,End" loop:True)} use:Vertex)	847cd90a0af40b70
+(board (renumber Edge (shift .5 2 (celtic (poly {{2 1} {1 2} {1 2} {2 3}}))))) (tile "Tile" P2 {F F R L F})	refused
+(board (clip (remove (spiral turns:4 sites:24) vertices:{0}) (poly {{1.53 1.49} {0.5 5.6} {5.53 1.1} {3.81 3.15} {1.7 5.37} {3.31 2.27}}))) (deck) (hand P2) (hand P2)	387906d11a775b3a
+(board (hex 1) use:Edge) (piece "Ball" Each) (tile "Tile" Shared numSides:3)	00486c730f63d6a4
+(board (splitCrossings (rectangle 4 4 diagonals:Concentric)))	5a889dc47fdad143
+(board (remove (scale 1 (graph vertices:{{1.5 0} {0 3} {1 0} {1.5 1} {0.5 3} {0 0} {0.5 1}} edges:{{0 3} {4 1} {4 1} {2 5} {0 2} {0 4}})) (poly {{1.7 1.7} {1.7 0.3} {1.5 0.3} {1.5 1.7}}) trimEdges:True) use:Vertex) (hand P2 size:3)	bc3e29336e2c29f1
+(board (add (wedge (/ 3 2) 3) edges:{{6 8} {9 6}})) (dominoes upTo:0) (tile "Tile" P2 numSides:3) (tile "Tile" Each {F F F R F})	refused
+(board (wedge 4) use:Cell)	17e9075f6a4fd5e0
+(board (rotate 45 (tiling T488 3 3))) (tile "Tile" P1 numSides:6) (dominoes upTo:5)	d2f9dbd515aa2233
+(board (hex Diamond (* {1 1 1}) 4) use:Vertex) (piece "Ball" Neutral N) (dominoes upTo:4) (dominoes upTo:4)	8072b13b5ed2eb93
+(board (tiling T31212 2) (track "T2" "8,W1,0,SE,12,End")) (dice d:6 from:1 Each num:4)	refused
+(board (graph vertices:{{0 1} {1 3} {2 3}} edges:{{2 0} {1 2} {0 1} {1 0} {1 1} {0 2} {0 2}})) (tile "Tile" Each numSides:6)	c71caffe99b741a6
+(board (rotate 15 (wedge 4)) use:Vertex) (tile "Tile" P2 {R})	refused
+(mancalaBoard 1 7) (dice d:8 num:4) (tile "Tile" Neutral {R})	refused
+(board (renumber Edge Cell (add (remove (renumber (spiral turns:5 sites:(* {1 32 1}) clockwise:False)) vertices:{0 0}))) use:Vertex)	93e8e71ab1b2a3cd
+(board (splitCrossings (quadhex 1)))	87c34d6d25e90c0e
+(board (makeFaces (brick Diamond 3 trim:False)) use:Cell)	61a11cff7369c0ff
+(mancalaBoard 6 7 store:Outer numStores:1)	16b586df8dc42267
+(board (graph vertices:{{0 0 0.4} {0 1 0.4} {1 0 0.4} {1 1 0.4}} edges:{{0 1} {2 3}}) (track "T1" {10 12 0 4 6} Each)) (tile "Tile" All {F R}) (tile "Tile" Neutral numSides:3) (hand Neutral size:3)	refused
+(board (tiling T3464 2))	d5723b2078962ccf
+(surakartaBoard (tri Square 2)) (piece "Ball" Neutral) (tile "Tile" Shared numSides:4) (deck)	6be8b16eb2675ab1
+(board (shift 0 1 (hex Limping 3)))	5df5b0a1cfba7803
+(board (skew .5 (square 4 diagonals:Implied)))	b9c20335bc0dee80
+(board (trim (quadhex 3)) {(track "T1" "3,N,E,S2,End" Neutral) (track "T2" {8 End End} Shared directed:False) (track "T3" "8,S,1,End" directed:False)}) (tile "Tile" P2 {F F L})	f8815d8aa55e30e2
+(board (union {(wedge 5 4) (graph vertices:{{3.5 1} {3 3}} edges:{{0 0} {1 1} {0 0} {1 0} {0 0} {1 0} {1 0} {0 0}}) (graph vertices:{{3.5 3} {2.5 2} {1 0} {3 2} {0 3} {3.5 0}})} connect:True) use:Cell) (hand All)	b4e64d14bc8069c2
+(board (celtic {1 4 1 4 -2 -2 -1 3})) (dominoes) (dice facesByDie:{{3 2 5 3} {2 3} {5 2 0}} num:3)	68ebbb7f7743d800
+(board (shift 1 1 (merge (square Square 0 diagonals:Solid) (spiral turns:1 sites:49) connect:False)) (track "T2" {0 10 2 End End 1 End} loop:True P1))	848681839140cffd
+(board (graph vertices:{{0 0 5} {0 1 5} {1 0 0} {1 1 0}} edges:{{0 1} {2 3}}))	6cdde5bd41dc14e3
+(board (union (square {2 4 3 1 3} diagonals:Implied) (hex Hexagon 1 3) connect:False) {(track "T1" {11 End 4 12 1 9})}) (tile "Tile" P1 numSides:3) (hand P2 size:2)	16c07396eec185bf
+(board (remove (scale .01 (skew -.1 (celtic 3 3))) cells:{9 4 6} vertices:{3 2 0}) use:Edge)	11a2a43d2e3c4652
+(surakartaBoard (square 7))	b364ba3269c4d281
+(board (add (clip (square (poly {{1 2} {1 1} {3 1} {3 2}})) (poly {{0.7 2.24} {0.7 1.3} {4.00 1.3} {4.00 2.24}})) vertices:{{.01 1.5} {5 -1.5} {1 2} {.5 2.5 .5}} edges:{{5 9} {0 9} {3 7}} connect:True) use:Vertex) (tile "Tile" All numSides:6)	refused
+(board (skew -.1 (tiling T31212 2)) (track "T3" "7,S3,End" loop:True Shared) use:Cell)	ccad475c95a33513
+(board (makeFaces (rotate 0 (add (quadhex 4)))) {(track "T3" "7,S1,E3" loop:False directed:False)} use:Vertex)	2d7d88c2da0c76bc
+(board (subdivide (dual (tri Square 3 3)))) (deck) (deck) (tile "Tile" Each {R L F})	e44c6cb0f50b81cd
+(board (shift .5 .5 (splitCrossings (graph vertices:{{0 0 0.3} {0 1 0.3} {1 0 0.1} {1 1 0.1} {1 0 0.2} {1 1 0.2} {0 0 0.2} {0 1 0.2}} edges:{{0 1} {2 3} {4 5} {6 7}})))) (tile "Tile" P1 numSides:6)	refused
+(board (makeFaces (tiling T33336 1)) use:Vertex)	0f819ad42e6f0102
+(board (dual (remove (renumber (concentric {4})) vertices:{0 0})) use:Cell)	c74868fb9a144bc1
+(board (shift 1.5 .01 (square (poly {{1 -1} {1 0} {0 -2} {-3 1} {1 2}} rotns:-1) diagonals:Solid)) use:Edge)	299f254ceed2f6e9
+(board (concentric sides:8 rings:4 midpoints:True)) (deck) (tile "Tile" P2 numSides:4) (tile "Tile" Neutral {F F})	2788806fb5a73578
+(board (add (graph vertices:{{0 0 0.0} {0 1 0.0} {1 0 0.3} {1 1 0.3}} edges:{{0 1} {2 3}})))	6999ef1eecb0a545
+(board (repeat 1 1 step:{{2 .1} {-1 (- 1.0 .25)}} {(poly {{4 1} {1 3} {-1 2} {2 3}} rotns:6)}))	refused
+(board (square Limping 1))	bb0940eedf3b0b0a
+(board (shift .5 .333 (celtic (poly {{0.2 0.1} {0.2 1.4} {1.82 1.4} {1.82 0.1}}))) use:Vertex) (piece "Ball" Each) (piece "Ball" P2) (piece "Ball3" Shared)	f5b41f9f13f00ed8
+(board (spiral turns:3 sites:58 clockwise:True) use:Vertex)	1cd12a5db9604169
+(board (tiling T33336 (poly {{0 2} {3 2} {0 0} {3 3} {-1 1}})) use:Edge) (dominoes upTo:4)	00d068225c529667
+(board (hex Prism 3) use:Vertex) (tile "Tile" P2 {F L})	9b0ee80bf889b040
+(board (dual (concentric {8 8 12} stagger:True)) use:Edge) (piece "Ball" P2) (tile "Tile" P1 numSides:4) (piece "Ball" All N)	f6c21ee33ee6358c
+(board (square 3 pyramidal:False) use:Vertex) (tile "Tile" P1 {L L}) (deck) (dice d:4 faces:{7 9 6 1} Shared num:1)	b8feb5e1d85ba585
+(board (square Square 4)) (deck) (hand P1) (dominoes)	64dc46c67189dfce
+(mancalaBoard 7 4 store:Inner)	refused
+(board (renumber (tiling T33344 1 (min 3 5)))) (piece "Ball3" Each N)	c8bac1d51407ca1e
+(board (square 3 diagonals:Concentric)) (dominoes)	9ca83ca6422d5c9a
+(board (rotate 720 (renumber Vertex Edge Cell (remove (renumber (concentric {8 8})) vertices:{0}))) use:Vertex) (hand P1)	e92ea9b08d218673
+(board (shift 2 -2.75 (concentric {1 12})) use:Edge) (deck) (hand All) (tile "Tile" Shared numSides:4)	e14aa7b9c1d5d5b2
+(board (clip (rectangle (^ 4 1) (^ 4 1) diagonals:Implied) (poly {{1 3} {3 0} {-1 -1}})) use:Vertex) (deck)	2a734f2a1fb7866e
+(board (shift 2 (/ 1 3) (rotate 60 (rotate 30 (tiling T333333_33434 1)))) (track "T1" "1,N3,End") use:Edge)	refused
+(board (hole (union (square 1 pyramidal:True) (square Limping 3 diagonals:Radiating)) (poly {{2.6 5.03} {1.5 0.26} {5.28 5.3} {5.2 0.0} {2.28 5.0} {0.92 4.1} {2.7 1.2}})) use:Edge) (piece "Ball" All) (dice d:8 num:1) (dominoes upTo:0)	b03f6b8f796600c3
+(board (remove (splitCrossings (tri 3)) (poly {{1.18 -0.7} {1.18 -0.05} {1.71 -0.05} {1.71 -0.7}}) trimEdges:False) use:Edge) (tile "Tile" Neutral numSides:6) (tile "Tile" Neutral numSides:4)	432ab4bc4a8bd4e9
+(board (remove (celtic -1) cells:{5} edges:{{8 0}}) use:Vertex) (hand All size:2)	refused
+(board (complete (shift 2 2 (shift 3 .333 (remove (spiral turns:2 sites:8) vertices:{0 0})))))	ad4e4704dbc1649b
+(surakartaBoard (tri Triangle 4) loops:3 from:1)	8ce5523f1654db3f
+(board (rotate 37.5 (dual (celtic 2 (min 3 5)))) (track "T2" "6,5,End") use:Cell)	a9b784ba381556d9
+(board (subdivide (merge (tiling T488 2) (repeat 1 1 step:{{2 .01} {-1 .1}} (poly {{0.3 1.7} {1.16 1.36} {2.8 -0.28} {-1.2 1.89}}))) min:5)) (dice num:2) (tile "Tile" Each {L F F R L})	2adcdcd917158c9c
+(board (graph vertices:{{0 0 5} {0 1 5} {1 0 4} {1 1 4} {0 0 1} {0 1 1}} edges:{{0 1} {2 3} {4 5}}) (track "T1" {12 End 1 End 8 5 11} loop:False P1))	2fe321f6ccafab45
+(board (square Diamond 3 diagonals:Solid) use:Vertex) (dominoes upTo:1) (hand All)	2d7366022e35b933
+(board (add (add (square 1) vertices:{{3.5 2} {.5 3.5} {3.5 2}} cells:{{{3.5 4} {3.5 4.5} {3.5 2} {-2.75 1.5} {.1 1.5}} {{0 4} {4.5 2.5} {3 -1.5}}}) edges:{{3 2}} edgesCurved:{{{0 4} {4.5 5} {3 1} {1.5 0.5}} {{.01 .25} {1 -.5} {1.5 0} {.01 4.5}}}) use:Vertex) (tile "Tile" Each {F L L L}) (dice facesByDie:{{6 0} {3 2} {1 1 4 0}} num:3)	22090a4504fbf7f2
+(board (square 1 pyramidal:False) use:Cell) (tile "Tile" Neutral numSides:4)	c3ffbc87c0f8162e
+(board (skew 1 (tiling T33434 1 2)) use:Vertex)	6b2a7d97cf0ba480
+(board (spiral turns:5 sites:(* {1 20 1}) clockwise:True))	92433b088d7d7758
+(board (square {1 2})) (piece "Ball" Each) (dominoes upTo:2)	6a01d55c607ae501
+(board (union {(splitCrossings (quadhex 1)) (complete (brick Rectangle 3 trim:True)) (add (brick 2 trim:True) cells:{{{3.5 -1} {3.5 -2.75} {-1 .25} {1.5 1}} {{5 4} {3 2.5} {-1 2.5} {-.5 2.5} {.333 -1}}} connect:False)}))	e8fa8bcc3b228652
+(board (intersect (clip (square Limping 4) (poly {{0.0 2.0}} rotns:5)) (hole (intersect {(celtic 3 4)}) (poly {{0 0} {0 2} {1 2} {1 0}}))) use:Edge) (tile "Tile" All {L L}) (tile "Tile" Neutral numSides:4)	refused
+(board (keep (tiling T33336 2) (poly {{4 3} {1 3} {3 4} {1 -1} {1 4} {2 4}})) {(track "T2" "10,5,End" Shared) (track "T3" {4 8 3 6 End 2} loop:False) (track "T3" {4 3 2 End} loop:False)} use:Cell) (deck) (tile "Tile" All numSides:6)	b271cfb752ac7807
+(board (regular 5) (track "T1" {End 10} All directed:True) use:Edge)	1d81ea4e789748de
+(board (renumber Vertex Edge (rotate 360 (concentric Hexagon rings:1))))	217aa693ad03a2a7
+(board (subdivide (repeat 1 1 step:{{2 0} {1 .333}} {(poly {{0 1} {0 4} {1 4} {1 1}}) (poly {{1 4} {1 0} {0 0} {0 4}} rotns:1)}))) (hand Each)	3bb1809a9ca96f4f
+(boardless Triangular 3)	5c64f9dcfee0f79e
+(board (hole (complete (add (graph vertices:{{0 3} {3.5 2}} edges:{{1 1} {1 0} {0 1} {0 0} {0 1}}) vertices:{{.01 .01}} cells:{{{-1.5 0} {.1 3} {2.5 0}}})) (poly {{1.43 1.3} {1.6 4.4} {0.87 0.8} {2.67 2.0} {2.54 3.2} {4.3 2.64} {2.4 1.0}})) (track "T3" {9 4 2 8 4} P2 directed:False) use:Vertex) (tile "Tile" Each numSides:4) (piece "Ball" Shared SE) (deck)	5d86dfa2b105b20d
+(board (concentric Triangle rings:2 midpoints:False) use:Vertex)	25a6c1e0f4f82c0d
+(board (skew 1 (square Limping 3))) (deck) (hand P1 size:1)	2260387a85921a5c
+(board (merge (skew .5 (concentric Triangle rings:3)) (graph vertices:{{3 2} {1 0}} edges:{{1 0} {1 0} {1 1} {1 1}})) use:Cell)	1fa4aeb3d997f87b
+(board (concentric Triangle rings:1 midpoints:False joinMidpoints:False joinCorners:False) {(track "T3" "10,N3,E1,5") (track "T1" {End End 6 4 8 8 6} directed:False)} use:Vertex)	refused
+(surakartaBoard (tri (^ 2 1) 3) loops:1)	d767233b07ce91d2
+(board (makeFaces (brick Prism 3 2))) (dice d:2 faces:{4 5} num:3) (hand All size:8)	dada3365511e48ba
+(board (keep (add (graph vertices:{{3 3} {2 0} {0 1} {3.5 3} {0 2 -2.75} {1 3} {0.5 0}} edges:{{2 4} {2 5} {2 7}}) vertices:{{4.5 -1.5} {4 0.5} {(/ 1 3) -1}} cells:{{{0 3} {0 4} {4 .25} {-1 2.5}} {{2.5 .333} {-1 4.5} {2.5 0.5} {4 1.5} {2 2}}}) (poly {{1 0}})))	refused
+(board (makeFaces (wedge 2 -1)) (track "T2" {3 3 7} loop:False P2 directed:True)) (tile "Tile" Each {F L F L})	refused
+(board (rotate 0 (hex 3))) (piece "Ball" Shared)	b838cb6f81fdace2
+(board (concentric Square rings:4) use:Vertex)	53aa0bb0bc8d9060
+(board (rotate 45 (graph vertices:{{1.5 2}} edges:{{0 0} {0 0} {0 0} {0 0}})) use:Vertex) (dice d:4 from:1 num:3) (piece "Ball" P2 N)	675936e9bb1c836e
+(board (wedge 4)) (piece "Ball" P1 SE)	61a257a93a38113e
+(board (regular Star 7) use:Edge) (dominoes upTo:0) (dominoes)	e25d31b2cd31a165
+(board (concentric {0 12 3})) (tile "Tile" P1 {F}) (dice d:8 from:1 num:4) (dice num:2)	5692c55310e90fd9
+(board (dual (rectangle 2 3 diagonals:Implied)) use:Edge) (deck) (deck)	f7330e6da9cd333c
+(board (tri Hexagon 3) use:Vertex) (tile "Tile" All numSides:6) (dominoes upTo:1) (dominoes)	fc5657c87720f66d
+(board (rotate 60 (remove (spiral turns:(min 5 6) sites:32) vertices:{0 0})) (track "T3" "5,9" All)) (deck) (tile "Tile" Each {F F F L}) (piece "Ball" Neutral SE)	refused
+(board (makeFaces (concentric {6})) {(track "T2" "6,W1,N,End")} use:Vertex)	refused
+(board (tiling T3464 2) use:Vertex) (tile "Tile" P1 numSides:4) (piece "Ball" P2 SE) (dice num:1)	baf7abb99361734c
+(board (add (union {(celtic 2 4) (celtic 1 2)} connect:False) edges:{{3 0}} cells:{{{0 3.5} {5 2} {0.5 0} {-1 -2.75}}}) use:Edge)	ce2e9f634e29dad5
+(board (rotate 0 (intersect {(graph vertices:{{0 0 0.8} {0 1 0.8} {1 0 1.2} {1 1 1.2}} edges:{{0 1} {2 3}})})) use:Vertex) (tile "Tile" Each {L F F R}) (deck)	refused
+(board (graph vertices:{{0.5 2}} edges:{{0 0} {0 0} {0 0}}) (track "T1" {1 0 0} loop:False) use:Vertex)	9ce38f57a66e8f36
+(board (regular (* {1 7 1})) use:Cell) (hand Shared) (dice num:4)	5d65113fca3f7b50
+(board (wedge 1) use:Cell)	d7c8bf048427f2c7
+(board (trim (spiral turns:1 sites:14)))	55b081343bd6b391
+(board (rectangle 1 (+ 3 1) diagonals:SolidNoSplit)) (tile "Tile" Each numSides:4)	0d94c6a574eab2be
+(surakartaBoard (square {4 4 2 3 1}) loops:1 from:0) (tile "Tile" Shared numSides:3) (tile "Tile" Each numSides:3) (dominoes)	1befe81cca84212c
+(board (regular 6) use:Edge)	eaa73908906e4ac1
+(board (clip (merge {(celtic (poly {{-2 -2} {1 2} {0 -1}})) (square {1 -2 1 -1} diagonals:Implied)}) (poly {{4.33 5.75} {4.91 3.74} {1.1 0.4} {4.3 3.25} {4.28 1.61} {5.87 4.26} {5.5 0.8}})) use:Vertex) (dice d:3 num:1) (tile "Tile" Shared {R L R})	abd8c2f88291d434
+(board (remove (rotate 180 (tiling T4612 (poly {{4.90 3.7} {2.4 3.13} {5.09 2.80}}))) vertices:{7 11 3}) use:Cell)	f791e55b360bcf76
+(board (square 3 diagonals:Implied) use:Vertex)	d14c7ae175bcc27a
+(board (rotate -90 (keep (square Limping (^ 3 1) diagonals:SolidNoSplit) (poly {{0.49 5.12}}))) use:Edge) (dice d:3 faces:{9 5 2} P1 num:4) (tile "Tile" All numSides:4)	04d25f0cbc659b71
+(board (subdivide (skew -.5 (hole (brick Diamond 3 trim:True) (poly {{0.5 2.4} {0.5 1.6} {2.4 1.6} {2.4 2.4}} rotns:0))) min:5)) (tile "Tile" All numSides:6) (piece "Ball3" All)	2dc2e3d7b54d2576
+(board (concentric Hexagon rings:(- 4 1) midpoints:True)) (hand Each size:1) (hand Neutral)	b730e4eee391020e
+(board (remove (dual (square Limping 4 pyramidal:False)) cells:{8} edges:{{9 1} {7 8} {9 3}})) (tile "Tile" P1 numSides:4) (dominoes)	b6ec9a55a43048fe
+(board (tiling T4612 1) use:Cell)	c5a02a53e324fd0e
+(board (shift (+ {.1 .2 .3}) 2 (tiling T31212 1 -2)) use:Vertex)	2deeeef3bb08dc48
+(board (concentric {12 12} stagger:True) use:Cell) (tile "Tile" Each numSides:3)	afcf44d743ccc77a
+(board (hex {-2 1 0 2 2 3 1 2}))	b33b8fabd63ce148
+(board (brick Prism 3) use:Edge) (tile "Tile" Each {F F F}) (piece "Ball" Shared) (dominoes upTo:0)	b1ca39931ca8ae5f
+(board (hole (rectangle 4 1 diagonals:Implied) (poly {{3 0}})))	9538f2e91a12d352
+(board (square (poly {{2.6 3.90}})))	f58a55106be2c9ad
+(board (graph vertices:{{2 2} {0 3} {3.5 0 -2.75} {0.5 0} {0 1} {3 0}} edges:{{4 1} {0 0} {5 2} {4 6} {1 4}}) use:Edge) (deck)	2afc919aa7752135
+(board (keep (clip (brick Diamond 3 trim:False) (poly {{2 2} {2 2} {1 2} {1 2}})) (poly {{-0.56 1.51} {1.7 1.61} {2.15 1.13} {1.6 1.97}} rotns:3)))	2b34fbc369f26ef2
+(board (square Diamond 4 diagonals:Radiating) use:Vertex)	d5685414d3f3ceb8
+(board (rectangle 2 1) use:Edge)	da7b3fa21e61bfc0
+(board (graph vertices:{{3 1} {3 0} {1 2}} edges:{{1 1}}) use:Vertex) (tile "Tile" P2 {L R F F}) (deck)	refused
+(board (intersect (graph vertices:{{1 0} {2.5 2 -1} {0 3} {1 1}} edges:{{2 1} {2 2} {3 1} {1 1}}) (wedge 1))) (dice d:8 from:2 Each num:4) (tile "Tile" P1 {F})	refused
+(board (regular 5)) (deck)	71981c3cee026627
+(board (union (complete (concentric sides:7 rings:2 midpoints:False joinCorners:True)) (hex Limping 3) connect:True) use:Edge) (hand All size:5) (hand P2)	023e7f16f7e0e911
+(board (remove (graph vertices:{{1 2} {1.5 0 .01} {0 2} {0.5 2} {2.5 2} {2 2}} edges:{{3 4}}) cells:{7} vertices:{1}))	71218799de4ec7dc
+(board (shift 1 .333 (tiling T3464 1))) (dominoes) (piece "Ball3" P1) (dice num:1)	3ecb4a363c153626
+(boardless Square 9)	f082c6c89e717dc7
+(board (brick Rectangle 1 (^ 2 1))) (deck) (tile "Tile" Each {R R L})	b07641e78ace9ada
+(board (repeat 1 1 step:{{0 2} {-1 .25}} {(poly {{2 0} {2 1} {3 1} {3 0}})}) use:Vertex)	013da87b48d7a72b
+(board (rotate 360 (regular Star 2)) use:Cell)	9ad612b1a7cecd03
+(mancalaBoard 6 5 store:Inner) (dice d:8 num:3)	4a093f847986edb4
+(board (trim (hex 1 4)) (track "T2" "0,S2,End") use:Cell)	04bfba48042cfdcb
+(board (concentric sides:6 rings:-2 midpoints:True joinMidpoints:True) use:Vertex) (dominoes upTo:3)	b8b06d39b2df367f
+(board (graph vertices:{{3 0} {3.5 0} {2 1 .333} {0 0} {1 0} {2 1 .1} {3.5 3} {0.5 3}} edges:{{5 5}}) use:Vertex)	refused
+(board (tiling T3636 1)) (deck) (dice num:2)	795fed0d93fe6a22
+(board (concentric {8 4 2}) use:Cell)	e9f1e820eb570726
+(board (makeFaces (shift (* .5 .5) -.5 (add (rectangle 4) cells:{{{.1 -1} {-1 0.5} {1.5 4} {(- 1.0 .25) 0.5} {3 0}} {{2.5 2.5} {1.5 -.5} {4 .5} {0.5 1.5} {-1 3.5}}}))) use:Cell)	76eed5301680b825
+(board (add (add (keep (wedge 4) (poly {{2 0} {2 1} {-1 1} {-1 0}} rotns:6)) edges:{{{0 3} {1 .333}} {{(/ 1 3) -2.75} {.333 3}} {{2 -1.5} {0.5 2.5}}} edgesCurved:{{{(- 1.0 .25) 1.5} {2.5 4.5} {.5 0} {0.5 3.5}} {{.25 -1.5} {-1.5 3.5} {0.5 .5} {4 1.5}}}) vertices:{{-1 .25} {3.5 -1.5} {2 -.5}} connect:True) use:Vertex) (hand P1)	4e8f3753e166c92a
+(board (union {(tiling T31212 1) (spiral turns:4 sites:57 clockwise:True) (skew .25 (repeat 2 2 step:{{1.5 2} {-1 -.5}} {(poly {{0 3} {0 2} {-2 2} {-2 3}}) (poly {{1.23 1.82} {1.23 3.0} {0.0 3.0} {0.0 1.82}})}))} connect:True) {(track "T2" "5,7,W,End" loop:False All directed:False)})	98e2c8bfe2f05efc
+(board (union (graph vertices:{{0 0 0.05} {0 1 0.05} {0 0 0.1} {0 1 0.1} {1 0 0.2} {1 1 0.2}} edges:{{0 1} {2 3} {4 5}}) (repeat 3 3 step:{{1 3} {-1 0}} (poly {{1 1} {1 -2} {-2 -2} {-2 1}}))) use:Edge) (hand P1)	refused
+(board (splitCrossings (celtic 3)) use:Vertex)	f9833029a703cc01
+(board (tiling T33336 2))	2d693c27d34f8ed3
+(board (tiling T3464 2) use:Vertex) (deck)	8a074eddeef65e5e
+(board (union (square (poly {{0.76 0.80} {0.76 2.67} {2.91 2.67} {2.91 0.80}}) diagonals:Concentric) (remove (renumber (spiral turns:4 sites:27)) vertices:{0}))) (tile "Tile" All {F F R R F}) (dominoes upTo:4) (dominoes)	7cea2051f71ba543
+(board (keep (wedge 5 4) (poly {{1.85 0.79} {2.3 0.4} {1.4 0.2} {1.7 1.97}})))	2b34fbc369f26ef2
+(board (graph vertices:{{0 0} {0 3} {1 3} {2 1} {3 1} {2 0}} edges:{{3 2} {0 5} {1 4} {5 4} {3 2} {5 2}}))	29228f5d1634ab38
+(board (add (merge (quadhex 3 thirds:False) (graph vertices:{{1 0 0.0} {1 1 0.0} {1 0 0.05} {1 1 0.05} {0 0 0.25} {0 1 0.25} {1 0 0.2} {1 1 0.2} {0 0 0.25} {0 1 0.25} {1 0 0.0} {1 1 0.0}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})) connect:False) use:Cell)	refused
+(board (hole (clip (intersect (graph vertices:{{3.5 3} {1.5 1} {1 0} {3 1} {1 3} {1.5 2} {0.5 2}} edges:{{5 3} {3 5} {2 3} {2 4} {2 0} {1 3} {4 1} {6 1} {6 3}}) (tri (poly {{0 0} {-1 2} {2 2} {-3 -3} {0 3} {2 3}}))) (poly {{3 1} {4 0} {2 3}})) (poly {{2 4} {5 5} {0 1} {2 6} {4 4}}))) (dice d:3 faces:{9 3 4} num:1) (piece "Ball" Neutral)	1d2076cb0dae7dae
+(board (concentric Hexagon rings:3) (track "T2" "7,0,12,S,S1,End"))	cb58289b73fde89f
+(board (union (square (poly {{3.4 2.21} {3.83 4.53} {1.42 5.41} {4.13 4.2} {0.1 5.6} {1.4 3.46}}) diagonals:Radiating) (graph vertices:{{0 0 0.1} {0 1 0.1} {1 0 0.3} {1 1 0.3} {1 0 0.1} {1 1 0.1} {0 0 0.05} {0 1 0.05} {0 0 0.0} {0 1 0.0} {1 0 0.05} {1 1 0.05}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})) use:Vertex) (dice d:3 from:2 num:2) (tile "Tile" P2 {R R F F})	refused
+(board (shift .333 .25 (rectangle 1 4))) (dice d:4 faces:{4 2 5 3} Shared num:4) (dice facesByDie:{{0 3 1} {3 1 4 4 5}} num:2)	7ff7fa21b494ce7d
+(board (shift .25 -1 1.5 (rectangle 3)) use:Edge) (tile "Tile" Each numSides:4) (dice d:4 from:0 P1 num:3)	ce2f4c929de066a5
+(board (renumber Vertex Edge (renumber Vertex Edge Cell (rotate 30 (tiling T3636 2 3)))) use:Edge) (dice d:2 from:1 num:4)	898e1e82f28faa8d
+(board (concentric Hexagon rings:(- 5 2)) use:Cell) (dominoes) (tile "Tile" P1 numSides:6)	61eb9dc443602144
+(board (remove (brick Prism (/ 5 2) 2) cells:{3 7} edges:{{{2.5 3.5} {5 3}}} vertices:{{0 .1} {1.5 .25} {-2.75 2}}) use:Edge) (tile "Tile" Shared numSides:6) (dice d:3 from:1 num:3)	b1054ebf388d4350
+(mancalaBoard 5 7 store:None {(track "T1" "4,4,N1,E2,End") (track "T3" {End 6 11 1} loop:True Shared directed:False)})	7259bd0a62c10638
+(surakartaBoard (square 5))	7ee61b4468a7b736
+(board (tiling T33344 2 1) {(track "T1" {10 End 9 7 7} loop:True P2) (track "T3" "7,SW3,End" directed:False)} use:Cell)	refused
+(surakartaBoard (tiling T3636 3 3))	372a38589359b9c2
+(board (skew .25 (brick Square 1 2 trim:True)))	4999e29911d379a8
+(board (clip (clip (regular 6) (poly {{-1 0} {-1 1} {1 1} {1 0}})) (poly {{2 2} {2 1} {0 1} {0 2}})) use:Cell)	477ce42edd5e0b0a
+(surakartaBoard (repeat 2 1 step:{{2 -.5} {-1 1}} {(poly {{-2 0} {0 1} {2 0}})})) (piece "Ball" All)	refused
+(board (merge (square Limping 2 diagonals:Solid) (square (- 4 2)) connect:False) use:Edge)	9d62988aa88f26ee
+(board (skew -.5 (union (graph vertices:{{1 0 0.2} {1 1 0.2} {1 0 0.4} {1 1 0.4} {1 0 0.0} {1 1 0.0} {1 0 1.2} {1 1 1.2} {1 0 0.8} {1 1 0.8}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}}) (square {0 -1 -2}))) use:Cell) (tile "Tile" Neutral numSides:4) (dice d:4 from:2 num:1) (piece "Ball" All)	173352acc4099103
+(mancalaBoard 3 2 store:Outer {(track "T2" {End 4 4} directed:False) (track "T2" "8,SW,SW3,9" Shared) (track "T1" "1,SW1,W,7,N3,End" loop:False directed:True)})	refused
+(mancalaBoard 5 7 (track "T2" {7 4 End 6 End 9 6 2} loop:True))	7a6b76c00a589f04
+(board (square Limping 4) use:Vertex)	9b44f854d63fa5b6
+(board (tiling T4612 2 3) use:Vertex)	684367ae5701ae9a
+(board (shift .25 -1 (rectangle (min 2 3) 4)) {(track "T1" {2 End}) (track "T1" {9 0 5 12 10} loop:True) (track "T2" "6,11,NE1,End" loop:False Each)} use:Cell) (dice d:2 from:0 num:2) (tile "Tile" P2 numSides:4) (tile "Tile" Neutral {F F})	refused
+(board (subdivide (wedge 3)))	21b5a23ee22b7a32
+(surakartaBoard (concentric Hexagon rings:3 joinCorners:True)) (dice d:6 from:0 P2 num:1) (dice facesByDie:{{4 3 0 6 1 5} {6 5 1 1 6}} num:2)	5ab10235b70c40c2
+(board (keep (dual (hole (rectangle (* {1 1 1}) diagonals:Concentric) (poly {{2.65 2.6} {2.2 1.7} {4.48 3.7} {0.5 3.6}}))) (poly {{1 4} {4 2} {1 3}} rotns:-1)) use:Edge) (tile "Tile" Neutral numSides:4) (deck) (deck)	3b71a1e644bd969f
+(board (remove (concentric {4 4}) vertices:{0 0}) use:Edge)	acf41af4def12fd2
+(board (hex 2) use:Vertex) (tile "Tile" P2 {F F F L})	36c4bbcc781d54dd
+(board (spiral turns:4 sites:49) use:Edge)	f135e0262728aeec
+(board (square 3)) (dice d:6 from:2 P1 num:4) (tile "Tile" Shared {F L F F}) (dominoes upTo:1)	df32a5a284fcfd15
+(board (graph vertices:{{2 0} {0.5 3} {3.5 0} {0 2} {2 3} {0 1} {0 1}} edges:{{5 1} {6 5} {0 6} {0 4} {1 2} {1 5} {2 0} {0 4} {0 1}}) use:Edge)	eabc4fa4fa417eb1
+(board (makeFaces (graph vertices:{{0.5 2} {2 1} {3 3} {1.5 1} {3.5 0}} edges:{{1 0} {3 3} {3 1} {1 0} {2 1} {3 3} {4 1} {1 0} {1 2}})) use:Vertex)	4e007453e53c1080
+(board (subdivide (brick Spiral 1)) use:Vertex)	f3fe9243331b144b
+(board (hex {1 -2 2 0}) use:Cell) (dominoes) (tile "Tile" Each {F L R}) (hand Each size:6)	refused
+(board (dual (trim (wedge 3 3))))	7e60d4b6611ba8be
+(board (merge (rectangle 3) (graph vertices:{{0 0} {2.5 2} {3 0} {1 2} {2 3} {2.5 0}} edges:{{1 0} {4 1} {1 1} {0 5} {1 1} {4 4} {4 3}})) use:Vertex) (dominoes upTo:3)	7095bd97c884709e
+(board (graph vertices:{{0 1} {3 3} {2 0} {1.5 2} {2 2}} edges:{}) use:Vertex) (dice d:3 faces:{0 0 8} num:1)	fa5955a68a8c5ae0
+(board (concentric Square rings:1 joinMidpoints:True joinCorners:True) use:Cell) (tile "Tile" P1 numSides:3) (piece "Ball3" All)	e18c4c43cfb7352d
+(board (graph vertices:{{1.5 2} {2.5 3} {3 3} {1 2} {2.5 2} {3.5 0} {2 0} {3.5 2}}) use:Vertex)	db33e38f8f698851
+(board (splitCrossings (celtic 3 1)) use:Vertex)	bffd082207333bfd
+(board (celtic 1 4)) (piece "Ball" Neutral) (tile "Tile" P2 {L}) (piece "Ball" Each)	6c71ebc098b4eabf
+(board (complete (graph vertices:{{1 0 0.2} {1 1 0.2} {1 0 0.2} {1 1 0.2}} edges:{{0 1} {2 3}})) use:Edge) (tile "Tile" Neutral {L L R F})	refused
+(board (clip (square Limping 2) (poly {{3 -1} {3 -1} {3 -1} {3 -1}})))	9912c781cc6a5c01
+(board (rotate 60 (tiling T33336 1)))	0907e7bc1d756a36
+(board (graph vertices:{{1 3} {0 1} {3 0} {2.5 0} {3 3} {1.5 1}} edges:{{1 1} {3 4} {2 4} {2 1} {3 3} {4 3} {1 2} {5 1}}) use:Vertex)	e9ea3ce55c8c9efc
+(board (subdivide (scale -2.75 .01 (graph vertices:{{2.5 3} {1 3} {1.5 1} {3 1}} edges:{{2 3} {2 1}})) min:2) {(track "T2" {4 9 0 2 4 0 5} loop:True P2) (track "T2" "1,S1,End")})	refused
+(board (complete (graph vertices:{{1 3} {2 1} {3.5 3} {0 3} {2 2} {3 3} {3 0 (* .5 .5)} {1 1}} edges:{{4 2} {6 4} {0 1} {6 6} {7 6} {6 1} {4 7} {0 5} {4 6} {3 4}})) use:Vertex) (piece "Ball" Each) (hand Shared)	refused
+(board (dual (celtic 2 1)) use:Vertex)	4c7e99160ec049d3
+(board (splitCrossings (regular 2)) use:Vertex) (dice facesByDie:{{2 2 1 0}} num:1) (dominoes) (tile "Tile" Neutral numSides:6)	5fc274c7869a2850
+(board (scale .01 0 (wedge 2)) use:Vertex)	d7f8be58dab3e5e7
+(surakartaBoard (tri Square 2)) (dominoes)	be10fd71fc594995
+(board (splitCrossings (remove (hex (poly {{2.0 1.2} {2.0 3.7} {5.40 3.7} {5.40 1.2}})) edges:{{5 0} {10 3}})) use:Cell)	ab78cc4bd94380e1
+(board (complete (repeat 1 2 step:{{1.5 -1} {1.5 2}} {(poly {{1 4} {4 2}})})) use:Cell)	e5655cfb2a26de0e
+(board (celtic 2) use:Vertex) (hand Shared) (piece "Ball" P1 SE)	c3866f4d30b733cb
+(board (trim (tiling T3636 2)))	e2a0b0157919ba95
+(board (shift -.5 -.5 (graph vertices:{{3 3} {2.5 1} {1 0} {3 1} {0 2}} edges:{{2 3} {4 1} {5 4} {4 5} {0 2} {5 5} {3 3}})) use:Vertex)	d5b45821cc04561b
+(board (scale .25 (union (rotate 15 (rectangle 3 diagonals:Solid)) (concentric sides:6 rings:4 joinMidpoints:True))) (track "T1" "3,NE" loop:False Shared))	refused
+(board (remove (scale .1 -1 (tiling T33434 {3 1 2 0 2 0 2})) cells:{12 9} edges:{{2 8} {8 4}}) use:Edge) (piece "Ball" Each N)	44a0b2709c58de0f
+(board (quadhex 1 thirds:True))	refused
+(board (repeat 2 2 step:{{1.5 -2.75} {-1 .25}} (poly {{3.8 2.7} {3.8 4.94} {3.45 4.94} {3.45 2.7}})) (track "T1" {11 7 10 End 0 2 5 10} directed:False) use:Vertex) (deck)	4350969af2e6ecc9
+(board (tiling T3464 1)) (deck) (tile "Tile" Neutral {F F R R}) (tile "Tile" P1 {F F L F L})	1f1357ac5c86976c
+(surakartaBoard (tri Triangle 4))	e928dae222290100
+(board (remove (splitCrossings (concentric {1 12 2 4 8})) edges:{{{1 5} {-1 3}} {{.333 .25} {5 -1.5}}} vertices:{11 11 1 9}))	5a56998745be9127
+(board (rotate 90 (add (quadhex 4 thirds:True) edges:{{{5 2.5} {3 .01}} {{.01 0} {-1.5 3}} {{-1 2} {-1 (* .5 .5)}}} cells:{{{3 5} {4.5 2.5} {3 .333} {2.5 3.5}}})) use:Cell)	a202fa7111fded6f
+(board (merge (remove (renumber (spiral turns:5 sites:(/ 81 2))) vertices:{0 0 3}) (hole (regular Star -1) (poly {{1 2}})))) (dominoes) (dice facesByDie:{{3 3 3} {0 5 0 0 4 2}} num:2) (tile "Tile" P1 {R F L L})	refused
+(board (concentric {3 8}) use:Cell)	7a5bfcef691621e6
+(board (brick Diamond 1 trim:False)) (tile "Tile" Neutral numSides:4) (deck)	332e96f7dedcfa01
+(board (dual (graph vertices:{{3 3} {1 0} {1 3} {0.5 0} {0 0} {1 0}} edges:{{4 4} {0 2} {0 0} {3 3} {5 5}}))) (deck)	b00153ee80499154
+(board (complete (splitCrossings (square 3))))	af3852f90ff95266
+(board (clip (tiling T33344 (min 2 4)) (poly {{-2.0 -2.72} {-2.0 0.41} {2.9 0.41} {2.9 -2.72}})))	d16d53f8870f985a
+(boardless Square 6) (hand Shared size:9)	4300f2288b06232b
+(board (square (poly {{2.04 1.62} {-0.00 1.3} {1.1 0.1} {1.69 0.2}}) diagonals:SolidNoSplit))	58b06ca2e8627549
+(board (dual (skew -.1 (square 2))))	c62ebf81b9bd1ff0
+(board (dual (tiling T3464 0)) use:Vertex)	7dcb9c7823f7a1b6
+(board (square Diamond 4 diagonals:Implied)) (hand P2)	55fec5b2df04e649
+(board (scale .333 (graph vertices:{{2.5 1} {2 3}})) (track "T1" {3 7} All))	fc99230f3ac777c3
+(board (scale .25 (* .5 .5) (rectangle (/ 9 2) diagonals:Solid))) (tile "Tile" Shared numSides:3) (tile "Tile" Neutral numSides:4) (dice d:6 faces:{0 1 6 8 9 6} num:4)	e008550db938398d
+(board (remove (square (poly {{2 4} {2 1} {-1 1} {-1 4}} rotns:-3) diagonals:Alternating) (poly {{3 5} {3 5} {6 5} {6 5}}) trimEdges:False)) (hand Neutral) (tile "Tile" P1 {F L L L})	e54c6b06796b7de1
+(boardless Square 7)	ce6817594b5ae21b
+(board (dual (quadhex 3))) (tile "Tile" Each numSides:3) (deck) (dominoes upTo:2)	593862050e3ec581
+(board (repeat 1 2 step:{{1 1} {-1 1.5}} (poly {{0.6 -0.97} {0.6 -1.86} {1.51 -1.86} {1.51 -0.97}} rotns:-1)) use:Vertex) (tile "Tile" Shared {F R L L F}) (dominoes upTo:0)	499ce4daf66546da
+(mancalaBoard 3 5 store:Outer) (piece "Ball" All SE)	d48f312265f7390d
+(board (skew -.5 (regular 6)) (track "T2" "12,W1,NE1,0,SE,End") use:Vertex) (dice d:2 num:1)	refused
+(board (repeat 3 3 step:{{0 3} {1 .1}} {(poly {{0.92 -2.9} {0.92 2.51} {-1.53 2.51} {-1.53 -2.9}}) (poly {{-3 2} {-3 0}})}))	7d27ea1cdb521140
+(board (subdivide (graph vertices:{{0 0 5} {0 1 5} {0 0 1} {0 1 1} {0 0 6} {0 1 6}} edges:{{0 1} {2 3} {4 5}})) use:Vertex)	283aae9aa5d541d2
+(board (concentric Hexagon rings:1 joinCorners:True)) (tile "Tile" Each numSides:6) (tile "Tile" P2 numSides:6) (piece "Ball" P1)	67ddeac4936278c1
+(board (merge (hole (graph vertices:{{0 0 3} {0 1 3} {1 0 4} {1 1 4} {1 0 6} {1 1 6} {0 0 5} {0 1 5} {1 0 0} {1 1 0}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9}}) (poly {{2.81 -0.7} {2.81 1.7} {2.60 1.7} {2.60 -0.7}} rotns:-1)) (merge (square Diamond 4 diagonals:Implied) (graph vertices:{{1 0} {3 3} {0 3 -2.75} {3 1}} edges:{}) connect:True)) use:Vertex)	e45a80e54a75dfe8
+(board (square (poly {{1 1}}))) (piece "Ball" Shared)	1c3a925834cca5c6
+(surakartaBoard (tri Diamond 3)) (hand All size:5) (dominoes upTo:5)	fdd93f10eddb78e5
+(surakartaBoard (square Diamond 3 pyramidal:False) from:1)	064a2f1a8df0699a
+(board (hex 2))	a26a3810a25abc7a
+(board (square 2) use:Vertex) (tile "Tile" Shared {F R R F}) (hand Neutral size:5) (tile "Tile" P1 numSides:4)	3dca5096ab4fadd4
+(board (graph vertices:{{3 0} {2.5 3} {0 1} {1.5 2} {2.5 2} {1 0} {3 2}})) (tile "Tile" Each {F})	refused
+(board (square 1 diagonals:Solid)) (tile "Tile" P2 {F L F}) (piece "Ball" Neutral)	34bbd18860b7dbbb
+(board (add (square Limping 2 pyramidal:False) edges:{{7 7} {7 8} {9 5}}) use:Vertex)	01a6c8837cf28589
+(board (splitCrossings (remove (dual (celtic (poly {{0.0 0.4} {0.0 1.94} {2.9 1.94} {2.9 0.4}}))) (poly {{0 3} {1 2} {2 1} {1 3} {2 2}}) trimEdges:False)) use:Vertex) (tile "Tile" P2 {F F L R R}) (hand Shared)	refused
+(board (remove (tiling T4612 {4 -2 -2 4 -2 3 4 3}) cells:{{{5 4.5} {-1 -1.5} {3.5 3}}}))	63718bcd362d36dc
+(board (remove (brick 3 trim:False) cells:{{{1 0} {.1 0} {1.5 2}}} trimEdges:True) use:Cell)	fd7fd393bd5f76b8
+(board (trim (concentric {4 2 1} stagger:False))) (deck) (dice d:3 from:0 num:4)	a9ccf01378a0145d
+(board (makeFaces (merge (repeat (+ 2 1) 3 step:{{0 1.5} {-1 -.5}} (poly {{0.1 1.9}})) (subdivide (remove (renumber (concentric {8 1 8})) vertices:{0 0}) min:5) connect:True)) use:Vertex) (dominoes) (dominoes) (dice P1 num:2)	1f6b84bdf8d9573d
+(board (merge (merge {(hex 2)}) (shift 1 0 (graph vertices:{{0 0 3} {0 1 3} {0 0 4} {0 1 4} {1 0 6} {1 1 6} {1 0 4} {1 1 4}} edges:{{0 1} {2 3} {4 5} {6 7}})) connect:True) use:Vertex) (tile "Tile" P1 {F L R L F}) (tile "Tile" P2 {R}) (deck)	refused
+(board (clip (tiling T31212 2) (poly {{2 1} {2 2} {3 2} {3 1}} rotns:-1)) use:Cell)	e68c320e0a038881
+(board (skew -.1 (trim (quadhex 1))) use:Cell) (piece "Ball" All N) (tile "Tile" All numSides:4)	37eaccdd4689d3ea
+(board (keep (tri (poly {{-0.1 3.2} {-0.1 -0.5} {3.86 -0.5} {3.86 3.2}} rotns:2)) (poly {{0.9 1.9} {-0.7 -1.4} {2.4 0.2}})))	7b30b3ec8bdbf053
+(board (merge {(hex Limping 3 2) (repeat 1 1 step:{{1.5 .1} {0 1}} {(poly {{1 1}}) (poly {{0.80 -2.9} {0.80 -1.09} {0.23 -1.09} {0.23 -2.9}})})} connect:False) use:Vertex) (tile "Tile" All {F F})	1067bc7f55be09e9
+(board (concentric Hexagon rings:1) use:Vertex)	cc2917abd7c38443
+(board (square Diamond 4 diagonals:SolidNoSplit) use:Cell)	1c73c239421d4963
+(board (splitCrossings (graph vertices:{{0 0 0.0} {0 1 0.0} {0 0 0.25} {0 1 0.25}} edges:{{0 1} {2 3}})))	3ea7b0309d908e7f
+(board (renumber Edge (hex Diamond (/ 7 2))))	e5d98cfd410b9d17
+(board (intersect (concentric sides:-1 rings:1 midpoints:False joinCorners:False) (concentric {6 4 6 2})) use:Vertex) (tile "Tile" All {R}) (hand All) (tile "Tile" Neutral {L})	refused
+(board (scale 2 (add (square Diamond 3 pyramidal:True) cells:{{{1 -1} {5 .1} {3 4} {1.5 4.5}}})) use:Cell) (tile "Tile" Each numSides:3)	9fb9ba7748f6b019
+(board (repeat 1 2 step:{{1.5 .5} {-1 .1}} (poly {{3.45 2.21} {-0.8 3.7} {1.3 -0.8}}))) (tile "Tile" All numSides:3) (tile "Tile" Neutral numSides:3) (tile "Tile" Shared {F R F F})	bb519e56ca561822
+(board (intersect (tiling T33434 2) (square Limping 1 pyramidal:False)) use:Edge)	d7db89b350612158
+(board (union (remove (renumber (spiral turns:3 sites:5)) vertices:{4}) (makeFaces (remove (renumber (concentric {4 4 8})) vertices:{0 6 7 1 8 9})) connect:False) use:Edge)	26a0817f7a9df76a
+(board (skew 1 (celtic 3)) use:Vertex) (piece "Ball" P1 SE) (tile "Tile" P1 numSides:6) (deck)	46eaf6bfe5da27af
+(mancalaBoard 6 2) (tile "Tile" All {R R})	20393303a379cd33
+(board (complete (shift .333 .5 (add ))) use:Vertex) (dice d:4 from:2 num:3) (dice P1 num:2)	a9fd7a9ff967e32b
+(board (keep (add (skew .25 (tiling T33336 3 1)) vertices:{{3 (* .5 .5)} {2 -1.5} {3 2}} edgesCurved:{{{-1 -1.5} {.1 4.5} {1.5 2.5} {-1.5 (- 1.0 .25)}} {{-.5 5} {-1 0} {0.5 4.5} {0 .333}}} connect:False) (poly {{1 2} {1 0} {3 0} {3 2}}))) (dice num:2) (tile "Tile" P2 {F}) (piece "Ball" Each N)	6427b4333fd57237
+(board (graph vertices:{{2 1} {0 0} {2.5 0} {1 3} {2.5 1} {1 1}} edges:{{1 2} {4 0} {1 2} {0 0} {0 0} {3 0} {3 1}}) {(track "T1" {End 8} P2 directed:False)} use:Vertex)	9269fb66d2b91673
+(board (repeat 1 1 step:{{0 0} {0 0}} {(poly {{0 3} {1 2} {0 2} {3 2} {1 1} {0 2}} rotns:1)}) {(track "T2" {12 5 5 0 End 11 4} All)}) (tile "Tile" Each {F F L F L}) (dice d:2 Shared num:1)	6b2e52cc7b653d7a
+(board (makeFaces (makeFaces (quadhex 1))) (track "T1" {9 7 2 2 1 8 End} Neutral) use:Vertex) (hand Shared size:3)	8336fd5790e652ed
+(board (renumber Vertex Cell Edge (rectangle 4 diagonals:Solid))) (dice d:6 num:3)	527fdee73d995fd6
+(board (rotate 360 (remove (tri 3) edges:{{9 8} {3 10} {3 12}} vertices:{11})) use:Cell)	fd049a63909180a0
+(board (celtic 4 3)) (tile "Tile" P2 numSides:3) (tile "Tile" P2 {L L F}) (tile "Tile" P2 numSides:4)	7c6e483c76f6ebaf
+(board (intersect (shift .01 (+ {.1 .2 .3}) (scale -2.75 (regular 4))) (dual (square Square 2 diagonals:Concentric))) use:Cell) (dominoes upTo:3) (dominoes) (dice facesByDie:{{2 1 1 1} {6 3 3 2 1 3}} num:2)	6db463f965138869
+(board (trim (shift .5 -.5 (add (concentric {0 2} stagger:False) vertices:{{1 0} {-1.5 .1} {5 0.5} {4 -2.75}} edges:{{3 8} {1 4}}))) use:Edge) (tile "Tile" P1 numSides:6) (tile "Tile" P2 numSides:4) (tile "Tile" All numSides:4)	ba68a17c7b728599
+(board (scale (/ 1 3) (square Limping 4 diagonals:Implied)) {(track "T1" {12 8 End 4 10} loop:False) (track "T1" "9,12,End" loop:False) (track "T2" {4 2 4 11 2 End 12})}) (hand Each)	2f044638e90540c8
+(board (hole (brick Prism 3 2) (poly {{-1.78 -2.2} {-1.4 2.50} {2.4 2.8}} rotns:-1)) use:Cell) (piece "Ball" Shared) (tile "Tile" P1 {L R})	01a14bd340b9b9a5
+(board (skew -.1 (concentric {4 3 8 4} stagger:False)) use:Vertex)	8507ab0ca23f3593
+(surakartaBoard (square 3) from:0)	d154bdde2d686c36
+(board (square (poly {{0 3} {4 1}}) diagonals:Concentric) (track "T2" "11,S3,End" loop:True P1) use:Cell)	refused
+(board (concentric {8 12 4 8 2}) use:Vertex) (tile "Tile" Shared numSides:4)	ae937bd1b978a6b4
+(board (square 4 diagonals:SolidNoSplit) use:Vertex) (tile "Tile" All numSides:4)	21a0c011efd56e1e
+(board (add (complete (celtic {4 2 1 -2 -2 3}) eachCell:False) edges:{{{-1.5 1.5} {(- 1.0 .25) .5}} {{3 3} {1.5 2.5}}} edgesCurved:{{{0.5 4.5} {1 4} {.25 -1} {2.5 4.5}}}) use:Vertex)	753b36c874c362a4
+(board (add (intersect (quadhex (min 3 4) thirds:False) (quadhex 2)) vertices:{{4.5 3}}))	13077f8e51a6bfbd
+(board (makeFaces (wedge 5)) use:Vertex)	cb58b70b360da032
+(board (hex {0 2 3 2 1 1}) use:Vertex)	4294707ad8c35e1f
+(board (subdivide (graph vertices:{{1.5 1} {0 3} {0 1} {3.5 3}} edges:{{3 3} {3 3} {2 3} {3 2} {2 3}})) use:Vertex) (tile "Tile" Shared numSides:4)	728c9643e4109b8b
+(board (keep (regular Star -2) (poly {{0 -2} {-1 1} {2 2} {3 0} {-1 -2} {0 3}})))	ada25e669a3612b6
+(board (square {3 1 2 3 2}) use:Vertex)	82bd6484a3d63800
+(board (intersect (hex (poly {{3 -2} {2 -2} {-2 0}})) (rectangle 3 2)) use:Edge) (deck)	0d7ccda3551e59c4
+(board (tiling T3464 2)) (deck) (deck) (dice d:4 from:0 Shared num:4)	c0710f40b730b4d8
+(board (shift (+ {.1 .2 .3}) .01 (keep (subdivide (concentric {8 4 3 6})) (poly {{2.23 0.63} {1.6 1.4} {2.51 2.79} {5.10 2.0} {2.97 0.82} {2.7 1.3} {1.72 1.0}} rotns:-2)))) (tile "Tile" Neutral numSides:3) (hand Shared size:2) (piece "Ball" P2)	d73d3253e85ee5e0
+(board (remove (renumber (concentric {8})) vertices:{7 8 8}) use:Vertex)	5cc98689499b1f70
+(board (add (repeat 1 (* {1 1 1}) step:{{2 -.5} {1 .333}} (poly {{-1.8 -2.51}})) vertices:{{2 4.5} {0.5 0} {1.5 1.5}} edges:{{{-1 5} {2 0}}} cells:{{{-1.5 0.5} {0 3} {-1.5 3.5} {5 5} {-1.5 -.5}}}))	0f723e3d7f8e4cb2
+(board (repeat 3 1 step:{{-1 0} {-1 .25}} {(poly {{0 1} {0 -1} {3 -1} {1 0} {3 1} {0 2}} rotns:-2) (poly {{2.11 3.7} {1.16 1.93} {0.2 3.04} {1.7 2.40} {3.90 3.97} {3.83 3.17}})}))	be94872d7badbbce
+(board (remove (spiral turns:(* {1 1 1}) sites:57) (poly {{2 4} {2 3} {1 3} {1 4}}) trimEdges:True))	e90fdb70aec468ca
+(board (scale .1 (intersect {(square 1 diagonals:Alternating) (tiling T31212 {3 1 2}) (tiling T31212 1 2)})) use:Vertex) (hand Each)	1fde47cbff4a0018
+(board (skew .25 (rectangle 1 4)) use:Edge) (piece "Ball" Neutral)	ad379e12fc6a03e5
+(board (rotate 180 (spiral turns:(* {1 3 1}) sites:43)))	ed93f9243dba7803
+(board (tri Rectangle 2) use:Vertex) (hand All) (hand Each)	52914d3ebfe49f5b
+(board (quadhex 1) use:Cell) (hand P1)	46326e669da14d12
+(board (square Diamond 4 diagonals:Implied) use:Cell) (tile "Tile" P1 {F L R F R}) (piece "Ball" All) (piece "Ball" Each)	e3ec6cb2c6cacb39
+(board (regular 8)) (dice d:6 from:1 Each num:2) (tile "Tile" P2 {F F F})	refused
+(board (clip (trim (square Square (/ 7 2))) (poly {{1.21 0.5} {1.21 -2.7} {1.2 -2.7} {1.2 0.5}})))	2923a43d2c229a5c
+(board (quadhex 4 thirds:False) use:Cell)	3db345826e7dee3a
+(board (scale .333 (hex Star 1)) use:Edge)	fc9ba5a43c61c2dc
+(board (concentric {3 3 0 8}))	a6f97a4dec486d0d
+(board (square 4) use:Vertex) (tile "Tile" Neutral {L}) (tile "Tile" P1 {F F})	50f9877104c4b80d
+(board (scale -2.75 (add (repeat -2 2 step:{{2 .333} {2 -2.75}} (poly {{5.6 1.29} {3.4 0.98} {5.44 1.51}})) edges:{{{1 1} {3 .333}} {{4 .5} {2 2.5}}}))) (dice num:2) (dice Each num:1)	refused
+(board (regular Star 5) use:Vertex)	e2dc0e135d206b89
+(board (hex Triangle 1) use:Vertex)	b5ab9f9ada75443c
+(board (makeFaces (concentric {6 16 16 3})) use:Edge)	7a5990f3ae53d497
+(board (dual (brick Spiral (* {1 2 1}) (/ 3 2) trim:True))) (dominoes)	13bb1b0babf087aa
+(board (repeat 3 2 step:{{1 .1} {-1 -.5}} (poly {{-2 3} {-1 2} {1 -2} {1 1}})) use:Cell)	1515395e8eded2dc
+(board (skew 0 (scale (- 1.0 .25) -.5 (graph vertices:{{1 0 3} {1 1 3} {0 0 1} {0 1 1} {0 0 1} {0 1 1} {1 0 4} {1 1 4} {0 0 6} {0 1 6} {0 0 4} {0 1 4}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})))) (dice d:2 faces:{0 2} num:4) (deck)	refused
+(board (rotate 180 (keep (repeat 3 2 step:{{1.5 -2.75} {0 -2.75}} (poly {{0.83 2.2}})) (poly {{-1.25 0.30} {-1.25 1.42} {-2.6 1.42} {-2.6 0.30}}))))	ada25e669a3612b6
+(board (tri Square 3 2) use:Cell)	9389fb0284127edf
+(board (graph vertices:{{0 0 1.2} {0 1 1.2} {0 0 0.6} {0 1 0.6}} edges:{{0 1} {2 3}}) use:Vertex) (deck) (tile "Tile" P2 {R L L})	refused
+(board (add (subdivide (quadhex -1))))	2b34fbc369f26ef2
+(board (rotate 15 (celtic 2 3)) use:Vertex) (hand P1 size:3)	2277c31342417eaa
+(board (rotate 45 (clip (tiling T33336 2) (poly {{0.87 5.6} {4.9 4.1} {3.82 1.26} {4.0 3.97} {3.03 2.3} {2.01 3.55}}))) use:Vertex) (tile "Tile" Neutral {R})	443a06831eae28b4
+(board (rectangle -1 1))	f6a8e60633ed2d0f
+(board (graph vertices:{{1.5 0} {3 2}} edges:{{1 1} {0 1} {1 0}}) {(track "T2" "12,W,5,N" P2)} use:Vertex)	refused
+(board (union (rectangle 3 3) (graph vertices:{{3 0} {0.5 0 1} {1.5 1} {1 3} {0.5 3} {2.5 0} {2 1} {0 0}} edges:{{1 3} {3 1} {0 1} {1 3} {0 6} {1 1} {6 6} {5 7} {2 7}})) use:Cell)	refused
+(board (keep (square Square 1 diagonals:Implied) (poly {{5 4} {1 6} {1 3} {6 1}})))	84aac202ef65a683
+(board (square Diamond 4 pyramidal:False))	8babadb6ad7eb21f
+(board (rectangle (+ -1 3)) use:Edge)	57745f6d88a8ba0a
+(board (repeat 1 2 step:{{1 .333} {1 (+ {.1 .2 .3})}} (poly {{5.98 4.55} {5.98 5.14} {5.1 5.14} {5.1 4.55}})) use:Vertex) (dice d:8 from:0 num:4)	refused
+(board (remove (add (skew .25 (rectangle 4 4)) vertices:{{2 3.5} {4.5 -.5} {3 0} {0 3}} cells:{{{1.5 -1.5} {-1 .01} {0.5 (/ 1 3)} {-1 4.5} {-1.5 .333}} {{5 4.5} {-1.5 2} {.01 0.5}}}) cells:{1 0 10 8}) use:Edge) (piece "Ball" P2)	6f5a445d5ee74be8
+(board (wedge (^ 5 1)) use:Vertex)	4843cd08bd37e4c4
+(boardless Hexagonal 1) (dice num:2) (piece "Ball" Shared)	bbed9a24d4f60171
+(board (merge {(repeat 3 1 step:{{0 3} {1.5 .01}} {(poly {{-1 3} {-1 3} {3 3} {3 3}}) (poly {{-0.1 2.8} {-0.1 -0.4} {2.05 -0.4} {2.05 2.8}})}) (rotate 90 (graph vertices:{{0 3} {0.5 2} {2 0} {3 2} {0 0} {2.5 1}} edges:{{4 3} {5 1} {3 4} {4 0} {0 2} {2 4} {4 5} {1 5} {2 0}})) (remove (renumber (concentric {8 8})) vertices:{0 0})}) {(track "T1" "5,S1,SW2,12,End" loop:False directed:True) (track "T1" "5,10,SE3" loop:False) (track "T3" "11,N,NW,End" loop:True)}) (deck) (tile "Tile" All {R})	0e69883e119a8ce1
+(mancalaBoard 1 5)	refused
+(board (add (dual (remove (brick Limping 3 trim:True) cells:{{{1 1} {.01 -1} {-1 2.5} {-1.5 0}}} vertices:{{4.5 .25}} trimEdges:False)) edges:{{7 9} {5 9} {0 0}} cells:{{{-2.75 -1} {0 1.5} {.1 4.5} {3.5 -1}}}) use:Vertex) (dice num:1)	1fd7e406a774e24b
+(board (merge (square (/ 7 2)) (square 3 diagonals:Radiating))) (tile "Tile" Each numSides:6)	8cbf1a097cf0347c
+(board (spiral turns:(^ 5 1) sites:-1) use:Vertex)	refused
+(board (keep (union (remove (renumber (concentric {8 8})) vertices:{8 7 2 9}) (square Limping 0 diagonals:Alternating)) (poly {{2.02 1.1} {2.02 2.3} {1.22 2.3} {1.22 1.1}} rotns:5)) use:Cell) (tile "Tile" All {F F}) (dominoes) (tile "Tile" Shared numSides:6)	c969f4418c0e057b
+(board (hole (rectangle 3 4 diagonals:Implied) (poly {{4.22 2.9} {4.22 4.03} {0.8 4.03} {0.8 2.9}})) use:Vertex)	07c3bcad0ff26d13
+(board (shift (/ 1 3) .1 (remove (square 2 diagonals:SolidNoSplit) cells:{{{.25 3.5} {1 5} {1 -1.5} {.1 .25}}} vertices:{12 7 0} trimEdges:False)) use:Edge)	5e89eaca3e0466c2
+(board (add (complete (graph vertices:{{0 0}} edges:{{0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0}}))) use:Vertex)	99b43b1ed596c083
+(board (add (repeat (min 1 2) 1 step:{{0 .5} {1.5 -2.75}} (poly {{0.61 5.05} {0.61 0.7} {3.5 0.7} {3.5 5.05}})) edges:{{5 4} {7 5}} cells:{{{2 1.5} {5 1.5} {-1 .333}}}) use:Vertex) (dominoes upTo:2) (dice d:6 num:3)	fada674a3d8d7a2e
+(surakartaBoard (square Square 3 diagonals:Alternating) loops:1 from:2) (hand Neutral)	90e11be012577ad1
+(board (dual (hole (repeat 2 1 step:{{0 1.5} {-1 2}} (poly {{-1.39 -1.36} {-1.04 1.4} {-2.2 2.75} {-2.97 -0.8}})) (poly {{-2 2} {1 1} {-1 2} {2 3}})))) (piece "Ball" P1 N)	446144635e0d7474
+(board (keep (add (wedge 5) connect:False) (poly {{3 4} {3 5} {5 5} {5 4}}))) (dominoes)	6bdc289d09cd7718
+(board (makeFaces (graph vertices:{{2.5 1 -2.75} {3 1}} edges:{{0 1} {1 0} {0 1} {1 0} {0 1} {0 0}})) use:Vertex) (dominoes upTo:4) (tile "Tile" Shared {F}) (dominoes)	refused
+(board (makeFaces (hole (shift .25 (* .5 .5) (quadhex 2)) (poly {{0 2} {0 0} {1 0} {1 2}})))) (tile "Tile" Shared numSides:4) (dice d:6 from:2 P1 num:3) (dominoes upTo:1)	789d1f296b73323e
+(board (square Diamond 4 diagonals:Concentric) {(track "T2" "0,E,SE,8,N3" loop:True Neutral directed:False) (track "T3" {2 End 3}) (track "T2" {3 End 11} All)} use:Vertex)	68cec7b8cb8121ce
+(board (merge {(hex Square 2)} connect:False))	4b8be6ee2d273485
+(board (wedge 3 (^ 2 1)))	8f0a3ec39cab1d77
+(board (tiling T3636 3) use:Vertex)	15a4fc5c6646c61f
+(board (concentric Triangle rings:2) use:Cell)	f4d748276de2b6cd
+(board (hex {-1 -1 2 -1 -2 0 1}) use:Cell) (dominoes) (dominoes) (dominoes upTo:0)	1a4c01c377531b9f
+(board (square Square 2 diagonals:Alternating) {(track "T2" {7 8 8 6} directed:True) (track "T2" "5,4,S" loop:False) (track "T2" "9,E3,4,End")} use:Vertex)	refused
+(board (intersect (square 1) (add )) use:Edge)	d7db89b350612158
+(board (concentric sides:8 rings:3)) (deck) (deck) (tile "Tile" P2 numSides:4)	17999b6a93b3ef83
+(board (rotate 180 (keep (concentric Hexagon rings:1 joinMidpoints:True) (poly {{2 5}}))))	dd08f18005293f8e
+(board (remove (remove (quadhex 1) (poly {{0 2} {0 2} {1 2} {1 2}})) vertices:{7 10 8} trimEdges:True))	43ba57340221b06c
+(board (subdivide (spiral turns:2 sites:37 clockwise:True)))	b765915333f15fab
+(board (union (hole (tri 2) (poly {{4 0} {4 3} {0 6} {2 5} {4 3}})) (brick 1 2) connect:True) use:Cell) (dice facesByDie:{{1 2 0 6} {1 4 2} {1 1 1 4 1} {4 1 0 4 3 2}} P2 num:4)	a9084d85a271374f
+(board (hole (wedge 5) (poly {{1 1} {1 2} {2 2} {2 1}})) use:Cell) (tile "Tile" Neutral {F F}) (tile "Tile" P1 {R R L}) (tile "Tile" All numSides:6)	refused
+(board (complete (graph vertices:{{1 0 0.1} {1 1 0.1} {1 0 0.05} {1 1 0.05} {1 0 0.05} {1 1 0.05} {0 0 0.15} {0 1 0.15} {0 0 0.1} {0 1 0.1} {1 0 0.15} {1 1 0.15}} edges:{{0 1} {2 3} {4 5} {6 7} {8 9} {10 11}})) use:Vertex)	refused
+(board (add edgesCurved:{{{0.5 2} {-1 .01} {3 -1} {1 -1}} {{1.5 1} {-2.75 3} {0.5 .01} {-.5 1.5}}}) use:Cell)	84afc6c3b0156885
+(board (remove (renumber (concentric {4})) vertices:{0}) use:Vertex) (deck) (tile "Tile" Shared numSides:3)	31ae84a77e137467
+(boardless Hexagonal 2) (hand Neutral size:6) (tile "Tile" Each {R})	996aba5a7d46ad01
+(board (add (graph vertices:{{0 2} {2.5 1} {0 3} {0.5 2} {3.5 0} {3 2} {2 0}} edges:{{4 1} {1 6} {3 5} {2 1} {3 1} {5 3} {6 4}}) vertices:{{2 2}})) (deck)	7df53ac2514128f8
+(board (tiling T3464 3))	e39474c289294fef
+(board (scale 1.5 2 (square (/ 5 2))) use:Vertex) (tile "Tile" P1 numSides:4) (hand Neutral)	de9f461903615e68
+(board (makeFaces (splitCrossings (square (poly {{-1 1} {2 -1} {2 -2}}) diagonals:Concentric)))) (piece "Ball" P2) (dominoes) (dominoes upTo:3)	40d2d854ebe53e39
+(board (union (spiral turns:5 sites:31) (hex Diamond -1 1) connect:False))	27e689026a1224ee
+(board (merge {(remove (renumber (concentric {1 1})) vertices:{0 2})}) use:Edge) (dice d:4 num:1) (hand All size:3) (piece "Ball" All)	41eddb0f4bac3323
+(board (tiling T488 3 3))	1e1a3601cd8b73d9
+(board (scale -2.75 (* .5 .5) (tiling T33344 (/ 3 2) (^ 1 1))))	7bcc12ec2f71bef4
+(board (celtic -2) use:Edge)	refused
+(board (brick Diamond 2 1)) (tile "Tile" All {L L F L}) (piece "Ball" Shared)	882f2a4e924ef02b
+(board (hex 1)) (dominoes upTo:4) (deck) (tile "Tile" Neutral numSides:6)	f427037b993e6bb9
+(board (tri 3)) (dice Shared num:3) (tile "Tile" P1 numSides:6) (piece "Ball" Shared N)	b8e644001832994c
+(board (graph vertices:{{1 0} {0.5 1} {3.5 1} {2 0} {3 2} {1.5 1}} edges:{{3 2} {4 3} {5 1} {1 0} {1 4} {3 0} {0 3} {3 0} {5 5}}))	be9713ecbc2f7ef9
+(board (add (hex Triangle 2) vertices:{{-1.5 4}} edges:{{{.01 5} {3.5 1.5}}} edgesCurved:{{{-1.5 4.5} {3 .25} {-1.5 .5} {0 -1.5}}} connect:False) use:Vertex)	1b671fea00c32da9
+(board (concentric {12 4 2 8}))	9b67f93c6a4a6a09
+(board (trim (shift -1 1.5 -.5 (renumber Vertex (tiling T33434 (min 3 4))))))	d9b92be524e7a818
+(board (quadhex 4 thirds:True) use:Edge) (deck) (dominoes upTo:1) (dominoes)	7e2f2a0e77b75e15
+(board (clip (wedge 5) (poly {{-2.72 1.5} {-1.1 -2.4} {-2.2 0.79} {-2.26 2.47} {2.7 -2.0}})))	9ad8814188d0fbd4
+(board (clip (hex Triangle 1 3) (poly {{1.77 -0.39} {0.8 0.6} {0.25 0.2} {-0.29 -0.26} {3.1 3.05}} rotns:4)) use:Vertex)	73fbecd44a99fc2f
+(board (skew 1 (add (graph vertices:{{2.5 3} {3 1} {2 0} {0.5 3} {1 0} {0.5 0}} edges:{{5 5} {0 2} {1 0} {0 0} {1 5} {3 1} {0 2} {2 1} {0 1} {5 3}}) vertices:{{2 -2.75}} cells:{{{3 1.5} {-1.5 0.5} {3.5 1} {3.5 2.5}}}))) (hand Each) (dice num:1) (deck)	cd3fffd18557042b
+(board (splitCrossings (intersect (remove (spiral turns:(^ 5 1) sites:47) vertices:{8 6 0 0}) (quadhex 4))) use:Vertex)	061be4f7d3e3a001
+(mancalaBoard 6 3 store:None numStores:2)	70e8ff5ef2f88fed
+(board (quadhex 4 thirds:True) use:Cell) (dominoes upTo:3)	ced611c23b42b45f
+(board (graph vertices:{{3 3} {1 2} {1 1}} edges:{{1 1} {0 0} {2 2} {2 0} {0 2} {0 2} {2 1} {2 1} {1 1} {1 0}}))	8ae4b45996aa3c81
+(board (quadhex (^ 3 1) thirds:True)) (dice d:6 from:1 num:4) (dice d:3 faces:{4 4 7} num:2) (dominoes)	f80a752bb664b47a
+(board (splitCrossings (scale (* .5 .5) (graph vertices:{{2.5 0}} edges:{{0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0} {0 0}}))) use:Vertex) (dominoes) (deck) (tile "Tile" All {L L F F R})	refused
+(surakartaBoard (tri Triangle (^ 3 1))) (deck) (deck) (dominoes upTo:3)	32a1984297ac8a93
+(board (shift .5 .1 (wedge 2 5)) use:Vertex) (tile "Tile" Shared {L F F L L}) (dominoes) (piece "Ball" P1 N)	refused
+(board (remove (clip (renumber Edge Cell (remove (renumber (concentric {8})) vertices:{0 0})) (poly {{2.34 -0.3} {2.97 -1.7}})) vertices:{11 11 2 9} trimEdges:False)) (dice d:6 from:0 num:3) (tile "Tile" P2 numSides:6) (dominoes upTo:0)	eba345107ebba1e7
+(board (graph vertices:{{3 2} {1.5 1} {3 0} {1.5 2} {2 0}} edges:{{2 2}}) use:Edge)	29864541604bedf1
+(board (celtic (poly {{2.21 1.37} {0.6 0.31} {2.85 2.1} {2.6 1.44} {1.51 0.56} {2.1 2.0}} rotns:-2))) (dice facesByDie:{{6 2 4 1 4 4} {6 0 6 4 1} {3 2 3 0 4}} num:3) (hand Shared size:4)	9e3ea39c61af3223
+(board (splitCrossings (quadhex 4 thirds:True))) (deck) (hand P1) (hand Shared)	f7d25c12cca84a89
+(board (tri {-1 2 0 2 2 -1 3 1}) use:Cell)	5d3f8265c28e2a94

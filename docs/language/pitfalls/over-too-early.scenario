@@ -1,0 +1,11 @@
+scenario Wrong: the second player could still have moved
+  option Text/Wrong
+  play B3-B4, D4-D3
+  expect draw
+
+scenario Right: both have to be stuck
+  option Text/Right
+  play B3-B4, D4-D3
+  expect going
+  play pass, D3-D2, pass, D2-D1, pass, pass
+  expect winner P2

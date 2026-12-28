@@ -1,0 +1,46 @@
+// Sowing around two rows, captures of two and three, feeding the other side
+//
+// Words: sow counter-clockwise, seeds, pits, leaves out the starting hole, captures two or three, must feed, granary
+// Rules:
+// 1. The board has two rows of four holes with three seeds each, and a store for each player.
+// 2. A player takes all seeds from an own hole and drops them one by one, counter-clockwise. The stores
+//    and the hole that the seeds came from are left out.
+// 3. If the last seed makes two or three in a hole of the other side, the player takes these seeds, and
+//    going back also those of the holes before it, as long as they too have two or three and are on the
+//    other side.
+// 4. A player must leave the other side at least one seed after the move, if there is such a move.
+// 5. If there is none, the game ends and each player also gets the seeds on the own side.
+// 6. The player with more seeds wins.
+// 7. When a position comes back with the same player to move, the game ends in the same way.
+// Note: Without rule 7 the last seeds could run round and round for ever. The holes of (mancalaBoard 2 4) are 1 to 8 and the stores 0 and 9. The track names no store,
+// so nothing is sown there. In if: and apply: the last hole is (to).
+
+(define "Total" (+ (count at:(mapEntry #1)) (count in:(sites #1))))
+
+(game "Small Oware"
+    (players 2)
+    (equipment {
+        (mancalaBoard 2 4 (track "Track" "1,E,N,W" loop:True))
+        (regions P1 (sites Bottom))
+        (regions P2 (sites Top))
+        (map {(pair P1 FirstSite) (pair P2 LastSite)})
+        (piece "Seed" Shared)
+    })
+    (rules
+        (start (set Count 3 to:(sites Track)))
+        (play
+            (do
+                (move Select (from (sites Mover) if:(> (count at:(from)) 0))
+                    (then (sow
+                        if:(and (is In (to) (sites Next)) (is In (count at:(to)) (array {2 3})))
+                        apply:(fromTo (from (to)) (to (mapEntry (mover))) count:(count at:(to)))
+                        includeSelf:False
+                        backtracking:True
+                    ))
+                )
+                ifAfterwards:(> (count in:(sites Next)) 0)
+            )
+        )
+        (end (if (or (no Moves Next) (is Repeat Situational)) (byScore {(score P1 ("Total" P1)) (score P2 ("Total" P2))})))
+    )
+)

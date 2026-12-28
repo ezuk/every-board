@@ -1,0 +1,23 @@
+// The wrong piece in the hand
+//
+// Group: Places
+// In (place "Disc1" "Hand1" ...) the number belongs to the hand, and the piece is found by its place
+// in the equipment. With dice or another piece before it this is the wrong one, as in Ludii itself.
+// Without numbers every player gets the own piece.
+
+(game "Hand With A Number"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Pawn" Each) (piece "Disc" Each) (hand Each) })
+    (rules
+        (start <Text:rule>)
+        (play (move (from (handSite Mover)) (to (sites Empty))))
+        (end (if (is Line 3) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <{ (place "Disc" "Hand" count:3) }> "As it should be.")**
+        (item "Wrong" <{ (place "Disc1" "Hand1" count:3) (place "Disc2" "Hand2" count:3) }> "As it is often written.")
+    }
+)

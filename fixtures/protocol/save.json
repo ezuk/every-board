@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "request": 8,
+  "result": {
+    "is": "save",
+    "picture": {
+      "grained": [
+        0
+      ],
+      "height": 1051.0,
+      "night": {
+        "#2f2447": "#24121a",
+        "#474ea5": "#2d2238",
+        "#c9ccf2": "#b6895f",
+        "#faf8fa": "#faf3e6"
+      },
+      "raised": {
+        "count": 2,
+        "first": 3,
+        "height": 60.0
+      },
+      "shapes": [
+        {
+          "fill": "#c9ccf2",
+          "path": "M25 25L25 1025L1025 1025L1025 25Z"
+        },
+        {
+          "path": "M359 1025L359 25M692 1025L692 25M25 692L1025 692M25 359L1025 359",
+          "stroke": {
+            "ink": "#474ea5",
+            "width": 6.0
+          }
+        },
+        {
+          "path": "M25 25L1025 25L1025 1025L25 1025Z",
+          "stroke": {
+            "ink": "#474ea5",
+            "width": 11.0
+          }
+        },
+        {
+          "path": "M525 525L526 525",
+          "stroke": {
+            "ink": "#faf8fa",
+            "width": 293.0
+          }
+        },
+        {
+          "fill": "#2f2447",
+          "path": "M672 525C672 606 606 672 525 672C444 672 379 606 379 525C379 444 444 379 525 379C606 379 672 444 672 525ZM395 525C395 597 453 656 525 656C597 656 656 597 656 525C656 453 597 395 525 395C453 395 395 453 395 525Z"
+        }
+      ],
+      "width": 1051.0,
+      "world": "iris"
+    },
+    "save": {
+      "decisions": [
+        {
+          "choices": [
+            4
+          ],
+          "notation": "[Move:mover=1,from=4,to=4,actions=[Add:type=Cell,to=4,what=1,decision=true]]"
+        }
+      ],
+      "dice": "652525656565656524242424202020202121212121212121e8a8a8e0e0e8e8e8",
+      "game": {
+        "pack": "space/Placing"
+      },
+      "map": "969696969696969296969696969696922d2d2d2d2d00002dc3c3c3c3c39696bf",
+      "name": "Placing",
+      "options": [],
+      "ruleset": null,
+      "seats": [
+        "human",
+        "computer"
+      ],
+      "version": 1
+    }
+  },
+  "v": 1
+}

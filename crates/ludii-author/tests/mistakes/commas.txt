@@ -1,0 +1,4 @@
+line 8, column 33: error: Unexpected ', 2, 3'. Spaces keep things apart, not commas
+    in: ,
+
+1 mistake

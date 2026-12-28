@@ -1,0 +1,12 @@
+(game "Off"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (piece "Marker" Each)
+    })
+    (rules
+        (start (place "Marker1" 9))
+        (play (move Add (to (sites Empty))))
+        (end (if (is Line 3) (result Mover Win)))
+    )
+)

@@ -1,0 +1,13 @@
+(game "Carry" (players 2)
+    (equipment { (board (rectangle 1 4)) (hand Each) (piece "Ball" Each) })
+    (rules
+        (start { (place "Ball1" (handSite P1) count:5) (place "Ball2" (handSite P2) count:5) })
+        (play (or {
+            (move (from (handSite Mover)) (to (sites Empty)))
+            (move (from (handSite Mover)) (to (sites Empty)) count:2)
+            (move (from (handSite Mover)) (to (sites Empty)) copy:True)
+            (move (from (sites Occupied by:Mover container:"Board")) (to (sites Occupied by:Next container:"Board") (apply (remember Value (to)))))
+        }))
+        (end (if (= (count Moves) 6) (result Mover Draw)))
+    )
+)

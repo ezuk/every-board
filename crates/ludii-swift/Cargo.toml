@@ -1,0 +1,36 @@
+[package]
+name = "ludii-swift"
+description = "iPhone adapter for the shared engine."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# The same as in the workspace, except that this adapter has to use unsafe code at its border.
+[lints.rust]
+unsafe_code = "allow"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"
+disallowed_methods = "warn"
+undocumented_unsafe_blocks = "warn"
+
+[features]
+# For the all-games test only.
+testing = ["ludii-app/testing"]
+
+[dependencies]
+ludii-app.workspace = true
+
+[dev-dependencies]
+# The tests make the engine fail on purpose.
+ludii-app = { workspace = true, features = ["testing"] }
+
+[lib]
+crate-type = ["staticlib", "rlib"]

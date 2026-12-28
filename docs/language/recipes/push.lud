@@ -1,0 +1,36 @@
+// Pushing a row of pieces, over the edge as well
+//
+// Words: push, shove, sumo, off the board, more than the opponent has in line
+// Rules:
+// 1. Each player has four men on the near row. They step to a neighbouring square in a row or column.
+// 2. A man that steps onto an occupied square pushes everything that stands in a line there one square on.
+// 3. What is pushed over the edge is lost.
+// 4. No more than two men can be pushed at once.
+// 5. Whoever has lost two men loses.
+// Note: (push ...) moves the row before the man arrives, so it stands in the (apply ...) of the target. It
+// wants one direction, so the move is written once for each.
+
+(define "Shove"
+    (move Step #1
+        (to
+            if:(<= (count Sites in:(sites Direction from:(from) #1 stop:(is Empty (to)))) 2)
+            (apply if:(is Occupied (to)) (push (from (to)) #1))
+        )
+    )
+)
+
+(game "Small Shove"
+    (players 2)
+    (equipment {
+        (board (square 5))
+        (piece "Counter" Each (or {("Shove" N) ("Shove" E) ("Shove" S) ("Shove" W)}))
+    })
+    (rules
+        (start { (place "Counter1" (sites {"A1" "B1" "C1" "D1"})) (place "Counter2" (sites {"B5" "C5" "D5" "E5"})) })
+        (play (forEach Piece))
+        (end {
+            (if (<= (count Pieces Next) 2) (result Mover Win))
+            (if (<= (count Pieces Mover) 2) (result Next Win))
+        })
+    )
+)

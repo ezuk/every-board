@@ -1,0 +1,4 @@
+line 10, column 9: error: '(scoring ...)' is not part of the language. Points are given with (addScore ...), and (byScore) ends the game for the player with the most: (addScore Mover 1)
+    in: (scoring (count Pieces Mover))
+
+1 mistake

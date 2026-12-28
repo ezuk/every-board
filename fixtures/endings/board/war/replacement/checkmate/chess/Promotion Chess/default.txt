@@ -1,0 +1,15 @@
+game=board/war/replacement/checkmate/chess/Promotion Chess
+choice=default
+rng=67,0,0,0,2,0,0,0
+setup=8c8e0cb9f91914d1
+turn=23 9 a2ee245eccba02d3
+turn=22 3 f35d6e1039d1ab3a
+turn=20 16 e3ea1d2d874e9574
+turn=21 12 acc3757ac11cf1fc
+turn=18 2 e2a253dbce0bdd82
+turn=21 19 ead8ab928908d188
+turn=4 0 812d668e192ef4df
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=67,0,0,0,2,0,0,0

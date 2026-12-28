@@ -1,0 +1,9 @@
+(game "Place Without A Label"
+    (players 2)
+    (equipment { (board (square 5)) (piece "King" Each (move Step (to if:(is Empty (to))))) })
+    (rules
+        (start { (place "King1" "C1") (place "King2" "C5") })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

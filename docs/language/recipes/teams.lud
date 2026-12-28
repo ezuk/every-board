@@ -1,0 +1,32 @@
+// Four players in two teams that sit opposite each other
+//
+// Words: partners, partnership, teams, allies, sit opposite, two against two, win together
+// Rules:
+// 1. Four players move in turn. The first and the third are a team, and so are the second and the fourth.
+// 2. In turn a player steps with an own piece to a neighbouring square, not diagonally, that is empty or
+//    has a piece of the other team, which is taken. Partners do not take each other.
+// 3. A player without pieces has to pass. The partner plays on.
+// 4. A team wins when the other team has no pieces.
+// Note: With teams (is Enemy ...) is only true for the other team, and (is Friend ...) for a partner as
+// well. (result Team1 Win) makes both partners win.
+
+(game "Two Pairs"
+    (players 4)
+    (equipment {
+        (board (square 5))
+        (piece "Pawn" Each
+            (move Step Orthogonal (to if:(or (is Empty (to)) (is Enemy (who at:(to)))) (apply (remove (to)))))
+        )
+    })
+    (rules
+        (start {
+            (set Team 1 {P1 P3}) (set Team 2 {P2 P4})
+            (place "Pawn1" {"B1" "C1"}) (place "Pawn2" {"A3" "A4"}) (place "Pawn3" {"C5" "D5"}) (place "Pawn4" {"E2" "E3"})
+        })
+        (play (forEach Piece))
+        (end {
+            (if (and (no Pieces P2) (no Pieces P4)) (result Team1 Win))
+            (if (and (no Pieces P1) (no Pieces P3)) (result Team2 Win))
+        })
+    )
+)

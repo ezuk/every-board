@@ -1,0 +1,23 @@
+line 4, column 16: error: '(sqare ...)' is not part of the language. Did you mean '(square ...)'?
+    in: (sqare 5)
+
+line 5, column 25: error: Expected a player, such as P1, Mover or Next, or a direction, such as N, Forward or Orthogonal, or (flips ...), or a move in (piece ...), but found 'Both', which is not a word of the language. A piece that every player has belongs to Each: (piece "Pawn" Each)
+    in: Both
+    takes: (piece <text in quotes (name)> [<a player, such as P1, Mover or Next (role)>] [<a direction, such as N, Forward or Orthogonal (dirn)>] [<(flips ...) (flips)>] [<a move (generator)>] [maxState:<a number>] [maxCount:<a number>] [maxValue:<a number>])
+
+line 8, column 21: error: Expected one of Add, Bet, Claim, Hop, Leap, Pass, PlayCard, Promote, Propose, Remove, Select, Set, Shoot, Slide, Step, Swap, Vote or (from ...) in (move ...), but found 'Place', which is not a word of the language
+    in: Place
+    takes: (move <the word Swap (moveType)> <the word Players (swapType)> [<a number (player1)>] [<a player, such as P1, Mover or Next (role1)>] [<a number (player2)>] [<a player, such as P1, Mover or Next (role2)>] [<(then ...) (then)>])
+       or: (move <the word Swap (moveType)> <the word Pieces (swapType)> [<a number (locA)>] [<a number (locB)>] [<(then ...) (then)>])
+       or: (move <the word Remove (moveType)> [<one of Cell, Edge, Vertex (type)>] [<a number (locationFunction)>] [<a set of sites (regionFunction)>] [level:<a number>] [at:<one of EndOfTurn, StartOfTurn>] [count:<a number>] [<(then ...) (then)>])
+    hint: 15 more forms come as close: the command 'rule move' lists them all
+
+line 9, column 34: error: 'length:' cannot be used at this point of (is ...)
+    in: 3
+    takes: (is <the word Line (isType)> [<one of Cell, Edge, Vertex (type)>] <a number (length)> [<a direction, such as N, Forward or Orthogonal (dirn)>] [through:<a number>] [throughAny:<a set of sites>] [<a player, such as P1, Mover or Next (who)>] [what:<a number>] [whats:<a list in braces, each item a number>] [exact:<a condition>] [contiguous:<a condition>] [if:<a condition>] [byLevel:<a condition>] [top:<a condition>] [throughHowMuch:<a number>] [isVisible:<a condition>] [useOpposites:<a condition>])
+
+line 9, column 51: error: Expected one of Abandon, Crash, Draw, Loss, Tie, Win for 'result' in (result ...), but found 'Winner', which is not a word of the language. Did you mean 'Win'?
+    in: Winner
+    takes: (result <a player, such as P1, Mover or Next (who)> <one of Abandon, Crash, Draw, Loss, Tie, Win (result)>)
+
+5 mistakes

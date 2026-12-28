@@ -1,0 +1,67 @@
+# The checks of tools/ci.sh on hosted machines, a job for each of its jobs.
+#
+# This file has never run. Until a first run has passed, the checks that count are those of
+# tools/ci.sh.
+#
+# Left out are "recordings" and "java", which compare with Ludii itself: they need a checkout of
+# https://github.com/Ludeme/Ludii at the commit in tools/oracle/survey.sh and hours of time.
+name: checks
+
+# Started by hand only: the repository is private, and the minutes of the Mac cost extra.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # A hosted machine is not shared, so nothing has to wait for its turn.
+  IN_TURN: 1
+  LUDII: /none
+
+jobs:
+  linux:
+    name: ${{ matrix.job }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [format, rust, release, fixtures]
+    steps:
+      - uses: actions/checkout@v4
+      # rust-toolchain.toml names the version, and rustup installs it.
+      - run: rustup show
+      - if: matrix.job == 'format'
+        run: pipx install ruff
+      - run: tools/ci.sh ${{ matrix.job }}
+
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: rustup show
+      - run: |
+          version=$(sed -n '/^name = "wasm-bindgen"$/{n;s/version = "\(.*\)"/\1/p;}' Cargo.lock)
+          cargo install wasm-bindgen-cli --version "$version" --locked
+      - run: npm ci --no-audit --no-fund
+        working-directory: web
+      - run: npx playwright install --with-deps
+        working-directory: web
+      - run: tools/ci.sh web
+
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup show
+      - run: tools/ci.sh ios

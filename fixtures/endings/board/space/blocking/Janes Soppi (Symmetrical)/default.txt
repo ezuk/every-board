@@ -1,0 +1,14 @@
+game=board/space/blocking/Janes Soppi (Symmetrical)
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=4aaa97fc98378d43
+turn=11 5 39e1df256b558796
+turn=10 4 2e5927d4d37349e7
+turn=9 7 33a54d40e5a983be
+turn=8 6 f4f5cf284d7abaa7
+turn=7 2 fc2193c0f08b1e2c
+turn=6 1 6c0efa1c01344e49
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=4,0,0,0,2,0,0,0

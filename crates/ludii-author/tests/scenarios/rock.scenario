@@ -1,0 +1,5 @@
+scenario Both players show a hand at the same time
+  expect moves 6
+  play hand1:1-A1 + hand2:2-A2
+  expect Rock1 on A1
+  expect Paper2 on A2

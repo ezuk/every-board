@@ -1,0 +1,34 @@
+scenario 1 Any empty hexagon
+  expect moves 25
+  play C3, A1, B2
+  expect illegal A1, C3
+  expect moves 22
+
+scenario 2 A chain between the own sides wins
+  clear
+  put Marker1 on E1 D1 C1
+  put Marker2 on A5
+  turn P1
+  expect going
+  play B1
+  expect going
+  play A4, A1
+  expect winner P1
+
+scenario 2 The sides of the other colour do not count
+  clear
+  put Marker1 on A5 B4 C3
+  turn P1
+  play D2
+  play A1, E1
+  expect going
+
+# P1 and P2 are the sides here, not the people. After the swap the second person has the side P1 with
+# its stone, and the first person moves next, as P2.
+scenario 3 The second player may change sides, once
+  play C3
+  expect legal swap
+  play swap
+  expect Marker1 on C3
+  expect turn P2
+  expect illegal swap

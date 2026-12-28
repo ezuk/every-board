@@ -1,0 +1,52 @@
+// A race along a track with one die: entering, hitting, safe places, exact throw home
+//
+// Words: roll a die, enter with a six, race around the board, sent back to the start, safe square, exact number, bear off, throw again
+// Rules:
+// 1. Each player has two pawns in hand. The route goes along the outside of the board, 16 squares. The
+//    first player enters in the lower left corner, the second in the upper right corner.
+// 2. A player throws one die and moves one pawn so many squares along the route.
+// 3. A pawn enters on the first square of its route with a six only.
+// 4. A pawn does not end on a friend. A pawn that ends on an enemy sends it back to the hand.
+// 5. On the four corners a pawn is safe: no enemy can end there.
+// 6. After one lap a pawn leaves the board with the exact number or with more.
+// 7. A six gives another turn.
+// 8. A player without a possible move passes.
+// 9. Whoever brings both pawns home first wins.
+// Note: The track of each player is a list that ends with End. (trackSite Move steps:(pips)) is where a
+// throw leads: End for home, Off (-1) for further than home.
+
+(define "Goal" (trackSite Move from:(from) steps:(count Pips)))
+(define "CanEnd" (and (not (is Friend (who at:(to)))) (or (is Empty (to)) (not (is In (to) (sites Corners))))))
+(define "Hit" (apply if:(is Enemy (who at:(to))) (fromTo (from (to)) (to (handSite (who at:(to)))))))
+(define "AgainWithSix" (then (if (= (count Pips) 6) (moveAgain))))
+
+(game "Short Race"
+    (players 2)
+    (equipment {
+        (board (square 5) {
+            (track "Track1" {0..4 9 14 19 24..20 15 10 5 End} P1 directed:True)
+            (track "Track2" {24..20 15 10 5 0..4 9 14 19 End} P2 directed:True)
+        })
+        (map "First" {(pair P1 0) (pair P2 24)})
+        (piece "Pawn" Each
+            (if (or (= "Goal" End) (= "Goal" Off))
+                (move Remove (from) "AgainWithSix")
+                (move (from) (to "Goal" if:"CanEnd" "Hit") "AgainWithSix")
+            )
+        )
+        (hand Each)
+        (dice d:6 num:1)
+    })
+    (rules
+        (start { (place "Pawn" "Hand" count:2) })
+        (play
+            (do (roll) next:(or
+                (forEach Piece)
+                (if (= (count Pips) 6)
+                    (move (from (handSite Mover) if:(is Occupied (from))) (to (mapEntry "First" Mover) if:"CanEnd" "Hit") "AgainWithSix")
+                )
+            ))
+        )
+        (end (if (no Pieces Mover) (result Mover Win)))
+    )
+)

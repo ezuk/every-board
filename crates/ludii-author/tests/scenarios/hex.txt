@@ -1,0 +1,3 @@
+ok      The second player may take over the side of the first one (4 expectations)
+
+All 1 scenarios went as expected.

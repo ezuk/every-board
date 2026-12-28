@@ -1,0 +1,33 @@
+scenario 1 A full board
+  expect Disc1 only on A1 C1 B2 D2 A3 C3 B4 D4
+  expect Disc2 x8
+
+scenario 2 and 4 The disc on top decides whose stack it is
+  play A1-B1
+  expect empty A1
+  expect Disc1 on B1
+  expect Disc2 on B1
+  play D3-C3
+  expect legal B1-B3, B1-D1
+  expect illegal B1-C1, B1-B2
+
+scenario 3 Two squares with two discs, over anything, but not onto an empty square
+  clear
+  put Disc2 on B1
+  put Disc1 on B1
+  put Disc2 on B2 B3 A1
+  turn P1
+  expect moves from B1: B3
+  play B1-B3
+  expect empty B1
+  expect Disc1 on B3
+
+scenario 5 Nobody can move
+  clear
+  put Disc1 on A1 C3
+  put Disc2 on A2 D4
+  turn P1
+  play A1-A2, pass
+  expect going
+  play pass
+  expect winner P1

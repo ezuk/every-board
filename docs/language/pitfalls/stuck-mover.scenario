@@ -1,0 +1,10 @@
+scenario Wrong: the player without a move passes and the game goes on
+  option Text/Wrong
+  play C3-B3
+  expect going
+  expect moves: pass
+
+scenario Right: the player without a move loses
+  option Text/Right
+  play C3-B3
+  expect loser P2

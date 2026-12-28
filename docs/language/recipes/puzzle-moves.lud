@@ -1,0 +1,27 @@
+// A puzzle for one player with moves: jump pegs away until one is left
+//
+// Words: solitaire, puzzle for one, jump over a peg and remove it, leave one peg, cannot be solved any more
+// Rules:
+// 1. All points of the cross are full but the middle one.
+// 2. A peg jumps over a neighbouring peg, along a row or column, onto an empty point. The peg that was
+//    jumped is removed.
+// 3. The puzzle is solved when one peg is left.
+// 4. It is lost when no jump is possible.
+// Note: With (players 1) results are for P1. Write the win before the loss: the last jump also leaves
+// no moves. After a move the one player is Next as well. Pieces of a single player have no number: "Peg", not "Peg1".
+
+(game "Small Solitaire"
+    (players 1)
+    (equipment {
+        (board (remove (square 5) cells:{0 4 20 24}))
+        (piece "Peg" P1 (move Hop Orthogonal (between if:(is Occupied (between)) (apply (remove (between)))) (to if:(is Empty (to)))))
+    })
+    (rules
+        (start (place "Peg" (difference (sites Board) (centrePoint))))
+        (play (forEach Piece))
+        (end {
+            (if (= 1 (count Pieces P1)) (result P1 Win))
+            (if (no Moves Next) (result P1 Loss))
+        })
+    )
+)

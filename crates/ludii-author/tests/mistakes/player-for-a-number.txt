@@ -1,0 +1,5 @@
+line 11, column 39: error: Expected one of Cell, Edge, Vertex or a number in (sites ...), but found 'P1'
+    in: P1
+    takes: (sites <a sites index word, such as Cell, Column or Edge (regionType)> [<one of Cell, Edge, Vertex (elementType)>] [<a number (index)>])
+
+1 mistake

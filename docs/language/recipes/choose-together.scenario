@@ -1,0 +1,24 @@
+scenario 1 and 2 Both choose, each from the own cards
+  expect moves 10
+  play hand1:5-A1 + hand2:3-B1
+  expect score P1 1
+  expect score P2 0
+  expect illegal hand1:5-A1
+  expect moves 8
+
+scenario 3 and 4 Equal cards score nothing, and played cards are gone
+  play hand1:2-A1 + hand2:2-B1
+  expect score P1 0
+  expect score P2 0
+  expect empty A1 B1
+  expect Disc1 x4
+
+scenario 5 Five rounds
+  play hand1:1-A1 + hand2:5-B1
+  play hand1:2-A1 + hand2:1-B1
+  play hand1:3-A1 + hand2:2-B1
+  play hand1:4-A1 + hand2:3-B1
+  expect going
+  play hand1:5-A1 + hand2:4-B1
+  expect score P1 4
+  expect winner P1

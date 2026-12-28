@@ -1,0 +1,17 @@
+game=board/hunt/Jeu de Renard
+choice=default
+rng=-40,12,0,0,1,0,0,0
+setup=ba474a3f379a7f80
+turn=20 1 93b80ee1b96905fe
+turn=5 0 cdb309f4f0c90473
+turn=3 1 142be7af86905f8e
+turn=6 4 622576c521c6d83f
+turn=1 0 bff5d25b31b659ae
+turn=8 7 3aa020918f628b1b
+turn=3 0 142be7af86905f8e
+turn=8 4 c27218fc7e469053
+turn=1 0 0a3223ea5cf656ad
+winner=2
+endtype=NaturalEnd
+rankings=2,1
+rng_after=-40,12,0,0,1,0,0,0

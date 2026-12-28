@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "request": 20,
+  "result": {
+    "is": "view",
+    "name": "Placing",
+    "session": 3,
+    "view": {
+      "canRedo": false,
+      "canUndo": false,
+      "choices": [],
+      "computer": false,
+      "computerRefusal": null,
+      "decisions": 0,
+      "lesson": {
+        "buttons": [
+          {
+            "act": "next",
+            "label": "Next",
+            "main": true
+          }
+        ],
+        "goals": [
+          {
+            "done": false,
+            "label": "A turn"
+          },
+          {
+            "done": true,
+            "label": "The pieces"
+          },
+          {
+            "done": false,
+            "label": "How it ends"
+          }
+        ],
+        "heading": "Your disc",
+        "lines": [
+          "You put these on the board."
+        ],
+        "quote": null,
+        "step": "piece"
+      },
+      "mover": 1,
+      "notes": [],
+      "over": false,
+      "passTo": null,
+      "picked": false,
+      "players": [
+        {
+          "colour": "#faf8fa",
+          "name": "Player 1",
+          "number": 1,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "human"
+        },
+        {
+          "colour": "#3e3160",
+          "name": "Player 2",
+          "number": 2,
+          "playing": true,
+          "rank": null,
+          "score": null,
+          "seat": "computer"
+        }
+      ],
+      "revision": 2,
+      "scene": {
+        "complete": false,
+        "drawings": [],
+        "night": {
+          "#3e3160": "#34212c",
+          "#474ea5": "#2d2238",
+          "#c9ccf2": "#b6895f",
+          "#faf8fa": "#faf3e6"
+        },
+        "panels": [
+          {
+            "grained": [
+              0
+            ],
+            "height": 105.08,
+            "kind": "board",
+            "label": "Board",
+            "over": [],
+            "owner": 0,
+            "pieces": [],
+            "spots": [
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 85.87334
+                },
+                "label": "A1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 85.87334
+                },
+                "label": "B1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 85.87334
+                },
+                "label": "C1, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 52.54
+                },
+                "label": "A2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 52.54
+                },
+                "label": "B2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 52.54
+                },
+                "label": "C2, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 19.206665,
+                  "y": 19.206665
+                },
+                "label": "A3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 52.54,
+                  "y": 19.206665
+                },
+                "label": "B3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              },
+              {
+                "at": {
+                  "x": 85.87334,
+                  "y": 19.206665
+                },
+                "label": "C3, empty",
+                "reach": 16.666666,
+                "use": "none"
+              }
+            ],
+            "under": [],
+            "width": 105.08
+          }
+        ],
+        "world": "iris",
+        "zoom": 4.0
+      },
+      "status": "Your move",
+      "you": 1
+    }
+  },
+  "v": 1
+}

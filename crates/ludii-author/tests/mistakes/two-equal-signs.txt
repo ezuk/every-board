@@ -1,0 +1,4 @@
+line 10, column 18: error: '(== ...)' is not part of the language. Two numbers are the same if (= ...): (= (count Moves) 5)
+    in: (== (count Pieces P2) 0)
+
+1 mistake

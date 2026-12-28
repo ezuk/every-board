@@ -1,0 +1,4 @@
+line 11, column 13: error: There is no piece called "Pawns1". Did you mean "Pawn1"? The pieces are Pawn1, Pawn2, Rook1, Rook2
+    in: (place "Pawns1" (sites Row 1))
+
+1 mistake

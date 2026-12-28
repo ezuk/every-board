@@ -1,0 +1,5 @@
+line 5, column 29: error: Expected a piece, board, hand or other equipment for 'items' in (equipment ...), but found (region ...). Did you mean '(regions ...)'?
+    in: (region "Home" P1 (sites Bottom))
+    takes: (equipment <a list in braces, each item a piece, board, hand or other equipment (items)>)
+
+1 mistake

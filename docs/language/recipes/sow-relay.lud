@@ -1,0 +1,51 @@
+// Relay sowing: go on with the seeds of the last hole
+//
+// Words: relay sowing, several laps, pick up the contents and continue, ends in an empty hole
+// Rules:
+// 1. The board has two rows of four holes with two seeds each. There are no stores.
+// 2. A player takes all seeds from an own hole and drops them one by one, counter-clockwise.
+// 3. If the last seed falls into a hole with seeds, the player takes them all, with the last one, and
+//    sows on from there.
+// 4. If the last seed falls into an empty hole on the own side, the player takes the seeds of the hole
+//    opposite out of the game into the hand. Then the turn ends, and also after an empty hole of the
+//    other side.
+// 5. A turn has at most five laps.
+// 6. When the next player cannot move, the game ends. Each player also gets the seeds on the own side.
+//    More seeds win.
+// Note: Rule 5 is needed: without it some turns never end, which rulebooks rarely mention. Every lap is a move of its own that the same player has to make, starting at "LastHoleSowed".
+// (last To) is still the hole that was chosen. Seeds in a hand are counted with Cell, because the holes
+// are points.
+
+(define "Won" (count Cell at:(handSite #1)))
+(define "Opposite" (if (is Mover P1) (+ (to) 4) (- (to) 4)))
+
+(game "Small Relay"
+    (players 2)
+    (equipment {
+        (mancalaBoard 2 4 store:None (track "Track" "0,E,N,W" loop:True))
+        (regions P1 (sites Bottom))
+        (regions P2 (sites Top))
+        (piece "Seed" Shared)
+        (hand Each)
+    })
+    (rules
+        (start (set Count 2 to:(sites Track)))
+        (play
+            (move Select
+                (from (if ("SameTurn") ("LastHoleSowed") (sites Mover)) if:(> (count at:(from)) 0))
+                (then (sow
+                    apply:(if (> (count at:(to)) 1)
+                        (if (< (count MovesThisTurn) 4) (moveAgain))
+                        (if (and (is In (to) (sites Mover)) (> (count at:"Opposite") 0))
+                            (fromTo (from "Opposite") (to (handSite Mover)) count:(count at:"Opposite"))
+                        )
+                    )
+                ))
+            )
+        )
+        (end (if (no Moves Next) (byScore {
+            (score P1 (+ ("Won" P1) (count in:(sites P1))))
+            (score P2 (+ ("Won" P2) (count in:(sites P2))))
+        })))
+    )
+)

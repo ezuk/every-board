@@ -1,0 +1,40 @@
+// Boxijn Barildaan, written from its rules in plain words
+//
+// The rules are those that Ludii 1.3.14 tells in the file of this game (Ludii team, Maastricht University,
+// CC BY-NC-ND 4.0, with permission). guide/example.md tells how this file came about.
+//
+// Statements
+// S1 Four squares in the shape of a cross, around a fifth. The game is played on their 12 corners, along the lines.
+// S2 Each player has four pieces on the corners of one square; the two squares lie opposite each other.
+// S3 In turn a player moves one piece exactly three points along the lines. It may change direction, but not go
+//    back along the line that it has just come.
+// S4 The first two points have to be empty.
+// S5 An enemy on the third point is captured.
+// S6 The player who captures all pieces of the opponent wins.
+// G1 "Capturing any piece on the third": assumed that a piece may not end on an own piece.
+// G2 Not said: a player who cannot move. Assumed to pass, since only capturing all wins.
+// G3 Not said: who begins, and repetition.
+
+(define "FirstPoints" (difference (intersection {(sites Around (site)) (sites Around (from)) (sites Empty)}) (sites {(to)})))
+(define "HasWay"
+    (< 0 (count Sites in:(forEach (intersection (sites Around (to)) (sites Empty))
+        if:(and (!= (site) (from)) (< 0 (count Sites in:"FirstPoints")))
+    )))
+)
+
+(game "Boxijn Barildaan"
+    (players 2)
+    (equipment {
+        ("CrossBoard" 2 4 use:Vertex)
+        (piece "Marker" Each
+            (move (from) (to (sites Board) if:(and (not (is Friend (who at:(to)))) "HasWay") (apply (remove (to)))))
+        )
+    })
+    (rules
+        (start { (place "Marker1" (expand (sites Bottom))) (place "Marker2" (expand (sites Top))) })
+        (play (forEach Piece))
+        (end (if (no Pieces Next) (result Mover Win)))
+    )
+)
+
+(metadata (graphics { (show Edges Diagonal Hidden) }))

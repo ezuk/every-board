@@ -1,0 +1,26 @@
+// All enemies taken, and still no win
+//
+// Group: Endings
+// (no Pieces ...) and (count Pieces ...) look at the hands too. If pieces that wait in a hand do not
+// save a player, name the board.
+
+(game "Pieces In Hands Count"
+    (players 2)
+    (equipment {
+        (board (square 3))
+        (hand Each)
+        (piece "Disc" Each (move Step (to if:(not (is Friend (who at:(to)))) (apply (remove (to))))))
+    })
+    (rules
+        (start { (place "Disc1" {"A1"}) (place "Disc2" {"A2"}) (place "Disc2" (handSite P2)) })
+        (play (forEach Piece))
+        (end (if <Text:rule> (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(no Pieces Next in:(sites Board))> "As it should be.")**
+        (item "Wrong" <(no Pieces Next)> "As it is often written.")
+    }
+)

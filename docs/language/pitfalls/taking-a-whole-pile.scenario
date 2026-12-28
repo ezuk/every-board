@@ -1,0 +1,9 @@
+scenario Wrong: five are gone
+  option Text/Wrong
+  play A1
+  expect empty A1
+
+scenario Right: four are left
+  option Text/Right
+  play A1
+  expect Stone on A1 x4

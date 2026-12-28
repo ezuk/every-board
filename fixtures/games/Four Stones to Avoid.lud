@@ -1,0 +1,13 @@
+// The same board and moves as Four Stones, but whoever makes a line loses.
+(game "Four Stones to Avoid"
+    (players 2)
+    (equipment {
+        (board (square 4))
+        (piece "Disc" P1)
+        (piece "Cross" P2)
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Line 4) (result Mover Loss)))
+    )
+)

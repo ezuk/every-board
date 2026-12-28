@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "request": 14,
+  "result": {
+    "about": {
+      "aliases": [],
+      "author": "",
+      "credit": "",
+      "date": "",
+      "description": "",
+      "origin": "",
+      "publisher": "",
+      "rules": "",
+      "sources": []
+    },
+    "is": "page",
+    "name": "Own",
+    "options": [],
+    "players": 0,
+    "problem": {
+      "column": 7,
+      "file": "Own.lud",
+      "kind": "text",
+      "line": 1,
+      "message": "'(nonsense ...)' is not part of the language",
+      "stage": "While reading the rules"
+    },
+    "ruleset": null,
+    "rulesets": [],
+    "text": "(game (nonsense))"
+  },
+  "v": 1
+}

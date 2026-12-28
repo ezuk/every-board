@@ -1,0 +1,4 @@
+line 16, column 56: error: Nothing in this game is called "Home". It has "Pawn", "Rook", "Walk"
+    in: "Home"
+
+1 mistake

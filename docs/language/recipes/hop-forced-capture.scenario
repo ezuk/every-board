@@ -1,0 +1,81 @@
+scenario 1 Men on dark squares step diagonally ahead
+  expect Counter1 only on A1 C1 E1 B2 D2 F2
+  expect Counter2 only on B6 D6 F6 A5 C5 E5
+  expect moves: B2-A3 B2-C3 D2-C3 D2-E3 F2-E3
+
+scenario 2 and 3 A jump ahead over an enemy is the only choice
+  clear
+  put Counter1 on C3 A1
+  put Counter2 on D4 B6
+  turn P1
+  expect moves: C3-E5
+  play C3-E5
+  expect Counter2 only on B6
+
+scenario 2 A man does not jump back
+  clear
+  put Counter1 on C3
+  put Counter2 on D2 F6
+  turn P1
+  expect moves: C3-B4 C3-D4
+
+scenario 4 The same man goes on jumping
+  clear
+  put Counter1 on A1 E1
+  put Counter2 on B2 D4 F6
+  turn P1
+  play A1-C3
+  expect turn P1
+  expect moves: C3-E5
+  play C3-E5
+  expect turn P2
+  expect Counter2 only on F6
+
+scenario 5 A man on the far row is crowned
+  clear
+  put Counter1 on C5
+  put Counter2 on A5
+  turn P1
+  play C5-D6
+  expect King1 only on D6
+
+scenario 5 A man crowned by a jump does not go on
+  clear
+  put Counter1 on B4
+  put Counter2 on C5 E5 A5
+  turn P1
+  play B4-D6
+  expect King1 on D6
+  expect Counter2 on E5
+  expect turn P2
+
+scenario 6 A king moves and jumps backwards
+  clear
+  put King1 on D4
+  put Counter2 on F6
+  turn P1
+  expect moves from D4: C3 E3 C5 E5
+  clear
+  put King1 on D4
+  put Counter2 on C3 A3 F6
+  turn P1
+  expect moves: D4-B2
+  play D4-B2
+  expect turn P2
+
+scenario 7 A blocked player loses
+  clear
+  put Counter1 on A1 C1
+  put Counter2 on A3
+  turn P1
+  play A1-B2
+  expect Counter2 on A3
+  expect winner P1
+
+scenario 7 Taking the last man wins
+  clear
+  put Counter1 on C3
+  put Counter2 on D4
+  turn P1
+  play C3-E5
+  expect winner P1

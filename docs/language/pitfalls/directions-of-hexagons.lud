@@ -1,0 +1,23 @@
+// A direction that the board does not have
+//
+// Group: Directions
+// On (hex 3) the neighbours of a cell lie E, W, NNE, NNW, SSE and SSW. There is no NE and no NW, and a
+// direction that the board does not have gives no move and no message. The command describe lists the
+// directions of a board.
+
+(game "Directions Of Hexagons"
+    (players 2)
+    (equipment { (board (hex 3)) (piece "Pawn" Each <Text:rule>) })
+    (rules
+        (start { (place "Pawn1" 0) (place "Pawn2" 18) })
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(move Step (directions {NNE NNW}) (to if:(is Empty (to))))> "As it should be.")**
+        (item "Wrong" <(move Step (directions {NE NW}) (to if:(is Empty (to))))> "As it is often written.")
+    }
+)

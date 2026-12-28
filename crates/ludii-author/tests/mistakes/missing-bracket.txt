@@ -1,0 +1,4 @@
+line 9, column 9: error: This '(' is never closed
+    in: (end (if (is Line 3) (result Mover Win)) )
+
+1 mistake

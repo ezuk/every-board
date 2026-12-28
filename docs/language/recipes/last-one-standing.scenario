@@ -1,0 +1,29 @@
+scenario 1 and 2 Kings step in all directions and not onto friends
+  expect turn P1
+  expect moves from A1: A2 B2
+  play A1-A2
+  expect turn P2
+
+scenario 3 A player without kings is out, the others go on
+  clear
+  put King1 on A1
+  put King2 on B2
+  put King3 on E5 E4
+  turn P1
+  play A1-B2
+  expect going
+  expect loser P2
+  expect turn P3
+  play E5-D5
+  expect turn P1
+
+scenario 4 The last player left wins
+  clear
+  put King1 on A1
+  put King3 on E5
+  put King2 on B2
+  turn P1
+  play A1-B2, E5-D4, B2-C3
+  expect going
+  play D4-C3
+  expect winner P3

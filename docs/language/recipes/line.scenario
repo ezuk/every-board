@@ -1,0 +1,35 @@
+scenario 1 Any empty hexagon
+  expect moves 37
+  play A1
+  expect illegal A1
+
+scenario 2 Four in a row wins, also when the gap is filled last
+  clear
+  put Marker1 on A4 B4 D4
+  turn P1
+  play C4
+  expect winner P1
+
+scenario 3 Three in a row loses
+  clear
+  put Marker1 on A4 C4
+  put Marker2 on F6
+  turn P1
+  play B4
+  expect loser P1
+  expect winner P2
+
+scenario 3 Two and one with a gap is nothing yet
+  clear
+  put Marker1 on A4 B4
+  turn P1
+  play D4
+  expect going
+
+scenario 4 A full board without a row is a draw
+  clear
+  put Marker1 on C1 D1 B2 C2 A3 B3 E3 F3 A4 D4 E4 C5 D5 G5 C6 F6 G6 E7
+  put Marker2 on A1 B1 A2 D2 E2 C3 D3 B4 C4 F4 G4 B5 E5 F5 D6 E6 D7 G7
+  turn P1
+  play F7
+  expect draw

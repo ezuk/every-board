@@ -1,0 +1,9 @@
+scenario Wrong: both go the same way
+  option Text/Wrong
+  play A1-A2
+  expect moves from C3: C4
+
+scenario Right: towards each other
+  option Text/Right
+  play A1-A2
+  expect moves from C3: C2

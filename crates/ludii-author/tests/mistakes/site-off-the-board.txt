@@ -1,0 +1,5 @@
+line 8, column 9: error: The game cannot be set up: The setup uses site 9, which this game does not have
+    in: (start (place "Marker1" 9))
+    hint: The places of the board are numbered from 0 to 8
+
+1 mistake

@@ -1,0 +1,6 @@
+(define "Twice" (#1 #1))
+(game "Nasty" (players 2)
+    (equipment {(board (square 3)) (piece "Disc" Each)})
+    (rules
+        (play ("Twice" ("Twice" ("Twice" "Twice"))))
+        (end (if (is Full) (result Mover Win)))))

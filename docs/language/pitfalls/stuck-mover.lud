@@ -1,0 +1,22 @@
+// The wrong player is asked whether he can move
+//
+// Group: Endings
+// An end rule is looked at after a move, and Mover is the player who has made it. The one who may be
+// stuck is Next. (no Moves Mover) tells only whether the mover had no move when he moved.
+
+(game "Stuck Mover"
+    (players 2)
+    (equipment { (board (square 3)) (piece "Pawn" Each (move Step Orthogonal (to if:(is Empty (to))))) })
+    (rules
+        (start { (place "Pawn1" {"A2" "C3"}) (place "Pawn2" {"A3"}) })
+        (play (forEach Piece))
+        (end <Text:rule>)
+    )
+)
+
+(option "Text" <Text> args:{ <rule> }
+    {
+        (item "Right" <(if (no Moves Next) (result Next Loss))> "As it should be.")**
+        (item "Wrong" <(if (no Moves Mover) (result Mover Loss))> "As it is often written.")
+    }
+)

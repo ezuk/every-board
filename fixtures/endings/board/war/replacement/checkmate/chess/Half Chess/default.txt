@@ -1,0 +1,15 @@
+game=board/war/replacement/checkmate/chess/Half Chess
+choice=default
+rng=4,0,0,0,2,0,0,0
+setup=fca346258b88469e
+turn=10 4 06122bf79c5753a6
+turn=10 5 117ac675a6d97981
+turn=19 0 197288924f96b9c6
+turn=19 18 114cc74c0758f7ba
+turn=4 0 93ae2afd7776aeab
+turn=15 7 ac41855f2490c930
+turn=22 19 301b7b38fd160aec
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=4,0,0,0,2,0,0,0

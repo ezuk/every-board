@@ -1,0 +1,49 @@
+// Jumps over any piece without capture, as many as the player likes
+//
+// Words: hops over own or enemy pieces, no capture, chain of jumps, may stop, fill the opposite corner
+// Rules:
+// 1. Each player starts with six men in a corner and wants to bring them to the opposite corner.
+// 2. A man steps to a neighbouring empty square in any direction, also diagonally.
+// 3. Or it jumps over one neighbouring piece of either side to the empty square behind. Nothing is taken.
+// 4. After a jump the same man may jump on, or the player may stop. It may not return to a square of
+//    this turn.
+// 5. Whoever has all six men in the opposite corner wins.
+// Note: Stopping is a move of its own, (move Pass). In (then ...) the square just left does not count
+// as visited yet, so it is named with (last From). After (moveAgain) the next player is the one who
+// just moved, so the goal of a player is a region of its own and not (sites Next "Home").
+
+(define "Hop"
+    (move Hop
+        #1
+        (between if:(is Occupied (between)))
+        (to if:(and (is Empty (to)) (not (is Visited (to)))))
+        (then (if (can Move (hop (from (last To)) (between if:(is Occupied (between))) (to if:(and {(is Empty (to)) (not (is Visited (to))) (!= (to) (last From))}))))
+            (moveAgain)
+        ))
+    )
+)
+
+(game "Corner Race"
+    (players 2)
+    (equipment {
+        (board (square 6))
+        (piece "Counter" Each)
+        (regions "SouthWest" (sites {"A1" "B1" "C1" "A2" "B2" "A3"}))
+        (regions "NorthEast" (sites {"F6" "E6" "D6" "F5" "E5" "F4"}))
+        (regions "Goal" P1 (sites "NorthEast"))
+        (regions "Goal" P2 (sites "SouthWest"))
+    })
+    (rules
+        (start { (place "Counter1" (sites "SouthWest")) (place "Counter2" (sites "NorthEast")) })
+        (play
+            (if ("SameTurn")
+                (or ("Hop" (from (last To))) (move Pass))
+                (or
+                    (forEach Piece (move Step (to if:(is Empty (to)))))
+                    (forEach Piece ("Hop" (from)))
+                )
+            )
+        )
+        (end (if (= 6 (count Sites in:(intersection (sites Occupied by:Mover) (sites Mover "Goal")))) (result Mover Win)))
+    )
+)

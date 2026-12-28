@@ -1,0 +1,506 @@
+// The small games in which the examples of the documentation are tried.
+// `//// name` starts a frame, with EXAMPLE where the example goes. `//// name, in other` starts
+// one that goes in the place of EXAMPLE in the other frame.
+
+//// game
+EXAMPLE
+
+//// moves, in game
+(game "Example"
+    (players 2)
+    (equipment {
+        (board (square 10)
+            {
+                (track "Track" {0..9 19..10} loop:True)
+                (track "Track1" {0..9} P1 directed:True)
+                (track "Track2" {99..90} P2 directed:True)
+                (track "AllTracks" "0,E,N,W" loop:True)
+            }
+        )
+        (hand Each size:3)
+        (dice d:6 num:2)
+        (piece "Disc" Each (step (to if:(not (is Friend (who at:(to)))) (apply (remove (to))))))
+        (piece "Pawn" Each N (step Forward (to if:(is Empty (to)))))
+        (piece "King" Each (step (to if:(is Empty (to)))))
+        (piece "Queen" Each (slide))
+        (piece "Knight" Each (leap {{F F L F}} (to if:(is Empty (to)))))
+        (piece "Bishop" Each (slide Diagonal))
+        (piece "Rook" Each (slide Orthogonal))
+        (piece "Dot" Neutral)
+        (piece "Counter" Each (step Forward (to if:(is Empty (to)))))
+        (piece "DoubleCounter" Each (step (to if:(is Empty (to)))))
+        (regions "Home" P1 (sites Bottom))
+        (regions "Home" P2 (sites Top))
+        (regions "Lost" (sites {40 49}))
+        (map "Entry" {(pair 0 10) (pair 1 20) (pair P1 5) (pair P2 95)})
+    })
+    (rules
+        (start {
+            (place "Disc1" (sites Row 1))
+            (place "Disc2" (sites Row 8))
+            (place "Pawn1" {20 21 22})
+            (place "Pawn2" {70 71 72})
+            (place "King1" 4)
+            (place "King2" 94)
+            (place "Dot0" 45)
+            (place "Disc" "Hand" count:2)
+            (set RememberValue "Used" 0)
+        })
+        (play (or {(do (roll) next:(forEach Piece)) EXAMPLE}))
+        (end {
+            (if (no Moves Next) (result Next Loss))
+            (if (or (is Decided "End") (is Decided "Draw")) (result Mover Draw))
+        })
+    )
+)
+
+//// consequence, in moves
+(forEach Piece (then EXAMPLE))
+
+//// condition, in moves
+(move Add (piece "Dot0") (to (sites Board) if:EXAMPLE))
+
+//// number, in moves
+(move Select (from (sites Board) if:(= (from) EXAMPLE)))
+
+//// sites, in moves
+(move Select (from EXAMPLE))
+
+//// list of numbers, in moves
+(move Select (from (sites Board) if:(is In (from) EXAMPLE)))
+
+//// range, in moves
+(move Select (from (sites Distance from:44 EXAMPLE)))
+
+//// directions, in moves
+(forEach Site (sites Occupied by:Mover) (move Step (from (site)) EXAMPLE (to if:(is Empty (to)))))
+
+//// start rule, in game
+(game "Example"
+    (players 2)
+    (equipment {
+        (board (square 10) (track "Track" {0..9} loop:True))
+        (hand Each size:3)
+        (piece "Disc" Each)
+        (piece "Pawn" Each)
+        (piece "King" Each)
+        (piece "Queen" Each)
+        (piece "Knight" Each)
+        (piece "Bishop" Each)
+        (piece "Rook" Each)
+        (piece "Ball" Each)
+        (piece "Counter" Each)
+        (piece "Dot" Neutral)
+        (dice num:2)
+        (regions "Home" P1 (sites Bottom))
+    })
+    (rules
+        (start {EXAMPLE})
+        (play (move Step (to if:(is Empty (to)))))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+//// end rule, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each) (piece "King" Each) (hand Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end {EXAMPLE (if (is Full) (result Mover Draw))})
+    )
+)
+
+//// result, in end rule
+(if (is Line 3) EXAMPLE)
+
+//// phase, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each) (hand Each)})
+    (rules
+        (start (place "Disc" "Hand" count:3))
+        phases:{
+            EXAMPLE
+            (phase "Movement" (play (move Step (to if:(is Empty (to))))))
+        }
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+//// sites on a mancala board, in game
+(define "Columns" 6)
+(define "PiecesOwnedBy" (count in:(sites #1 "Home")))
+(game "Example"
+    (players 2)
+    (equipment {
+        (mancalaBoard 2 6 store:None (track "Track" "0,E,N,W" loop:True))
+        (piece "Seed" Shared)
+        (regions "Home" P1 (sites Bottom))
+        (regions "Home" P2 (sites Top))
+    })
+    (rules
+        (start (set Count 4 to:(sites Track)))
+        (play (move Select (from (sites Mover "Home")) (then (sow if:(is Empty (to)) apply:(fromTo (from (to)) (to EXAMPLE))))))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)
+
+//// number on a mancala board, in sites on a mancala board
+(sites {EXAMPLE})
+
+//// end rule on a mancala board, in game
+(define "PiecesOwnedBy" (count in:(sites #1 "Home")))
+(game "Example"
+    (players 2)
+    (equipment {
+        (mancalaBoard 2 6 store:None (track "Track" "0,E,N,W" loop:True))
+        (piece "Seed" Shared)
+        (regions "Home" P1 (sites Bottom))
+        (regions "Home" P2 (sites Top))
+    })
+    (rules
+        (start (set Count 4 to:(sites Track)))
+        (play (move Select (from (sites Mover "Home") if:(> (count at:(from)) 0)) (then (sow))))
+        (end EXAMPLE)
+    )
+)
+
+//// next phase, in phase
+(phase "Placement" (play (fromTo (from (handSite Mover)) (to (sites Empty)))) EXAMPLE)
+
+//// rule for every move, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        (meta EXAMPLE)
+        (play (or (move Add (to (sites Empty))) (move Step (to if:(is Empty (to))))))
+        (end (if (is Line 4) (result Mover Win)))
+    )
+)
+
+//// board, in game
+(game "Example"
+    (players 2)
+    (equipment {EXAMPLE (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+
+//// board shape, in board
+(board EXAMPLE)
+
+//// size, in board shape
+(square EXAMPLE)
+
+//// decimal number, in board shape
+(shift EXAMPLE 0 (square 5))
+
+//// equipment, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) EXAMPLE})
+    (rules
+        (play (or (move Pass) (forEach Piece)))
+        (end (if (all Passed) (result Mover Draw)))
+    )
+)
+
+//// players, in game
+(game "Example"
+    EXAMPLE
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+
+//// mode, in game
+(game "Example"
+    (players 2)
+    EXAMPLE
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+
+//// rules, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (hand Each) (piece "Disc" Each) (piece "Ball" Each)})
+    EXAMPLE
+)
+
+//// rule of a puzzle, in game
+(game "Example"
+    (players 1)
+    (equipment {
+        (board (square 4) (values Cell (range 1 4)))
+        (regions {Columns Rows})
+        (regions "Corner" (sites {0 1 4 5}))
+    })
+    (rules
+        (play (satisfy {EXAMPLE}))
+        (end (if (is Solved) (result P1 Win)))
+    )
+)
+
+//// setting, in game
+(game "Example"
+    (players 2)
+    (equipment {
+        (board (square 5) (track "Track" {0..4}))
+        (hand Each)
+        (piece "Disc" Each)
+        (piece "Die" Neutral)
+        (regions "Home" P1 (sites Bottom))
+    })
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+(metadata EXAMPLE)
+
+//// graphics, in setting
+(graphics {EXAMPLE})
+
+//// information, in setting
+(info {EXAMPLE})
+
+//// all equipment, in game
+(game "Example"
+    (players 2)
+    EXAMPLE
+    (rules
+        (play (or (move Pass) (move Add (to (sites Empty)))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+
+//// track, in board
+(board (square 6) EXAMPLE)
+
+//// tracks, in game
+(game "Example"
+    (players 2)
+    (equipment {
+        (board (rectangle 2 14) EXAMPLE)
+        (hand Each)
+        (piece "Disc" Each (step (to if:(is Empty (to)))))
+    })
+    (rules
+        (start {(place "Disc1" 3) (place "Disc2" 20)})
+        (play (forEach Piece))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+//// path, in equipment
+(tile "Tile" numSides:4 {EXAMPLE})
+
+//// pair, in equipment
+(map {EXAMPLE})
+
+//// polygon, in board shape
+(square EXAMPLE)
+
+//// walk, in equipment
+(tile "Tile" EXAMPLE)
+
+//// hint, in equipment
+(hints {EXAMPLE})
+
+//// values, in game
+(game "Example"
+    (players 1)
+    (equipment {(board (square 9) EXAMPLE) (regions {Columns Rows})})
+    (rules
+        (play (satisfy (all Different)))
+        (end (if (is Solved) (result P1 Win)))
+    )
+)
+
+//// card, in equipment
+(deck {EXAMPLE (card Eight rank:1 value:1)})
+
+//// flips, in equipment
+(piece "Coin" Each EXAMPLE)
+
+//// player, in players
+(players {EXAMPLE (player S)})
+
+//// games, in game
+(match "Example"
+    (players 2)
+    EXAMPLE
+    (end (if (>= (count Trials) 3) (byScore)))
+)
+
+//// subgame, in games
+(games {EXAMPLE (subgame "Tic-Tac-Toe" next:0)})
+
+//// end, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        EXAMPLE
+    )
+)
+
+//// meta, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        EXAMPLE
+        (play (or (move Add (to (sites Empty))) (move Step (to if:(is Empty (to))))))
+        (end (if (is Line 4) (result Mover Win)))
+    )
+)
+
+//// play, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (hand Each) (piece "Disc" Each (step (to if:(is Empty (to)))))})
+    (rules
+        (start (place "Disc1" (sites Bottom)))
+        EXAMPLE
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+//// start, in game
+(game "Example"
+    (players 2)
+    (equipment {
+        (board (hex 10))
+        (hand Each)
+        (piece "Disc" Each)
+        (piece "Pawn" Each)
+        (piece "Knight" Each)
+        (piece "Marker" Each)
+        (piece "Counter" Each)
+    })
+    (rules
+        EXAMPLE
+        (play (move Step (to if:(is Empty (to)))))
+        (end (if (no Moves Next) (result Next Loss)))
+    )
+)
+
+//// score, in end rule
+(if (is Line 3) (byScore {EXAMPLE}))
+
+//// payoff, in end rule
+(if (is Line 3) (payoffs {EXAMPLE}))
+
+//// piece to place, in start rule
+(place Random {EXAMPLE} 5)
+
+//// from, in moves
+(move Step EXAMPLE (to if:(is Empty (to))))
+
+//// to, in moves
+(move Step (from (from)) EXAMPLE)
+
+//// between, in moves
+(move Hop EXAMPLE (to if:(is Empty (to))))
+
+//// piece for a move, in moves
+(move Add EXAMPLE (to (sites Empty)))
+
+//// player for a move, in moves
+(move Set NextPlayer EXAMPLE)
+
+//// then, in moves
+(move Add (to (sites Empty)) EXAMPLE)
+
+//// apply, in moves
+(move Step (to if:(is Empty (to)) EXAMPLE))
+
+//// start rule of a puzzle, in game
+(game "Example"
+    (players 1)
+    (equipment {(board (square 9) (values Cell (range 1 9))) (regions {Columns Rows})})
+    (rules
+        (start {EXAMPLE})
+        (play (satisfy (all Different)))
+        (end (if (is Solved) (result P1 Win)))
+    )
+)
+
+//// metadata, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (piece "Disc" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end (if (is Full) (result Mover Draw)))
+    )
+)
+EXAMPLE
+
+//// all information, in setting
+EXAMPLE
+
+//// all graphics, in setting
+EXAMPLE
+
+//// condition for the end of a puzzle, in game
+(game "Example"
+    (players 1)
+    (equipment {
+        (board (square 4) (values Cell (range 1 4)))
+        (regions {Columns Rows})
+    })
+    (rules
+        (play (satisfy (all Different)))
+        (end (if EXAMPLE (result P1 Win)))
+    )
+)
+
+//// moves of a puzzle, in game
+(game "Example"
+    (players 1)
+    (equipment {
+        (board (square 3) (values Cell (range 1 9)))
+        (regions {Columns Rows})
+    })
+    (rules
+        (play EXAMPLE)
+        (end (if (is Solved) (result P1 Win)))
+    )
+)
+
+//// end rules in braces, in game
+(game "Example"
+    (players 2)
+    (equipment {(board (square 5)) (hand Each) (piece "Disc" Each) (piece "King" Each)})
+    (rules
+        (play (move Add (to (sites Empty))))
+        (end EXAMPLE)
+    )
+)
+
+//// colour, in graphics
+(player Colour P1 EXAMPLE)
+
+//// start rule with dominoes, in game
+(game "Example"
+    (players 2)
+    (equipment {(boardless Square) (hand Each size:7) (dominoes)})
+    (rules
+        (start {EXAMPLE})
+        (play (or (move Pass) (forEach Piece container:(mover) (move (from) (to (sites Playable))))))
+        (end (if (all Passed) (result Mover Draw)))
+    )
+)

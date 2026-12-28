@@ -1,0 +1,49 @@
+// An original game for tests: which sites are occupied or empty, on the board and in hands.
+// Keeps the sites of each set under a name.
+(define "Note" (forEach Site #1 (remember Value #2 (to))))
+
+(define "Checks"
+    (and {
+        ("Note" (sites Occupied by:Mover) "set1")
+        ("Note" (sites Occupied by:Mover top:False) "set2")
+        ("Note" (sites Occupied by:Mover container:"Board") "set3")
+        ("Note" (sites Occupied by:Mover container:"Board" top:False) "set4")
+        ("Note" (sites Occupied by:Next container:0 component:"Ball") "set5")
+        ("Note" (sites Occupied by:Mover container:(mover)) "set6")
+        ("Note" (sites Occupied by:All container:(- 0 1)) "set7")
+        ("Note" (sites Occupied by:P1 component:(id "Disc1")) "set8")
+        ("Note" (sites Occupied by:All container:"Board" components:{"Ball2" "Stone"}) "set9")
+        ("Note" (sites Occupied by:Neutral top:False) "set10")
+        ("Note" (sites Empty) "set11")
+        ("Note" (sites Empty 0) "set12")
+        ("Note" (sites Empty 1) "set13")
+        ("Note" (sites Empty (next)) "set14")
+        (forEach Player (remember Value "player1" (id "Ball" Player)))
+        (forEach Player (remember Value "player2" (id "Stone" Player)))
+        (forEach Player (remember Value "player3" (id Player)))
+    })
+)
+
+(game "Held Sites"
+    (players 2)
+    (equipment {
+        (board (square 3)) (hand Each size:3)
+        (piece "Ball" Each) (piece "Disc" Each) (piece "Stone" Neutral)
+    })
+    (rules
+        (play (or {
+            (move Add
+                (piece {(id "Ball" Mover) (id "Disc" Mover) (id "Stone" Neutral)})
+                (to (sites Board) if:(< (size Stack at:(to)) 3))
+                stack:True
+                (then ("Checks"))
+            )
+            (move
+                (from (sites Occupied by:Mover container:"Board"))
+                (to (sites Hand Mover) if:(is Empty (to)))
+                (then ("Checks"))
+            )
+        }))
+        (end (if (no Moves Next) (result Mover Draw)))
+    )
+)

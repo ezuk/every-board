@@ -1,0 +1,17 @@
+scenario A mill takes a piece of the other player
+  play hand-A1, hand-A7, hand-D1, hand-D7, hand-G1
+  expect turn P1
+  expect legal A7, D7
+  expect illegal A1
+  play A7
+  expect empty A7
+  expect turn P2
+
+scenario With three pieces a player may fly
+  clear
+  put Marker1 on A1 D1 A7
+  put Marker2 on B6 D6 F6 B4
+  phase P1 Movement
+  phase P2 Movement
+  turn P1
+  expect legal A1-G4

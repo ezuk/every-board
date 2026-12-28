@@ -1,0 +1,67 @@
+// The largest capture is forced, captured men stay until the end of the turn
+//
+// Words: must take the most, majority rule, flying king, long jump, removed after the turn, jumped twice
+// Rules:
+// 1. Men step diagonally ahead. Kings slide any distance diagonally.
+// 2. Men capture by a short jump, ahead and back. Kings jump from any distance and land on any empty
+//    square behind.
+// 3. Capturing is forced, and so is the way that takes the most pieces.
+// 4. Captured pieces are taken off when the turn ends. None may be jumped twice.
+// 5. A man that ends its turn on the far row becomes a king.
+// 6. A player who cannot move loses.
+// Note: at:EndOfTurn leaves the piece on the board, and (sites ToClear) says which are captured already.
+// (max Moves ...) looks to the end of the turn and
+// goes around both the first jump and the later ones. (max Captures ...) would look at one jump only.
+
+(define "Uncaptured" (and (not (is In (between) (sites ToClear))) (is Enemy (who at:(between)))))
+(define "Jump"
+    (move Hop
+        (from #1)
+        Diagonal
+        (between #2 #3 if:"Uncaptured" (apply (remove (between) at:EndOfTurn)))
+        (to if:(is Empty (to)))
+        (then (if (can Move (hop (from (last To)) Diagonal (between #2 #3 if:"Uncaptured") (to if:(is Empty (to)))))
+            (moveAgain)
+            (if (and (is In (last To) (sites Mover)) (= (what at:(last To)) (id "Counter" Mover)))
+                (promote (last To) (piece "King") Mover)
+            )
+        ))
+    )
+)
+(define "FlyingJump" ("Jump" #1 before:(count Rows) after:(count Rows)))
+
+(game "Long Draughts"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 8))
+        (piece "Counter" Each)
+        (piece "King" Each)
+        (regions P1 (sites Top))
+        (regions P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "Counter1" (intersection (sites Phase 0) (expand (sites Bottom) steps:2)))
+            (place "Counter2" (intersection (sites Phase 0) (expand (sites Top) steps:2)))
+        })
+        (play
+            (if ("SameTurn")
+                (max Moves
+                    (if (= (what at:(last To)) (id "King" Mover)) ("FlyingJump" (last To)) ("Jump" (last To)))
+                )
+                (priority {
+                    (max Moves (or (forEach Piece "Counter" ("Jump" (from))) (forEach Piece "King" ("FlyingJump" (from)))))
+                    (or
+                        (forEach Piece "Counter"
+                            (move Step (directions {FR FL}) (to if:(is Empty (to)))
+                                (then (if (is In (last To) (sites Mover)) (promote (last To) (piece "King") Mover)))
+                            )
+                        )
+                        (forEach Piece "King" (move Slide Diagonal))
+                    )
+                })
+            )
+        )
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

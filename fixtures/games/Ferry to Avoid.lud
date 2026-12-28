@@ -1,0 +1,28 @@
+// The same board and moves as Ferry, but reaching the far bank loses.
+(game "Ferry to Avoid"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 5))
+        (piece "Pawn" Each
+            (or
+                (move Step Forward (to if:(is Empty (to))))
+                (move Step (directions {FR FL})
+                    (to if:(is Enemy (who at:(to))) (apply (remove (to))))
+                )
+            )
+        )
+        (regions "Home" P1 (sites Top))
+        (regions "Home" P2 (sites Bottom))
+    })
+    (rules
+        (start {
+            (place "Pawn1" (sites Bottom))
+            (place "Pawn2" (sites Top))
+        })
+        (play (forEach Piece))
+        (end {
+            (if (is In (last To) (sites Mover "Home")) (result Mover Loss))
+            (if (no Moves Next) (result All Draw))
+        })
+    )
+)

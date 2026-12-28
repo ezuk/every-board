@@ -1,0 +1,7 @@
+scenario Wrong: one jump is as good as two
+  option Text/Wrong
+  expect moves: A1-A3 E1-E3
+
+scenario Right: the chain of two
+  option Text/Right
+  expect moves: A1-A3

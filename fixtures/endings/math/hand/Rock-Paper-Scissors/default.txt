@@ -1,0 +1,9 @@
+game=math/hand/Rock-Paper-Scissors
+choice=default
+rng=2,0,0,0,1,0,0,0
+setup=7b8849081f1f7111
+turn=6 1,3 3a4edc29c22c40a7
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=2,0,0,0,1,0,0,0

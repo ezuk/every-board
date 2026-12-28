@@ -1,0 +1,7 @@
+scenario Wrong: one square is allowed as well
+  option Text/Wrong
+  expect moves from A1: A2 A3 B1 C1
+
+scenario Right: exactly two
+  option Text/Right
+  expect moves from A1: A3 C1

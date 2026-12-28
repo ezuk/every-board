@@ -1,0 +1,248 @@
+# How a game looks. Read in crates/ludii-app/src/scene/look and scene/board, which draw it.
+
+[graphics]
+text = "How the game looks: colours, the style of the board, pictures and marks."
+params = { item = "One setting.", items = "The settings." }
+notes = [
+  "It never changes the rules. A setting that this version cannot follow is passed over without a word.",
+  "When two settings say the same thing about the same piece or part, the first one counts.",
+  "Ready-made definitions are not filled in here: write the settings out.",
+]
+examples = ['(graphics { (board Style Chess) (player Colour P1 (colour White)) (player Colour P2 (colour Black)) })']
+[colour]
+text = "A colour."
+remarks = ""
+gives = "colour"
+params = { r = "Red, 0 to 255.", g = "Green, 0 to 255.", b = "Blue, 0 to 255.", a = "How solid it is: 0 cannot be seen, 255 hides what is below.", hexCode = "Six digits, with or without #.", type = "A name." }
+form.1.text = "By red, green and blue."
+form.2.text = "By red, green, blue and how solid it is."
+form.3.text = "By digits."
+form.4.text = "By name."
+frame = "colour"
+["board Style"]
+text = "What kind of board it is. It decides how lines and cells are drawn and where the pieces of special boards stand."
+params = { containerStyleType = "The style. [Board on cells, Graph on points and edges, Puzzle for puzzles]", replaceComponentsWithFilledCells = "Whether cells are filled with the colour of their owner instead of carrying a piece. [False]" }
+notes = ["Choose the style for how it draws, not for its name: Chess for every board of dark and light squares, Go for thin lines with stones on the points, Graph for lines with round points, Tafl and Shogi for one colour of cells.", "A board made with (mancalaBoard ...) gets Mancala by itself."]
+examples = ['(board Style Chess)', '(board Style Go)']
+["board Colour"]
+text = "The colour of a part of the board."
+remarks = ""
+params = { boardGraphicsType = "The part.", colour = "The colour." }
+examples = ['(board Colour Phase0 (colour 235 210 170))', '(board Colour InnerEdges (colour DarkBrown))']
+["board StyleThickness"]
+text = "How thick a part of the board is drawn, 1 as usual."
+remarks = ""
+params = { boardGraphicsType = "The part. For InnerVertices and OuterVertices it is the size of the points.", thickness = "How many times as thick. The most is 10." }
+examples = ['(board StyleThickness OuterEdges 2.0)', '(board StyleThickness InnerVertices 0)']
+["board Checkered"]
+text = "Gives neighbouring cells different colours."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+notes = ["The colours are those of Phase0, Phase1 and so on. Style Chess does it by itself."]
+["board Background"]
+text = "A picture behind the board. Without a name it is a plain slab around it."
+params = { image = "The name of a picture.", fillColour = "Its colour. [that of Phase0]", edgeColour = "The colour of its line. [that of OuterEdges]", scale = "Its size compared with the board. [1]", scaleX = "Its width.", scaleY = "Its height.", rotation = "How far it is turned clockwise, in degrees. [0]", offsetX = "How far to the right, as a part of the board. [0]", offsetY = "How far down, as a part of the board. [0]" }
+["board Foreground"]
+text = "A picture in front of the board. Without a name it is a plain slab around it."
+like = "board Background"
+["board Placement"]
+text = "The size of the board in its room, 1 as usual."
+params = { scale = "The size.", offsetX = "Does nothing here: the app places the board.", offsetY = "Does nothing here." }
+["board Curvature"]
+text = "How far curved lines bend."
+params = { curveOffset = "The bend, as a part of the length of the line." }
+["board Hidden"]
+left_out = true
+text = "Refused, here as in Java. (no Board) leaves the board out."
+remarks = ""
+examples = []
+wrong = ['(board Hidden)']
+["hand Placement"]
+idle = true
+text = "Where a hand is drawn. The app places the hands itself."
+["no Board"]
+text = "Leaves the board out, so that only pieces and marks are seen."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+
+["no Curves"]
+text = "Draws curved lines straight."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+["no Sunken"]
+idle = true
+text = "For Ludii's drawing of points."
+remarks = ""
+["no Animation"]
+idle = true
+text = "For Ludii's moving pieces."
+remarks = ""
+["no HandScale"]
+left_out = true
+text = "Refused, here as in Java."
+examples = []
+wrong = ['(no HandScale)']
+["no MaskedColour"]
+left_out = true
+text = "Refused, here as in Java."
+examples = []
+wrong = ['(no MaskedColour)']
+["show Hints"]
+left_out = true
+text = "Refused, here as in Java. Hints are always shown."
+examples = []
+wrong = ['(show Hints)']
+[adversarialPuzzle]
+idle = true
+text = "Says that the game is a puzzle with several players."
+remarks = ""
+["drawHint Default"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["drawHint NextTo"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["drawHint None"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["drawHint TopLeft"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["hintLocation Default"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["hintLocation BetweenVertices"]
+idle = true
+text = "Where Ludii draws the hints of a puzzle."
+["show Pits"]
+idle = true
+text = "For the marks of holes in Ludii."
+remarks = ""
+["show EdgeDirections"]
+idle = true
+text = "For arrows on lines in Ludii."
+["show PossibleMoves"]
+idle = true
+text = "The app shows the possible moves by itself."
+["show SiteIndex"]
+idle = true
+text = "For the numbers of places in Ludii."
+["player Colour"]
+text = "The colour of a player: of the pieces, the name and the marks."
+params = { roleType = "The player. Neutral and Shared work as well.", colour = "The colour." }
+examples = ['(player Colour P1 (colour White))']
+["player Name"]
+text = "What a player is called, instead of \"Player 1\"."
+params = { roleType = "The player.", name = "The name." }
+examples = ['(player Name P1 "Fox")']
+["region Colour"]
+text = "The colour of some places."
+params = { regionFunction = "The places, as a set.", region = "The name of a region.", roleType = "The player whose region it is.", graphElementType = "What is coloured: Cell fills cells, Edge draws lines, Vertex draws points.", sites = "The places, by number.", site = "One place.", regionSiteType = "What kind of place the region is made of. With Edge regionSiteType:Cell the outline of the cells is drawn.", colour = "The colour. [for lines that of their owner]", scale = "How thick lines are. [1]" }
+form.1.params = { sites = "The places." }
+notes = ["The places can depend on the position: a rule such as (sites Occupied by:P1) is asked again after every move."]
+examples = ['(region Colour "Home" Edge regionSiteType:Cell (colour Black))', '(region Colour (sites Corners) (colour LightGrey))', '(region Colour P1 Edge regionSiteType:Cell (colour Red))']
+["show Symbol"]
+text = "A picture or a few letters on places of the board, under the pieces."
+remarks = ""
+params = { regionFunction = "The places, as a set.", imageName = "The name of a picture, see pictures.md.", text = "Letters instead of a picture.", region = "The name of a region.", roleType = "The player whose region it is.", graphElementType = "The kind of place.", sites = "The places.", site = "One place.", boardGraphicsType = "Does nothing here.", fillColour = "The colour of the picture.", edgeColour = "The colour of its line.", scale = "Its size compared with the place. [1]", scaleX = "Its width.", scaleY = "Its height.", rotation = "How far it is turned clockwise, in degrees. [0]", offsetX = "How far to the right, as a part of the place. [0]", offsetY = "How far down. [0]" }
+examples = ['(show Symbol "water" Cell 15 scale:0.85)', '(show Symbol "star" "Home" fillColour:(colour Gold))', '(show Symbol text:"Start" Cell 0)']
+["show Line"]
+text = "Extra lines on the board between places."
+remarks = ""
+params = { lines = "The lines, each as {from to} with the numbers of two places.", siteType = "The kind of place. [Vertex]", style = "How they look. [Thick]", colour = "The colour.", scale = "How thick they are. [1]", curve = "Bends the line towards two points {x1 y1 x2 y2}. For Bezier they are places on the board, from 0 to 1.", curveType = "How curve: is read. [Spline]" }
+examples = ['(show Line {{1 0} {2 4}})', '(show Line {{0 1}} Cell Thick (colour Red))']
+["show Edges"]
+text = "How a group of the board's own lines looks, or Hidden to leave them out."
+remarks = ""
+params = { type = "Lines inside the board, on its outline, or all. [All]", relationType = "Which neighbours they join. [All]", connection = "Whether it is about lines that join the middles of cells. [False]", style = "How they look. [ThinDotted]", colour = "The colour. [LightGrey]" }
+examples = ['(show Edges Diagonal Hidden)', '(show Edges Diagonal Thin)', '(show Edges Inner Hidden)']
+["show CurvedEdges"]
+text = "Whether curved lines are drawn."
+params = { value = "Whether they are. [True]" }
+examples = ['(show CurvedEdges False)']
+["show StraightEdges"]
+text = "Whether straight lines are drawn."
+params = { value = "Whether they are. [True]" }
+examples = ['(show StraightEdges False)']
+["show AsHoles"]
+text = "Draws some holes of a sowing board square or oval."
+form.1.text = "Holes by number, with their shape."
+form.2.text = "Changes nothing."
+form.1.params = { indices = "The holes, by number.", type = "The shape." }
+form.2.params = { type = "Does nothing here.", additionalValue = "Does nothing here." }
+["show PlayerHoles"]
+text = "Rings the hole whose number a player holds as (value Player ...)."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+["show LocalStateHoles"]
+text = "Rings the holes whose state is the number of a player, in the colour of that player."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+["show RegionOwner"]
+text = "Shows the regions of each player in their colour."
+remarks = ""
+params = { value = "Whether it does. [True]" }
+["show Cost"]
+text = "Writes the cost of each place on it."
+params = { value = "Whether it does. [True]" }
+["show Check"]
+text = "Marks a piece while it can be taken."
+remarks = ""
+params = { roleType = "Whose piece. [everybody's]", pieceName = "The name of the piece, without the number." }
+["show Score"]
+text = "When the score is shown, and as what."
+remarks = ""
+params = { whenScore = "When. [Always]", roleType = "Whose score. [everybody's]", scoreReplacement = "A number to show instead of the score.", scoreSuffix = "Words after the number." }
+notes = ["Only games with scores show them. A game that uses the score for its own counting can hide it with Never."]
+examples = ['(show Score Never)', '(show Score Always P1 " stones")']
+
+["metadata.graphics.util.BoardGraphicsType"]
+text = "The parts of a board, for (board Colour ...) and (board StyleThickness ...)."
+["metadata.graphics.util.BoardGraphicsType".words]
+InnerEdges = "Lines between places."
+OuterEdges = "The outline."
+Phase0 = "Cells of the first colour, the dark ones on a chess board. All cells of a board of one colour."
+Phase1 = "Cells of the second colour, the light ones on a chess board."
+Phase2 = "Cells of the third colour, on hexagons."
+Phase3 = "Cells of the fourth colour."
+Phase4 = "Cells of the fifth colour."
+Phase5 = "Cells of the sixth colour."
+Symbols = "Marks that belong to the style, such as the knot of a Tafl board."
+InnerVertices = "Points inside the board."
+OuterVertices = "Points on the outline."
+["metadata.graphics.util.ContainerStyleType"]
+text = "The styles of boards."
+["metadata.graphics.util.ContainerStyleType".words]
+Board = "Cells of one colour with lines between them. The usual style for cells."
+Graph = "Points with lines between them. The usual style for points and lines."
+Hand = "Like Board."
+Deck = "Like Board."
+Dice = "Like Board."
+Boardless = "No lines, only pieces."
+Chess = "Dark and light squares."
+Go = "Thin lines on wood without points, with the usual dots on a square board."
+Tafl = "Cells of one colour, with a knot on the middle."
+Shogi = "Thin dark lines on wood, with the four dots."
+Xiangqi = "Lines with the river, the palaces and the marks for cannons and soldiers, for (rectangle 10 9) on points."
+Janggi = "Lines with the palaces, for (rectangle 10 9) on points."
+ConnectiveGoal = "The sides that belong to a player, by (regions P1 ...), have a border in the colour of the player. For Hex and its kin."
+Mancala = "Holes and stores in a wooden body. The usual style for (mancalaBoard ...)."
+Backgammon = "Two rows of points with a bar in the middle, for the ready-made backgammon boards."
+Table = "Like Backgammon, with round points."
+PenAndPaper = "Lines like those of a pen; a line or point that a player takes is drawn in the colour of the player."
+Shibumi = "Like Board. Boards of balls on balls get their holes by themselves."
+Spiral = "A route that winds to the middle, for (spiral ...)."
+Isometric = "Like Board."
+Puzzle = "Cells for numbers. The usual style for puzzles."
+Sudoku = "Like Puzzle, with thick lines around the blocks."
+Futoshiki = "Like Puzzle, with the signs between cells."
+Hashi = "Circles with numbers, joined by lines."
+Kakuro = "Like Puzzle, with sums in the dark cells."
+Connect4 = "A standing rack that pieces fall into, seen from the front."
+HoundsAndJackals = "The peg board of Hounds and Jackals."
+Lasca = "Round places for columns of pieces."
+SnakesAndLadders = "Numbered squares with snakes and ladders."
+Surakarta = "Lines with loops at the corners."
+UltimateTicTacToe = "Like Puzzle, with thick lines around the blocks."
+["metadata.graphics.util.colour.UserColourType"]
+text = "Colours by name, with their red, green and blue in two digits each. Hidden cannot be seen."

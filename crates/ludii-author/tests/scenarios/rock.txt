@@ -1,0 +1,3 @@
+ok      Both players show a hand at the same time (3 expectations)
+
+All 1 scenarios went as expected.

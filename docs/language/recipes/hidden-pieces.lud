@@ -1,0 +1,58 @@
+// Pieces whose rank only their owner sees, a fight shows them, the flag must be taken
+//
+// Words: hidden identity, secret, facing away from the opponent, reveal, higher rank wins, flag, bluff
+// Rules:
+// 1. Each player has soldiers of the ranks 1, 2 and 3 and a flag on the near row. The opponent sees that
+//    a piece is there, but not which.
+// 2. A soldier steps to a neighbouring square, not diagonally, if there is no friend. A flag never moves.
+// 3. A soldier that steps onto an enemy fights: the higher rank stays, the lower one is removed. With
+//    equal ranks both are removed. The flag always loses.
+// 4. A piece that has won a fight stays visible to both.
+// 5. Whoever takes the flag wins. A player without a move loses.
+// Note: (set Hidden What ...) hides which piece it is, not that there is one. The secret goes along with
+// a piece that moves, so it is lifted in (then ...), after the move. The rules themselves see everything.
+
+(define "Rank" (value Piece at:#1))
+
+(game "Small Secrets"
+    (players 2)
+    (equipment {
+        (board (square 4))
+        (piece "Soldier" Each
+            (or
+                (move Step Orthogonal (to if:(is Empty (to))))
+                (move Step Orthogonal
+                    (to if:(is Enemy (who at:(to)))
+                        (apply
+                            (if (> ("Rank" (from)) ("Rank" (to)))
+                                (remove (to))
+                                (if (= ("Rank" (from)) ("Rank" (to)))
+                                    (and (remove (from)) (remove (to)))
+                                    (remove (from))
+                                )
+                            )
+                        )
+                    )
+                    (then (and
+                        (set Hidden What at:(last To) False to:P1)
+                        (set Hidden What at:(last To) False to:P2)
+                    ))
+                )
+            )
+        )
+        (piece "Flag" Each)
+    })
+    (rules
+        (start {
+            (place "Soldier1" 0 value:1) (place "Soldier1" 1 value:2) (place "Soldier1" 2 value:3) (place "Flag1" 3)
+            (place "Flag2" 12) (place "Soldier2" 13 value:3) (place "Soldier2" 14 value:2) (place "Soldier2" 15 value:1)
+            (set Hidden What (sites Bottom) to:P2)
+            (set Hidden What (sites Top) to:P1)
+        })
+        (play (forEach Piece))
+        (end {
+            (if (no Pieces Next "Flag") (result Mover Win))
+            (if (no Moves Next) (result Mover Win))
+        })
+    )
+)

@@ -1,0 +1,64 @@
+scenario 1 and 2 The geese begin and step down or sideways
+  expect turn P1
+  expect moves: A4-A3 B4-B3 D4-D3 E4-E3
+  clear
+  put Goose1 on C3
+  put Fox2 on A1
+  turn P1
+  expect moves: C3-B3 C3-D3 C3-C2
+
+scenario 3 The fox follows the lines, also the diagonal ones
+  clear
+  put Goose1 on A5 B5 C5 D5
+  put Fox2 on C3
+  turn P2
+  expect moves: C3-B2 C3-C2 C3-D2 C3-B3 C3-D3 C3-B4 C3-C4 C3-D4
+  clear
+  put Goose1 on A5 B5 C5 D5
+  put Fox2 on C2
+  turn P2
+  expect moves: C2-C1 C2-B2 C2-D2 C2-C3
+
+scenario 4 The fox takes by jumping and may go on or stop
+  clear
+  put Goose1 on C4 D5 A5 B5 A4
+  put Fox2 on C3
+  turn P2
+  expect illegal C3-C4
+  play C3-C5
+  expect empty C4
+  expect turn P2
+  expect moves: C5-E5 pass
+
+scenario 5 A trapped fox loses
+  clear
+  put Goose1 on B1 C1 B2 A2 C2 A4 C3
+  put Fox2 on A1
+  turn P1
+  play A4-A3
+  expect winner P1
+
+scenario 5 Geese that cannot move lose
+  clear
+  put Goose1 on A1 B1 A2 B2
+  put Fox2 on C3
+  turn P2
+  expect going
+  play C3-C2
+  expect going
+  clear
+  put Goose1 on A1 B1 C1 D1
+  put Fox2 on D2
+  turn P2
+  play D2-E1
+  expect winner P2
+
+scenario 5 Fewer than four geese lose
+  clear
+  put Goose1 on C4 A5 B5 D5
+  put Fox2 on C3
+  turn P2
+  expect going
+  expect going
+  play C3-C5
+  expect winner P2

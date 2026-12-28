@@ -1,0 +1,15 @@
+game=puzzle/deduction/Latin Square
+choice=option Board Size/2x2
+rng=1,0,0,0,0,0,0,0
+setup=cbf29ce484222325
+turn=16 13 dd72610cc222f17c
+turn=16 8 1548e8f87d47e1c6
+turn=13 1 9754125ab122ef0e
+turn=10 8 e7cff888235ccb85
+turn=9 6 2556fe465cc01e8b
+turn=12 3 26548d4420548141
+turn=9 4 1548e8f87d47e1c6
+winner=1
+endtype=NaturalEnd
+rankings=1
+rng_after=1,0,0,0,0,0,0,0

@@ -1,0 +1,13 @@
+game=board/space/line/Nzengue (Small)
+choice=default
+rng=3,0,0,0,2,0,0,0
+setup=7bbe953e4976c27e
+turn=9 8 dc23eb8ff4ce7c4c
+turn=8 0 b20e1d2218d1789b
+turn=7 5 f07d3f6e7a249768
+turn=6 4 a5b9b78d61bafe25
+turn=5 4 d921a1910a90f350
+winner=1
+endtype=NaturalEnd
+rankings=1,2
+rng_after=3,0,0,0,2,0,0,0

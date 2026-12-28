@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>The engine in a page of its own</title>
+<!--
+  The smallest page that plays a game: no library, no framework, no game rules.
+  Build the engine and serve the repository, then open /examples/web/
+    tools/build.sh web
+    python3 -m http.server
+  It uses the package in packages/web, which the build writes.
+-->
+<style>
+  body { font: 1rem/1.5 system-ui; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; }
+  svg { width: 100%; touch-action: manipulation; }
+  text { text-anchor: middle; dominant-baseline: central; }
+</style>
+<p id="status" role="status"></p>
+<svg id="board"></svg>
+<p id="choices"></p>
+
+<!-- Any game file can go here. -->
+<script type="text/plain" id="game">
+(game "Ferry"
+    (players {(player N) (player S)})
+    (equipment {
+        (board (square 5))
+        (piece "Pawn" Each (or
+            (move Step Forward (to if:(is Empty (to))))
+            (move Step (directions {FR FL})
+                (to if:(is Enemy (who at:(to))) (apply (remove (to)))))))
+        (regions "Home" P1 (sites Top))
+        (regions "Home" P2 (sites Bottom))})
+    (rules
+        (start {(place "Pawn1" (sites Bottom)) (place "Pawn2" (sites Top))})
+        (play (forEach Piece))
+        (end {
+            (if (is In (last To) (sites Mover "Home")) (result Mover Win))
+            (if (no Moves Next) (result All Draw))})))
+</script>
+
+<script type="module">
+import { start } from '../../packages/web/index.js'
+
+const byId = (id) => document.getElementById(id)
+const colours = { selected: '#1f5f8b', target: '#1f5f8b88', taken: '#b3402e', edge: '#ffffffd7', danger: '#b3402e', recent: '#e8c95a88', label: '#333' }
+
+const ask = await start()
+
+const bytes = crypto.getRandomValues(new Uint8Array(32))
+const seed = Array.from(bytes, (byte) => byte.toString(16).padStart(2, '0')).join('')
+const file = { name: 'My game.lud', text: byId('game').textContent }
+let backdrop, drawings = {}
+const game = { own: { file, definitions: [] } }
+let { session, view } = ask('open', { game, seats: ['human', 'computer'], seed })
+
+const ink = (name) => colours[name] ?? name ?? 'none'
+
+/** Every shape is either an outline or some writing. */
+function draw(shapes) {
+  return shapes.map(({ path, fill, stroke, text, at, size, ...writing }) => path
+    ? `<path d="${path}" fill="${ink(fill)}" stroke="${ink(stroke?.ink)}" stroke-width="${stroke?.width ?? 0}"/>`
+    : `<text x="${at.x}" y="${at.y}" font-size="${size}" fill="${ink(writing.ink)}">${escape(text)}</text>`
+  ).join('')
+}
+
+/** Writing can come from the author of a game, so it never becomes part of the page's own code. */
+function escape(text) {
+  const span = document.createElement('span')
+  span.textContent = text
+  return span.innerHTML
+}
+
+function show() {
+  const panel = view.scene.panels[0]
+  backdrop = panel.backdrop ?? backdrop
+  for (const { name, shapes } of view.scene.drawings) drawings[name] = draw(shapes)
+  const pieces = panel.pieces.map(({ at, size, drawing }) =>
+    `<g transform="translate(${at.x} ${at.y}) scale(${size})">${drawings[drawing]}</g>`)
+  byId('board').setAttribute('viewBox', `0 0 ${panel.width} ${panel.height}`)
+  byId('board').innerHTML = draw(backdrop) + draw(panel.under) + pieces.join('') + draw(panel.over)
+  byId('status').textContent = view.status
+  byId('choices').replaceChildren(...view.choices.map((choice) => {
+    const button = document.createElement('button')
+    button.textContent = choice.label
+    button.onclick = () => act('play', { choice: choice.number })
+    return button
+  }))
+}
+
+function act(op, command) {
+  view = ask(op, { session, ...command }).view
+  show()
+  while (view.computer && !view.over) {
+    view = ask('think', { session, seed, work: 200_000, finish: true }).view
+    show()
+  }
+}
+
+byId('board').onclick = ({ clientX, clientY }) => {
+  const at = new DOMPoint(clientX, clientY).matrixTransform(byId('board').getScreenCTM().inverse())
+  act('touch', { panel: 0, x: at.x, y: at.y })
+}
+show()
+</script>
